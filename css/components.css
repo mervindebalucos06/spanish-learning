@@ -168,6 +168,14 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--f
 .stat b { display: block; font-size: 1.5rem; line-height: 1.1; }
 .stat span { font-size: .8rem; color: var(--muted); }
 
+/* ---------- Conjugation tables ---------- */
+.conj-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.conj-table th { text-align: left; font-weight: 500; color: var(--muted); padding: .3rem .5rem .3rem 0; white-space: nowrap; font-size: .85rem; }
+.conj-table td { font-weight: 600; padding: .3rem 0; }
+.conj-table tr + tr { border-top: 1px solid var(--border); }
+.conj-table tr.hl td, .conj-table tr.hl th { color: var(--primary); }
+.conj-table tr.hl { background: var(--primary-soft); }
+
 /* ---------- Lists ---------- */
 .list { list-style: none; margin: 0; padding: 0; }
 .list-item {

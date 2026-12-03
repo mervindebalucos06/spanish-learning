@@ -13,6 +13,10 @@ const DEFAULT_SETTINGS = {
   newPerDay: 20,      // new flashcards introduced per day
   fcMode: 'flip',     // flip | type
   fcDir: 'es-en',     // es-en | en-es | mixed
+  vbTenses: ['present', 'preterite'],
+  vbSet: 'all',       // all | regular | stem | irregular
+  vbVosotros: true,
+  vbLength: 20,
 };
 
 export function getSettings() {

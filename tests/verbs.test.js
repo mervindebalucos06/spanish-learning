@@ -1,0 +1,278 @@
+import { group, test, eq, ok } from './harness.js';
+import { conjugate, getVerb, VERBS, TENSES, stripPronoun } from '../js/lib/conjugate.js';
+
+// Reference conjugations, written out by hand. Each string is the six forms
+// yo / tú / él / nosotros / vosotros / ellos.
+const REF = {
+  hablar: {
+    present: 'hablo hablas habla hablamos habláis hablan',
+    preterite: 'hablé hablaste habló hablamos hablasteis hablaron',
+    imperfect: 'hablaba hablabas hablaba hablábamos hablabais hablaban',
+    future: 'hablaré hablarás hablará hablaremos hablaréis hablarán',
+    conditional: 'hablaría hablarías hablaría hablaríamos hablaríais hablarían',
+    subjunctive: 'hable hables hable hablemos habléis hablen',
+  },
+  comer: {
+    present: 'como comes come comemos coméis comen',
+    preterite: 'comí comiste comió comimos comisteis comieron',
+    imperfect: 'comía comías comía comíamos comíais comían',
+    future: 'comeré comerás comerá comeremos comeréis comerán',
+    conditional: 'comería comerías comería comeríamos comeríais comerían',
+    subjunctive: 'coma comas coma comamos comáis coman',
+  },
+  vivir: {
+    present: 'vivo vives vive vivimos vivís viven',
+    preterite: 'viví viviste vivió vivimos vivisteis vivieron',
+    imperfect: 'vivía vivías vivía vivíamos vivíais vivían',
+    future: 'viviré vivirás vivirá viviremos viviréis vivirán',
+    conditional: 'viviría vivirías viviría viviríamos viviríais vivirían',
+    subjunctive: 'viva vivas viva vivamos viváis vivan',
+  },
+  ser: {
+    present: 'soy eres es somos sois son',
+    preterite: 'fui fuiste fue fuimos fuisteis fueron',
+    imperfect: 'era eras era éramos erais eran',
+    future: 'seré serás será seremos seréis serán',
+    conditional: 'sería serías sería seríamos seríais serían',
+    subjunctive: 'sea seas sea seamos seáis sean',
+  },
+  estar: {
+    present: 'estoy estás está estamos estáis están',
+    preterite: 'estuve estuviste estuvo estuvimos estuvisteis estuvieron',
+    imperfect: 'estaba estabas estaba estábamos estabais estaban',
+    future: 'estaré estarás estará estaremos estaréis estarán',
+    subjunctive: 'esté estés esté estemos estéis estén',
+  },
+  ir: {
+    present: 'voy vas va vamos vais van',
+    preterite: 'fui fuiste fue fuimos fuisteis fueron',
+    imperfect: 'iba ibas iba íbamos ibais iban',
+    future: 'iré irás irá iremos iréis irán',
+    conditional: 'iría irías iría iríamos iríais irían',
+    subjunctive: 'vaya vayas vaya vayamos vayáis vayan',
+  },
+  tener: {
+    present: 'tengo tienes tiene tenemos tenéis tienen',
+    preterite: 'tuve tuviste tuvo tuvimos tuvisteis tuvieron',
+    imperfect: 'tenía tenías tenía teníamos teníais tenían',
+    future: 'tendré tendrás tendrá tendremos tendréis tendrán',
+    conditional: 'tendría tendrías tendría tendríamos tendríais tendrían',
+    subjunctive: 'tenga tengas tenga tengamos tengáis tengan',
+  },
+  hacer: {
+    present: 'hago haces hace hacemos hacéis hacen',
+    preterite: 'hice hiciste hizo hicimos hicisteis hicieron',
+    future: 'haré harás hará haremos haréis harán',
+    conditional: 'haría harías haría haríamos haríais harían',
+    subjunctive: 'haga hagas haga hagamos hagáis hagan',
+  },
+  poder: {
+    present: 'puedo puedes puede podemos podéis pueden',
+    preterite: 'pude pudiste pudo pudimos pudisteis pudieron',
+    future: 'podré podrás podrá podremos podréis podrán',
+    subjunctive: 'pueda puedas pueda podamos podáis puedan',
+  },
+  decir: {
+    present: 'digo dices dice decimos decís dicen',
+    preterite: 'dije dijiste dijo dijimos dijisteis dijeron',
+    future: 'diré dirás dirá diremos diréis dirán',
+    subjunctive: 'diga digas diga digamos digáis digan',
+  },
+  venir: {
+    present: 'vengo vienes viene venimos venís vienen',
+    preterite: 'vine viniste vino vinimos vinisteis vinieron',
+    future: 'vendré vendrás vendrá vendremos vendréis vendrán',
+    subjunctive: 'venga vengas venga vengamos vengáis vengan',
+  },
+  poner: {
+    present: 'pongo pones pone ponemos ponéis ponen',
+    preterite: 'puse pusiste puso pusimos pusisteis pusieron',
+    future: 'pondré pondrás pondrá pondremos pondréis pondrán',
+    subjunctive: 'ponga pongas ponga pongamos pongáis pongan',
+  },
+  salir: {
+    present: 'salgo sales sale salimos salís salen',
+    preterite: 'salí saliste salió salimos salisteis salieron',
+    future: 'saldré saldrás saldrá saldremos saldréis saldrán',
+    subjunctive: 'salga salgas salga salgamos salgáis salgan',
+  },
+  querer: {
+    present: 'quiero quieres quiere queremos queréis quieren',
+    preterite: 'quise quisiste quiso quisimos quisisteis quisieron',
+    future: 'querré querrás querrá querremos querréis querrán',
+    subjunctive: 'quiera quieras quiera queramos queráis quieran',
+  },
+  saber: {
+    present: 'sé sabes sabe sabemos sabéis saben',
+    preterite: 'supe supiste supo supimos supisteis supieron',
+    future: 'sabré sabrás sabrá sabremos sabréis sabrán',
+    subjunctive: 'sepa sepas sepa sepamos sepáis sepan',
+  },
+  dar: {
+    present: 'doy das da damos dais dan',
+    preterite: 'di diste dio dimos disteis dieron',
+    imperfect: 'daba dabas daba dábamos dabais daban',
+    subjunctive: 'dé des dé demos deis den',
+  },
+  ver: {
+    present: 'veo ves ve vemos veis ven',
+    preterite: 'vi viste vio vimos visteis vieron',
+    imperfect: 'veía veías veía veíamos veíais veían',
+    future: 'veré verás verá veremos veréis verán',
+    subjunctive: 'vea veas vea veamos veáis vean',
+  },
+  haber: {
+    present: 'he has ha hemos habéis han',
+    preterite: 'hube hubiste hubo hubimos hubisteis hubieron',
+    future: 'habré habrás habrá habremos habréis habrán',
+    subjunctive: 'haya hayas haya hayamos hayáis hayan',
+  },
+  traer: {
+    present: 'traigo traes trae traemos traéis traen',
+    preterite: 'traje trajiste trajo trajimos trajisteis trajeron',
+    subjunctive: 'traiga traigas traiga traigamos traigáis traigan',
+  },
+  conducir: {
+    present: 'conduzco conduces conduce conducimos conducís conducen',
+    preterite: 'conduje condujiste condujo condujimos condujisteis condujeron',
+    subjunctive: 'conduzca conduzcas conduzca conduzcamos conduzcáis conduzcan',
+  },
+  'oír': {
+    present: 'oigo oyes oye oímos oís oyen',
+    preterite: 'oí oíste oyó oímos oísteis oyeron',
+    imperfect: 'oía oías oía oíamos oíais oían',
+    future: 'oiré oirás oirá oiremos oiréis oirán',
+    conditional: 'oiría oirías oiría oiríamos oiríais oirían',
+    subjunctive: 'oiga oigas oiga oigamos oigáis oigan',
+  },
+  leer: {
+    present: 'leo lees lee leemos leéis leen',
+    preterite: 'leí leíste leyó leímos leísteis leyeron',
+    subjunctive: 'lea leas lea leamos leáis lean',
+  },
+  conocer: {
+    present: 'conozco conoces conoce conocemos conocéis conocen',
+    subjunctive: 'conozca conozcas conozca conozcamos conozcáis conozcan',
+  },
+  pensar: {
+    present: 'pienso piensas piensa pensamos pensáis piensan',
+    preterite: 'pensé pensaste pensó pensamos pensasteis pensaron',
+    subjunctive: 'piense pienses piense pensemos penséis piensen',
+  },
+  cerrar: {
+    present: 'cierro cierras cierra cerramos cerráis cierran',
+    subjunctive: 'cierre cierres cierre cerremos cerréis cierren',
+  },
+  recordar: {
+    present: 'recuerdo recuerdas recuerda recordamos recordáis recuerdan',
+    subjunctive: 'recuerde recuerdes recuerde recordemos recordéis recuerden',
+  },
+  entender: {
+    present: 'entiendo entiendes entiende entendemos entendéis entienden',
+    subjunctive: 'entienda entiendas entienda entendamos entendáis entiendan',
+  },
+  volver: {
+    present: 'vuelvo vuelves vuelve volvemos volvéis vuelven',
+    preterite: 'volví volviste volvió volvimos volvisteis volvieron',
+    subjunctive: 'vuelva vuelvas vuelva volvamos volváis vuelvan',
+  },
+  encontrar: {
+    present: 'encuentro encuentras encuentra encontramos encontráis encuentran',
+    subjunctive: 'encuentre encuentres encuentre encontremos encontréis encuentren',
+  },
+  dormir: {
+    present: 'duermo duermes duerme dormimos dormís duermen',
+    preterite: 'dormí dormiste durmió dormimos dormisteis durmieron',
+    subjunctive: 'duerma duermas duerma durmamos durmáis duerman',
+  },
+  sentir: {
+    present: 'siento sientes siente sentimos sentís sienten',
+    preterite: 'sentí sentiste sintió sentimos sentisteis sintieron',
+    subjunctive: 'sienta sientas sienta sintamos sintáis sientan',
+  },
+  preferir: {
+    present: 'prefiero prefieres prefiere preferimos preferís prefieren',
+    preterite: 'preferí preferiste prefirió preferimos preferisteis prefirieron',
+    subjunctive: 'prefiera prefieras prefiera prefiramos prefiráis prefieran',
+  },
+  pedir: {
+    present: 'pido pides pide pedimos pedís piden',
+    preterite: 'pedí pediste pidió pedimos pedisteis pidieron',
+    subjunctive: 'pida pidas pida pidamos pidáis pidan',
+  },
+  repetir: {
+    present: 'repito repites repite repetimos repetís repiten',
+    preterite: 'repetí repetiste repitió repetimos repetisteis repitieron',
+  },
+  elegir: {
+    present: 'elijo eliges elige elegimos elegís eligen',
+    preterite: 'elegí elegiste eligió elegimos elegisteis eligieron',
+    subjunctive: 'elija elijas elija elijamos elijáis elijan',
+  },
+  empezar: {
+    present: 'empiezo empiezas empieza empezamos empezáis empiezan',
+    preterite: 'empecé empezaste empezó empezamos empezasteis empezaron',
+    subjunctive: 'empiece empieces empiece empecemos empecéis empiecen',
+  },
+  jugar: {
+    present: 'juego juegas juega jugamos jugáis juegan',
+    preterite: 'jugué jugaste jugó jugamos jugasteis jugaron',
+    subjunctive: 'juegue juegues juegue juguemos juguéis jueguen',
+  },
+  buscar: {
+    preterite: 'busqué buscaste buscó buscamos buscasteis buscaron',
+    subjunctive: 'busque busques busque busquemos busquéis busquen',
+  },
+  llegar: {
+    preterite: 'llegué llegaste llegó llegamos llegasteis llegaron',
+    subjunctive: 'llegue llegues llegue lleguemos lleguéis lleguen',
+  },
+  pagar: {
+    preterite: 'pagué pagaste pagó pagamos pagasteis pagaron',
+    subjunctive: 'pague pagues pague paguemos paguéis paguen',
+  },
+};
+
+group('conjugation reference', () => {
+  for (const [inf, tenses] of Object.entries(REF)) {
+    for (const [tense, forms] of Object.entries(tenses)) {
+      test(`${inf} · ${tense}`, () => {
+        const verb = getVerb(inf);
+        ok(verb, `verb ${inf} missing from data`);
+        eq(conjugate(verb, tense).join(' '), forms);
+      });
+    }
+  }
+});
+
+group('conjugation data', () => {
+  test('every verb has 6 non-empty forms in every tense', () => {
+    for (const v of VERBS) for (const t of TENSES) {
+      const f = conjugate(v, t.id);
+      ok(f.length === 6 && f.every(x => /^[a-záéíóúñü]+$/.test(x)), `${v.inf} ${t.id}: ${f}`);
+    }
+  });
+  test('every verb is in the reference table or regular', () => {
+    for (const v of VERBS) ok(REF[v.inf] || v.group === 'regular', `${v.inf} has no reference forms`);
+  });
+  test('at least 40 verbs, no duplicates', () => {
+    ok(VERBS.length >= 40, `only ${VERBS.length}`);
+    eq(new Set(VERBS.map(v => v.inf)).size, VERBS.length);
+  });
+  test('drill questions respect tenses, verb set and vosotros', async () => {
+    const { makeQuestions } = await import('../js/features/verbs.js');
+    const qs = makeQuestions({ tenses: ['future', 'subjunctive'], set: 'irregular', vos: false, length: 200 });
+    eq(qs.length, 200);
+    ok(qs.every(q => ['future', 'subjunctive'].includes(q.tense)), 'tense filter');
+    ok(qs.every(q => getVerb(q.inf).group === 'irregular'), 'verb set filter');
+    ok(qs.every(q => q.person !== 4), 'no vosotros');
+    ok(qs.every((q, i) => i === 0 || q.inf !== qs[i - 1].inf), 'no back-to-back repeat');
+    ok(qs.every(q => q.answer === conjugate(getVerb(q.inf), q.tense)[q.person]), 'answers match engine');
+  });
+  test('stripPronoun', () => {
+    eq(stripPronoun('yo hablo'), 'hablo');
+    eq(stripPronoun('Él habla'), 'habla');
+    eq(stripPronoun('nosotros hablamos'), 'hablamos');
+    eq(stripPronoun('hablo'), 'hablo');
+  });
+});
