@@ -1,9 +1,11 @@
 import { h } from '../ui/dom.js';
 import * as store from '../store.js';
 import { today, parseKey } from '../lib/dates.js';
-import { computeStreak, reviewsSeries, tenseAccuracy, cardAccuracy, isActiveDay } from '../lib/stats.js';
-import { buildSession, boxCounts, INTERVALS } from '../lib/leitner.js';
+import { computeStreak, reviewsSeries, tenseAccuracy, cardAccuracy, isActiveDay, ccSummary } from '../lib/stats.js';
+import { buildDeckSession, boxCounts, deckOf, INTERVALS } from '../lib/leitner.js';
 import { TENSES } from '../lib/conjugate.js';
+import { CATEGORIES } from '../lib/listening.js';
+import { ROLEPLAYS } from '../../data/roleplays.js';
 
 const fmtDay = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
 const initial = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'narrow' });
@@ -24,7 +26,7 @@ export function mount(root) {
   const settings = store.getSettings();
   const streak = computeStreak(activity, d);
   const activeToday = isActiveDay(activity[d]);
-  const dueNow = buildSession(cards, d, { newLimit: settings.newPerDay, newSeenToday: store.newCardsSeenToday() }).length;
+  const dueNow = buildDeckSession(cards, d, { newLimit: settings.newPerDay, newSeen: store.newCardsByDeck() }).length;
   const reviewedToday = activity[d]?.reviews || 0;
   const cardAcc = cardAccuracy(activity);
   const totals = Object.values(activity).reduce((t, x) => ({ quizzes: t.quizzes + (x.quizzes || 0), readings: t.readings + (x.readings || 0) }), { quizzes: 0, readings: 0 });
@@ -53,6 +55,7 @@ export function mount(root) {
 
     reviewsChart(reviewsSeries(activity, d, 14), d),
     tenseCard(tenseAccuracy(activity)),
+    callCenterCard(ccSummary(activity), store.getRecord('roleplay'), cards.filter(c => deckOf(c) === 'callcenter')),
 
     h('div', { class: 'card', style: 'margin-top:1rem' },
       h('h2', {}, 'Leitner boxes'),
@@ -130,6 +133,41 @@ function reviewsChart(series, d) {
 // ---------------------------------------------------------------------------
 // Accuracy per tense: one bar per tense, values printed as text (no hover needed)
 // ---------------------------------------------------------------------------
+
+// One labelled bar row (same pattern as the tense rows)
+function barRow(name, pct, detail, emptyText) {
+  const has = pct != null;
+  return h('li', { class: 'tense-row' },
+    h('div', { class: 'tr-name' }, name),
+    h('div', { class: 'tr-track', role: 'img', 'aria-label': has ? `${name}: ${pct}%` : `${name}: ${emptyText}` },
+      has && h('div', { class: 'tr-fill', style: `width:${pct}%` })),
+    h('div', { class: 'tr-pct' }, has ? `${pct}%` : '—'),
+    h('div', { class: 'tr-detail muted small' }, has ? detail : emptyText));
+}
+
+function callCenterCard(cc, best, ccCards) {
+  const learned = ccCards.filter(c => c.box >= 3).length;
+  const spell = cc.spell.pct;
+  return h('section', { class: 'card', style: 'margin-top:1rem', 'aria-labelledby': 'cc-title' },
+    h('div', { class: 'row spread' },
+      h('h2', { id: 'cc-title', style: 'margin:0' }, '☎ Call Center Spanish'),
+      h('a', { class: 'btn small', href: '#/calls' }, 'Practise')),
+    h('div', { class: 'stat-row four', style: 'margin:1rem 0' },
+      stat(cc.roleplay, 'role-play calls completed'),
+      stat(spell == null ? '—' : `${spell}%`, `spelling accuracy${cc.spell.total ? ` (${cc.spell.total})` : ''}`),
+      stat(cc.speak.n ? `${cc.speak.avg}%` : '—', `average speaking match${cc.speak.n ? ` (${cc.speak.n})` : ''}`),
+      stat(`${learned}/${ccCards.length}`, 'call-center cards learned (box 3+)')),
+    h('h3', { style: 'margin:.5rem 0' }, 'Role-play: best overall score'),
+    h('ul', { class: 'tense-rows' }, ROLEPLAYS.map(r => {
+      const b = best[r.id];
+      return barRow(r.title, b ? b.overall : null, b ? `accuracy ${b.acc}% · politeness ${b.pol}%` : '', 'Not taken yet');
+    })),
+    h('h3', { style: 'margin:1.25rem 0 .5rem' }, 'Listening accuracy'),
+    h('ul', { class: 'tense-rows' }, CATEGORIES.map(c => {
+      const a = cc.listen[c.id];
+      return barRow(c.name, a ? a.pct : null, a ? `${a.c + a.a} of ${a.total} right` : '', 'Not practised yet');
+    })));
+}
 
 function tenseCard(acc) {
   const any = Object.keys(acc).length > 0;

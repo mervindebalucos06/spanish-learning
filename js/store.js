@@ -5,6 +5,7 @@ import { createCard } from './lib/leitner.js';
 import { today } from './lib/dates.js';
 import { recordCardReview, recordVerb, recordEvent, recordRoleplay, recordListen, recordSpell, recordSpeak } from './lib/stats.js';
 import { STARTER_DECK } from '../data/starter-deck.js';
+import { CALLCENTER_DECK } from '../data/callcenter-deck.js';
 
 // ---- Settings --------------------------------------------------------------
 
@@ -38,12 +39,32 @@ export function starterCards(date = today()) {
     createCard({ es, en, example, tag }, date, 's' + (i + 1)));
 }
 
+export function callCenterCards(date = today()) {
+  return CALLCENTER_DECK.map(([es, en, example, tag], i) =>
+    createCard({ es, en, example, tag, deck: 'callcenter' }, date, 'cc' + (i + 1)));
+}
+
 export function getCards() {
   if (!load('seeded', false)) {
     save('cards', starterCards());
     save('seeded', true);
   }
-  return load('cards', []);
+  let cards = load('cards', []);
+  let changed = false;
+  // Cards from before decks existed belong to the general deck
+  if (cards.some(c => !c.deck)) {
+    cards = cards.map(c => (c.deck ? c : { ...c, deck: 'general' }));
+    changed = true;
+  }
+  // The call-center deck is added once, for new and existing users alike
+  if (!load('seededCC', false)) {
+    const have = new Set(cards.map(c => c.es.toLowerCase()));
+    cards = [...cards, ...callCenterCards().filter(c => !have.has(c.es.toLowerCase()))];
+    save('seededCC', true);
+    changed = true;
+  }
+  if (changed) save('cards', cards);
+  return cards;
 }
 
 export function saveCards(cards) {
@@ -91,7 +112,7 @@ function updateActivity(fn) {
   save('activity', a);
 }
 
-export const logCard = (result, isNew) => updateActivity((a, d) => recordCardReview(a, d, result, isNew));
+export const logCard = (result, isNew, deck = 'general') => updateActivity((a, d) => recordCardReview(a, d, result, isNew, deck));
 export const logVerb = (tense, result) => updateActivity((a, d) => recordVerb(a, d, tense, result));
 export const logEvent = kind => updateActivity((a, d) => recordEvent(a, d, kind));
 export const logRoleplay = () => updateActivity((a, d) => recordRoleplay(a, d));
@@ -101,6 +122,13 @@ export const logSpeak = score => updateActivity((a, d) => recordSpeak(a, d, scor
 
 export function newCardsSeenToday() {
   return getActivity()[today()]?.newCards || 0;
+}
+
+// New cards introduced today per deck. Days logged before decks existed count as general.
+export function newCardsByDeck() {
+  const d = getActivity()[today()];
+  if (!d) return {};
+  return d.newByDeck || { general: d.newCards || 0 };
 }
 
 // ---- Generic per-feature records (quiz best scores, readings done) ---------

@@ -14,10 +14,14 @@ function day(activity, date) {
   return activity[date];
 }
 
-export function recordCardReview(activity, date, result, isNew = false) {
+export function recordCardReview(activity, date, result, isNew = false, deck = 'general') {
   const d = day(activity, date);
   d.reviews++;
-  if (isNew) d.newCards++;
+  if (isNew) {
+    d.newCards++;
+    d.newByDeck ||= {};
+    d.newByDeck[deck] = (d.newByDeck[deck] || 0) + 1;
+  }
   d.cards[KEY[result]]++;
   return activity;
 }

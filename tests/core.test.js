@@ -158,10 +158,11 @@ group('starter deck', () => {
 group('store (localStorage)', () => {
   test('seeds the starter deck once', () => {
     clearAll();
-    const cards = store.getCards();
+    const general = () => store.getCards().filter(c => c.deck === 'general');
+    const cards = general();
     eq(cards.length, STARTER_DECK.length);
     store.deleteCard(cards[0].id);
-    eq(store.getCards().length, STARTER_DECK.length - 1, 'deleted card must not be re-seeded');
+    eq(general().length, STARTER_DECK.length - 1, 'deleted card must not be re-seeded');
   });
   test('add, edit, delete a card', () => {
     clearAll();
@@ -192,14 +193,14 @@ group('store (localStorage)', () => {
   });
   test('export / import roundtrip', () => {
     clearAll();
-    store.getCards();
+    const n = store.getCards().length;
     store.updateSettings({ theme: 'dark' });
     const backup = exportAll();
     clearAll();
     eq(store.getSettings().theme, 'auto');
     importAll(backup);
     eq(store.getSettings().theme, 'dark');
-    eq(store.getCards().length, STARTER_DECK.length);
+    eq(store.getCards().length, n);
   });
   test('import rejects foreign JSON', () => {
     let threw = false;
