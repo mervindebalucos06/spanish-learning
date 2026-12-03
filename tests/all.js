@@ -9,5 +9,6 @@ import './roleplay.test.js';
 import './listening.test.js';
 import './spelling.test.js';
 import './speaking.test.js';
+import './decks.test.js';
 
 export { runAll } from './harness.js';

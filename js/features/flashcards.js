@@ -1,6 +1,9 @@
 import { h, segmented, feedback, answerInput, shuffle, emptyState } from '../ui/dom.js';
 import * as store from '../store.js';
-import { buildSession, reviewCard, boxCounts, nextDueDate, isNew, createCard, INTERVALS } from '../lib/leitner.js';
+import { buildDeckSession, reviewCard, boxCounts, nextDueDate, isNew, createCard, deckOf, INTERVALS } from '../lib/leitner.js';
+
+const DECK_NAMES = { all: 'All decks', general: 'General', callcenter: 'Call center' };
+const inDeck = (cards, deck) => (deck === 'all' ? cards : cards.filter(c => deckOf(c) === deck));
 import { checkAnswer, CORRECT, WRONG } from '../lib/answer-check.js';
 import { today, daysBetween } from '../lib/dates.js';
 
@@ -25,10 +28,11 @@ export function mount(root, params) {
 // ---------------------------------------------------------------------------
 
 function renderStart(body) {
-  const cards = store.getCards();
   const settings = store.getSettings();
+  const deck = DECK_NAMES[settings.fcDeck] ? settings.fcDeck : 'all';
+  const cards = inDeck(store.getCards(), deck);
   const d = today();
-  const queue = buildSession(cards, d, { newLimit: settings.newPerDay, newSeenToday: store.newCardsSeenToday() });
+  const queue = buildDeckSession(cards, d, { deck, newLimit: settings.newPerDay, newSeen: store.newCardsByDeck() });
   const counts = boxCounts(cards);
   const newInQueue = queue.filter(isNew).length;
 
@@ -38,9 +42,17 @@ function renderStart(body) {
   const boxes = h('div', { class: 'boxes', 'aria-label': 'Cards per box' },
     counts.map((n, i) => h('div', { class: 'box' }, h('b', {}, n), h('span', {}, `Box ${i + 1} · ${INTERVALS[i]}d`))));
 
+  const deckPicker = h('div', { class: 'option-row', style: 'margin-bottom:1rem' },
+    h('span', { class: 'option-label' }, 'Deck'),
+    segmented('Deck', Object.entries(DECK_NAMES).map(([k, v]) => [k, k === 'all' ? 'All' : v]), deck, v => {
+      store.updateSettings({ fcDeck: v });
+      body.replaceChildren();
+      renderStart(body);
+    }));
+
   let main;
   if (cards.length === 0) {
-    main = emptyState('No cards yet', 'Add your first card in "My cards".',
+    main = emptyState(deck === 'all' ? 'No cards yet' : `No cards in the ${DECK_NAMES[deck]} deck`, 'Add your first card in "My cards".',
       h('a', { class: 'btn primary', href: '#/flashcards/manage' }, 'Add cards'));
   } else if (queue.length === 0) {
     const next = nextDueDate(cards);
@@ -62,19 +74,21 @@ function renderStart(body) {
         `Start review (${queue.length})`));
   }
 
-  body.append(main, h('div', { class: 'card', style: 'margin-top:1rem' }, h('h3', {}, 'Your boxes'), boxes,
+  body.append(deckPicker, main, h('div', { class: 'card', style: 'margin-top:1rem' },
+    h('h3', {}, deck === 'all' ? 'Your boxes' : `Your boxes · ${DECK_NAMES[deck]}`), boxes,
     h('p', { class: 'small muted', style: 'margin:.75rem 0 0' }, 'Right answers move a card up a box (seen less often). Misses send it back to box 1.')));
 }
 
-// Keep "lowest box first" ordering but avoid always seeing cards in the same order.
-function shuffleWithinBoxes(queue) {
+// Keep "lowest box first, new cards last" ordering but avoid always seeing cards in the same order.
+// New cards from different decks are mixed together.
+export function shuffleWithinBoxes(queue) {
   const groups = new Map();
   for (const c of queue) {
-    const k = isNew(c) ? 'new' : c.box;
+    const k = isNew(c) ? Infinity : c.box;
     if (!groups.has(k)) groups.set(k, []);
     groups.get(k).push(c);
   }
-  return [...groups.values()].flatMap(shuffle);
+  return [...groups.keys()].sort((a, b) => a - b).flatMap(k => shuffle(groups.get(k)));
 }
 
 // ---------------------------------------------------------------------------
@@ -103,7 +117,7 @@ function startSession(body, initial, mode, dir) {
       const ok = result !== WRONG;
       const updated = reviewCard(card, ok, today());
       store.upsertCard(updated);
-      store.logCard(result, isNew(card));
+      store.logCard(result, isNew(card), deckOf(card));
       tally[result]++;
     }
     if (result === WRONG && !item.retry) queue.push({ id: item.id, dir: item.dir, retry: true });
@@ -133,6 +147,7 @@ function startSession(body, initial, mode, dir) {
 
     const face = h('div', { class: 'card flashcard' },
       h('div', { class: 'hint' }, toEn ? 'Spanish → English' : 'English → Spanish',
+        deckOf(card) === 'callcenter' ? ' · ☎ call center' : '',
         card.tag ? ' · ' : '', card.tag),
       h('div', { class: 'prompt', lang: toEn ? 'es' : 'en' }, prompt));
 
@@ -226,13 +241,16 @@ function renderManage(body) {
   let editing = null; // card being edited, or null when adding
   let query = '';
   let tagFilter = '';
+  let deckFilter = 'all';
 
   const fields = {
     es: h('input', { type: 'text', required: true, lang: 'es', placeholder: 'la palabra', autocomplete: 'off' }),
     en: h('input', { type: 'text', required: true, lang: 'en', placeholder: 'the word (commas for alternatives)', autocomplete: 'off' }),
     example: h('input', { type: 'text', lang: 'es', placeholder: 'Una frase de ejemplo.', autocomplete: 'off' }),
     tag: h('input', { type: 'text', placeholder: 'e.g. verb, food', autocomplete: 'off', list: 'tag-list' }),
+    deck: h('select', {}, h('option', { value: 'general' }, DECK_NAMES.general), h('option', { value: 'callcenter' }, DECK_NAMES.callcenter)),
   };
+  const defaultDeck = () => (store.getSettings().fcDeck === 'callcenter' ? 'callcenter' : 'general');
   const tagList = h('datalist', { id: 'tag-list' });
   const formTitle = h('h2', {}, 'Add a card');
   const submitBtn = h('button', { class: 'btn primary', type: 'submit' }, 'Add card');
@@ -245,22 +263,26 @@ function renderManage(body) {
       h('label', { class: 'field' }, h('span', {}, 'Spanish *'), fields.es),
       h('label', { class: 'field' }, h('span', {}, 'English *'), fields.en),
       h('label', { class: 'field full' }, h('span', {}, 'Example sentence'), fields.example),
-      h('label', { class: 'field' }, h('span', {}, 'Tag'), fields.tag)),
+      h('label', { class: 'field' }, h('span', {}, 'Tag'), fields.tag),
+      h('label', { class: 'field' }, h('span', {}, 'Deck'), fields.deck)),
     tagList,
     h('div', { class: 'row' }, submitBtn, cancelBtn, formMsg));
 
   const search = h('input', { type: 'search', placeholder: 'Search cards…', 'aria-label': 'Search cards', oninput: e => { query = e.target.value; renderList(); } });
   const tagSelect = h('select', { 'aria-label': 'Filter by tag', onchange: e => { tagFilter = e.target.value; renderList(); } });
+  const deckSelect = h('select', { 'aria-label': 'Filter by deck', onchange: e => { deckFilter = e.target.value; renderList(); } },
+    Object.entries(DECK_NAMES).map(([k, v]) => h('option', { value: k }, v)));
   const count = h('p', { class: 'small muted', style: 'margin:0 0 .25rem' });
   const list = h('ul', { class: 'list' });
 
   body.append(form,
     h('div', { class: 'card', style: 'margin-top:1rem' },
-      h('div', { class: 'toolbar' }, search, tagSelect), count, list));
+      h('div', { class: 'toolbar' }, search, deckSelect, tagSelect), count, list));
 
   function setEditing(card) {
     editing = card;
-    for (const k of Object.keys(fields)) fields[k].value = card ? card[k] : '';
+    for (const k of Object.keys(fields)) fields[k].value = card ? card[k] ?? '' : '';
+    fields.deck.value = card ? deckOf(card) : defaultDeck();
     formTitle.textContent = card ? 'Edit card' : 'Add a card';
     submitBtn.textContent = card ? 'Save changes' : 'Add card';
     cancelBtn.hidden = !card;
@@ -284,6 +306,7 @@ function renderManage(body) {
       const keepTag = data.tag;
       setEditing(null);
       fields.tag.value = keepTag; // handy when adding several cards with one tag
+      fields.deck.value = data.deck;
       formMsg.textContent = `Added "${data.es}".`;
       fields.es.focus();
     }
@@ -291,10 +314,11 @@ function renderManage(body) {
   }
 
   function renderList() {
-    const cards = store.getCards();
+    const all = store.getCards();
+    const cards = inDeck(all, deckFilter);
     const tags = [...new Set(cards.map(c => c.tag).filter(Boolean))].sort();
     tagSelect.replaceChildren(h('option', { value: '' }, 'All tags'), tags.map(t => h('option', { value: t, selected: t === tagFilter }, t)));
-    tagList.replaceChildren(...tags.map(t => h('option', { value: t })));
+    tagList.replaceChildren(...[...new Set(all.map(c => c.tag).filter(Boolean))].sort().map(t => h('option', { value: t })));
     if (!tags.includes(tagFilter)) tagFilter = '';
 
     const q = query.trim().toLowerCase();
@@ -303,10 +327,12 @@ function renderManage(body) {
       .filter(c => !q || [c.es, c.en, c.example].some(f => f.toLowerCase().includes(q)))
       .sort((a, b) => a.es.localeCompare(b.es, 'es'));
 
-    count.textContent = `${shown.length} of ${cards.length} cards`;
+    count.textContent = `${shown.length} of ${all.length} cards`;
     list.replaceChildren(...shown.map(c => h('li', { class: 'list-item' },
       h('div', { class: 'list-main' },
-        h('div', {}, h('span', { class: 'es', lang: 'es' }, c.es), ' ', c.tag && h('span', { class: 'chip' }, c.tag), ' ',
+        h('div', {}, h('span', { class: 'es', lang: 'es' }, c.es), ' ',
+          deckOf(c) === 'callcenter' && deckFilter === 'all' ? [h('span', { class: 'chip', title: 'Call center deck' }, '☎'), ' '] : null,
+          c.tag && h('span', { class: 'chip' }, c.tag), ' ',
           h('span', { class: 'chip primary', title: `Due ${c.due}` }, `Box ${c.box}`)),
         h('div', { class: 'en' }, c.en),
         c.example && h('div', { class: 'ex', lang: 'es' }, c.example)),
@@ -324,5 +350,6 @@ function renderManage(body) {
     if (!shown.length) list.append(h('li', { class: 'list-item muted' }, 'No cards match.'));
   }
 
+  fields.deck.value = defaultDeck();
   renderList();
 }

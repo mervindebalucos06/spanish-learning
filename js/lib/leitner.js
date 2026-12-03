@@ -60,6 +60,21 @@ export function buildSession(cards, today, { newLimit = 20, newSeenToday = 0 } =
   return [...learning, ...fresh];
 }
 
+export const deckOf = card => card.deck || 'general';
+
+// Like buildSession, for one deck or all of them; the daily new-card limit applies per deck.
+// newSeen: { general: n, callcenter: n } new cards already introduced today.
+export function buildDeckSession(cards, today, { deck = 'all', newLimit = 20, newSeen = {} } = {}) {
+  const decks = deck === 'all' ? DECKS : [deck];
+  const due = cards.filter(c => decks.includes(deckOf(c)) && isDue(c, today));
+  const learning = due
+    .filter(c => !isNew(c))
+    .sort((a, b) => a.box - b.box || a.due.localeCompare(b.due));
+  const fresh = decks.flatMap(d =>
+    due.filter(c => isNew(c) && deckOf(c) === d).slice(0, Math.max(0, newLimit - (newSeen[d] || 0))));
+  return [...learning, ...fresh];
+}
+
 export function boxCounts(cards) {
   const counts = Array(MAX_BOX).fill(0);
   for (const c of cards) counts[c.box - 1]++;
