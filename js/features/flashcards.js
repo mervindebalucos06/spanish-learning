@@ -1,0 +1,328 @@
+import { h, segmented, feedback, answerInput, shuffle, emptyState } from '../ui/dom.js';
+import * as store from '../store.js';
+import { buildSession, reviewCard, boxCounts, nextDueDate, isNew, createCard, INTERVALS } from '../lib/leitner.js';
+import { checkAnswer, CORRECT, WRONG } from '../lib/answer-check.js';
+import { today, daysBetween } from '../lib/dates.js';
+
+let sessionCleanup = null;
+
+export function mount(root, params) {
+  const view = params[0] === 'manage' ? 'manage' : 'review';
+  const body = h('div');
+  root.append(
+    h('div', { class: 'page-head' }, h('h1', {}, 'Flashcards'), h('p', {}, 'Spaced repetition with 5 Leitner boxes.')),
+    h('div', { class: 'tabs', role: 'tablist' },
+      h('button', { role: 'tab', 'aria-selected': String(view === 'review'), class: view === 'review' ? 'active' : '', onclick: () => (location.hash = '#/flashcards') }, 'Review'),
+      h('button', { role: 'tab', 'aria-selected': String(view === 'manage'), class: view === 'manage' ? 'active' : '', onclick: () => (location.hash = '#/flashcards/manage') }, 'My cards')),
+    body,
+  );
+  if (view === 'manage') renderManage(body); else renderStart(body);
+  return () => { sessionCleanup?.(); sessionCleanup = null; };
+}
+
+// ---------------------------------------------------------------------------
+// Review: start screen
+// ---------------------------------------------------------------------------
+
+function renderStart(body) {
+  const cards = store.getCards();
+  const settings = store.getSettings();
+  const d = today();
+  const queue = buildSession(cards, d, { newLimit: settings.newPerDay, newSeenToday: store.newCardsSeenToday() });
+  const counts = boxCounts(cards);
+  const newInQueue = queue.filter(isNew).length;
+
+  let mode = settings.fcMode;
+  let dir = settings.fcDir;
+
+  const boxes = h('div', { class: 'boxes', 'aria-label': 'Cards per box' },
+    counts.map((n, i) => h('div', { class: 'box' }, h('b', {}, n), h('span', {}, `Box ${i + 1} · ${INTERVALS[i]}d`))));
+
+  let main;
+  if (cards.length === 0) {
+    main = emptyState('No cards yet', 'Add your first card in "My cards".',
+      h('a', { class: 'btn primary', href: '#/flashcards/manage' }, 'Add cards'));
+  } else if (queue.length === 0) {
+    const next = nextDueDate(cards);
+    const inDays = next ? daysBetween(d, next) : null;
+    main = emptyState('¡Todo listo! Nothing due right now.',
+      next && inDays > 0 ? `Next review ${inDays === 1 ? 'tomorrow' : `in ${inDays} days`} (${next}).`
+        : 'You have reached today\'s limit for new cards. You can raise it in Settings.');
+  } else {
+    main = h('div', { class: 'card stack' },
+      h('div', { class: 'stat-row' },
+        h('div', { class: 'stat' }, h('b', {}, queue.length), h('span', {}, 'cards in this session')),
+        h('div', { class: 'stat' }, h('b', {}, queue.length - newInQueue), h('span', {}, 'reviews due')),
+        h('div', { class: 'stat' }, h('b', {}, newInQueue), h('span', {}, 'new cards'))),
+      h('div', { class: 'option-row' }, h('span', { class: 'option-label' }, 'Mode'),
+        segmented('Mode', [['flip', 'Flip'], ['type', 'Type answer']], mode, v => { mode = v; store.updateSettings({ fcMode: v }); })),
+      h('div', { class: 'option-row' }, h('span', { class: 'option-label' }, 'Direction'),
+        segmented('Direction', [['es-en', 'ES → EN'], ['en-es', 'EN → ES'], ['mixed', 'Mixed']], dir, v => { dir = v; store.updateSettings({ fcDir: v }); })),
+      h('button', { class: 'btn primary block', type: 'button', onclick: () => startSession(body, shuffleWithinBoxes(queue), mode, dir) },
+        `Start review (${queue.length})`));
+  }
+
+  body.append(main, h('div', { class: 'card', style: 'margin-top:1rem' }, h('h3', {}, 'Your boxes'), boxes,
+    h('p', { class: 'small muted', style: 'margin:.75rem 0 0' }, 'Right answers move a card up a box (seen less often). Misses send it back to box 1.')));
+}
+
+// Keep "lowest box first" ordering but avoid always seeing cards in the same order.
+function shuffleWithinBoxes(queue) {
+  const groups = new Map();
+  for (const c of queue) {
+    const k = isNew(c) ? 'new' : c.box;
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(c);
+  }
+  return [...groups.values()].flatMap(shuffle);
+}
+
+// ---------------------------------------------------------------------------
+// Review: session
+// ---------------------------------------------------------------------------
+
+function startSession(body, initial, mode, dir) {
+  // Each queue item: { id, retry } — retries are extra practice for missed cards
+  // at the end of the session and don't change scheduling or stats.
+  const queue = initial.map(c => ({ id: c.id, retry: false, dir: pickDir(dir) }));
+  const total = queue.length;
+  let pos = 0;
+  const tally = { correct: 0, almost: 0, wrong: 0 };
+  let keyHandler = null;
+
+  function setKeys(fn) {
+    if (keyHandler) document.removeEventListener('keydown', keyHandler);
+    keyHandler = fn;
+    if (fn) document.addEventListener('keydown', fn);
+  }
+
+  function grade(item, card, result) {
+    if (item.graded) return; // guards against double input (Enter + click)
+    item.graded = true;
+    if (!item.retry) {
+      const ok = result !== WRONG;
+      const updated = reviewCard(card, ok, today());
+      store.upsertCard(updated);
+      store.logCard(result, isNew(card));
+      tally[result]++;
+    }
+    if (result === WRONG && !item.retry) queue.push({ id: item.id, dir: item.dir, retry: true });
+    pos++;
+    show();
+  }
+
+  function show() {
+    setKeys(null);
+    body.replaceChildren();
+    if (pos >= queue.length) return finish();
+
+    const item = queue[pos];
+    const card = store.getCards().find(c => c.id === item.id);
+    if (!card) { pos++; return show(); } // deleted meanwhile
+
+    const toEn = item.dir === 'es-en';
+    const prompt = toEn ? card.es : card.en;
+    const answer = toEn ? card.en : card.es;
+    const done = Math.min(pos, total);
+
+    const head = h('div', { class: 'session-head' },
+      h('span', { class: 'small muted' }, item.retry ? 'Practice again' : `${done + 1} / ${total}`),
+      h('div', { class: 'progress', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': total, 'aria-valuenow': done },
+        h('div', { style: `width:${(done / total) * 100}%` })),
+      h('button', { class: 'btn ghost small', type: 'button', onclick: finish }, 'End'));
+
+    const face = h('div', { class: 'card flashcard' },
+      h('div', { class: 'hint' }, toEn ? 'Spanish → English' : 'English → Spanish',
+        card.tag ? ' · ' : '', card.tag),
+      h('div', { class: 'prompt', lang: toEn ? 'es' : 'en' }, prompt));
+
+    const reveal = () => face.append(
+      h('hr'),
+      h('div', { class: 'answer', lang: toEn ? 'en' : 'es' }, answer),
+      card.example && h('div', { class: 'example', lang: 'es' }, card.example));
+
+    const controls = h('div', { class: 'stack', style: 'margin-top:1rem' });
+    body.append(head, face, controls);
+
+    if (mode === 'flip') {
+      const showBtn = h('button', { class: 'btn primary block', type: 'button' }, 'Show answer');
+      let revealed = false;
+      const gradeButtons = () => {
+        if (revealed) return;
+        revealed = true;
+        reveal();
+        controls.replaceChildren(h('div', { class: 'btn-row' },
+          h('button', { class: 'btn bad', type: 'button', onclick: () => grade(item, card, WRONG) }, '✗ Missed it'),
+          h('button', { class: 'btn ok', type: 'button', onclick: () => grade(item, card, CORRECT) }, '✓ Got it')),
+        h('p', { class: 'small muted', style: 'text-align:center' }, 'Keys: 1 = missed, 2 = got it'));
+        setKeys(e => {
+          if (e.key === '1') grade(item, card, WRONG);
+          if (e.key === '2') grade(item, card, CORRECT);
+        });
+      };
+      showBtn.addEventListener('click', gradeButtons);
+      controls.append(showBtn);
+      setKeys(e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); gradeButtons(); } });
+      showBtn.focus();
+    } else {
+      const input = answerInput({
+        placeholder: toEn ? 'Type the English…' : 'Escribe en español…',
+        lang: toEn ? 'en' : 'es',
+        onSubmit: v => check(v),
+      });
+      const checkBtn = h('button', { class: 'btn primary block', type: 'button', onclick: () => check(input.value) }, 'Check');
+      controls.append(input, checkBtn);
+      input.focus();
+
+      let checked = false;
+      function check(value) {
+        if (checked) return;
+        if (!value.trim()) { input.focus(); return; }
+        checked = true;
+        const res = checkAnswer(value, answer, { lang: toEn ? 'en' : 'es' });
+        input.disabled = true;
+        reveal();
+        const next = h('button', { class: 'btn primary', type: 'button', onclick: () => grade(item, card, res.result) }, 'Next →');
+        const override = res.result === WRONG && h('button', {
+          class: 'btn ghost', type: 'button', title: 'Count this as correct (e.g. a valid synonym)',
+          onclick: () => grade(item, card, CORRECT),
+        }, 'I was right');
+        checkBtn.replaceWith(feedback(res), h('div', { class: 'btn-row' }, override, next));
+        next.focus();
+        // Enter moves on, but not the same keypress that submitted the answer
+        setTimeout(() => setKeys(e => { if (e.key === 'Enter') { e.preventDefault(); next.click(); } }), 0);
+      }
+    }
+  }
+
+  function finish() {
+    setKeys(null);
+    const reviewed = tally.correct + tally.almost + tally.wrong;
+    body.replaceChildren(h('div', { class: 'card empty stack' },
+      h('h2', {}, reviewed ? '¡Buen trabajo!' : 'Session ended'),
+      h('div', { class: 'stat-row' },
+        h('div', { class: 'stat' }, h('b', {}, reviewed), h('span', {}, 'reviewed')),
+        h('div', { class: 'stat' }, h('b', { style: 'color:var(--ok)' }, tally.correct), h('span', {}, 'correct')),
+        h('div', { class: 'stat' }, h('b', { style: 'color:var(--almost)' }, tally.almost), h('span', {}, 'almost (accents)')),
+        h('div', { class: 'stat' }, h('b', { style: 'color:var(--bad)' }, tally.wrong), h('span', {}, 'missed'))),
+      h('div', { class: 'btn-row' },
+        h('button', { class: 'btn', type: 'button', onclick: () => { body.replaceChildren(); renderStart(body); } }, 'Back to cards'),
+        h('a', { class: 'btn primary', href: '#/' }, 'See progress'))));
+  }
+
+  sessionCleanup = () => setKeys(null);
+  show();
+}
+
+function pickDir(dir) {
+  return dir === 'mixed' ? (Math.random() < 0.5 ? 'es-en' : 'en-es') : dir;
+}
+
+// ---------------------------------------------------------------------------
+// Manage: add / edit / delete
+// ---------------------------------------------------------------------------
+
+function renderManage(body) {
+  let editing = null; // card being edited, or null when adding
+  let query = '';
+  let tagFilter = '';
+
+  const fields = {
+    es: h('input', { type: 'text', required: true, lang: 'es', placeholder: 'la palabra', autocomplete: 'off' }),
+    en: h('input', { type: 'text', required: true, lang: 'en', placeholder: 'the word (commas for alternatives)', autocomplete: 'off' }),
+    example: h('input', { type: 'text', lang: 'es', placeholder: 'Una frase de ejemplo.', autocomplete: 'off' }),
+    tag: h('input', { type: 'text', placeholder: 'e.g. verb, food', autocomplete: 'off', list: 'tag-list' }),
+  };
+  const tagList = h('datalist', { id: 'tag-list' });
+  const formTitle = h('h2', {}, 'Add a card');
+  const submitBtn = h('button', { class: 'btn primary', type: 'submit' }, 'Add card');
+  const cancelBtn = h('button', { class: 'btn', type: 'button', hidden: true, onclick: () => setEditing(null) }, 'Cancel');
+  const formMsg = h('p', { class: 'small muted', role: 'status', style: 'margin:0' });
+
+  const form = h('form', { class: 'card stack', onsubmit: onSave },
+    formTitle,
+    h('div', { class: 'form-grid' },
+      h('label', { class: 'field' }, h('span', {}, 'Spanish *'), fields.es),
+      h('label', { class: 'field' }, h('span', {}, 'English *'), fields.en),
+      h('label', { class: 'field full' }, h('span', {}, 'Example sentence'), fields.example),
+      h('label', { class: 'field' }, h('span', {}, 'Tag'), fields.tag)),
+    tagList,
+    h('div', { class: 'row' }, submitBtn, cancelBtn, formMsg));
+
+  const search = h('input', { type: 'search', placeholder: 'Search cards…', 'aria-label': 'Search cards', oninput: e => { query = e.target.value; renderList(); } });
+  const tagSelect = h('select', { 'aria-label': 'Filter by tag', onchange: e => { tagFilter = e.target.value; renderList(); } });
+  const count = h('p', { class: 'small muted', style: 'margin:0 0 .25rem' });
+  const list = h('ul', { class: 'list' });
+
+  body.append(form,
+    h('div', { class: 'card', style: 'margin-top:1rem' },
+      h('div', { class: 'toolbar' }, search, tagSelect), count, list));
+
+  function setEditing(card) {
+    editing = card;
+    for (const k of Object.keys(fields)) fields[k].value = card ? card[k] : '';
+    formTitle.textContent = card ? 'Edit card' : 'Add a card';
+    submitBtn.textContent = card ? 'Save changes' : 'Add card';
+    cancelBtn.hidden = !card;
+    formMsg.textContent = '';
+    if (card) { form.scrollIntoView({ behavior: 'smooth', block: 'start' }); fields.es.focus(); }
+  }
+
+  function onSave(e) {
+    e.preventDefault();
+    const data = Object.fromEntries(Object.entries(fields).map(([k, el]) => [k, el.value.trim()]));
+    if (!data.es || !data.en) { formMsg.textContent = 'Spanish and English are required.'; return; }
+    const dup = store.getCards().find(c => c.es.toLowerCase() === data.es.toLowerCase() && c.id !== editing?.id);
+    if (dup && !confirm(`You already have a card for "${dup.es}". Save anyway?`)) return;
+
+    if (editing) {
+      store.upsertCard({ ...editing, ...data, tag: data.tag.toLowerCase() });
+      setEditing(null);
+      formMsg.textContent = 'Card updated.';
+    } else {
+      store.upsertCard(createCard(data, today()));
+      const keepTag = data.tag;
+      setEditing(null);
+      fields.tag.value = keepTag; // handy when adding several cards with one tag
+      formMsg.textContent = `Added "${data.es}".`;
+      fields.es.focus();
+    }
+    renderList();
+  }
+
+  function renderList() {
+    const cards = store.getCards();
+    const tags = [...new Set(cards.map(c => c.tag).filter(Boolean))].sort();
+    tagSelect.replaceChildren(h('option', { value: '' }, 'All tags'), tags.map(t => h('option', { value: t, selected: t === tagFilter }, t)));
+    tagList.replaceChildren(...tags.map(t => h('option', { value: t })));
+    if (!tags.includes(tagFilter)) tagFilter = '';
+
+    const q = query.trim().toLowerCase();
+    const shown = cards
+      .filter(c => !tagFilter || c.tag === tagFilter)
+      .filter(c => !q || [c.es, c.en, c.example].some(f => f.toLowerCase().includes(q)))
+      .sort((a, b) => a.es.localeCompare(b.es, 'es'));
+
+    count.textContent = `${shown.length} of ${cards.length} cards`;
+    list.replaceChildren(...shown.map(c => h('li', { class: 'list-item' },
+      h('div', { class: 'list-main' },
+        h('div', {}, h('span', { class: 'es', lang: 'es' }, c.es), ' ', c.tag && h('span', { class: 'chip' }, c.tag), ' ',
+          h('span', { class: 'chip primary', title: `Due ${c.due}` }, `Box ${c.box}`)),
+        h('div', { class: 'en' }, c.en),
+        c.example && h('div', { class: 'ex', lang: 'es' }, c.example)),
+      h('div', { class: 'list-actions' },
+        h('button', { class: 'btn small', type: 'button', 'aria-label': `Edit ${c.es}`, onclick: () => setEditing(c) }, 'Edit'),
+        h('button', {
+          class: 'btn small bad', type: 'button', 'aria-label': `Delete ${c.es}`,
+          onclick: () => {
+            if (!confirm(`Delete "${c.es}"?`)) return;
+            store.deleteCard(c.id);
+            if (editing?.id === c.id) setEditing(null);
+            renderList();
+          },
+        }, 'Delete')))));
+    if (!shown.length) list.append(h('li', { class: 'list-item muted' }, 'No cards match.'));
+  }
+
+  renderList();
+}

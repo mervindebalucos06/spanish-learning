@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hablemos — Spanish practice</title>
+  <meta name="description" content="Spanish practice from A2 to B2: flashcards, verb drills, themed vocabulary and graded reading.">
+  <meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141416" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>¡</text></svg>">
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    try {
+      var s = JSON.parse(localStorage.getItem('hablemos:settings') || '{}');
+      if (s.theme === 'light' || s.theme === 'dark') document.documentElement.dataset.theme = s.theme;
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">¡Hablemos!</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-route=""><span class="nav-icon" aria-hidden="true">◎</span><span>Progress</span></a>
+      <a href="#/flashcards" data-route="flashcards"><span class="nav-icon" aria-hidden="true">▤</span><span>Cards</span></a>
+      <a href="#/verbs" data-route="verbs"><span class="nav-icon" aria-hidden="true">⟳</span><span>Verbs</span></a>
+      <a href="#/vocab" data-route="vocab"><span class="nav-icon" aria-hidden="true">❖</span><span>Themes</span></a>
+      <a href="#/reading" data-route="reading"><span class="nav-icon" aria-hidden="true">¶</span><span>Reading</span></a>
+    </nav>
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"></button>
+      <a class="icon-btn" href="#/settings" aria-label="Settings" title="Settings">⚙</a>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <noscript><p class="container">This site needs JavaScript to run.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
