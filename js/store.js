@@ -17,6 +17,8 @@ const DEFAULT_SETTINGS = {
   vbSet: 'all',       // all | regular | stem | irregular
   vbVosotros: true,
   vbLength: 20,
+  ccRate: 'normal',   // call-center audio speed: normal | slow
+  fcDeck: 'all',      // flashcard deck filter: all | general | callcenter
 };
 
 export function getSettings() {

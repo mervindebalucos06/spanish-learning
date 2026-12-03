@@ -9,6 +9,7 @@ const ROUTES = {
   verbs: () => import('./features/verbs.js'),
   vocab: () => import('./features/vocab.js'),
   reading: () => import('./features/reading.js'),
+  calls: () => import('./features/calls.js'),
   settings: () => import('./features/settings.js'),
 };
 
