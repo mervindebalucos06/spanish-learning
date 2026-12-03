@@ -3,7 +3,7 @@
 import { load, save } from './lib/storage.js';
 import { createCard } from './lib/leitner.js';
 import { today } from './lib/dates.js';
-import { recordCardReview, recordVerb, recordEvent } from './lib/stats.js';
+import { recordCardReview, recordVerb, recordEvent, recordRoleplay, recordListen, recordSpell, recordSpeak } from './lib/stats.js';
 import { STARTER_DECK } from '../data/starter-deck.js';
 
 // ---- Settings --------------------------------------------------------------
@@ -94,6 +94,10 @@ function updateActivity(fn) {
 export const logCard = (result, isNew) => updateActivity((a, d) => recordCardReview(a, d, result, isNew));
 export const logVerb = (tense, result) => updateActivity((a, d) => recordVerb(a, d, tense, result));
 export const logEvent = kind => updateActivity((a, d) => recordEvent(a, d, kind));
+export const logRoleplay = () => updateActivity((a, d) => recordRoleplay(a, d));
+export const logListen = (category, result) => updateActivity((a, d) => recordListen(a, d, category, result));
+export const logSpell = result => updateActivity((a, d) => recordSpell(a, d, result));
+export const logSpeak = score => updateActivity((a, d) => recordSpeak(a, d, score));
 
 export function newCardsSeenToday() {
   return getActivity()[today()]?.newCards || 0;

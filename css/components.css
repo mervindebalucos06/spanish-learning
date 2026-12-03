@@ -292,6 +292,25 @@ fieldset.question .options { margin-top: .5rem; }
 .play-btn.playing { background: var(--primary); color: var(--on-primary); }
 .play-btn:disabled { opacity: .4; cursor: not-allowed; }
 
+/* Role-play chat */
+.chat { display: flex; flex-direction: column; gap: .6rem; }
+.bubble { max-width: 88%; padding: .6rem .8rem; border-radius: 14px; border: 1px solid var(--border); animation: pop .15s ease-out; }
+.bubble.customer { align-self: flex-start; background: var(--surface); border-bottom-left-radius: 4px; }
+.bubble.agent { align-self: flex-end; background: var(--primary-soft); border-color: transparent; border-bottom-right-radius: 4px; }
+.bubble-who { color: var(--muted); font-weight: 600; margin-bottom: .15rem; }
+.bubble-en { color: var(--muted); margin-top: .3rem; font-style: italic; }
+.bubble-tools { display: flex; gap: .4rem; align-items: center; margin-top: .4rem; }
+.bubble-tools .play-btn { width: 34px; height: 34px; }
+.turn-panel { margin-top: 1rem; }
+.turn-panel > .feedback + .btn { margin-top: .75rem; }
+.task { background: var(--surface-2); border-radius: var(--radius-sm); padding: .6rem .8rem; margin-bottom: .6rem; }
+.score-badge { display: inline-block; font-size: .78rem; font-weight: 700; padding: .15rem .55rem; border-radius: 99px; border: 1px solid; background: var(--surface); }
+.sb-correct { color: var(--ok); border-color: var(--ok); }
+.sb-almost { color: var(--almost); border-color: var(--almost); }
+.sb-wrong { color: var(--bad); border-color: var(--bad); }
+.fb-note { color: var(--text); font-weight: 400; margin: .5rem 0 0; }
+.fb-note p { margin: .25rem 0 0; }
+
 /* ---------- Conjugation tables ---------- */
 .conj-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
 .conj-table th { text-align: left; font-weight: 500; color: var(--muted); padding: .3rem .5rem .3rem 0; white-space: nowrap; font-size: .85rem; }
