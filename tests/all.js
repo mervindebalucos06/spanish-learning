@@ -6,5 +6,6 @@ import './reading.test.js';
 import './dashboard.test.js';
 import './calls.test.js';
 import './roleplay.test.js';
+import './listening.test.js';
 
 export { runAll } from './harness.js';

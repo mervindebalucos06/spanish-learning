@@ -292,6 +292,9 @@ fieldset.question .options { margin-top: .5rem; }
 .play-btn.playing { background: var(--primary); color: var(--on-primary); }
 .play-btn:disabled { opacity: .4; cursor: not-allowed; }
 
+.big-play { min-width: 8rem; font-size: 1.05rem; }
+.spoken-words { color: var(--muted); font-style: italic; max-width: 32rem; }
+
 /* Role-play chat */
 .chat { display: flex; flex-direction: column; gap: .6rem; }
 .bubble { max-width: 88%; padding: .6rem .8rem; border-radius: 14px; border: 1px solid var(--border); animation: pop .15s ease-out; }
