@@ -9,8 +9,9 @@ const INFORMAL_WORDS = new Set([
   'tu', 'tus', 'te', 'ti', 'contigo', 'tuyo', 'tuya',
   'puedes', 'quieres', 'tienes', 'necesitas', 'sabes', 'eres', 'haces', 'vas', 'deseas', 'prefieres',
   'podrias', 'quisieras', 'deberias',
-  'dime', 'oye', 'ayudame', 'dame', 'haz',
-  'cuelgues', 'esperes', 'preocupes', 'olvides', 'llames',
+  'das', 'ves', 'dime', 'oye', 'ayudame', 'dame', 'haz', 'pon', 'cuentame', 'calmate', 'cuidate', 'tranquilizate',
+  'cuelgues', 'esperes', 'preocupes', 'olvides', 'llames', 'tengas', 'digas', 'puedas', 'quieras',
+  'escribiste', 'mandaste', 'enviaste', 'pediste',
   'llamaste', 'pagaste', 'hiciste', 'recibiste', 'cambiaste', 'intentaste', 'compraste', 'dijiste', 'pudiste',
 ]);
 // Informal imperatives that clash with the usted form only when used as commands
@@ -25,6 +26,8 @@ const POLITE = [
   'por favor', 'con gusto', 'con mucho gusto', 'disculpe', 'perdone', 'le agradezco', 'gracias', 'permitame',
   'me permite', 'lamento', 'lo siento', 'le ofrezco', 'senor', 'senora', 'usted', 'podria', 'seria tan amable',
   'le pido', 'con todo gusto', 'que tenga', 'le comprendo', 'entiendo', 'me podria', 'le puedo', 'le ayudo',
+  // usted-register pronouns addressed to the caller count as formal once no tú forms are present
+  'le', 'su', 'sus',
 ];
 
 function words(text) {

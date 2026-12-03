@@ -35,9 +35,69 @@ export function recordEvent(activity, date, kind) {
   return activity;
 }
 
+// ---- Call center: day.cc = { roleplay, listen: {cat:{c,a,w}}, spell: {c,a,w}, speak: {n, sum} }
+
+function cc(activity, date) {
+  const d = day(activity, date);
+  d.cc ||= { roleplay: 0, listen: {}, spell: { c: 0, a: 0, w: 0 }, speak: { n: 0, sum: 0 } };
+  return d.cc;
+}
+
+export function recordRoleplay(activity, date) {
+  cc(activity, date).roleplay++;
+  return activity;
+}
+
+export function recordListen(activity, date, category, result) {
+  const l = cc(activity, date).listen;
+  l[category] ||= { c: 0, a: 0, w: 0 };
+  l[category][KEY[result]]++;
+  return activity;
+}
+
+export function recordSpell(activity, date, result) {
+  cc(activity, date).spell[KEY[result]]++;
+  return activity;
+}
+
+export function recordSpeak(activity, date, score) {
+  const s = cc(activity, date).speak;
+  s.n++;
+  s.sum += score;
+  return activity;
+}
+
+function ccActive(c) {
+  if (!c) return false;
+  return c.roleplay > 0 || c.speak?.n > 0 || c.spell?.c + c.spell?.a + c.spell?.w > 0
+    || Object.values(c.listen || {}).some(t => t.c + t.a + t.w > 0);
+}
+
+export function ccSummary(activity) {
+  const out = { roleplay: 0, listen: {}, spell: { c: 0, a: 0, w: 0 }, speak: { n: 0, sum: 0 } };
+  for (const d of Object.values(activity)) {
+    const c = d.cc;
+    if (!c) continue;
+    out.roleplay += c.roleplay || 0;
+    for (const [k, t] of Object.entries(c.listen || {})) {
+      const s = (out.listen[k] ||= { c: 0, a: 0, w: 0 });
+      s.c += t.c; s.a += t.a; s.w += t.w;
+    }
+    if (c.spell) { out.spell.c += c.spell.c; out.spell.a += c.spell.a; out.spell.w += c.spell.w; }
+    if (c.speak) { out.speak.n += c.speak.n; out.speak.sum += c.speak.sum; }
+  }
+  return {
+    roleplay: out.roleplay,
+    listen: Object.fromEntries(Object.entries(out.listen).map(([k, v]) => [k, withPct(v)])),
+    spell: withPct(out.spell),
+    speak: { n: out.speak.n, avg: out.speak.n ? Math.round(out.speak.sum / out.speak.n) : null },
+  };
+}
+
 export function isActiveDay(d) {
   if (!d) return false;
   if (d.reviews > 0 || d.quizzes > 0 || d.readings > 0) return true;
+  if (ccActive(d.cc)) return true;
   return Object.values(d.verbs || {}).some(t => t.c + t.a + t.w > 0);
 }
 
