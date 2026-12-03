@@ -12,9 +12,9 @@ export const CATEGORIES = [
   { id: 'amount', name: 'Amounts', hint: 'Type the amount, e.g. $125.50.' },
 ];
 
-const FIRST = ['María', 'José', 'Juan Carlos', 'Guadalupe', 'Alejandro', 'Ximena', 'Rodrigo', 'Valeria', 'Fernando', 'Sofía',
+export const FIRST = ['María', 'José', 'Juan Carlos', 'Guadalupe', 'Alejandro', 'Ximena', 'Rodrigo', 'Valeria', 'Fernando', 'Sofía',
   'Héctor', 'Lucía', 'Andrés', 'Mariana', 'Jesús', 'Paola', 'Raúl', 'Gabriela', 'Óscar', 'Ana Lucía', 'Iván', 'Beatriz'];
-const LAST = ['Hernández', 'García', 'Martínez', 'López', 'González', 'Rodríguez', 'Pérez', 'Sánchez', 'Ramírez', 'Torres',
+export const LAST = ['Hernández', 'García', 'Martínez', 'López', 'González', 'Rodríguez', 'Pérez', 'Sánchez', 'Ramírez', 'Torres',
   'Flores', 'Rivera', 'Gómez', 'Díaz', 'Morales', 'Vázquez', 'Castillo', 'Jiménez', 'Ortiz', 'Gutiérrez', 'Núñez', 'Chávez'];
 const STREETS = ['Avenida Juárez', 'Calle Morelos', 'Avenida Insurgentes', 'Calle Hidalgo', 'Boulevard Las Palmas',
   'Calle Bolívar', 'Avenida San Martín', 'Calle Los Olivos', 'Avenida Reforma', 'Calle Zaragoza'];
