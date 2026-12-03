@@ -183,6 +183,39 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--f
 .btn.option:disabled { opacity: 1; cursor: default; }
 .btn.option:disabled:not(.ok):not(.bad) { opacity: .55; }
 
+/* ---------- Reading ---------- */
+.passage { font-size: 1.12rem; line-height: 1.85; }
+.passage p:last-child { margin-bottom: 0; }
+.passage .w { cursor: pointer; border-radius: 4px; padding: 1px 0; transition: background .1s; -webkit-tap-highlight-color: transparent; }
+.passage .w:hover { background: var(--surface-2); }
+.passage .w.selected { background: var(--primary-soft); color: var(--primary); box-shadow: 0 0 0 2px var(--primary-soft); }
+.passage .w:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+
+.word-panel {
+  /* centred with margins, not a transform, so the pop animation can't shift it */
+  position: fixed; z-index: 40; left: 0; right: 0; margin: 0 auto;
+  bottom: 1rem; width: min(720px, calc(100% - 1.5rem));
+  display: flex; align-items: center; gap: .75rem;
+  padding: .75rem .75rem .75rem 1rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: 0 8px 30px rgba(0,0,0,.18);
+  animation: pop .15s ease-out;
+}
+.word-panel[hidden] { display: none; }
+.wp-main { flex: 1; min-width: 0; }
+.wp-word { font-weight: 800; font-size: 1.15rem; color: var(--primary); }
+.wp-tr { color: var(--text); }
+@media (max-width: 760px) {
+  .word-panel { bottom: calc(var(--nav-h) + .5rem + env(safe-area-inset-bottom)); }
+}
+
+fieldset.question { border: none; padding: 0; margin: 0; }
+fieldset.question legend { font-weight: 700; margin-bottom: .25rem; padding: 0; }
+fieldset.question .options { margin-top: .5rem; }
+.btn.option[aria-pressed="true"] { border-color: var(--primary); background: var(--primary-soft); color: var(--primary); }
+.btn.option.ok { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+.btn.option.bad { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); }
+
 /* ---------- Conjugation tables ---------- */
 .conj-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
 .conj-table th { text-align: left; font-weight: 500; color: var(--muted); padding: .3rem .5rem .3rem 0; white-space: nowrap; font-size: .85rem; }

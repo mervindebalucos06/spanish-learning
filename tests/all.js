@@ -2,5 +2,6 @@
 import './core.test.js';
 import './verbs.test.js';
 import './vocab.test.js';
+import './reading.test.js';
 
 export { runAll } from './harness.js';
