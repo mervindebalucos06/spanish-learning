@@ -312,6 +312,46 @@ fieldset.question .options { margin-top: .5rem; }
 .placement-level span { font-size: .5em; font-weight: 600; }
 .prompt-q { font-size: 1.15rem; font-weight: 600; line-height: 1.45; }
 
+.dele-bar { position: sticky; top: 60px; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: .5rem;
+  background: var(--bg); padding: .5rem 0; margin-bottom: .5rem; border-bottom: 1px solid var(--border); }
+.timer { display: inline-flex; align-items: baseline; gap: .4rem; font-variant-numeric: tabular-nums;
+  padding: .3rem .7rem; border-radius: 99px; background: var(--surface-2); border: 1px solid var(--border); }
+.timer-label { font-size: .75rem; color: var(--muted); }
+.timer-value { font-weight: 700; font-size: 1.05rem; }
+.timer.warn { border-color: var(--almost); background: var(--almost-soft); }
+.timer.over { border-color: var(--bad); background: var(--bad-soft); }
+.timer.over .timer-value { color: var(--bad); }
+.dele-task { margin-bottom: 1rem; }
+.dele-instructions { color: var(--muted); font-size: .92rem; margin: 0 0 .75rem; }
+.dele-texts { display: grid; gap: .75rem; margin-bottom: .75rem; }
+.dele-text { background: var(--surface-2); border-radius: var(--radius-sm); padding: .8rem 1rem; line-height: 1.6; }
+.dele-text h4 { margin: 0 0 .4rem; }
+.dele-text p { margin: 0 0 .6rem; }
+.dele-text p:last-child { margin-bottom: 0; }
+.dele-text.small-text { padding: .6rem .8rem; margin-bottom: .5rem; font-size: .95rem; }
+.gap { display: inline-block; min-width: 2.2em; text-align: center; font-weight: 700; font-size: .85em;
+  padding: 0 .4em; border-radius: 6px; border: 1.5px dashed var(--primary); color: var(--primary); }
+.dele-options { list-style: none; padding: 0; margin: 0 0 .75rem; display: grid; gap: .4rem; }
+.dele-options li { padding: .5rem .7rem; border: 1px solid var(--border); border-radius: var(--radius-sm); line-height: 1.45; }
+.dele-options b { color: var(--primary); margin-right: .25rem; }
+.dele-items { list-style: none; padding: 0; margin: 0; display: grid; gap: .9rem; }
+.dele-item { padding: .7rem .8rem; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.dele-item.is-ok { border-color: var(--ok); background: var(--ok-soft); }
+.dele-item.is-bad { border-color: var(--bad); background: var(--bad-soft); }
+.dele-q { display: flex; gap: .5rem; font-weight: 600; margin-bottom: .45rem; line-height: 1.45; }
+.dele-num { flex: none; min-width: 1.7rem; height: 1.7rem; display: inline-grid; place-items: center; border-radius: 50%;
+  background: var(--primary-soft); color: var(--primary); font-size: .8rem; font-weight: 700; }
+.dele-choices { display: grid; gap: .3rem; }
+.dele-choice { display: flex; gap: .5rem; align-items: flex-start; padding: .35rem .5rem; border-radius: 8px; cursor: pointer; line-height: 1.4; }
+.dele-choice:hover { background: var(--surface-2); }
+.dele-choice input { margin-top: .25rem; accent-color: var(--primary); }
+.dele-letter { font-weight: 700; color: var(--muted); }
+.dele-select { min-width: 9rem; max-width: 100%; }
+.dele-mark { margin-top: .45rem; font-size: .92rem; }
+.is-ok .dele-mark { color: var(--ok); font-weight: 600; }
+.is-bad .dele-mark { color: var(--bad); }
+.dele-result.good h2 { color: var(--ok); }
+
 /* Speaking */
 .flashcard .phrase-prompt { font-size: clamp(1.2rem, 4.8vw, 1.6rem); line-height: 1.35; }
 .mic-btn { min-width: 10rem; font-size: 1.05rem; padding: .8rem 1.4rem; border-radius: 99px; }
