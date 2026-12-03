@@ -304,6 +304,16 @@ fieldset.question .options { margin-top: .5rem; }
 .alpha-alt { line-height: 1.25; }
 .alpha-cell .play-btn { width: 32px; height: 32px; margin-top: auto; }
 .alpha-alt { margin-bottom: .25rem; }
+/* Speaking */
+.flashcard .phrase-prompt { font-size: clamp(1.2rem, 4.8vw, 1.6rem); line-height: 1.35; }
+.mic-btn { min-width: 10rem; font-size: 1.05rem; padding: .8rem 1.4rem; border-radius: 99px; }
+.mic-btn.listening { background: var(--bad); border-color: var(--bad); animation: pulse 1.2s ease-in-out infinite; }
+@keyframes pulse { 50% { box-shadow: 0 0 0 8px color-mix(in srgb, var(--bad) 20%, transparent); } }
+@media (prefers-reduced-motion: reduce) { .mic-btn.listening { animation: none; } }
+.speech-diff { font-size: 1.05rem; line-height: 1.6; margin: .5rem 0 0; color: var(--text); font-weight: 400; }
+.w-ok { color: var(--ok); }
+.w-miss { color: var(--bad); text-decoration: underline wavy; text-underline-offset: 3px; font-weight: 600; }
+
 textarea.answer-input { text-align: left; font-size: 1rem; resize: vertical; }
 .tips { margin: 0; padding-left: 1.1rem; display: grid; gap: .35rem; }
 .spoken-words { color: var(--muted); font-style: italic; max-width: 32rem; }
