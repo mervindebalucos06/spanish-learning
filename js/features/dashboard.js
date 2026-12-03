@@ -1,5 +1,153 @@
 import { h } from '../ui/dom.js';
+import * as store from '../store.js';
+import { today, parseKey } from '../lib/dates.js';
+import { computeStreak, reviewsSeries, tenseAccuracy, cardAccuracy, isActiveDay } from '../lib/stats.js';
+import { buildSession, boxCounts, INTERVALS } from '../lib/leitner.js';
+import { TENSES } from '../lib/conjugate.js';
+
+const fmtDay = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
+const initial = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'narrow' });
+
+// Round the axis top up to a clean step (1, 2, 5 x 10^n) with ~4 ticks.
+export function niceScale(max, ticks = 4) {
+  if (max <= 0) return { top: ticks, step: 1 };
+  const raw = max / ticks;
+  const mag = 10 ** Math.floor(Math.log10(raw));
+  const step = [1, 2, 5, 10].map(m => m * mag).find(s => s >= raw);
+  return { top: Math.ceil(max / step) * step, step };
+}
 
 export function mount(root) {
-  root.append(h('div', { class: 'empty card' }, h('h2', {}, 'Coming soon'), h('p', { class: 'muted' }, 'This section is still being built.')));
+  const d = today();
+  const activity = store.getActivity();
+  const cards = store.getCards();
+  const settings = store.getSettings();
+  const streak = computeStreak(activity, d);
+  const activeToday = isActiveDay(activity[d]);
+  const dueNow = buildSession(cards, d, { newLimit: settings.newPerDay, newSeenToday: store.newCardsSeenToday() }).length;
+  const reviewedToday = activity[d]?.reviews || 0;
+  const cardAcc = cardAccuracy(activity);
+  const totals = Object.values(activity).reduce((t, x) => ({ quizzes: t.quizzes + (x.quizzes || 0), readings: t.readings + (x.readings || 0) }), { quizzes: 0, readings: 0 });
+
+  root.append(
+    h('div', { class: 'page-head' }, h('h1', {}, '¡Hola! Your progress'), h('p', {}, 'A2 → B2, one day at a time.')),
+
+    h('div', { class: 'card hero' },
+      h('div', {},
+        h('div', { class: 'hero-label' }, 'Daily streak'),
+        h('div', { class: 'hero-value' }, streak.current, h('span', { class: 'hero-unit' }, streak.current === 1 ? ' day' : ' days')),
+        h('div', { class: 'muted small' }, `Best: ${streak.best} ${streak.best === 1 ? 'day' : 'days'}`)),
+      h('div', { class: 'hero-side' },
+        h('p', { class: 'small', style: 'margin:0 0 .6rem' }, activeToday
+          ? '✓ You practised today. ¡Muy bien!'
+          : streak.current > 0 ? 'Practise today to keep your streak going.' : 'Do any exercise today to start a streak.'),
+        dueNow > 0
+          ? h('a', { class: 'btn primary', href: '#/flashcards' }, `Review ${dueNow} card${dueNow === 1 ? '' : 's'}`)
+          : h('a', { class: 'btn', href: '#/verbs' }, 'Practise verbs'))),
+
+    h('div', { class: 'stat-row four', style: 'margin-top:1rem' },
+      stat(dueNow, 'cards due now'),
+      stat(reviewedToday, 'cards reviewed today'),
+      stat(cardAcc.pct == null ? '—' : `${cardAcc.pct}%`, 'flashcard accuracy'),
+      stat(cards.length, 'cards in your deck')),
+
+    reviewsChart(reviewsSeries(activity, d, 14), d),
+    tenseCard(tenseAccuracy(activity)),
+
+    h('div', { class: 'card', style: 'margin-top:1rem' },
+      h('h2', {}, 'Leitner boxes'),
+      h('div', { class: 'boxes' }, boxCounts(cards).map((n, i) => h('div', { class: 'box' }, h('b', {}, n), h('span', {}, `Box ${i + 1} · ${INTERVALS[i]}d`)))),
+      h('div', { class: 'stat-row', style: 'margin-top:.75rem' },
+        stat(totals.quizzes, 'theme quizzes taken'),
+        stat(totals.readings, 'passages read'))),
+  );
+}
+
+function stat(value, label) {
+  return h('div', { class: 'stat' }, h('b', {}, value), h('span', {}, label));
+}
+
+// ---------------------------------------------------------------------------
+// Column chart: cards reviewed per day (single series -> no legend; title names it)
+// ---------------------------------------------------------------------------
+
+function reviewsChart(series, d) {
+  const max = Math.max(...series.map(s => s.reviews));
+  const total = series.reduce((a, s) => a + s.reviews, 0);
+  const { top, step } = niceScale(max);
+  const ticks = [];
+  if (total > 0) for (let v = 0; v <= top; v += step) ticks.push(v);
+  else ticks.push(0); // no data: don't invent a scale
+
+  const tip = h('div', { class: 'chart-tip', role: 'tooltip', hidden: true });
+  const plot = h('div', { class: 'col-plot' },
+    ticks.map(v => h('div', { class: 'gridline', style: `bottom:${(v / top) * 100}%` })),
+    h('div', { class: 'col-bands' }, series.map(s => {
+      const pct = (s.reviews / top) * 100;
+      const isToday = s.date === d;
+      const label = `${fmtDay(s.date)}: ${s.reviews} card${s.reviews === 1 ? '' : 's'} reviewed`;
+      const band = h('div', { class: 'col-band', tabindex: '0', 'aria-label': label, dataset: { date: s.date } },
+        s.reviews > 0 && h('div', { class: 'col', style: `height:${pct}%` },
+          isToday && h('span', { class: 'col-value' }, s.reviews)));
+      const showTip = () => {
+        tip.textContent = label;
+        tip.hidden = false;
+        const pr = plot.getBoundingClientRect(), br = band.getBoundingClientRect();
+        const x = br.left - pr.left + br.width / 2;
+        tip.style.left = `${Math.max(60, Math.min(pr.width - 60, x))}px`;
+        tip.style.bottom = `calc(${Math.min(pct, 100)}% + 24px)`; // clears the value label on the cap
+        band.classList.add('hover');
+      };
+      const hideTip = () => { tip.hidden = true; band.classList.remove('hover'); };
+      band.addEventListener('pointerenter', showTip);
+      band.addEventListener('pointerleave', hideTip);
+      band.addEventListener('focus', showTip);
+      band.addEventListener('blur', hideTip);
+      return band;
+    })),
+    tip,
+    total === 0 && h('div', { class: 'chart-empty muted small' }, 'No reviews yet. Your daily reviews will show up here.'));
+
+  const yAxis = h('div', { class: 'y-axis', 'aria-hidden': 'true' },
+    ticks.map(v => h('span', { style: `bottom:${(v / top) * 100}%` }, v)));
+  const xAxis = h('div', { class: 'x-axis', 'aria-hidden': 'true' },
+    series.map(s => h('span', { class: s.date === d ? 'today' : '' }, initial(s.date))));
+
+  const table = h('details', { class: 'table-view' },
+    h('summary', {}, 'Show as table'),
+    h('table', { class: 'data-table' },
+      h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Day'), h('th', { scope: 'col' }, 'Cards reviewed'))),
+      h('tbody', {}, [...series].reverse().map(s => h('tr', {}, h('td', {}, fmtDay(s.date)), h('td', {}, s.reviews))))));
+
+  return h('section', { class: 'card', style: 'margin-top:1rem', 'aria-labelledby': 'rev-title' },
+    h('h2', { id: 'rev-title', style: 'margin-bottom:.15rem' }, 'Cards reviewed per day'),
+    h('p', { class: 'muted small' }, `Last 14 days, ending today · ${total} total`),
+    h('div', { class: 'col-chart', role: 'group', 'aria-label': 'Cards reviewed per day, last 14 days' },
+      yAxis, plot, h('div'), xAxis),
+    table);
+}
+
+// ---------------------------------------------------------------------------
+// Accuracy per tense: one bar per tense, values printed as text (no hover needed)
+// ---------------------------------------------------------------------------
+
+function tenseCard(acc) {
+  const any = Object.keys(acc).length > 0;
+  return h('section', { class: 'card', style: 'margin-top:1rem' },
+    h('div', { class: 'row spread' },
+      h('h2', { style: 'margin:0' }, 'Accuracy by tense'),
+      h('a', { class: 'btn small', href: '#/verbs' }, 'Drill verbs')),
+    h('p', { class: 'muted small', style: 'margin:.25rem 0 1rem' },
+      any ? 'Share of verb-drill answers right (answers with only an accent slip count as right).' : 'Finish a verb drill to see your accuracy for each tense.'),
+    h('ul', { class: 'tense-rows' }, TENSES.map(t => {
+      const a = acc[t.id];
+      return h('li', { class: 'tense-row' },
+        h('div', { class: 'tr-name' }, t.name),
+        h('div', { class: 'tr-track', role: 'img', 'aria-label': a ? `${t.name}: ${a.pct}% right` : `${t.name}: not practised yet` },
+          a && h('div', { class: 'tr-fill', style: `width:${a.pct}%` })),
+        h('div', { class: 'tr-pct' }, a ? `${a.pct}%` : '—'),
+        h('div', { class: 'tr-detail muted small' }, a
+          ? `${a.c} right · ${a.a} accent slip${a.a === 1 ? '' : 's'} · ${a.w} wrong`
+          : 'Not practised yet'));
+    })));
 }
