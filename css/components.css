@@ -152,6 +152,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--f
   text-align: center; gap: .5rem; padding: 2rem 1.25rem;
   animation: pop .18s ease-out;
 }
+@media (max-width: 520px) { .flashcard { min-height: 150px; padding: 1.25rem 1rem; } }
 .flashcard .prompt { font-size: clamp(1.6rem, 6vw, 2.2rem); font-weight: 700; letter-spacing: -.01em; }
 .flashcard .answer { font-size: 1.25rem; font-weight: 600; color: var(--primary); }
 .flashcard .example { color: var(--muted); font-style: italic; }
@@ -167,6 +168,20 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--f
 .stat { background: var(--surface-2); border-radius: var(--radius-sm); padding: .7rem .8rem; }
 .stat b { display: block; font-size: 1.5rem; line-height: 1.1; }
 .stat span { font-size: .8rem; color: var(--muted); }
+
+/* ---------- Themes & quizzes ---------- */
+.theme-card { display: flex; gap: .9rem; align-items: center; text-decoration: none; color: inherit; transition: border-color .12s, transform .12s; }
+.theme-card:hover { border-color: var(--primary); transform: translateY(-1px); }
+.theme-icon { font-size: 2rem; line-height: 1; }
+.theme-name { font-weight: 700; font-size: 1.05rem; }
+.options { display: grid; gap: .5rem; margin-top: 1rem; }
+.btn.option { justify-content: flex-start; text-align: left; font-weight: 500; }
+.option-key {
+  display: inline-grid; place-items: center; width: 24px; height: 24px; flex: none;
+  border-radius: 6px; background: var(--surface-2); color: var(--muted); font-size: .8rem; font-weight: 700;
+}
+.btn.option:disabled { opacity: 1; cursor: default; }
+.btn.option:disabled:not(.ok):not(.bad) { opacity: .55; }
 
 /* ---------- Conjugation tables ---------- */
 .conj-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
