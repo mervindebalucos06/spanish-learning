@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tests</title>
+  <style>
+    body { font: 14px/1.5 ui-monospace, Consolas, monospace; padding: 1rem; }
+    .pass { color: #15803d; } .fail { color: #b91c1c; }
+  </style>
+</head>
+<body>
+  <h1>Unit tests</h1>
+  <p>Runs against a temporary in-memory storage, so your real progress is never touched.</p>
+  <pre id="out">Running…</pre>
+  <script type="module">
+    // Swap in memory storage so tests can't wipe real progress.
+    const mem = new Map();
+    Object.defineProperty(window, 'localStorage', {
+      configurable: true,
+      value: {
+        get length() { return mem.size; },
+        key: i => [...mem.keys()][i] ?? null,
+        getItem: k => (mem.has(k) ? mem.get(k) : null),
+        setItem: (k, v) => mem.set(k, String(v)),
+        removeItem: k => mem.delete(k),
+        clear: () => mem.clear(),
+      },
+    });
+    const out = document.getElementById('out');
+    const lines = [];
+    const { runAll } = await import('./all.js');
+    const { fail } = await runAll(l => lines.push(l));
+    out.textContent = lines.join('\n');
+    out.className = fail ? 'fail' : 'pass';
+    document.title = fail ? `✗ ${fail} failed` : '✓ all passed';
+  </script>
+</body>
+</html>
