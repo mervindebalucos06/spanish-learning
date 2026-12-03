@@ -1,5 +1,211 @@
-import { h } from '../ui/dom.js';
+import { h, segmented, feedback, answerInput } from '../ui/dom.js';
+import * as store from '../store.js';
+import { VERBS, TENSES, PERSONS, conjugate, getVerb, stripPronoun } from '../lib/conjugate.js';
+import { checkAnswer, WRONG } from '../lib/answer-check.js';
+import { tenseAccuracy } from '../lib/stats.js';
 
-export function mount(root) {
-  root.append(h('div', { class: 'empty card' }, h('h2', {}, 'Coming soon'), h('p', { class: 'muted' }, 'This section is still being built.')));
+const SETS = [['all', 'All'], ['regular', 'Regular'], ['stem', 'Stem-changing'], ['irregular', 'Irregular']];
+const tenseName = id => TENSES.find(t => t.id === id);
+
+let cleanupKeys = null;
+
+export function mount(root, params) {
+  const view = params[0] === 'table' ? 'table' : 'drill';
+  const body = h('div');
+  root.append(
+    h('div', { class: 'page-head' }, h('h1', {}, 'Verb drills'), h('p', {}, 'Type the conjugated form. Accents matter, but you get partial credit.')),
+    h('div', { class: 'tabs', role: 'tablist' },
+      h('button', { role: 'tab', 'aria-selected': String(view === 'drill'), class: view === 'drill' ? 'active' : '', onclick: () => (location.hash = '#/verbs') }, 'Drill'),
+      h('button', { role: 'tab', 'aria-selected': String(view === 'table'), class: view === 'table' ? 'active' : '', onclick: () => (location.hash = '#/verbs/table') }, 'Conjugation tables')),
+    body);
+  if (view === 'table') renderTables(body, params[1]); else renderSetup(body);
+  return () => { cleanupKeys?.(); cleanupKeys = null; };
+}
+
+// ---------------------------------------------------------------------------
+// Setup
+// ---------------------------------------------------------------------------
+
+function renderSetup(body) {
+  const s = store.getSettings();
+  const selected = new Set(s.vbTenses.filter(t => tenseName(t)));
+  let set = s.vbSet, vos = s.vbVosotros, length = s.vbLength;
+  const acc = tenseAccuracy(store.getActivity());
+
+  const startBtn = h('button', { class: 'btn primary block', type: 'button' });
+  const updateStart = () => {
+    startBtn.disabled = selected.size === 0;
+    startBtn.textContent = selected.size ? `Start drill (${length} questions)` : 'Pick at least one tense';
+  };
+
+  const tenseChips = h('div', { class: 'row' }, TENSES.map(t => {
+    const a = acc[t.id];
+    return h('button', {
+      type: 'button', class: 'chip-toggle', 'aria-pressed': String(selected.has(t.id)),
+      title: t.es,
+      onclick: e => {
+        if (selected.has(t.id)) selected.delete(t.id); else selected.add(t.id);
+        e.currentTarget.setAttribute('aria-pressed', String(selected.has(t.id)));
+        store.updateSettings({ vbTenses: [...selected] });
+        updateStart();
+      },
+    }, t.name, a?.pct != null && h('span', { class: 'muted small' }, ` · ${a.pct}%`));
+  }));
+
+  const counts = Object.fromEntries(SETS.map(([k]) => [k, k === 'all' ? VERBS.length : VERBS.filter(v => v.group === k).length]));
+
+  startBtn.addEventListener('click', () => startDrill(body, { tenses: [...selected], set, vos, length }));
+  updateStart();
+
+  body.append(h('div', { class: 'card stack' },
+    h('div', {}, h('div', { class: 'option-label', style: 'margin-bottom:.5rem' }, 'Tenses'), tenseChips,
+      Object.keys(acc).length > 0 && h('p', { class: 'small muted', style: 'margin:.5rem 0 0' }, '% = your accuracy so far (accent slips count as right).')),
+    h('div', { class: 'option-row' }, h('span', { class: 'option-label' }, 'Verbs'),
+      segmented('Verbs', SETS.map(([k, l]) => [k, `${l} (${counts[k]})`]), set, v => { set = v; store.updateSettings({ vbSet: v }); })),
+    h('div', { class: 'option-row' }, h('span', { class: 'option-label' }, 'Include vosotros'),
+      segmented('Include vosotros', [[true, 'Yes'], [false, 'No']], vos, v => { vos = v; store.updateSettings({ vbVosotros: v }); })),
+    h('div', { class: 'option-row' }, h('span', { class: 'option-label' }, 'Questions'),
+      segmented('Questions', [[10, '10'], [20, '20'], [40, '40']], length, v => { length = v; store.updateSettings({ vbLength: v }); updateStart(); })),
+    startBtn));
+}
+
+// ---------------------------------------------------------------------------
+// Drill session
+// ---------------------------------------------------------------------------
+
+export function makeQuestions({ tenses, set, vos, length }, rand = Math.random) {
+  const verbs = VERBS.filter(v => set === 'all' || v.group === set);
+  const persons = [0, 1, 2, 3, 4, 5].filter(p => vos || p !== 4);
+  const pick = arr => arr[Math.floor(rand() * arr.length)];
+  const qs = [];
+  let lastVerb = null;
+  while (qs.length < length) {
+    let verb = pick(verbs);
+    if (verbs.length > 1 && verb === lastVerb) continue; // no back-to-back repeats
+    lastVerb = verb;
+    const tense = pick(tenses);
+    const person = pick(persons);
+    qs.push({ inf: verb.inf, tense, person, answer: conjugate(verb, tense)[person] });
+  }
+  return qs;
+}
+
+function startDrill(body, opts) {
+  const questions = makeQuestions(opts);
+  const results = []; // { q, given, result }
+  let i = 0;
+
+  const setKeys = fn => {
+    cleanupKeys?.();
+    cleanupKeys = null;
+    if (fn) { document.addEventListener('keydown', fn); cleanupKeys = () => document.removeEventListener('keydown', fn); }
+  };
+
+  function show() {
+    setKeys(null);
+    if (i >= questions.length) return finish();
+    const q = questions[i];
+    const verb = getVerb(q.inf);
+    const t = tenseName(q.tense);
+    const score = results.filter(r => r.result !== WRONG).length;
+
+    const input = answerInput({ placeholder: 'Conjugated form…', onSubmit: v => check(v) });
+    const checkBtn = h('button', { class: 'btn primary block', type: 'button', onclick: () => check(input.value) }, 'Check');
+    const controls = h('div', { class: 'stack', style: 'margin-top:1rem' }, input, checkBtn);
+
+    body.replaceChildren(
+      h('div', { class: 'session-head' },
+        h('span', { class: 'small muted' }, `${i + 1} / ${questions.length}`),
+        h('div', { class: 'progress', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': questions.length, 'aria-valuenow': i },
+          h('div', { style: `width:${(i / questions.length) * 100}%` })),
+        h('span', { class: 'small muted', title: 'Correct so far' }, `✓ ${score}`),
+        h('button', { class: 'btn ghost small', type: 'button', onclick: finish }, 'End')),
+      h('div', { class: 'card flashcard' },
+        h('div', { class: 'hint' }, t.name, ' · ', h('span', { lang: 'es' }, t.es)),
+        h('div', { class: 'prompt', lang: 'es' }, verb.inf),
+        h('div', { class: 'muted' }, verb.en),
+        h('div', { class: 'chip primary', style: 'font-size:1rem;padding:.3rem .9rem;margin-top:.5rem', lang: 'es' }, PERSONS[q.person])),
+      controls);
+    input.focus();
+
+    let done = false;
+    function check(value) {
+      if (done) return;
+      if (!value.trim()) { input.focus(); return; }
+      done = true;
+      const res = checkAnswer(stripPronoun(value), q.answer);
+      results.push({ q, given: value.trim(), result: res.result });
+      store.logVerb(q.tense, res.result);
+      input.disabled = true;
+
+      const table = conjugationTable(verb, q.tense, q.person);
+      table.hidden = res.result === 'correct';
+      const toggle = h('button', {
+        class: 'btn ghost small', type: 'button',
+        onclick: () => { table.hidden = !table.hidden; toggle.textContent = table.hidden ? 'Show full table' : 'Hide table'; },
+      }, table.hidden ? 'Show full table' : 'Hide table');
+      let advanced = false; // guards against Enter + click double-advancing
+      const next = h('button', { class: 'btn primary', type: 'button', onclick: () => { if (!advanced) { advanced = true; i++; show(); } } }, 'Next →');
+
+      checkBtn.replaceWith(feedback(res), table, h('div', { class: 'btn-row' }, toggle, next));
+      next.focus();
+      setTimeout(() => setKeys(e => { if (e.key === 'Enter') { e.preventDefault(); next.click(); } }), 0);
+    }
+  }
+
+  function finish() {
+    setKeys(null);
+    const n = results.length;
+    const tally = { correct: 0, almost: 0, wrong: 0 };
+    for (const r of results) tally[r.result]++;
+    const mistakes = results.filter(r => r.result !== 'correct');
+
+    body.replaceChildren(h('div', { class: 'stack' },
+      h('div', { class: 'card empty stack' },
+        h('h2', {}, n ? `${Math.round(((tally.correct + tally.almost) / n) * 100)}% right` : 'Drill ended'),
+        h('div', { class: 'stat-row' },
+          h('div', { class: 'stat' }, h('b', { style: 'color:var(--ok)' }, tally.correct), h('span', {}, 'correct')),
+          h('div', { class: 'stat' }, h('b', { style: 'color:var(--almost)' }, tally.almost), h('span', {}, 'almost (accents)')),
+          h('div', { class: 'stat' }, h('b', { style: 'color:var(--bad)' }, tally.wrong), h('span', {}, 'wrong'))),
+        h('div', { class: 'btn-row' },
+          h('button', { class: 'btn', type: 'button', onclick: () => { body.replaceChildren(); renderSetup(body); } }, 'Change settings'),
+          h('button', { class: 'btn primary', type: 'button', onclick: () => startDrill(body, opts) }, 'Drill again'))),
+      mistakes.length > 0 && h('div', { class: 'card' },
+        h('h3', {}, 'Review these'),
+        h('ul', { class: 'list' }, mistakes.map(r => h('li', { class: 'list-item' },
+          h('div', { class: 'list-main' },
+            h('div', {}, h('span', { class: 'es', lang: 'es' }, `${PERSONS[r.q.person].split(' / ')[0]} ${r.q.answer}`), ' ',
+              h('span', { class: 'chip' }, `${r.q.inf} · ${tenseName(r.q.tense).name}`)),
+            h('div', { class: 'en' }, 'You wrote: ', h('span', { lang: 'es', style: `color:var(--${r.result === 'almost' ? 'almost' : 'bad'})` }, r.given)))))))));
+  }
+
+  show();
+}
+
+// ---------------------------------------------------------------------------
+// Tables
+// ---------------------------------------------------------------------------
+
+function conjugationTable(verb, tense, highlight = -1) {
+  const forms = conjugate(verb, tense);
+  return h('table', { class: 'conj-table' },
+    h('tbody', {}, forms.map((f, p) => h('tr', { class: p === highlight ? 'hl' : '' },
+      h('th', { scope: 'row' }, PERSONS[p]), h('td', { lang: 'es' }, f)))));
+}
+
+function renderTables(body, selectedInf) {
+  const sorted = [...VERBS].sort((a, b) => a.inf.localeCompare(b.inf, 'es'));
+  const current = getVerb(selectedInf) || getVerb('tener');
+  const select = h('select', {
+    'aria-label': 'Choose a verb',
+    onchange: e => (location.hash = '#/verbs/table/' + encodeURIComponent(e.target.value)),
+  }, sorted.map(v => h('option', { value: v.inf, selected: v === current }, `${v.inf} — ${v.en}`)));
+
+  const groupLabel = { regular: 'Regular', stem: 'Stem / spelling change', irregular: 'Irregular' }[current.group];
+  body.append(
+    h('div', { class: 'card stack' },
+      select,
+      h('div', { class: 'row' }, h('h2', { lang: 'es', style: 'margin:0' }, current.inf), h('span', { class: 'muted' }, current.en), h('span', { class: 'chip primary' }, groupLabel))),
+    h('div', { class: 'grid', style: 'margin-top:1rem' }, TENSES.map(t =>
+      h('div', { class: 'card' }, h('h3', { style: 'margin-bottom:.6rem' }, t.name, h('div', { class: 'muted small', lang: 'es', style: 'font-weight:500' }, t.es)), conjugationTable(current, t.id)))));
 }
