@@ -10,9 +10,12 @@ export function newId() {
   return Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 }
 
-export function createCard({ es, en, example = '', tag = '' }, today, id = newId()) {
+export const DECKS = ['general', 'callcenter'];
+
+export function createCard({ es, en, example = '', tag = '', deck = 'general' }, today, id = newId()) {
   return {
     id,
+    deck: DECKS.includes(deck) ? deck : 'general',
     es: es.trim(),
     en: en.trim(),
     example: example.trim(),

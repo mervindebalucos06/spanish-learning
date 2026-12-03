@@ -267,6 +267,31 @@ fieldset.question .options { margin-top: .5rem; }
   .tr-detail { grid-column: 1 / 3; }
 }
 
+/* ---------- Call center ---------- */
+.scroll-tabs { overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.scroll-tabs::-webkit-scrollbar { display: none; }
+.scroll-tabs button { white-space: nowrap; flex: none; }
+.audio-row { justify-content: flex-end; margin: -.25rem 0 .75rem; }
+.notice { margin: 0 0 .75rem; }
+.notice.warn { border-color: var(--almost); background: var(--almost-soft); }
+.notice.warn ul { margin: .4rem 0; padding-left: 1.1rem; }
+.stage-chips { gap: .35rem; }
+@media (max-width: 520px) {
+  .stage-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -1.1rem; padding: 0 1.1rem 2px; }
+  .stage-chips::-webkit-scrollbar { display: none; }
+  .stage-chips .chip-toggle { flex: none; white-space: nowrap; }
+}
+.phrase-es { font-weight: 600; }
+.list-item.phrase { align-items: flex-start; }
+.play-btn {
+  flex: none; width: 40px; height: 40px; border-radius: 50%;
+  border: 1px solid var(--border); background: var(--primary-soft); color: var(--primary);
+  font-size: .9rem; cursor: pointer; display: inline-grid; place-items: center;
+}
+.play-btn:hover:not(:disabled) { border-color: var(--primary); }
+.play-btn.playing { background: var(--primary); color: var(--on-primary); }
+.play-btn:disabled { opacity: .4; cursor: not-allowed; }
+
 /* ---------- Conjugation tables ---------- */
 .conj-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
 .conj-table th { text-align: left; font-weight: 500; color: var(--muted); padding: .3rem .5rem .3rem 0; white-space: nowrap; font-size: .85rem; }
