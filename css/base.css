@@ -140,6 +140,13 @@ a { color: var(--primary); }
 .nav a:hover { color: var(--text); background: var(--surface-2); }
 .nav a.active { color: var(--primary); background: var(--primary-soft); }
 .nav-icon { font-size: 1rem; }
+/* Seven links: tighten them on narrow desktops before the bottom bar takes over */
+@media (max-width: 1060px) and (min-width: 761px) {
+  .nav a { padding: .45rem .55rem; font-size: .9rem; gap: .3rem; }
+}
+@media (max-width: 900px) and (min-width: 761px) {
+  .nav .nav-icon { display: none; }
+}
 
 main {
   max-width: 760px;
@@ -163,8 +170,9 @@ main {
   }
   .nav a {
     flex: 1; flex-direction: column; justify-content: center; gap: 2px;
-    border-radius: 0; font-size: .72rem; padding: .3rem 0;
+    border-radius: 0; font-size: .72rem; padding: .3rem 0; min-width: 0;
   }
+  .nav a span:last-child { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .nav a.active { background: transparent; }
   .nav-icon { font-size: 1.25rem; line-height: 1; }
   main { padding-bottom: calc(var(--nav-h) + 2rem + env(safe-area-inset-bottom)); }

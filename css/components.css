@@ -304,6 +304,14 @@ fieldset.question .options { margin-top: .5rem; }
 .alpha-alt { line-height: 1.25; }
 .alpha-cell .play-btn { width: 32px; height: 32px; margin-top: auto; }
 .alpha-alt { margin-bottom: .25rem; }
+/* DELE */
+.dele-tests { display: grid; gap: .6rem; }
+.dele-tests .list-item.card { padding: .8rem 1rem; margin: 0; }
+.warn-chip { color: var(--almost); border-color: var(--almost); background: var(--almost-soft); }
+.placement-level { font-size: 2.2rem; font-weight: 800; line-height: 1.1; }
+.placement-level span { font-size: .5em; font-weight: 600; }
+.prompt-q { font-size: 1.15rem; font-weight: 600; line-height: 1.45; }
+
 /* Speaking */
 .flashcard .phrase-prompt { font-size: clamp(1.2rem, 4.8vw, 1.6rem); line-height: 1.35; }
 .mic-btn { min-width: 10rem; font-size: 1.05rem; padding: .8rem 1.4rem; border-radius: 99px; }
