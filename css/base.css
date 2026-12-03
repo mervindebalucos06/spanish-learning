@@ -164,4 +164,6 @@ main {
   .nav a.active { background: transparent; }
   .nav-icon { font-size: 1.25rem; line-height: 1; }
   main { padding-bottom: calc(var(--nav-h) + 2rem + env(safe-area-inset-bottom)); }
+  /* Keep focused buttons (e.g. "Next") clear of the fixed bottom bar and the sticky header. */
+  html { scroll-padding-bottom: calc(var(--nav-h) + 1rem + env(safe-area-inset-bottom)); scroll-padding-top: 70px; }
 }
