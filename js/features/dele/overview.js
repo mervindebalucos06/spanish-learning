@@ -42,6 +42,7 @@ export function mount(body, levelParam) {
   function draw() {
     const cfg = DELE_CONFIG[level];
     const ready = hasContent(level);
+    const mockReady = cfg.tests.every(t => hasContent(level, t.id));
     const prep = cfg.tests.reduce((s, t) => s + (t.prep || 0), 0);
     const nameOf = id => cfg.tests.find(t => t.id === id).name.replace(/ comprehension| expression and interaction/g, '');
 
@@ -49,7 +50,7 @@ export function mount(body, levelParam) {
       h('div', { class: 'card stack' },
         h('div', { class: 'row spread' },
           h('h2', { style: 'margin:0' }, `DELE ${level} `, h('span', { class: 'muted', lang: 'es' }, `· ${cfg.name}`)),
-          h('span', { class: `chip ${ready ? 'primary' : ''}` }, ready ? 'Practice content ready' : 'Content coming soon')),
+          h('span', { class: `chip ${ready ? 'primary' : ''}` }, mockReady ? 'Practice content ready' : ready ? 'Some content ready' : 'Content coming soon')),
         h('p', { style: 'margin:0' }, cfg.description),
         h('p', { class: 'small muted', style: 'margin:0' },
           `${cfg.tests.length} tests · ${fmtMinutes(totalMinutes(level))} in total`, prep ? ` (including ${prep} min preparation for the oral test)` : '', '.')),
@@ -66,7 +67,7 @@ export function mount(body, levelParam) {
             t.verify && h('span', { class: 'chip warn-chip', title: t.note || 'Not confirmed by an official source' }, '⚠ check')),
           t.verify && t.note && h('div', { class: 'small muted' }, '⚠ ', t.note)),
         h('div', { class: 'list-actions' },
-          ready
+          hasContent(level, t.id)
             ? h('a', { class: 'btn small', href: `#/dele/${level}/${t.id}` }, 'Practise')
             : h('span', { class: 'small muted' }, 'Soon'))))),
 
@@ -76,9 +77,11 @@ export function mount(body, levelParam) {
         h('ul', { style: 'margin:0' }, cfg.groups.map(g => h('li', {},
           h('strong', {}, `${g.name}: `), `at least ${g.min} of ${fmtPoints(g.max)}`,
           ` (${g.tests.map(nameOf).join(' + ')})`))),
-        ready
+        mockReady
           ? h('a', { class: 'btn primary block', href: `#/dele/${level}/mock` }, `Start a ${fmtMinutes(totalMinutes(level))} mock exam`)
-          : h('p', { class: 'small muted', style: 'margin:0' }, `Practice content for ${level} will be added later; the structure above is ready for it.`)));
+          : h('p', { class: 'small muted', style: 'margin:0' }, ready
+            ? 'The mock exam opens once every test has practice content.'
+            : `Practice content for ${level} will be added later; the structure above is ready for it.`)));
   }
   draw();
 }

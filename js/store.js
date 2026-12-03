@@ -132,6 +132,34 @@ export function newCardsByDeck() {
   return d.newByDeck || { general: d.newCards || 0 };
 }
 
+// ---- DELE scores --------------------------------------------------------------
+// One list of attempts: { date, level, test, mode: 'practice'|'mock', task?, score, max }
+// score/max are in the test's points (e.g. 18.5 / 25); for a single task they are items right / items.
+
+const DELE_MAX_ATTEMPTS = 500;
+
+export function getDeleAttempts() {
+  return load('dele', { attempts: [] }).attempts;
+}
+
+export function addDeleAttempt(a) {
+  const attempts = [...getDeleAttempts(), { date: today(), ...a }].slice(-DELE_MAX_ATTEMPTS);
+  save('dele', { attempts });
+  updateActivity((act, d) => recordEvent(act, d, 'dele'));
+  return attempts;
+}
+
+export function getDeleMocks() {
+  return load('dele-mocks', []);
+}
+
+export function addDeleMock(m) {
+  const list = [...getDeleMocks(), { date: today(), ...m }];
+  save('dele-mocks', list);
+  updateActivity((act, d) => recordEvent(act, d, 'dele'));
+  return list;
+}
+
 // ---- Generic per-feature records (quiz best scores, readings done) ---------
 
 export function getRecord(name) {
