@@ -15,6 +15,7 @@ export const CONTENT = {
   A2: { tests: ['reading', 'listening', 'writing', 'speaking'], load: () => import('./a2.js') },
   B1: { tests: ['reading', 'listening', 'writing', 'speaking'], load: () => import('./b1.js') },
   B2: { tests: ['reading', 'listening', 'writing', 'speaking'], load: () => import('./b2.js') },
+  C1: { tests: ['reading-use', 'listening-use', 'integrated-writing', 'integrated-speaking'], load: () => import('./c1.js') },
 };
 
 export const hasContent = (level, test) => !!CONTENT[level] && (!test || CONTENT[level].tests.includes(test));
