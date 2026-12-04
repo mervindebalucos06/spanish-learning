@@ -29,6 +29,11 @@ Everything you do is saved in your browser's `localStorage`.
 - **Translate** (⇄ button in the top bar): Spanish ↔ English for words, phrases and texts up to 1,500 characters,
   through MyMemory, a free online service (no key; about 5,000 characters a day per visitor). Listen to the Spanish,
   copy the result, or add short translations to your flashcards. What people type is sent to that service, and the page says so.
+  An **Offline dictionary** mode looks words and phrases up in the site's own content instead: course lessons, themes,
+  flashcard decks, reading glossaries, call-center terms and every form of the 64 drill verbs ("tuviera" → tener,
+  imperfect subjunctive). It ignores missing accents, goes word by word through sentences, links each word to the lesson
+  or verb table that teaches it, and is used automatically if the online service can't be reached.
+  Lesson vocabulary is collected into `data/course-vocab.js`: run `npm run build:vocab` after editing lessons (a test checks it).
 - **Call Center Spanish** for bilingual agents, in neutral Latin American Spanish with *usted*:
   - **Phrases**: 72 phrases grouped by call stage (greeting, verification, hold/transfer, troubleshooting, billing, closing…), each with audio.
   - **Role-play**: four scripted calls (billing dispute, internet outage, password reset, angry customer).

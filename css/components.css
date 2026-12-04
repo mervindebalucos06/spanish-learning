@@ -581,3 +581,15 @@ a.lesson-link:hover { border-color: var(--primary); background: var(--primary-so
 .tr-actions:empty { display: none; }
 .tr-listen { display: inline-flex; align-items: center; gap: .5rem; margin-right: auto; }
 @media (max-width: 899px) { .tr-hint { display: none; } }
+.tr-dict:empty { display: none; }
+.tr-dict-head { margin: .5rem 0; font-size: 1rem; }
+.tr-entries { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+.tr-entry {
+  display: flex; align-items: center; justify-content: space-between; gap: .5rem .75rem; flex-wrap: wrap;
+  padding: .55rem .75rem; border-radius: 12px; background: var(--surface-2);
+}
+.tr-entry-main { flex: 1 1 16rem; }
+.tr-entry-side { display: inline-flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+.tr-entry-side .play-btn { width: 34px; height: 34px; }
+.tr-word { margin-top: .9rem; }
+.tr-word h4 { margin: 0 0 .35rem; font-size: 1rem; }
