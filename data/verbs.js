@@ -8,6 +8,7 @@
 //   yo       irregular present "yo" form (also gives the present subjunctive stem)
 //   pret     strong preterite stem (endings -e -iste -o -imos -isteis -ieron)
 //   fut      irregular future / conditional stem
+//   part     irregular past participle (hecho, dicho, escrito…), used by the compound tenses
 //   full     complete 6-form tables that override everything else
 
 export const VERBS = [
@@ -22,7 +23,7 @@ export const VERBS = [
   { inf: 'aprender', en: 'to learn', group: 'regular' },
   { inf: 'vender', en: 'to sell', group: 'regular' },
   { inf: 'vivir', en: 'to live', group: 'regular' },
-  { inf: 'escribir', en: 'to write', group: 'regular' },
+  { inf: 'escribir', en: 'to write', group: 'regular', part: 'escrito' },
   { inf: 'decidir', en: 'to decide', group: 'regular' },
   { inf: 'compartir', en: 'to share', group: 'regular' },
 
@@ -38,7 +39,7 @@ export const VERBS = [
   { inf: 'sentir', en: 'to feel', group: 'stem', change: 'e>ie' },
   { inf: 'encontrar', en: 'to find', group: 'stem', change: 'o>ue' },
   { inf: 'recordar', en: 'to remember', group: 'stem', change: 'o>ue' },
-  { inf: 'volver', en: 'to return, to come back', group: 'stem', change: 'o>ue' },
+  { inf: 'volver', en: 'to return, to come back', group: 'stem', change: 'o>ue', part: 'vuelto' },
   { inf: 'dormir', en: 'to sleep', group: 'stem', change: 'o>ue' },
   { inf: 'jugar', en: 'to play', group: 'stem', change: 'u>ue' },
   { inf: 'pedir', en: 'to ask for, to order', group: 'stem', change: 'e>i' },
@@ -74,13 +75,13 @@ export const VERBS = [
   },
   { inf: 'tener', en: 'to have', group: 'irregular', change: 'e>ie', yo: 'tengo', pret: 'tuv', fut: 'tendr' },
   {
-    inf: 'hacer', en: 'to do, to make', group: 'irregular', yo: 'hago', fut: 'har',
+    inf: 'hacer', en: 'to do, to make', group: 'irregular', yo: 'hago', fut: 'har', part: 'hecho',
     full: { preterite: ['hice', 'hiciste', 'hizo', 'hicimos', 'hicisteis', 'hicieron'] },
   },
   { inf: 'poder', en: 'to be able to, can', group: 'irregular', change: 'o>ue', pret: 'pud', fut: 'podr' },
-  { inf: 'decir', en: 'to say, to tell', group: 'irregular', change: 'e>i', yo: 'digo', pret: 'dij', fut: 'dir' },
+  { inf: 'decir', en: 'to say, to tell', group: 'irregular', change: 'e>i', yo: 'digo', pret: 'dij', fut: 'dir', part: 'dicho' },
   { inf: 'venir', en: 'to come', group: 'irregular', change: 'e>ie', yo: 'vengo', pret: 'vin', fut: 'vendr' },
-  { inf: 'poner', en: 'to put', group: 'irregular', yo: 'pongo', pret: 'pus', fut: 'pondr' },
+  { inf: 'poner', en: 'to put', group: 'irregular', yo: 'pongo', pret: 'pus', fut: 'pondr', part: 'puesto' },
   { inf: 'salir', en: 'to go out, to leave', group: 'irregular', yo: 'salgo', fut: 'saldr' },
   { inf: 'querer', en: 'to want, to love', group: 'irregular', change: 'e>ie', pret: 'quis', fut: 'querr' },
   {
@@ -96,7 +97,7 @@ export const VERBS = [
     },
   },
   {
-    inf: 'ver', en: 'to see', group: 'irregular', yo: 'veo',
+    inf: 'ver', en: 'to see', group: 'irregular', yo: 'veo', part: 'visto',
     full: {
       present: ['veo', 'ves', 've', 'vemos', 'veis', 'ven'],
       preterite: ['vi', 'viste', 'vio', 'vimos', 'visteis', 'vieron'],
@@ -122,5 +123,33 @@ export const VERBS = [
   {
     inf: 'leer', en: 'to read', group: 'irregular',
     full: { preterite: ['leí', 'leíste', 'leyó', 'leímos', 'leísteis', 'leyeron'] },
+  },
+
+  // ---- More irregular verbs (B2–C2) ----------------------------------------
+  { inf: 'abrir', en: 'to open', group: 'irregular', part: 'abierto' },
+  { inf: 'romper', en: 'to break', group: 'irregular', part: 'roto' },
+  { inf: 'descubrir', en: 'to discover', group: 'irregular', part: 'descubierto' },
+  { inf: 'morir', en: 'to die', group: 'irregular', change: 'o>ue', part: 'muerto' },
+  { inf: 'resolver', en: 'to solve, to resolve', group: 'irregular', change: 'o>ue', part: 'resuelto' },
+  { inf: 'devolver', en: 'to give back, to return', group: 'irregular', change: 'o>ue', part: 'devuelto' },
+  { inf: 'seguir', en: 'to follow, to continue', group: 'irregular', change: 'e>i', yo: 'sigo' },
+  { inf: 'andar', en: 'to walk', group: 'irregular', pret: 'anduv' },
+  { inf: 'caber', en: 'to fit', group: 'irregular', yo: 'quepo', pret: 'cup', fut: 'cabr' },
+  { inf: 'valer', en: 'to be worth, to cost', group: 'irregular', yo: 'valgo', fut: 'valdr' },
+  { inf: 'traducir', en: 'to translate', group: 'irregular', yo: 'traduzco', pret: 'traduj' },
+  {
+    inf: 'caer', en: 'to fall', group: 'irregular', yo: 'caigo',
+    full: { preterite: ['caí', 'caíste', 'cayó', 'caímos', 'caísteis', 'cayeron'] },
+  },
+  {
+    inf: 'creer', en: 'to believe, to think', group: 'irregular',
+    full: { preterite: ['creí', 'creíste', 'creyó', 'creímos', 'creísteis', 'creyeron'] },
+  },
+  {
+    inf: 'construir', en: 'to build', group: 'irregular', yo: 'construyo',
+    full: {
+      present: ['construyo', 'construyes', 'construye', 'construimos', 'construís', 'construyen'],
+      preterite: ['construí', 'construiste', 'construyó', 'construimos', 'construisteis', 'construyeron'],
+    },
   },
 ];

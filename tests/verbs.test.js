@@ -231,7 +231,104 @@ const REF = {
     preterite: 'pagué pagaste pagó pagamos pagasteis pagaron',
     subjunctive: 'pague pagues pague paguemos paguéis paguen',
   },
+  // ---- Advanced tenses and the verbs added for B2–C2 ----------------------
+  abrir: { perfect: 'he abierto has abierto ha abierto hemos abierto habéis abierto han abierto' },
+  romper: { pluperfect: 'había roto habías roto había roto habíamos roto habíais roto habían roto' },
+  descubrir: { futurePerfect: 'habré descubierto habrás descubierto habrá descubierto habremos descubierto habréis descubierto habrán descubierto' },
+  morir: {
+    present: 'muero mueres muere morimos morís mueren',
+    preterite: 'morí moriste murió morimos moristeis murieron',
+    subjunctive: 'muera mueras muera muramos muráis mueran',
+    perfect: 'he muerto has muerto ha muerto hemos muerto habéis muerto han muerto',
+    imperfectSubjunctive: 'muriera murieras muriera muriéramos murierais murieran',
+  },
+  resolver: {
+    present: 'resuelvo resuelves resuelve resolvemos resolvéis resuelven',
+    conditionalPerfect: 'habría resuelto habrías resuelto habría resuelto habríamos resuelto habríais resuelto habrían resuelto',
+  },
+  devolver: {
+    subjunctive: 'devuelva devuelvas devuelva devolvamos devolváis devuelvan',
+    perfect: 'he devuelto has devuelto ha devuelto hemos devuelto habéis devuelto han devuelto',
+  },
+  seguir: {
+    present: 'sigo sigues sigue seguimos seguís siguen',
+    preterite: 'seguí seguiste siguió seguimos seguisteis siguieron',
+    subjunctive: 'siga sigas siga sigamos sigáis sigan',
+    imperfectSubjunctive: 'siguiera siguieras siguiera siguiéramos siguierais siguieran',
+  },
+  andar: {
+    preterite: 'anduve anduviste anduvo anduvimos anduvisteis anduvieron',
+    imperfectSubjunctive: 'anduviera anduvieras anduviera anduviéramos anduvierais anduvieran',
+  },
+  caber: {
+    present: 'quepo cabes cabe cabemos cabéis caben',
+    preterite: 'cupe cupiste cupo cupimos cupisteis cupieron',
+    future: 'cabré cabrás cabrá cabremos cabréis cabrán',
+    subjunctive: 'quepa quepas quepa quepamos quepáis quepan',
+  },
+  valer: {
+    present: 'valgo vales vale valemos valéis valen',
+    future: 'valdré valdrás valdrá valdremos valdréis valdrán',
+    subjunctive: 'valga valgas valga valgamos valgáis valgan',
+  },
+  traducir: {
+    present: 'traduzco traduces traduce traducimos traducís traducen',
+    preterite: 'traduje tradujiste tradujo tradujimos tradujisteis tradujeron',
+    imperfectSubjunctive: 'tradujera tradujeras tradujera tradujéramos tradujerais tradujeran',
+  },
+  caer: {
+    present: 'caigo caes cae caemos caéis caen',
+    preterite: 'caí caíste cayó caímos caísteis cayeron',
+    subjunctive: 'caiga caigas caiga caigamos caigáis caigan',
+    perfect: 'he caído has caído ha caído hemos caído habéis caído han caído',
+  },
+  creer: {
+    preterite: 'creí creíste creyó creímos creísteis creyeron',
+    imperfectSubjunctive: 'creyera creyeras creyera creyéramos creyerais creyeran',
+  },
+  construir: {
+    present: 'construyo construyes construye construimos construís construyen',
+    preterite: 'construí construiste construyó construimos construisteis construyeron',
+    subjunctive: 'construya construyas construya construyamos construyáis construyan',
+    perfect: 'he construido has construido ha construido hemos construido habéis construido han construido',
+  },
 };
+
+// Advanced tenses for verbs that already have reference forms above.
+const ADVANCED = {
+  hablar: {
+    perfect: 'he hablado has hablado ha hablado hemos hablado habéis hablado han hablado',
+    pluperfect: 'había hablado habías hablado había hablado habíamos hablado habíais hablado habían hablado',
+    imperfectSubjunctive: 'hablara hablaras hablara habláramos hablarais hablaran',
+    futurePerfect: 'habré hablado habrás hablado habrá hablado habremos hablado habréis hablado habrán hablado',
+    conditionalPerfect: 'habría hablado habrías hablado habría hablado habríamos hablado habríais hablado habrían hablado',
+  },
+  comer: { imperfectSubjunctive: 'comiera comieras comiera comiéramos comierais comieran', perfect: 'he comido has comido ha comido hemos comido habéis comido han comido' },
+  vivir: { imperfectSubjunctive: 'viviera vivieras viviera viviéramos vivierais vivieran', pluperfect: 'había vivido habías vivido había vivido habíamos vivido habíais vivido habían vivido' },
+  ser: { imperfectSubjunctive: 'fuera fueras fuera fuéramos fuerais fueran', perfect: 'he sido has sido ha sido hemos sido habéis sido han sido' },
+  ir: { imperfectSubjunctive: 'fuera fueras fuera fuéramos fuerais fueran', pluperfect: 'había ido habías ido había ido habíamos ido habíais ido habían ido' },
+  estar: { imperfectSubjunctive: 'estuviera estuvieras estuviera estuviéramos estuvierais estuvieran' },
+  tener: { imperfectSubjunctive: 'tuviera tuvieras tuviera tuviéramos tuvierais tuvieran' },
+  hacer: { imperfectSubjunctive: 'hiciera hicieras hiciera hiciéramos hicierais hicieran', perfect: 'he hecho has hecho ha hecho hemos hecho habéis hecho han hecho' },
+  decir: { imperfectSubjunctive: 'dijera dijeras dijera dijéramos dijerais dijeran', pluperfect: 'había dicho habías dicho había dicho habíamos dicho habíais dicho habían dicho' },
+  poner: { futurePerfect: 'habré puesto habrás puesto habrá puesto habremos puesto habréis puesto habrán puesto' },
+  ver: { perfect: 'he visto has visto ha visto hemos visto habéis visto han visto' },
+  volver: { conditionalPerfect: 'habría vuelto habrías vuelto habría vuelto habríamos vuelto habríais vuelto habrían vuelto' },
+  escribir: { perfect: 'he escrito has escrito ha escrito hemos escrito habéis escrito han escrito' },
+  leer: { perfect: 'he leído has leído ha leído hemos leído habéis leído han leído', imperfectSubjunctive: 'leyera leyeras leyera leyéramos leyerais leyeran' },
+  'oír': { perfect: 'he oído has oído ha oído hemos oído habéis oído han oído', imperfectSubjunctive: 'oyera oyeras oyera oyéramos oyerais oyeran' },
+  traer: { perfect: 'he traído has traído ha traído hemos traído habéis traído han traído' },
+  dormir: { imperfectSubjunctive: 'durmiera durmieras durmiera durmiéramos durmierais durmieran' },
+  pedir: { imperfectSubjunctive: 'pidiera pidieras pidiera pidiéramos pidierais pidieran' },
+  dar: { imperfectSubjunctive: 'diera dieras diera diéramos dierais dieran' },
+  saber: { imperfectSubjunctive: 'supiera supieras supiera supiéramos supierais supieran' },
+  querer: { imperfectSubjunctive: 'quisiera quisieras quisiera quisiéramos quisierais quisieran' },
+  poder: { imperfectSubjunctive: 'pudiera pudieras pudiera pudiéramos pudierais pudieran' },
+  venir: { imperfectSubjunctive: 'viniera vinieras viniera viniéramos vinierais vinieran' },
+  conducir: { imperfectSubjunctive: 'condujera condujeras condujera condujéramos condujerais condujeran' },
+  haber: { imperfectSubjunctive: 'hubiera hubieras hubiera hubiéramos hubierais hubieran' },
+};
+for (const [inf, tenses] of Object.entries(ADVANCED)) REF[inf] = { ...REF[inf], ...tenses };
 
 group('conjugation reference', () => {
   for (const [inf, tenses] of Object.entries(REF)) {
@@ -249,14 +346,14 @@ group('conjugation data', () => {
   test('every verb has 6 non-empty forms in every tense', () => {
     for (const v of VERBS) for (const t of TENSES) {
       const f = conjugate(v, t.id);
-      ok(f.length === 6 && f.every(x => /^[a-záéíóúñü]+$/.test(x)), `${v.inf} ${t.id}: ${f}`);
+      ok(f.length === 6 && f.every(x => /^([a-záéíóúñü]+ )?[a-záéíóúñü]+$/.test(x)), `${v.inf} ${t.id}: ${f}`);
     }
   });
   test('every verb is in the reference table or regular', () => {
     for (const v of VERBS) ok(REF[v.inf] || v.group === 'regular', `${v.inf} has no reference forms`);
   });
   test('at least 40 verbs, no duplicates', () => {
-    ok(VERBS.length >= 40, `only ${VERBS.length}`);
+    ok(VERBS.length >= 55, `only ${VERBS.length}`);
     eq(new Set(VERBS.map(v => v.inf)).size, VERBS.length);
   });
   test('drill questions respect tenses, verb set and vosotros', async () => {
