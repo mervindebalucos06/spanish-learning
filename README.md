@@ -26,6 +26,9 @@ Everything you do is saved in your browser's `localStorage`.
   Filter by level.
 - **Reading**: 14 graded passages, two at each level from A1 to C2 (with A2+). Filter by level. Tap any word for its translation and add it to your flashcards,
   then answer the comprehension questions.
+- **Translate** (⇄ button in the top bar): Spanish ↔ English for words, phrases and texts up to 1,500 characters,
+  through MyMemory, a free online service (no key; about 5,000 characters a day per visitor). Listen to the Spanish,
+  copy the result, or add short translations to your flashcards. What people type is sent to that service, and the page says so.
 - **Call Center Spanish** for bilingual agents, in neutral Latin American Spanish with *usted*:
   - **Phrases**: 72 phrases grouped by call stage (greeting, verification, hold/transfer, troubleshooting, billing, closing…), each with audio.
   - **Role-play**: four scripted calls (billing dispute, internet outage, password reset, angry customer).
