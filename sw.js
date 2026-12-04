@@ -1,5 +1,5 @@
 // Service worker: keeps a copy of the whole site on the device so it works offline.
-// Generated from tools/sw-template.js by `npm run build`. Do not edit sw.js by hand.
+// Generated from tools/sw-template.js by `npm run prepare-site`. Do not edit sw.js by hand.
 //
 // Online, the site's own files come from the network first (so updates show at once)
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved

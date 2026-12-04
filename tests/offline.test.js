@@ -4,12 +4,12 @@ import { usableVoices } from '../js/ui/speech.js';
 const isNode = typeof process !== 'undefined' && !!process.versions?.node;
 
 group('offline', () => {
-  test('sw.js is up to date with the site files (run `npm run build` if not)', async () => {
+  test('sw.js is up to date with the site files (run `npm run prepare-site` if not)', async () => {
     if (!isNode) return;
     const { readFile } = await import('node:fs/promises');
     const { renderServiceWorker } = await import('../tools/build-offline.js');
     const current = await readFile(new URL('../sw.js', import.meta.url), 'utf8');
-    ok(current === await renderServiceWorker(), 'sw.js is out of date: run npm run build');
+    ok(current === await renderServiceWorker(), 'sw.js is out of date: run npm run prepare-site');
   });
   test('the offline copy covers every page, lesson and data file', async () => {
     if (!isNode) return;

@@ -1,7 +1,7 @@
 // Writes sw.js, the service worker that keeps a copy of the whole site on the device
 // so it works offline. The file list and a version built from the files' contents are
 // written into it, so any change to the site makes browsers download a fresh copy.
-// Run after changing site files: `npm run build` (a test fails if sw.js is out of date).
+// Run after changing site files: `npm run prepare-site` (a test fails if sw.js is out of date).
 
 import { readFile, readdir, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
