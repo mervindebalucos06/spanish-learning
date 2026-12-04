@@ -57,7 +57,7 @@ export async function getVoices() {
 export async function speakAs(text, { lang = 'es-MX', n = 0, rate = 0.95 } = {}) {
   if (!ttsSupported()) return { ok: false, voice: null, exact: false };
   const token = ++speakingToken;
-  const { voice, exact } = pickAccentVoice(await getVoices(), lang, n);
+  const { voice, exact } = pickAccentVoice(usableVoices(await getVoices()), lang, n);
   if (!voice || token !== speakingToken) return { ok: false, voice, exact };
   const synth = window.speechSynthesis;
   synth.cancel();
@@ -75,7 +75,15 @@ export const isLatinAmerican = v => /^es[-_](?!ES)/i.test(v?.lang || '');
 /** Spanish voices, best first. */
 export const spanishVoices = voices => [...voices].filter(v => rankVoice(v) >= 0).sort((a, b) => rankVoice(b) - rankVoice(a));
 
-function choose(voices) {
+// Offline, voices that stream from the internet can't speak, so keep the ones on the device.
+export function usableVoices(voices, online = typeof navigator === 'undefined' || navigator.onLine !== false) {
+  if (online) return voices;
+  const local = voices.filter(v => v.localService !== false);
+  return local.some(v => rankVoice(v) >= 0) ? local : voices;
+}
+
+function choose(all) {
+  const voices = usableVoices(all);
   const pref = preferredURI && voices.find(v => v.voiceURI === preferredURI && rankVoice(v) >= 0);
   return pref || pickVoice(voices);
 }

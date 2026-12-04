@@ -4,6 +4,7 @@ import { initTheme } from './ui/theme.js';
 import { setPreferredVoice } from './ui/speech.js';
 import { getSettings } from './store.js';
 import { initCloud, getState as cloudState, enabled as cloudEnabled } from './cloud.js';
+import { registerOffline } from './ui/offline.js';
 
 // Each feature module exports mount(container, params) and may return a cleanup function.
 const ROUTES = {
@@ -92,3 +93,4 @@ window.addEventListener('cloud-change', updateAccountButton);
 updateAccountButton();
 initCloud();
 render();
+registerOffline();

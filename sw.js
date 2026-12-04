@@ -1,0 +1,317 @@
+// Service worker: keeps a copy of the whole site on the device so it works offline.
+// Generated from tools/sw-template.js by `npm run build`. Do not edit sw.js by hand.
+//
+// Online, the site's own files come from the network first (so updates show at once)
+// and the saved copy is refreshed; offline, or if the network is very slow, the saved
+// copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
+
+const VERSION = 'e25bd2fee04b';
+const SITE_CACHE = `hablemos-site-${VERSION}`;
+const RUNTIME_CACHE = 'hablemos-runtime';
+const DONE = './__offline-ready__';
+const NETWORK_TIMEOUT = 4000;
+
+const FILES = [
+    "./",
+    "./index.html",
+    "./content/a1/a1-u01-l1.json",
+    "./content/a1/a1-u01-l2.json",
+    "./content/a1/a1-u01-l3.json",
+    "./content/a1/a1-u02-l1.json",
+    "./content/a1/a1-u02-l2.json",
+    "./content/a1/a1-u02-l3.json",
+    "./content/a1/a1-u03-l1.json",
+    "./content/a1/a1-u03-l2.json",
+    "./content/a1/a1-u03-l3.json",
+    "./content/a1/a1-u04-l1.json",
+    "./content/a1/a1-u04-l2.json",
+    "./content/a1/a1-u04-l3.json",
+    "./content/a1/a1-u05-l1.json",
+    "./content/a1/a1-u05-l2.json",
+    "./content/a1/a1-u05-l3.json",
+    "./content/a1/a1-u06-l1.json",
+    "./content/a1/a1-u06-l2.json",
+    "./content/a1/a1-u06-l3.json",
+    "./content/a1/a1-u07-l1.json",
+    "./content/a1/a1-u07-l2.json",
+    "./content/a1/a1-u07-l3.json",
+    "./content/a1/a1-u08-l1.json",
+    "./content/a1/a1-u08-l2.json",
+    "./content/a1/a1-u08-l3.json",
+    "./content/a1/a1-u09-l1.json",
+    "./content/a1/a1-u09-l2.json",
+    "./content/a1/a1-u09-l3.json",
+    "./content/a1/a1-u10-l1.json",
+    "./content/a1/a1-u10-l2.json",
+    "./content/a1/a1-u10-l3.json",
+    "./content/a2/a2-u01-l1.json",
+    "./content/a2/a2-u01-l2.json",
+    "./content/a2/a2-u01-l3.json",
+    "./content/a2/a2-u02-l1.json",
+    "./content/a2/a2-u02-l2.json",
+    "./content/a2/a2-u02-l3.json",
+    "./content/a2/a2-u03-l1.json",
+    "./content/a2/a2-u03-l2.json",
+    "./content/a2/a2-u03-l3.json",
+    "./content/a2/a2-u04-l1.json",
+    "./content/a2/a2-u04-l2.json",
+    "./content/a2/a2-u04-l3.json",
+    "./content/a2/a2-u05-l1.json",
+    "./content/a2/a2-u05-l2.json",
+    "./content/a2/a2-u05-l3.json",
+    "./content/a2/a2-u06-l1.json",
+    "./content/a2/a2-u06-l2.json",
+    "./content/a2/a2-u06-l3.json",
+    "./content/a2/a2-u07-l1.json",
+    "./content/a2/a2-u07-l2.json",
+    "./content/a2/a2-u07-l3.json",
+    "./content/a2/a2-u08-l1.json",
+    "./content/a2/a2-u08-l2.json",
+    "./content/a2/a2-u08-l3.json",
+    "./content/a2/a2-u09-l1.json",
+    "./content/a2/a2-u09-l2.json",
+    "./content/a2/a2-u09-l3.json",
+    "./content/a2/a2-u10-l1.json",
+    "./content/a2/a2-u10-l2.json",
+    "./content/a2/a2-u10-l3.json",
+    "./content/b1/b1-u01-l1.json",
+    "./content/b1/b1-u01-l2.json",
+    "./content/b1/b1-u01-l3.json",
+    "./content/b1/b1-u02-l1.json",
+    "./content/b1/b1-u02-l2.json",
+    "./content/b1/b1-u02-l3.json",
+    "./content/b1/b1-u03-l1.json",
+    "./content/b1/b1-u03-l2.json",
+    "./content/b1/b1-u03-l3.json",
+    "./content/b1/b1-u04-l1.json",
+    "./content/b1/b1-u04-l2.json",
+    "./content/b1/b1-u04-l3.json",
+    "./content/b1/b1-u05-l1.json",
+    "./content/b1/b1-u05-l2.json",
+    "./content/b1/b1-u05-l3.json",
+    "./content/b1/b1-u06-l1.json",
+    "./content/b1/b1-u06-l2.json",
+    "./content/b1/b1-u06-l3.json",
+    "./content/b1/b1-u07-l1.json",
+    "./content/b1/b1-u07-l2.json",
+    "./content/b1/b1-u07-l3.json",
+    "./content/b1/b1-u08-l1.json",
+    "./content/b1/b1-u08-l2.json",
+    "./content/b1/b1-u08-l3.json",
+    "./content/b1/b1-u09-l1.json",
+    "./content/b1/b1-u09-l2.json",
+    "./content/b1/b1-u09-l3.json",
+    "./content/b1/b1-u10-l1.json",
+    "./content/b1/b1-u10-l2.json",
+    "./content/b1/b1-u10-l3.json",
+    "./content/b2/b2-u01-l1.json",
+    "./content/b2/b2-u01-l2.json",
+    "./content/b2/b2-u01-l3.json",
+    "./content/b2/b2-u02-l1.json",
+    "./content/b2/b2-u02-l2.json",
+    "./content/b2/b2-u02-l3.json",
+    "./content/b2/b2-u03-l1.json",
+    "./content/b2/b2-u03-l2.json",
+    "./content/b2/b2-u03-l3.json",
+    "./content/b2/b2-u04-l1.json",
+    "./content/b2/b2-u04-l2.json",
+    "./content/b2/b2-u04-l3.json",
+    "./content/b2/b2-u05-l1.json",
+    "./content/b2/b2-u05-l2.json",
+    "./content/b2/b2-u05-l3.json",
+    "./content/b2/b2-u06-l1.json",
+    "./content/b2/b2-u06-l2.json",
+    "./content/b2/b2-u06-l3.json",
+    "./content/b2/b2-u07-l1.json",
+    "./content/b2/b2-u07-l2.json",
+    "./content/b2/b2-u07-l3.json",
+    "./content/b2/b2-u08-l1.json",
+    "./content/b2/b2-u08-l2.json",
+    "./content/b2/b2-u08-l3.json",
+    "./content/b2/b2-u09-l1.json",
+    "./content/b2/b2-u09-l2.json",
+    "./content/b2/b2-u09-l3.json",
+    "./content/b2/b2-u10-l1.json",
+    "./content/b2/b2-u10-l2.json",
+    "./content/b2/b2-u10-l3.json",
+    "./content/curriculum.json",
+    "./css/base.css",
+    "./css/components.css",
+    "./data/callcenter-deck.js",
+    "./data/callcenter-phrases.js",
+    "./data/common-words.js",
+    "./data/course-vocab.js",
+    "./data/dele-config.js",
+    "./data/dele-placement.js",
+    "./data/dele/a1.js",
+    "./data/dele/a2-listening.js",
+    "./data/dele/a2.js",
+    "./data/dele/b1-listening.js",
+    "./data/dele/b1.js",
+    "./data/dele/b2-listening.js",
+    "./data/dele/b2.js",
+    "./data/dele/c1.js",
+    "./data/dele/c2.js",
+    "./data/dele/index.js",
+    "./data/dele/speaking.js",
+    "./data/dele/writing.js",
+    "./data/readings-levels.js",
+    "./data/readings.js",
+    "./data/roleplays.js",
+    "./data/starter-deck.js",
+    "./data/themes-levels.js",
+    "./data/themes.js",
+    "./data/verbs.js",
+    "./js/app.js",
+    "./js/cloud.js",
+    "./js/config.js",
+    "./js/features/account.js",
+    "./js/features/admin.js",
+    "./js/features/calls.js",
+    "./js/features/calls/listening.js",
+    "./js/features/calls/phrases.js",
+    "./js/features/calls/roleplay.js",
+    "./js/features/calls/speaking.js",
+    "./js/features/calls/spelling.js",
+    "./js/features/course.js",
+    "./js/features/course/items.js",
+    "./js/features/dashboard.js",
+    "./js/features/dele.js",
+    "./js/features/dele/auto-task.js",
+    "./js/features/dele/clip-player.js",
+    "./js/features/dele/mock.js",
+    "./js/features/dele/overview.js",
+    "./js/features/dele/placement.js",
+    "./js/features/dele/practice.js",
+    "./js/features/dele/recorder.js",
+    "./js/features/dele/rubric.js",
+    "./js/features/dele/speaking.js",
+    "./js/features/dele/timer.js",
+    "./js/features/dele/writing.js",
+    "./js/features/flashcards.js",
+    "./js/features/reading.js",
+    "./js/features/settings.js",
+    "./js/features/translate.js",
+    "./js/features/verbs.js",
+    "./js/features/vocab.js",
+    "./js/lib/answer-check.js",
+    "./js/lib/conjugate.js",
+    "./js/lib/content.js",
+    "./js/lib/course.js",
+    "./js/lib/dates.js",
+    "./js/lib/dele-rubric.js",
+    "./js/lib/dele-tasks.js",
+    "./js/lib/dele.js",
+    "./js/lib/dictionary.js",
+    "./js/lib/leitner.js",
+    "./js/lib/listening.js",
+    "./js/lib/politeness.js",
+    "./js/lib/quiz.js",
+    "./js/lib/roleplay.js",
+    "./js/lib/spanish-numbers.js",
+    "./js/lib/speaking.js",
+    "./js/lib/spelling.js",
+    "./js/lib/stats.js",
+    "./js/lib/storage.js",
+    "./js/lib/summary.js",
+    "./js/lib/translate.js",
+    "./js/store.js",
+    "./js/ui/accent-bar.js",
+    "./js/ui/dom.js",
+    "./js/ui/offline.js",
+    "./js/ui/play-button.js",
+    "./js/ui/speech.js",
+    "./js/ui/theme.js"
+  ];
+
+// Libraries and fonts from other sites that are safe to keep a copy of.
+const RUNTIME_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'esm.sh'];
+
+self.addEventListener('install', event => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(SITE_CACHE);
+    await cache.addAll(FILES.map(f => new Request(f, { cache: 'reload' })));
+    await cache.put(DONE, new Response(new Date().toISOString()));
+    await self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', event => {
+  event.waitUntil((async () => {
+    for (const key of await caches.keys()) {
+      if (key.startsWith('hablemos-site-') && key !== SITE_CACHE) await caches.delete(key);
+    }
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('message', event => {
+  if (event.data === 'status') {
+    event.waitUntil((async () => {
+      const ready = Boolean(await (await caches.open(SITE_CACHE)).match(DONE));
+      event.source?.postMessage({ type: 'offline-status', ready, version: VERSION, files: FILES.length - 1 }); // './' and './index.html' are the same page
+    })());
+  }
+});
+
+function withTimeout(promise, ms) {
+  return new Promise((resolve, reject) => {
+    const t = setTimeout(() => reject(new Error('timeout')), ms);
+    promise.then(v => { clearTimeout(t); resolve(v); }, e => { clearTimeout(t); reject(e); });
+  });
+}
+
+// Network first; keep the saved copy up to date; fall back to it when offline or slow.
+async function siteFile(request, event) {
+  const cache = await caches.open(SITE_CACHE);
+  // Opening the site (with or without ?code=… after signing in) always means index.html.
+  const scope = new URL(self.registration.scope).pathname;
+  const path = new URL(request.url).pathname;
+  const isApp = request.mode === 'navigate' && (path === scope || path === scope + 'index.html');
+  const key = isApp ? './index.html' : request;
+  const network = fetch(request).then(res => {
+    if (res.ok && res.type === 'basic') {
+      const copy = res.clone();
+      event.waitUntil(cache.put(key, copy));
+    }
+    return res;
+  });
+  try {
+    return await withTimeout(network, NETWORK_TIMEOUT);
+  } catch {
+    const saved = await cache.match(key, { ignoreSearch: true });
+    if (saved) {
+      event.waitUntil(network.catch(() => {})); // let a slow download finish and refresh the copy
+      return saved;
+    }
+    return network; // nothing saved: wait for the network (or its error)
+  }
+}
+
+// Saved copy first, refreshed in the background.
+async function runtimeFile(request, event) {
+  const cache = await caches.open(RUNTIME_CACHE);
+  const saved = await cache.match(request);
+  const network = fetch(request).then(res => {
+    if (res.ok || res.type === 'opaque') event.waitUntil(cache.put(request, res.clone()));
+    return res;
+  });
+  if (saved) {
+    event.waitUntil(network.catch(() => {}));
+    return saved;
+  }
+  return network;
+}
+
+self.addEventListener('fetch', event => {
+  const { request } = event;
+  if (request.method !== 'GET') return;
+  const url = new URL(request.url);
+  if (url.origin === self.location.origin) {
+    if (url.pathname.endsWith('/sw.js')) return;
+    event.respondWith(siteFile(request, event));
+  } else if (RUNTIME_HOSTS.includes(url.hostname)) {
+    event.respondWith(runtimeFile(request, event));
+  }
+  // Anything else (translation service, accounts) goes straight to the network.
+});
