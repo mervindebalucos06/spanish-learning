@@ -351,6 +351,12 @@ fieldset.question .options { margin-top: .5rem; }
 .is-ok .dele-mark { color: var(--ok); font-weight: 600; }
 .is-bad .dele-mark { color: var(--bad); }
 .dele-result.good h2 { color: var(--ok); }
+.clip { display: grid; gap: .3rem; margin-bottom: .6rem; padding: .55rem .7rem; border-radius: var(--radius-sm);
+  background: var(--primary-soft); }
+.clip-row { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.clip-fallback { color: var(--text); }
+.clip-transcript { margin-top: .3rem; background: var(--surface); }
+.accent-notice { margin-bottom: .75rem; }
 
 /* Speaking */
 .flashcard .phrase-prompt { font-size: clamp(1.2rem, 4.8vw, 1.6rem); line-height: 1.35; }

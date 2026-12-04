@@ -6,6 +6,7 @@ import { itemOffsets } from '../../lib/dele-tasks.js';
 import { loadSets, hasContent } from '../../../data/dele/index.js';
 import { autoTask } from './auto-task.js';
 import { countdown, stopwatch } from './timer.js';
+import { clipPlayer, accentNotice, stopClips } from './clip-player.js';
 
 const AUTO = ['reading', 'listening'];
 let cleanup = null;
@@ -55,7 +56,16 @@ function run(body, level, cfg, set, taskIndex) {
   const all = set.tests[cfg.id];
   const offsets = itemOffsets(all);
   const chosen = taskIndex == null ? all.map((t, i) => [t, offsets[i]]) : [[all[taskIndex], offsets[taskIndex]]];
-  const views = chosen.map(([t, start]) => autoTask(t, { start, onChange: updateCount }));
+  const listening = cfg.skill === 'listening';
+  const players = [];
+  const player = (clip, label) => { const p = clipPlayer(clip, { label }); players.push(p); return p.el; };
+  const views = chosen.map(([t, start]) => autoTask(t, {
+    start, onChange: updateCount,
+    media: listening && t.audio ? player(t.audio, 'Play recording') : null,
+    itemMedia: listening ? it => it.audio && player(it.audio, 'Play') : null,
+  }));
+  const notice = h('div');
+  if (listening) accentNotice(chosen.map(([t]) => t)).then(n => notice.replaceWith(n));
   const total = chosen.reduce((n, [t]) => n + t.items.length, 0);
 
   const whole = taskIndex == null;
@@ -70,18 +80,22 @@ function run(body, level, cfg, set, taskIndex) {
 
   body.replaceChildren(
     h('div', { class: 'dele-bar' },
-      h('button', { class: 'btn ghost small', type: 'button', onclick: () => { timer.stop(); body.replaceChildren(); mount(body, level, cfg.id); } }, '← Quit'),
+      h('button', { class: 'btn ghost small', type: 'button', onclick: () => { cleanup?.(); body.replaceChildren(); mount(body, level, cfg.id); } }, '← Quit'),
       count, timer.el),
     timeUp,
+    listening && notice,
+    listening && h('p', { class: 'small muted' }, 'As in the exam, each recording plays twice. Read the questions first. Transcripts appear after you check your answers.'),
     ...views.map(v => v.el),
     finishBtn);
   window.scrollTo(0, 0);
-  cleanup = () => timer.stop();
+  cleanup = () => { timer.stop(); stopClips(); };
 
   function finish() {
     const unanswered = total - views.reduce((n, v) => n + v.answeredCount(), 0);
     if (unanswered && !confirm(`${unanswered} question${unanswered > 1 ? 's are' : ' is'} unanswered. Check anyway?`)) return;
     timer.stop();
+    stopClips();
+    players.forEach(p => p.reveal());
     const correct = views.reduce((n, v) => n + v.reveal().correct, 0);
     const points = scaleScore(correct, total, cfg.points);
     if (whole) store.addDeleAttempt({ level, test: cfg.id, mode: 'practice', score: points, max: cfg.points });

@@ -1,5 +1,6 @@
 // DELE A2 practice content. Original texts written for this site in the DELE task formats.
 // mc items: answer = index of the correct option. match items: answer = option id.
+import { LISTENING } from './a2-listening.js';
 
 export const SETS = [{
   id: 'a2-1',
@@ -92,5 +93,6 @@ Los vecinos mayores están encantados. «Antes el pueblo estaba muy triste. Ahor
         ],
       },
     ],
+    listening: LISTENING,
   },
 }];
