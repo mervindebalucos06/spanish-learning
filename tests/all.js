@@ -18,5 +18,6 @@ import './course.test.js';
 import './translate.test.js';
 import './dictionary.test.js';
 import './offline.test.js';
+import './examples.test.js';
 
 export { runAll } from './harness.js';

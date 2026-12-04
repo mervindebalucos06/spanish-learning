@@ -16,6 +16,8 @@ Everything you do is saved in your browser's `localStorage`.
   course reaches them. A1 to B2 are complete (120 lessons); C1 and C2 are listed as outlines. See CURRICULUM.md.
 - **Flashcards** with Leitner spaced repetition (5 boxes: 1, 2, 4, 8 and 16 days).
   Flip or type mode, ES→EN / EN→ES / mixed. Add, edit and delete your own cards.
+  ▶ buttons read the Spanish word and the example sentence aloud, and each example shows its English translation
+  (all 1,588 built-in examples are translated in `data/example-translations.js`; your own cards have an optional English field).
   Three decks: a General starter deck of 100 A2–B1 words, a Call center deck of 62 terms, and a Course deck filled by the lessons you finish.
   New cards are limited per day for each deck (20 by default; change it in Settings).
 - **Verb drills** in eleven tenses: present, preterite, imperfect, future, conditional, present subjunctive,

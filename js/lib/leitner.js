@@ -12,13 +12,14 @@ export function newId() {
 
 export const DECKS = ['general', 'callcenter', 'course'];
 
-export function createCard({ es, en, example = '', tag = '', deck = 'general' }, today, id = newId()) {
+export function createCard({ es, en, example = '', exampleEn = '', tag = '', deck = 'general' }, today, id = newId()) {
   return {
     id,
     deck: DECKS.includes(deck) ? deck : 'general',
     es: es.trim(),
     en: en.trim(),
     example: example.trim(),
+    exampleEn: exampleEn.trim(),
     tag: tag.trim().toLowerCase(),
     box: 1,
     due: today,
