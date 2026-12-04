@@ -6,6 +6,13 @@ const DECK_NAMES = { all: 'All decks', general: 'General', callcenter: 'Call cen
 const inDeck = (cards, deck) => (deck === 'all' ? cards : cards.filter(c => deckOf(c) === deck));
 import { checkAnswer, CORRECT, WRONG } from '../lib/answer-check.js';
 import { today, daysBetween } from '../lib/dates.js';
+import { playButton, stopAll } from '../ui/play-button.js';
+import { EXAMPLE_EN } from '../../data/example-translations.js';
+
+// The card's own English example, or the built-in translation of its example sentence.
+export const exampleEnOf = card => (card.exampleEn || '').trim() || (card.example ? EXAMPLE_EN[card.example.trim()] || '' : '');
+
+const withAudio = (el, text, label) => h('div', { class: 'fc-line' }, el, playButton(text, { label }));
 
 let sessionCleanup = null;
 
@@ -20,7 +27,7 @@ export function mount(root, params) {
     body,
   );
   if (view === 'manage') renderManage(body); else renderStart(body);
-  return () => { sessionCleanup?.(); sessionCleanup = null; };
+  return () => { sessionCleanup?.(); sessionCleanup = null; stopAll(); };
 }
 
 // ---------------------------------------------------------------------------
@@ -127,6 +134,7 @@ function startSession(body, initial, mode, dir) {
 
   function show() {
     setKeys(null);
+    stopAll();
     body.replaceChildren();
     if (pos >= queue.length) return finish();
 
@@ -149,12 +157,17 @@ function startSession(body, initial, mode, dir) {
       h('div', { class: 'hint' }, toEn ? 'Spanish → English' : 'English → Spanish',
         deckOf(card) === 'callcenter' ? ' · ☎ call center' : '',
         card.tag ? ' · ' : '', card.tag),
-      h('div', { class: 'prompt', lang: toEn ? 'es' : 'en' }, prompt));
+      toEn ? withAudio(h('div', { class: 'prompt', lang: 'es' }, prompt), card.es, `Listen: ${card.es}`)
+        : h('div', { class: 'prompt', lang: 'en' }, prompt));
 
+    const exampleEn = exampleEnOf(card);
     const reveal = () => face.append(
       h('hr'),
-      h('div', { class: 'answer', lang: toEn ? 'en' : 'es' }, answer),
-      card.example && h('div', { class: 'example', lang: 'es' }, card.example));
+      toEn ? h('div', { class: 'answer', lang: 'en' }, answer)
+        : withAudio(h('div', { class: 'answer', lang: 'es' }, answer), card.es, `Listen: ${card.es}`),
+      card.example && h('div', { class: 'fc-example' },
+        withAudio(h('div', { class: 'example', lang: 'es' }, card.example), card.example, 'Listen to the example'),
+        exampleEn && h('div', { class: 'example-en', lang: 'en' }, exampleEn)));
 
     const controls = h('div', { class: 'stack', style: 'margin-top:1rem' });
     body.append(head, face, controls);
@@ -225,7 +238,7 @@ function startSession(body, initial, mode, dir) {
         h('a', { class: 'btn primary', href: '#/' }, 'See progress'))));
   }
 
-  sessionCleanup = () => setKeys(null);
+  sessionCleanup = () => { setKeys(null); stopAll(); };
   show();
 }
 
@@ -247,6 +260,7 @@ function renderManage(body) {
     es: h('input', { type: 'text', required: true, lang: 'es', placeholder: 'la palabra', autocomplete: 'off' }),
     en: h('input', { type: 'text', required: true, lang: 'en', placeholder: 'the word (commas for alternatives)', autocomplete: 'off' }),
     example: h('input', { type: 'text', lang: 'es', placeholder: 'Una frase de ejemplo.', autocomplete: 'off' }),
+    exampleEn: h('input', { type: 'text', lang: 'en', placeholder: 'An example sentence.', autocomplete: 'off', 'data-accents': 'off' }),
     tag: h('input', { type: 'text', placeholder: 'e.g. verb, food', autocomplete: 'off', list: 'tag-list' }),
     deck: h('select', {}, ['general', 'callcenter', 'course'].map(k => h('option', { value: k }, DECK_NAMES[k]))),
   };
@@ -263,6 +277,7 @@ function renderManage(body) {
       h('label', { class: 'field' }, h('span', {}, 'Spanish *'), fields.es),
       h('label', { class: 'field' }, h('span', {}, 'English *'), fields.en),
       h('label', { class: 'field full' }, h('span', {}, 'Example sentence'), fields.example),
+      h('label', { class: 'field full' }, h('span', {}, 'Example in English (optional)'), fields.exampleEn),
       h('label', { class: 'field' }, h('span', {}, 'Tag'), fields.tag),
       h('label', { class: 'field' }, h('span', {}, 'Deck'), fields.deck)),
     tagList,
@@ -282,6 +297,7 @@ function renderManage(body) {
   function setEditing(card) {
     editing = card;
     for (const k of Object.keys(fields)) fields[k].value = card ? card[k] ?? '' : '';
+    if (card) fields.exampleEn.value = exampleEnOf(card);
     fields.deck.value = card ? deckOf(card) : defaultDeck();
     formTitle.textContent = card ? 'Edit card' : 'Add a card';
     submitBtn.textContent = card ? 'Save changes' : 'Add card';
@@ -335,7 +351,8 @@ function renderManage(body) {
           c.tag && h('span', { class: 'chip' }, c.tag), ' ',
           h('span', { class: 'chip primary', title: `Due ${c.due}` }, `Box ${c.box}`)),
         h('div', { class: 'en' }, c.en),
-        c.example && h('div', { class: 'ex', lang: 'es' }, c.example)),
+        c.example && h('div', { class: 'ex', lang: 'es' }, c.example),
+        c.example && exampleEnOf(c) && h('div', { class: 'ex ex-en', lang: 'en' }, exampleEnOf(c))),
       h('div', { class: 'list-actions' },
         h('button', { class: 'btn small', type: 'button', 'aria-label': `Edit ${c.es}`, onclick: () => setEditing(c) }, 'Edit'),
         h('button', {

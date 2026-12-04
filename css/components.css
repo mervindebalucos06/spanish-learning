@@ -593,3 +593,10 @@ a.lesson-link:hover { border-color: var(--primary); background: var(--primary-so
 .tr-entry-side .play-btn { width: 34px; height: 34px; }
 .tr-word { margin-top: .9rem; }
 .tr-word h4 { margin: 0 0 .35rem; font-size: 1rem; }
+
+/* Flashcard audio and example translation */
+.fc-line { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; flex-wrap: wrap; }
+.fc-line .play-btn { flex: none; }
+.fc-example { display: flex; flex-direction: column; align-items: center; gap: .25rem; }
+.flashcard .example-en { color: var(--muted); font-size: .92rem; }
+.list-item .ex-en { font-style: normal; opacity: .85; }
