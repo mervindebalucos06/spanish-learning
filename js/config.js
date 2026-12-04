@@ -1,0 +1,10 @@
+// Accounts and cloud sync (Supabase). Leave both empty to run without accounts:
+// everything then stays in the browser, as before.
+//
+// Find these in Supabase: Project Settings → API (or "Connect" → App frameworks).
+// The anon / publishable key is meant to be public; the database's row-level
+// security rules (supabase/setup.sql) are what keep each learner's data private.
+// Never put the service_role / secret key here.
+
+export const SUPABASE_URL = '';
+export const SUPABASE_ANON_KEY = '';

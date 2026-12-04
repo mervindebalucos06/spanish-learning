@@ -65,6 +65,24 @@ npm test             # runs every unit test in Node
 
 Or open `http://127.0.0.1:8080/tests/` in a browser. The tests use temporary in-memory storage, so they never touch your progress.
 
+## Accounts (optional)
+
+Learners can sign in with Google so their progress is saved online and follows them to any device;
+an admin page (`#/admin`) lists every learner's progress and exports it as CSV. It runs on
+[Supabase](https://supabase.com) (free tier) and is off until `js/config.js` has a project URL and key —
+without them the site works exactly as before, saving only in the browser.
+
+- `supabase/setup.sql` creates the tables and the row-level security rules: each learner can read and
+  change only their own row; accounts listed in `admins` can read everyone's.
+- `js/cloud.js` handles sign-in and sync. Changes upload ~1.5 s after they're saved; signing in downloads
+  the account's progress (or offers to keep the device's). Signing out clears the browser's copy.
+- Speaking recordings are never uploaded.
+
+Setup: create a Supabase project, run `supabase/setup.sql` in its SQL editor, turn on the Google provider
+(Authentication → Sign In / Providers) with a Google Cloud OAuth client, add the site's URL under
+Authentication → URL Configuration, and put the project URL and anon key in `js/config.js`.
+Sign in once, then add yourself as admin with the `insert into public.admins …` line at the end of `setup.sql`.
+
 ## Deploy
 
 The site is hosted on Vercel at https://spanish-learning-sigma.vercel.app/, linked to this GitHub repository.
