@@ -8,6 +8,7 @@ import { autoTask } from './auto-task.js';
 import { countdown, stopwatch } from './timer.js';
 import { clipPlayer, accentNotice, stopClips } from './clip-player.js';
 import { writingMenu, writingRun } from './writing.js';
+import { speakingMenu, speakingRun } from './speaking.js';
 
 const AUTO = ['reading', 'listening'];
 let cleanup = null;
@@ -27,6 +28,9 @@ export function mount(body, level, testId) {
     const again = () => { cleanup?.(); cleanup = null; body.replaceChildren(); mount(body, level, testId); };
     if (AUTO.includes(cfg.skill)) menu(body, level, cfg, set);
     else if (cfg.skill === 'writing') writingMenu(body, level, cfg, set, i => writingRun(body, level, cfg, set, i, {
+      onQuit: again, onDone: again, setCleanup: fn => { cleanup?.(); cleanup = fn; },
+    }));
+    else if (cfg.skill === 'speaking') speakingMenu(body, level, cfg, set, i => speakingRun(body, level, cfg, set, i, {
       onQuit: again, onDone: again, setCleanup: fn => { cleanup?.(); cleanup = fn; },
     }));
     else body.append(emptyState('Coming soon', 'This test type is being built.'));
@@ -88,8 +92,7 @@ function run(body, level, cfg, set, taskIndex) {
       h('button', { class: 'btn ghost small', type: 'button', onclick: () => { cleanup?.(); body.replaceChildren(); mount(body, level, cfg.id); } }, '← Quit'),
       count, timer.el),
     timeUp,
-    listening && notice,
-    listening && h('p', { class: 'small muted' }, 'As in the exam, each recording plays twice. Read the questions first. Transcripts appear after you check your answers.'),
+    ...(listening ? [notice, h('p', { class: 'small muted' }, 'As in the exam, each recording plays twice. Read the questions first. Transcripts appear after you check your answers.')] : []),
     ...views.map(v => v.el),
     finishBtn);
   window.scrollTo(0, 0);

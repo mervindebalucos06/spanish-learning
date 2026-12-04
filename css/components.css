@@ -383,6 +383,16 @@ fieldset.question .options { margin-top: .5rem; }
 .rubric-band input { margin-top: .2rem; accent-color: var(--primary); }
 .rubric-band:has(input:checked) { background: var(--primary-soft); }
 .rubric-score { font-weight: 700; min-width: 1ch; }
+.scene { margin: .4rem 0 .5rem; padding: .6rem .8rem; border-left: 3px solid var(--primary); background: var(--surface-2);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0; line-height: 1.5; }
+.examiner { margin-top: .75rem; display: grid; gap: .4rem; justify-items: start; }
+.examiner-q { font-weight: 600; font-size: 1.05rem; padding: .5rem .7rem; border-radius: var(--radius-sm); background: var(--primary-soft); }
+.rec-row { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: 1rem; }
+.rec-btn.recording { background: var(--bad); border-color: var(--bad); color: #fff; }
+.rec-status { margin-top: .4rem; }
+.playback { display: grid; gap: .35rem; margin-top: .5rem; }
+.rec-audio { width: 100%; max-width: 28rem; }
+.review-task { display: grid; gap: .35rem; padding: .5rem 0; border-bottom: 1px solid var(--border); }
 
 /* Speaking */
 .flashcard .phrase-prompt { font-size: clamp(1.2rem, 4.8vw, 1.6rem); line-height: 1.35; }
