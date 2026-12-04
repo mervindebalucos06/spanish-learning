@@ -3,9 +3,9 @@ import { READINGS, tokens } from '../data/readings.js';
 import { COMMON } from '../data/common-words.js';
 
 group('readings', () => {
-  test('six passages: two each at A2, A2+, B1', () => {
-    eq(READINGS.length, 6);
-    for (const lvl of ['A2', 'A2+', 'B1']) eq(READINGS.filter(r => r.level === lvl).length, 2, lvl);
+  test('two passages at every level from A1 to C2', () => {
+    eq(READINGS.length, 14);
+    for (const lvl of ['A1', 'A2', 'A2+', 'B1', 'B2', 'C1', 'C2']) eq(READINGS.filter(r => r.level === lvl).length, 2, lvl);
   });
   test('unique ids', () => eq(new Set(READINGS.map(r => r.id)).size, READINGS.length));
   for (const r of READINGS) {
@@ -28,7 +28,7 @@ group('readings', () => {
     });
     test(`${r.id}: length fits its level`, () => {
       const n = tokens(r.text).length;
-      const [min, max] = { A2: [60, 120], 'A2+': [80, 140], B1: [100, 180] }[r.level];
+      const [min, max] = { A1: [40, 90], A2: [60, 120], 'A2+': [80, 140], B1: [100, 180], B2: [140, 230], C1: [170, 280], C2: [180, 300] }[r.level];
       ok(n >= min && n <= max, `${n} words`);
     });
   }
@@ -41,7 +41,7 @@ group('readings', () => {
 group('reading helpers', () => {
   test('lookup prefers passage glossary, falls back to common, case-insensitive', async () => {
     const { lookup } = await import('../js/features/reading.js');
-    const r = READINGS[0];
+    const r = READINGS.find(x => x.id === 'mi-barrio');
     eq(lookup(r, 'Lucía'), 'Lucía (name)');
     eq(lookup(r, 'Y'), 'and');
     eq(lookup(r, 'xyz'), null);
