@@ -3,6 +3,7 @@ import { h } from './ui/dom.js';
 import { initTheme } from './ui/theme.js';
 import { setPreferredVoice } from './ui/speech.js';
 import { getSettings } from './store.js';
+import { initCloud, getState as cloudState, enabled as cloudEnabled } from './cloud.js';
 
 // Each feature module exports mount(container, params) and may return a cleanup function.
 const ROUTES = {
@@ -14,6 +15,8 @@ const ROUTES = {
   calls: () => import('./features/calls.js'),
   dele: () => import('./features/dele.js'),
   settings: () => import('./features/settings.js'),
+  account: () => import('./features/account.js'),
+  admin: () => import('./features/admin.js'),
 };
 
 const app = document.getElementById('app');
@@ -56,8 +59,34 @@ async function render() {
 
 // ---- Boot -----------------------------------------------------------------
 
+// The account button shows the signed-in learner's photo or initial.
+function updateAccountButton() {
+  const btn = document.getElementById('account-btn');
+  if (!btn) return;
+  btn.hidden = !cloudEnabled;
+  const { user } = cloudState();
+  btn.replaceChildren();
+  if (user) {
+    const initial = (user.name || user.email || '?').trim().charAt(0).toUpperCase();
+    const fallback = h('span', { class: 'avatar' }, initial);
+    if (user.avatar) {
+      const img = h('img', { class: 'avatar', src: user.avatar, alt: '', referrerpolicy: 'no-referrer' });
+      img.addEventListener('error', () => img.replaceWith(fallback));
+      btn.append(img);
+    } else btn.append(fallback);
+    btn.setAttribute('aria-label', `Account: ${user.name}`);
+  } else {
+    btn.append(h('span', { 'aria-hidden': 'true' }, '👤'));
+    btn.setAttribute('aria-label', 'Sign in');
+  }
+  btn.title = btn.getAttribute('aria-label');
+}
+
 initTheme();
 initAccentBars(document.body);
 setPreferredVoice(getSettings().voiceURI);
 window.addEventListener('hashchange', render);
+window.addEventListener('cloud-change', updateAccountButton);
+updateAccountButton();
+initCloud();
 render();

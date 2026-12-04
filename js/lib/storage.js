@@ -4,6 +4,12 @@
 const PREFIX = 'hablemos:';
 export const DATA_VERSION = 1;
 
+// Listeners told whenever the app's saved data changes (used for cloud sync).
+const listeners = new Set();
+let quiet = 0;
+export function onChange(fn) { listeners.add(fn); return () => listeners.delete(fn); }
+function changed() { if (!quiet) for (const fn of listeners) fn(); }
+
 export function load(key, fallback) {
   try {
     const raw = localStorage.getItem(PREFIX + key);
@@ -16,6 +22,7 @@ export function load(key, fallback) {
 export function save(key, value) {
   try {
     localStorage.setItem(PREFIX + key, JSON.stringify(value));
+    changed();
     return true;
   } catch (e) {
     console.error('Could not save', key, e);
@@ -25,6 +32,7 @@ export function save(key, value) {
 
 export function remove(key) {
   localStorage.removeItem(PREFIX + key);
+  changed();
 }
 
 function ownKeys() {
@@ -36,10 +44,27 @@ function ownKeys() {
   return keys;
 }
 
-export function exportAll() {
+// Every saved value, keyed without the prefix.
+export function snapshot() {
   const data = {};
   for (const k of ownKeys()) data[k] = load(k, null);
-  return JSON.stringify({ app: 'hablemos', version: DATA_VERSION, exported: new Date().toISOString(), data }, null, 2);
+  return data;
+}
+
+// Replaces all saved data with `data` without notifying listeners
+// (used when progress is downloaded from the cloud).
+export function replaceAll(data) {
+  quiet++;
+  try {
+    for (const k of ownKeys()) localStorage.removeItem(PREFIX + k);
+    for (const [k, v] of Object.entries(data || {})) localStorage.setItem(PREFIX + k, JSON.stringify(v));
+  } finally {
+    quiet--;
+  }
+}
+
+export function exportAll() {
+  return JSON.stringify({ app: 'hablemos', version: DATA_VERSION, exported: new Date().toISOString(), data: snapshot() }, null, 2);
 }
 
 export function importAll(json) {
@@ -47,10 +72,11 @@ export function importAll(json) {
   if (!parsed || parsed.app !== 'hablemos' || typeof parsed.data !== 'object') {
     throw new Error('This file is not a backup from this app.');
   }
-  for (const k of ownKeys()) remove(k);
-  for (const [k, v] of Object.entries(parsed.data)) save(k, v);
+  replaceAll(parsed.data);
+  changed();
 }
 
 export function clearAll() {
-  for (const k of ownKeys()) remove(k);
+  replaceAll({});
+  changed();
 }

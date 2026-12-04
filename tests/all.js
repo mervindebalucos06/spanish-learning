@@ -13,5 +13,6 @@ import './decks.test.js';
 import './dele.test.js';
 import './dele-content.test.js';
 import './voices.test.js';
+import './account.test.js';
 
 export { runAll } from './harness.js';
