@@ -49,7 +49,7 @@ group('dictionary', () => {
     eq(e.href, '#/course/b2/b2-u07-l1');
     eq(lookup('tuviera', 'es').whole.forms[0].href, '#/verbs/table/tener');
   });
-  test('course vocabulary file matches the lessons (run `npm run build:vocab` if not)', async () => {
+  test('course vocabulary file matches the lessons (run `npm run prepare-site` if not)', async () => {
     if (!isNode) return;
     const { collectCourseVocab } = await import('../tools/build-course-vocab.js');
     eq(COURSE_VOCAB, await collectCourseVocab());
