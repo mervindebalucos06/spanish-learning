@@ -5,6 +5,7 @@ import { setPreferredVoice } from './ui/speech.js';
 import { getSettings } from './store.js';
 import { initCloud, getState as cloudState, enabled as cloudEnabled } from './cloud.js';
 import { registerOffline } from './ui/offline.js';
+import { renderFooter } from './ui/support.js';
 
 // Each feature module exports mount(container, params) and may return a cleanup function.
 const ROUTES = {
@@ -17,6 +18,7 @@ const ROUTES = {
   calls: () => import('./features/calls.js'),
   dele: () => import('./features/dele.js'),
   translate: () => import('./features/translate.js'),
+  privacy: () => import('./features/privacy.js'),
   settings: () => import('./features/settings.js'),
   account: () => import('./features/account.js'),
   admin: () => import('./features/admin.js'),
@@ -92,5 +94,6 @@ window.addEventListener('hashchange', render);
 window.addEventListener('cloud-change', updateAccountButton);
 updateAccountButton();
 initCloud();
+renderFooter(document.getElementById('site-footer'));
 render();
 registerOffline();

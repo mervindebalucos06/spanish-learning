@@ -4,6 +4,7 @@ import { exportAll, importAll, clearAll } from '../lib/storage.js';
 import { applyTheme } from '../ui/theme.js';
 import { today } from '../lib/dates.js';
 import { offlineSupported, offlineStatus } from '../ui/offline.js';
+import { supportCard } from '../ui/support.js';
 import { ttsSupported, voicesReady, spanishVoices, pickVoice, isLatinAmerican, setPreferredVoice, speak, ACCENTS } from '../ui/speech.js';
 
 function offlineCard() {
@@ -110,7 +111,7 @@ export function mount(root) {
   }
 
   root.append(
-    h('div', { class: 'page-head' }, h('h1', {}, 'Settings'), h('p', {}, 'Everything is stored in this browser only.')),
+    h('div', { class: 'page-head' }, h('h1', {}, 'Settings'), h('p', {}, 'Saved in this browser, and in your account if you sign in.')),
     h('div', { class: 'card stack' },
       h('div', { class: 'option-row' }, h('span', { class: 'option-label' }, 'Theme'),
         segmented('Theme', [['auto', 'System'], ['light', 'Light'], ['dark', 'Dark']], s.theme, v => {
@@ -123,6 +124,7 @@ export function mount(root) {
     ),
     voiceCard(s.voiceURI),
     offlineCard(),
+    supportCard(),
     h('div', { class: 'card stack', style: 'margin-top:1rem' },
       h('h2', {}, 'Backup'),
       h('p', { class: 'muted small' }, 'Move your progress to another device, or keep a safe copy. Clearing browser data deletes everything.'),

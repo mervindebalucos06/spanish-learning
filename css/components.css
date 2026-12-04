@@ -600,3 +600,23 @@ a.lesson-link:hover { border-color: var(--primary); background: var(--primary-so
 .fc-example { display: flex; flex-direction: column; align-items: center; gap: .25rem; }
 .flashcard .example-en { color: var(--muted); font-size: .92rem; }
 .list-item .ex-en { font-style: normal; opacity: .85; }
+
+/* Footer, privacy page, support card */
+.site-footer {
+  max-width: 880px; margin: 0 auto; padding: 0 1rem 2rem;
+  display: flex; justify-content: center; align-items: center; gap: .6rem; flex-wrap: wrap;
+  font-size: .85rem; color: var(--muted);
+}
+.site-footer a { color: var(--muted); }
+.site-footer a:hover { color: var(--text); }
+.site-footer .support-link { color: #e0407b; font-weight: 700; text-decoration: none; }
+@media (max-width: 899px) {
+  main { padding-bottom: 1rem; }
+  .site-footer { padding-bottom: calc(var(--nav-h) + 1.5rem + env(safe-area-inset-bottom)); }
+}
+.privacy-summary ul, .privacy-section ul { margin: 0; padding-left: 1.2rem; display: grid; gap: .4rem; }
+.privacy-section { margin-top: 1rem; }
+.privacy-section h2, .privacy-summary h2 { font-size: 1.15rem; margin: 0 0 .25rem; }
+.privacy-section p { margin: 0; }
+.support-card { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.support-card h2 { font-size: 1.1rem; margin: 0 0 .25rem; }

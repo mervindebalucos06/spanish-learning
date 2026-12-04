@@ -45,7 +45,7 @@ function signedOutView(s) {
     btn,
     s.error && h('p', { class: 'account-error' }, s.error),
     h('p', { class: 'muted small', style: 'margin:1rem 0 0' },
-      'We store your name, email and practice progress. Speaking recordings never leave your device.'));
+      'We store your name, email, profile photo and practice progress. ', h('a', { href: '#/privacy' }, 'Privacy'), '.'));
 }
 
 function signedInView(s) {

@@ -1,0 +1,74 @@
+import { h } from '../ui/dom.js';
+import { CONTACT_EMAIL, DONATE_URL } from '../config.js';
+
+export const PRIVACY_UPDATED = '5 December 2026';
+
+const section = (title, ...body) => h('section', { class: 'card stack privacy-section' }, h('h2', {}, title), ...body);
+const p = (...c) => h('p', {}, ...c);
+const list = items => h('ul', {}, items.map(i => h('li', {}, i)));
+
+export function contactLink() {
+  return CONTACT_EMAIL
+    ? h('a', { href: `mailto:${CONTACT_EMAIL}` }, CONTACT_EMAIL)
+    : h('span', {}, 'the site owner (contact address coming soon)');
+}
+
+export function mount(root) {
+  root.append(
+    h('div', { class: 'page-head' },
+      h('h1', {}, 'Privacy'),
+      h('p', {}, `How Hablemos handles your information. Last updated ${PRIVACY_UPDATED}.`)),
+
+    h('div', { class: 'card privacy-summary' },
+      h('h2', {}, 'In short'),
+      list([
+        'You can use the whole site without an account. Your progress then stays in your browser.',
+        'If you sign in, we keep your name, email, profile photo and practice progress so you can use them on any device.',
+        'No ads, no analytics, no tracking cookies. We never sell your information.',
+        'You can delete your saved progress yourself, or ask us to delete your account.',
+      ])),
+
+    section('Without an account',
+      p('Your cards, scores, streak and settings are saved in your browser’s storage on your device. They are not sent to us. ',
+        'The site also keeps a copy of its own pages on your device so it works offline; that copy contains no personal information.'),
+      p('Clearing your browser data deletes this progress. Settings → Backup lets you export a copy.')),
+
+    section('With an account',
+      p('Signing in uses your Google account. From Google we receive your name, email address and profile photo. ',
+        'We never see your Google password.'),
+      p('We then store, linked to your account:'),
+      list([
+        'your name, email address and profile photo;',
+        'your practice data: flashcards, course progress, verb and quiz scores, DELE practice results and settings;',
+        'a short summary (streak, last active day, number of reviews) so the site administrator can follow learners’ progress.',
+      ]),
+      p('This is stored with Supabase, the database service the site uses. You can see and change your own data; ',
+        'the site administrator can see the name, email and progress summary of everyone who signs in. ',
+        'A small sign-in token is kept in your browser so you stay signed in.')),
+
+    section('Deleting your data',
+      list([
+        'Account page → “Delete my saved progress” removes your progress from your account at once.',
+        ['To delete your account completely (including your name and email), contact ', contactLink(), '. We do it within 30 days.'],
+        'Signing out removes your progress from that browser; it stays in your account until you delete it.',
+      ])),
+
+    section('Other services the site uses',
+      p('Some features rely on other companies. They receive only what is needed for the feature, under their own privacy policies:'),
+      list([
+        [h('strong', {}, 'Vercel'), ' hosts the site. Like any web host, it records technical logs such as your IP address and browser type.'],
+        [h('strong', {}, 'Google Fonts'), ' supplies the site’s typeface, so Google receives your IP address when it loads.'],
+        [h('strong', {}, 'Google and Supabase'), ' handle signing in.'],
+        [h('strong', {}, 'esm.sh'), ' delivers the sign-in code library to your browser.'],
+        [h('strong', {}, 'MyMemory'), ' translates what you type in the online translator. Don’t type personal details there; the offline dictionary sends nothing.'],
+        [h('strong', {}, 'Your browser’s speech services:'), ' audio uses voices on your device. Speaking practice uses your browser’s speech recognition, which in Chrome and Edge sends your voice to Google or Microsoft to turn it into text. Hablemos never stores recordings.'],
+        DONATE_URL && [h('strong', {}, 'Ko-fi'), ' handles donations. If you donate, we see only what Ko-fi shows us (such as your name and message, if you add them).'],
+      ].filter(Boolean))),
+
+    section('Children',
+      p('If you are under 16, ask a parent or guardian before creating an account.')),
+
+    section('Changes and contact',
+      p('If this policy changes, the date at the top will change too. Questions? Contact ', contactLink(), '.')),
+  );
+}
