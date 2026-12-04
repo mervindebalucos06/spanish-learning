@@ -6,5 +6,5 @@
 // security rules (supabase/setup.sql) are what keep each learner's data private.
 // Never put the service_role / secret key here.
 
-export const SUPABASE_URL = '';
-export const SUPABASE_ANON_KEY = '';
+export const SUPABASE_URL = 'https://ylktgtychkgmrvlpozbp.supabase.co';
+export const SUPABASE_ANON_KEY = 'sb_publishable_pvcFrAbBG81f1ymr5XanKg_OeKJ1tSf';
