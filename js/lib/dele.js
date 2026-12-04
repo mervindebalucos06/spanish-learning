@@ -99,3 +99,8 @@ export function placementResult(answers) {
   const near = ns && ns.c / ns.n >= 0.4 ? next : null;
   return { level, byLevel, near };
 }
+
+// ---- Test kinds -----------------------------------------------------------------
+// C1 and C2 combine skills; each test still runs as one of three kinds.
+export const AUTO_SKILLS = ['reading', 'listening', 'reading-use', 'listening-use', 'use-reading-listening'];
+export const testKind = skill => (AUTO_SKILLS.includes(skill) ? 'auto' : /writing/.test(skill) ? 'writing' : 'speaking');

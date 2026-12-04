@@ -5,8 +5,8 @@
 // is entered). Result: points out of 100 by group, each group needing its minimum.
 import { h, emptyState } from '../../ui/dom.js';
 import * as store from '../../store.js';
-import { levelConfig, scaleScore, examResult, totalMinutes } from '../../lib/dele.js';
-import { itemOffsets, scoreTask } from '../../lib/dele-tasks.js';
+import { levelConfig, scaleScore, examResult, totalMinutes, testKind } from '../../lib/dele.js';
+import { itemOffsets, scoreTask, clipsOf } from '../../lib/dele-tasks.js';
 import { loadSets, hasContent } from '../../../data/dele/index.js';
 import { autoTask } from './auto-task.js';
 import { countdown } from './timer.js';
@@ -17,7 +17,6 @@ import { fmtMinutes } from './overview.js';
 
 const STATE = 'dele-mock';
 const LAST = 'dele-mock-last';
-const AUTO = ['reading', 'listening'];
 
 export const getMockState = () => store.getRecord(STATE);
 const putState = s => store.setRecord(STATE, s);
@@ -28,7 +27,7 @@ const setCleanup = fn => { cleanup?.(); cleanup = fn; };
 export function mount(body, level) {
   const cfg = levelConfig(level);
   if (!cfg.tests.every(t => hasContent(level, t.id))) {
-    body.append(emptyState('Mock exam not available yet', `DELE ${level} needs practice content for all four tests first.`,
+    body.append(emptyState('Mock exam not available yet', `DELE ${level} needs practice content for every test first.`,
       h('a', { class: 'btn', href: `#/dele/${level}` }, 'Back to the overview')));
     return;
   }
@@ -47,8 +46,8 @@ function render(body, level, cfg, sets) {
   if (st.stage >= cfg.tests.length) return finalize(body, level, cfg, set, st);
   const test = cfg.tests[st.stage];
   if (st.phase === 'ready') return breakScreen(body, level, cfg, st, test, again);
-  if (AUTO.includes(test.skill)) return autoStage(body, level, cfg, set, st, test, again);
-  if (test.skill === 'writing') return writingStage(body, level, cfg, set, st, test, again);
+  if (testKind(test.skill) === 'auto') return autoStage(body, level, cfg, set, st, test, again);
+  if (testKind(test.skill) === 'writing') return writingStage(body, level, cfg, set, st, test, again);
   return speakingStage(body, level, cfg, set, st, test, again);
 }
 
@@ -77,7 +76,7 @@ function intro(body, level, cfg, sets) {
     h('a', { href: `#/dele/${level}`, class: 'btn ghost small', style: 'margin-bottom:.5rem' }, `← DELE ${level}`),
     h('div', { class: 'card stack' },
       h('h2', { style: 'margin:0' }, `DELE ${level} mock exam`),
-      h('p', { style: 'margin:0' }, `All four tests in exam order, about ${fmtMinutes(totalMinutes(level))} in total${prep ? ` including ${prep} minutes of speaking preparation` : ''}.`),
+      h('p', { style: 'margin:0' }, `All  tests in exam order, about ${fmtMinutes(totalMinutes(level))} in total${prep ? ` including ${prep} minutes of speaking preparation` : ''}.`),
       h('ol', { class: 'mock-plan' }, cfg.tests.map(t => h('li', {}, h('strong', {}, t.name), ` · ${t.minutes} min${t.prep ? ` + ${t.prep} min preparation` : ''} · ${t.points} points`))),
       h('ul', { class: 'small mock-rules' },
         h('li', {}, 'Each test\'s clock starts when you start it and doesn\'t pause. If you leave or reload the page it keeps running; when it runs out, your answers are handed in.'),
@@ -113,7 +112,7 @@ function breakScreen(body, level, cfg, st, test, again) {
         ? `${test.tasks} tasks: ${test.prep} minutes of preparation, then about ${test.minutes} minutes speaking.`
         : `${test.tasks} tasks, ${test.minutes} minutes. The clock starts when you press Start and doesn't pause.`),
       h('button', { class: 'btn primary block', type: 'button', onclick: () => {
-        putState({ ...st, phase: 'running', note: null, deadline: test.skill === 'speaking' ? null : Date.now() + test.minutes * 60000 });
+        putState({ ...st, phase: 'running', note: null, deadline: testKind(test.skill) === 'speaking' ? null : Date.now() + test.minutes * 60000 });
         again();
       } }, `Start ${test.name.toLowerCase()}`),
       h('button', { class: 'btn ghost small', type: 'button', onclick: () => abandon(again) }, 'Abandon this mock exam')));
@@ -134,14 +133,14 @@ function autoStage(body, level, cfg, set, st, test, again) {
   };
   if (Date.now() >= st.deadline) { submit(`Time ran out for ${test.name.toLowerCase()} while you were away, so your answers were handed in.`); return; }
 
-  const listening = test.skill === 'listening';
+  const listening = clipsOf(tasks).length > 0;
   const offs = itemOffsets(tasks);
   const player = clip => clipPlayer(clip, { label: 'Play' }).el;
   const count = h('span', { class: 'small muted dele-count' });
   const views = tasks.map((t, i) => autoTask(t, {
     start: offs[i], initial: saved[i] || [],
-    media: listening && t.audio ? player(t.audio) : null,
-    itemMedia: listening ? it => it.audio && player(it.audio) : null,
+    media: t.audio ? player(t.audio) : null,
+    itemMedia: it => it.audio && player(it.audio),
     onChange: () => {
       const s = getMockState();
       putState({ ...s, answers: { ...s.answers, [test.id]: views.map(v => [...v.answers]) } });
@@ -181,7 +180,7 @@ function writingStage(body, level, cfg, set, st, test, again) {
     onDone: again,
     setCleanup,
     onSubmit: () => { const s = getMockState(); if (s.phase !== 'submitted') putState({ ...s, phase: 'submitted' }); },
-    onScore: pts => { const s = getMockState(); advance(s, { scores: { ...s.scores, writing: pts } }); again(); },
+    onScore: pts => { const s = getMockState(); advance(s, { scores: { ...s.scores, [test.id]: pts } }); again(); },
   });
 }
 
@@ -191,7 +190,7 @@ function speakingStage(body, level, cfg, set, st, test, again) {
     onQuit: () => { location.hash = `#/dele/${level}`; },
     onDone: again,
     setCleanup,
-    onScore: pts => { const s = getMockState(); advance(s, { scores: { ...s.scores, speaking: pts } }); again(); },
+    onScore: pts => { const s = getMockState(); advance(s, { scores: { ...s.scores, [test.id]: pts } }); again(); },
   });
 }
 
@@ -216,7 +215,7 @@ function showResults(body, level, cfg, sets, last) {
     h('div', { class: `card stack mock-result ${res.pass ? 'pass' : 'fail'}`, role: 'status' },
       h('div', { class: 'small muted' }, `DELE ${level} mock · ${last.date}`),
       h('h2', { style: 'margin:0' }, `${res.total} / 100`),
-      h('p', { class: 'mock-verdict', style: 'margin:0' }, res.pass ? '✓ Pass (APTO): both groups reached their minimum.' : '✗ Not a pass yet (NO APTO): every group needs its minimum.'),
+      h('p', { class: 'mock-verdict', style: 'margin:0' }, res.pass ? '✓ Pass (APTO): every group reached its minimum.' : '✗ Not a pass yet (NO APTO): every group needs its minimum.'),
       h('div', { class: 'mock-groups' }, res.groups.map(g => h('div', { class: `mock-group ${g.pass ? 'pass' : 'fail'}` },
         h('div', { class: 'mock-group-head' },
           h('strong', {}, g.name), h('span', {}, `${g.score} / ${g.max}`),
@@ -226,7 +225,7 @@ function showResults(body, level, cfg, sets, last) {
           h('span', { class: 'mock-min', style: `left:${(g.min / g.max) * 100}%` })),
         h('ul', { class: 'mock-tests small' }, g.tests.map(id => h('li', {}, `${testName(id)}: `, h('strong', {}, `${last.scores[id] ?? 0}`), ` / ${cfg.tests.find(t => t.id === id).points}`))))))),
     h('h3', { style: 'margin:1.25rem 0 .5rem' }, 'Review your answers'),
-    ...cfg.tests.filter(t => AUTO.includes(t.skill)).map(t => {
+    ...cfg.tests.filter(t => testKind(t.skill) === 'auto').map(t => {
       const det = h('details', { class: 'card mock-review' }, h('summary', {}, `${t.name} · ${last.scores[t.id]} / ${t.points}`));
       det.addEventListener('toggle', () => {
         if (!det.open || det.dataset.built) return;
@@ -237,8 +236,8 @@ function showResults(body, level, cfg, sets, last) {
           const players = [];
           const p = clip => { const x = clipPlayer(clip, { label: 'Play' }); players.push(x); return x.el; };
           const v = autoTask(task, { start: offs[i], initial: last.answers?.[t.id]?.[i] || [],
-            media: t.skill === 'listening' && task.audio ? p(task.audio) : null,
-            itemMedia: t.skill === 'listening' ? it => it.audio && p(it.audio) : null });
+            media: task.audio ? p(task.audio) : null,
+            itemMedia: it => it.audio && p(it.audio) });
           v.reveal(); players.forEach(x => x.reveal());
           det.append(v.el);
         });
