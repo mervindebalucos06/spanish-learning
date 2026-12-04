@@ -1,7 +1,7 @@
 import { group, test, eq, ok } from './harness.js';
 import { DELE_CONFIG, DELE_LEVELS } from '../data/dele-config.js';
 import { PLACEMENT } from '../data/dele-placement.js';
-import { scaleScore, rubricToPoints, examResult, totalMinutes, placementResult } from '../js/lib/dele.js';
+import { scaleScore, rubricToPoints, examResult, totalMinutes, placementResult, deleSummary, RECENT } from '../js/lib/dele.js';
 
 group('DELE config', () => {
   test('six levels', () => eq(Object.keys(DELE_CONFIG), DELE_LEVELS));
@@ -75,5 +75,33 @@ group('DELE placement', () => {
   test('near: next level partly reached', () => {
     eq(placementResult(ans({ A1: 5, A2: 5, B1: 2, B2: 0, C1: 0 })).near, 'B1');
     eq(placementResult(ans({ A1: 5, A2: 5, B1: 1, B2: 0, C1: 0 })).near, null);
+  });
+});
+
+group('DELE summary', () => {
+  const a = (test, score, max, extra = {}) => ({ level: 'B1', test, score, max, mode: 'practice', ...extra });
+  test('no data', () => {
+    const s = deleSummary('B1', [], []);
+    eq(s.tests.map(t => [t.id, t.pct, t.n]), [['reading', null, 0], ['listening', null, 0], ['writing', null, 0], ['speaking', null, 0]]);
+    eq([s.weakest, s.mock], [null, null]);
+  });
+  test('averages whole tests and tasks as score/max, other levels ignored', () => {
+    const s = deleSummary('B1', [a('reading', 20, 25), a('reading', 3, 6, { task: 't1' }), a('reading', 25, 25, { level: 'B2' })], []);
+    eq(s.tests[0].pct, 65); // (0.8 + 0.5) / 2
+    eq(s.tests[0].n, 2);
+  });
+  test(`only the last ${RECENT} attempts count`, () => {
+    const s = deleSummary('B1', [a('listening', 0, 25), ...Array.from({ length: RECENT }, () => a('listening', 25, 25))], []);
+    eq([s.tests[1].pct, s.tests[1].n], [100, RECENT + 1]);
+  });
+  test('weakest needs two tests with data; ties keep exam order', () => {
+    eq(deleSummary('B1', [a('reading', 10, 25)], []).weakest, null);
+    eq(deleSummary('B1', [a('reading', 20, 25), a('writing', 10, 25)], []).weakest, 'writing');
+    eq(deleSummary('B1', [a('reading', 10, 25), a('speaking', 10, 25)], []).weakest, 'reading');
+  });
+  test('latest mock at the level; self-rated tests flagged', () => {
+    const s = deleSummary('B1', [], [{ level: 'B1', total: 50 }, { level: 'B2', total: 70 }, { level: 'B1', total: 60 }]);
+    eq(s.mock.total, 60);
+    eq(s.tests.map(t => t.selfRated), [false, false, true, true]);
   });
 });

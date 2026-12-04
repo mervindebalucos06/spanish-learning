@@ -21,7 +21,24 @@ Everything you do is saved in your browser's `localStorage`.
   - **Listening**: names, phone and account numbers, addresses, dates and amounts read aloud; type what you hear.
   - **Spelling**: names and emails with the Spanish alphabet (be larga, ve corta, arroba, guion bajo…), both ways.
   - **Speaking**: say phrases into the microphone (Chrome and Edge) and see a word-by-word match. Other browsers get a typed fallback.
-- **Progress dashboard**: daily streak, cards reviewed per day, accuracy by tense, call center scores, and your Leitner boxes.
+- **DELE Prep** for the Instituto Cervantes exams:
+  - **Overview** of levels A1–C2 with each level's tests, timings and scoring rules (from `data/dele-config.js`),
+    and a **placement quiz** to suggest a target level.
+  - **Practice** for A2, B1 and B2, with original content in the official task formats:
+    - *Reading* and *listening*: auto-scored, numbered through the paper as in the exam. Recordings play twice
+      using the device's voices; from B1, speakers come from several Spanish-speaking countries, and the page
+      shows when an accent isn't installed and which voice played instead. Transcripts appear after checking.
+    - *Writing*: timer, live word counter against the required range, drafts saved as you type, a self-check
+      rubric from the DELE criteria, and a sample answer for each prompt.
+    - *Speaking*: preparation timer with notes, speaking timer, microphone recording to play back (kept in the tab,
+      never uploaded or saved), examiner questions read aloud, and a self-check rubric including fluency and pronunciation.
+  - **Mock exam**: all four tests in order against the official times. The clock doesn't pause and survives a reload;
+    expired tests are handed in automatically. Score out of 100; each group (reading + writing, listening + speaking)
+    needs at least 30 of 50. Writing and speaking scores come from the rubric or are entered by hand.
+  - A1, C1 and C2 have the overview and structure, ready for content. Exam figures marked ⚠ in the overview
+    could not be confirmed against the official guides and should be checked on examenes.cervantes.es.
+- **Progress dashboard**: daily streak, cards reviewed per day, accuracy by tense, DELE scores by test (weakest test highlighted)
+  with the latest mock by group, call center scores, and your Leitner boxes.
 
 Audio uses your device's built-in voices (Web Speech API). If no Spanish voice is installed, the Calls page explains how to add one.
 Speech recognition sends audio to the browser's speech service (Google or Microsoft) for transcription.
@@ -69,7 +86,10 @@ js/store.js           cards, settings and activity log (localStorage)
 js/lib/               pure logic: answer checking, Leitner, conjugation, stats, quizzes,
                       Spanish numbers, politeness, listening/spelling/speaking checks
 js/ui/                DOM helpers, accent bar, theme, speech (TTS + recognition)
-js/features/          one module per page; js/features/calls/ holds the Call Center tabs
+js/features/          one module per page; js/features/calls/ holds the Call Center tabs,
+                      js/features/dele/ the DELE overview, practice runners and mock exam
 data/                 decks, verbs, themes, readings, call-center phrases and role-plays
+data/dele-config.js   official DELE structure per level (timings, tasks, points, pass marks) in one place
+data/dele/            DELE practice content per level (reading, listening, writing, speaking)
 tests/                unit tests (Node and browser) and a tiny static server
 ```

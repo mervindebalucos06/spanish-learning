@@ -392,6 +392,10 @@ fieldset.question .options { margin-top: .5rem; }
 .rec-status { margin-top: .4rem; }
 .playback { display: grid; gap: .35rem; margin-top: .5rem; }
 .rec-audio { width: 100%; max-width: 28rem; }
+.dele-weakest { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; justify-content: space-between;
+  margin-top: .75rem; padding: .6rem .8rem; border-radius: var(--radius-sm); background: var(--almost-soft); border: 1px solid var(--almost); }
+.dele-rows .is-weakest .tr-name { font-weight: 700; }
+.dele-rows .is-weakest .tr-fill { background: var(--almost); }
 .mock-plan { margin: 0; padding-left: 1.3rem; line-height: 1.6; }
 .mock-rules { margin: 0; padding-left: 1.1rem; line-height: 1.5; color: var(--muted); }
 .mock-result h2 { font-size: 2.2rem; }

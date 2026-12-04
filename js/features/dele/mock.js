@@ -85,7 +85,7 @@ function intro(body, level, cfg, sets) {
         h('li', {}, 'Each listening recording plays twice. Reading and listening are marked automatically.'),
         h('li', {}, 'Writing and speaking: rate yourself with the DELE criteria, or enter a score (for example, from a teacher).'),
         h('li', {}, 'Speaking recordings stay in the tab; if you reload during the speaking test, it starts again from task 1.')),
-      h('p', { class: 'small muted', style: 'margin:0' }, `Pass: at least ${cfg.groups.map(g => `${g.min} of ${g.max} in ${g.name.toLowerCase()} (${g.tests.map(id => cfg.tests.find(t => t.id === id).name.split(' ')[0].toLowerCase()).join(' + ')})`).join(' and ')}.`),
+      h('p', { class: 'small muted', style: 'margin:0' }, `Pass: at least ${cfg.groups.map(g => `${g.min} of ${g.max} in ${g.name.toLowerCase()} (${g.tests.map(id => cfg.tests.find(t => t.id === id).skill).join(' + ')})`).join(' and ')}.`),
       last && h('p', { class: 'small', style: 'margin:0' }, `Your last mock (${last.date}): ${last.total} / 100, ${last.pass ? 'pass' : 'not a pass yet'}. `,
         h('a', { href: '#', onclick: e => { e.preventDefault(); showResults(body, level, cfg, sets, store.getRecord(LAST)); } }, 'See the results')),
       h('button', { class: 'btn primary block', type: 'button', onclick: () => {

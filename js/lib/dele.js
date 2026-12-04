@@ -47,6 +47,29 @@ export function totalMinutes(level) {
   return levelConfig(level).tests.reduce((s, t) => s + t.minutes + (t.prep || 0), 0);
 }
 
+// ---- Progress summary (dashboard) -------------------------------------------
+
+export const RECENT = 5; // attempts per test that count towards the average
+
+/**
+ * Per-test average of the most recent attempts at a level (practice and mock, whole tests and
+ * single tasks, each as score/max). The weakest test is only named when at least two tests have data.
+ * Returns { tests: [{ id, name, skill, pct|null, n, selfRated }], weakest: id|null, mock: last mock|null }
+ */
+export function deleSummary(level, attempts, mocks) {
+  const cfg = levelConfig(level);
+  const tests = cfg.tests.map(t => {
+    const mine = attempts.filter(a => a.level === level && a.test === t.id && a.max > 0);
+    const recent = mine.slice(-RECENT);
+    const pct = recent.length ? Math.round((recent.reduce((s, a) => s + a.score / a.max, 0) / recent.length) * 100) : null;
+    return { id: t.id, name: t.name, skill: t.skill, pct, n: mine.length, selfRated: /writing|speaking/.test(t.skill) };
+  });
+  const withData = tests.filter(t => t.pct != null);
+  const weakest = withData.length >= 2 ? withData.reduce((w, t) => (t.pct < w.pct ? t : w)).id : null;
+  const mock = mocks.filter(m => m.level === level).at(-1) || null;
+  return { tests, weakest, mock };
+}
+
 // ---- Placement ----------------------------------------------------------------
 
 export const PLACEMENT_PASS = 0.6; // share of a level's questions needed to count it as reached
