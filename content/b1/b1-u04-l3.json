@@ -1,0 +1,88 @@
+{
+  "id": "b1-u04-l3",
+  "title": "Es importante que…",
+  "goals": [
+    "I can make value judgements with es importante, es necesario, es mejor + que",
+    "I can choose between the infinitive (general) and que + subjunctive (specific)",
+    "I can recognise that es verdad que and es evidente que take the indicative"
+  ],
+  "vocab": [
+    { "es": "es importante que", "en": "it's important that", "ex": "Es importante que duermas bien." },
+    { "es": "es necesario que", "en": "it's necessary that", "ex": "Es necesario que traigas el DNI." },
+    { "es": "es mejor que", "en": "it's better that", "ex": "Es mejor que salgamos pronto." },
+    { "es": "es normal que", "en": "it's normal that", "ex": "Es normal que estés nervioso." },
+    { "es": "es lógico que", "en": "it makes sense that", "ex": "Es lógico que quiera descansar." },
+    { "es": "es una pena que", "en": "it's a pity that", "ex": "Es una pena que cierren el cine." },
+    { "es": "es fundamental", "en": "it's essential", "ex": "Es fundamental reciclar." },
+    { "es": "es evidente que", "en": "it's obvious that", "ex": "Es evidente que tiene razón." },
+    { "es": "la salud mental", "en": "mental health", "ex": "La salud mental es tan importante como la física." },
+    { "es": "desconectar", "en": "to switch off, to unplug", "ex": "Es necesario desconectar del trabajo." }
+  ],
+  "grammar": {
+    "title": "Impersonal expressions: infinitive or subjunctive?",
+    "explanation": [
+      "Expressions with ser + adjective + que give a judgement: es importante / necesario / mejor / normal / lógico / raro / una pena que… For a general statement about everyone, use the infinitive: Es importante dormir ocho horas. For a specific person, use que + subjunctive: Es importante que duermas ocho horas.",
+      "Expressions that state a fact or truth take the indicative, not the subjunctive: es verdad que, es cierto que, es evidente que, está claro que: Es verdad que trabajas mucho. But in the negative they take the subjunctive: No es verdad que trabajes poco."
+    ],
+    "table": {
+      "head": ["general (infinitive)", "specific (que + subjunctive)"],
+      "rows": [
+        ["Es importante descansar.", "Es importante que descanses."],
+        ["Es necesario llevar pasaporte.", "Es necesario que lleves el pasaporte."],
+        ["Es mejor salir temprano.", "Es mejor que salgamos temprano."],
+        ["Es normal estar nervioso.", "Es normal que estés nervioso."],
+        ["Es verdad que… (fact)", "+ indicative: Es verdad que es caro."]
+      ]
+    },
+    "examples": [
+      { "es": "Es fundamental que los jóvenes aprendan a gestionar el estrés.", "en": "It's essential that young people learn to manage stress." },
+      { "es": "Es normal sentirse cansado después de un viaje largo.", "en": "It's normal to feel tired after a long journey." },
+      { "es": "Es una pena que cierren la biblioteca del barrio.", "en": "It's a pity they're closing the local library." },
+      { "es": "Está claro que necesitamos más vacaciones.", "en": "It's clear that we need more holidays." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Cinco claves para cuidar tu salud mental",
+    "body": [
+      "Cada vez hablamos más de salud mental, y es lógico: el estrés, la falta de sueño y el uso del móvil afectan a millones de personas. Una psicóloga nos da cinco consejos.",
+      "1. Dormir bien. Es fundamental dormir entre siete y nueve horas. Si te cuesta dormirte, es mejor que dejes el móvil fuera del dormitorio.",
+      "2. Moverse. No es necesario ir al gimnasio todos los días, pero es importante que camines al menos media hora diaria.",
+      "3. Hablar. Es normal tener días malos. Lo importante es que no te lo guardes todo: habla con amigos, familia o un profesional. Es verdad que pedir ayuda cuesta, pero funciona.",
+      "4. Desconectar. Es necesario que separes el trabajo del tiempo libre. Apaga las notificaciones del correo cuando termines tu jornada.",
+      "5. Ser amable contigo mismo. Es una pena que seamos tan exigentes con nosotros mismos. Nadie es perfecto, y está bien así."
+    ],
+    "en": [
+      "We're talking more and more about mental health, and it makes sense: stress, lack of sleep and phone use affect millions of people. A psychologist gives us five tips.",
+      "1. Sleep well. It's essential to sleep between seven and nine hours. If you find it hard to fall asleep, it's better to leave your phone outside the bedroom.",
+      "2. Move. You don't have to go to the gym every day, but it's important that you walk at least half an hour a day.",
+      "3. Talk. It's normal to have bad days. The important thing is not to keep everything to yourself: talk to friends, family or a professional. It's true that asking for help is hard, but it works.",
+      "4. Switch off. You need to separate work from your free time. Turn off email notifications when you finish your working day.",
+      "5. Be kind to yourself. It's a pity we're so demanding of ourselves. Nobody is perfect, and that's fine."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does the psychologist say about the phone?", "options": ["leave it outside the bedroom", "turn it off all day", "use it to relax"], "answer": 0 },
+    { "type": "choice", "q": "Es verdad que el piso ___ caro.", "options": ["es", "sea", "ser"], "answer": 0 },
+    { "type": "gap", "q": "Es importante que (tú) ___ bien. (dormir)", "answer": "duermas" },
+    { "type": "gap", "q": "Es mejor que (nosotros) ___ temprano. (salir)", "answer": "salgamos" },
+    { "type": "match", "pairs": [["Es necesario llevar DNI.", "general rule"], ["Es necesario que lleves el DNI.", "a specific person"], ["Es verdad que es tarde.", "a fact (indicative)"], ["No es verdad que sea tarde.", "denied fact (subjunctive)"]] },
+    { "type": "order", "answer": "Es normal que estés nervioso antes del examen.", "en": "It's normal for you to be nervous before the exam." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write five tips for a new student in your city or a new colleague at work (120–150 words).",
+    "checklist": [
+      "I used at least four different impersonal expressions",
+      "I used both the infinitive (general) and que + subjunctive (for you)",
+      "I used es verdad que or está claro que with the indicative"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Es fundamental ___ agua. (general)", "options": ["beber", "que beba", "que bebe"], "answer": 0 },
+    { "type": "gap", "q": "Es necesario que ___ el pasaporte. (traer, usted)", "answer": "traiga" },
+    { "type": "choice", "q": "Está claro que (ellos) ___ razón.", "options": ["tienen", "tengan", "tener"], "answer": 0 },
+    { "type": "gap", "q": "Es una pena que no ___ venir. (poder, vosotros)", "answer": "podáis" },
+    { "type": "order", "answer": "Es importante que descanses más.", "en": "It's important that you rest more." }
+  ]
+}

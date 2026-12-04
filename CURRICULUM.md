@@ -6,8 +6,8 @@ A structured course that follows the CEFR levels, using the *Plan Curricular del
 
 **Build order:**
 1. The lesson system (player, exercises, progress, unlocking, placement).
-2. Full content for **A1 and A2** (60 lessons).
-3. **B1–C2** as outlines: the titles and goals below appear in the app marked "coming soon", ready to be filled in.
+2. Full content for **A1 and A2** (60 lessons), then **B1** (30 more, added later).
+3. **B2–C2** as outlines: the titles and goals below appear in the app marked "coming soon", ready to be filled in.
 
 ---
 
@@ -73,7 +73,7 @@ Every lesson has the same seven parts:
 ```
 content/
   curriculum.json          index: every level, unit and lesson title, goals, tense unlocks, status (full / outline)
-  a1/a1-u01-l1.json        one file per lesson (A1 and A2 are written; B1–C2 are outlines in curriculum.json)
+  a1/a1-u01-l1.json        one file per lesson (A1, A2 and B1 are written; B2–C2 are outlines in curriculum.json)
   a2/...
 ```
 

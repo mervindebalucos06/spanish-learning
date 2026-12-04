@@ -1,0 +1,89 @@
+{
+  "id": "b1-u04-l1",
+  "title": "Emociones",
+  "goals": [
+    "I can react to news with me alegra que, me da pena que, me sorprende que",
+    "I can choose between infinitive and que + subjunctive after emotion verbs",
+    "I can name a range of feelings"
+  ],
+  "vocab": [
+    { "es": "me alegra que", "en": "I'm glad that", "ex": "Me alegra que estés aquí." },
+    { "es": "me da pena que", "en": "it's a shame that, I'm sad that", "ex": "Me da pena que te vayas." },
+    { "es": "me sorprende que", "en": "I'm surprised that", "ex": "Me sorprende que no lo sepas." },
+    { "es": "me preocupa que", "en": "I'm worried that", "ex": "Me preocupa que no coma." },
+    { "es": "me da miedo que", "en": "I'm scared that", "ex": "Me da miedo que se pierda." },
+    { "es": "estar contento de que", "en": "to be happy that", "ex": "Estoy contenta de que vengas." },
+    { "es": "orgulloso", "en": "proud", "ex": "Estoy orgulloso de ti." },
+    { "es": "emocionado", "en": "excited; moved", "ex": "Estamos muy emocionados con el viaje." },
+    { "es": "decepcionado", "en": "disappointed", "ex": "Está decepcionado con los resultados." },
+    { "es": "¡qué bien que…!", "en": "how great that…!", "ex": "¡Qué bien que estés aquí!" }
+  ],
+  "grammar": {
+    "title": "Subjunctive after emotions",
+    "explanation": [
+      "Verbs and expressions of feeling work like gustar: Me alegra, me da pena, me sorprende, me molesta, me preocupa, me da miedo. When the feeling is about something another person does, use que + subjunctive: Me alegra que vengas.",
+      "When the person who feels is the same person who does the action, use the infinitive: Me alegra verte (I'm glad to see you). Compare: Me da pena irme (I'm sad to leave) / Me da pena que te vayas (I'm sad that you're leaving).",
+      "Quick reactions also take the subjunctive: ¡Qué bien que…! ¡Qué pena que…! ¡Qué raro que…! — ¡Qué pena que no puedas venir!"
+    ],
+    "table": {
+      "head": ["same person (infinitive)", "different person (que + subjunctive)"],
+      "rows": [
+        ["Me alegra estar aquí.", "Me alegra que estés aquí."],
+        ["Me da pena irme.", "Me da pena que te vayas."],
+        ["Me preocupa no encontrar trabajo.", "Me preocupa que no encuentres trabajo."],
+        ["Estoy contento de verte.", "Estoy contento de que me visites."]
+      ]
+    },
+    "examples": [
+      { "es": "Me alegra mucho que hayas aprobado.", "en": "I'm really glad you've passed." },
+      { "es": "Me sorprende que Luis no diga nada.", "en": "I'm surprised Luis doesn't say anything." },
+      { "es": "¡Qué pena que no puedas venir a la fiesta!", "en": "What a shame you can't come to the party!" },
+      { "es": "A mis padres les preocupa que viaje sola.", "en": "My parents are worried that I travel alone." }
+    ],
+    "note": "Me alegra que hayas aprobado uses the perfect subjunctive (haya + participle) for something that has already happened. You can recognise it now; you'll practise it in B2."
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Buenas y malas noticias",
+    "lines": [
+      { "who": "Lola", "es": "¡Paula! ¿Sabes qué? Me han dado la beca para estudiar en Lisboa." },
+      { "who": "Paula", "es": "¡No me digas! ¡Qué bien! Me alegra muchísimo que te la den, te la mereces." },
+      { "who": "Lola", "es": "Gracias. Estoy emocionada, pero también un poco nerviosa. Me da miedo no entender a nadie al principio." },
+      { "who": "Paula", "es": "Es normal. Pero me sorprende que estés nerviosa: ¡llevas dos años estudiando portugués!" },
+      { "who": "Lola", "es": "Ya… Oye, ¿y tú qué tal? ¿Qué tal la entrevista?" },
+      { "who": "Paula", "es": "Pues no me han cogido. Estoy un poco decepcionada." },
+      { "who": "Lola", "es": "¡Qué pena! No es justo: tú eras la mejor candidata." },
+      { "who": "Paula", "es": "Lo que más me molesta es que no me expliquen por qué. Pero bueno, seguiré buscando." },
+      { "who": "Lola", "es": "Seguro que encuentras algo mejor. Y me da pena que no podamos vernos tanto el año que viene." },
+      { "who": "Paula", "es": "¡Pues iré a visitarte a Lisboa! Me encanta que tengamos una excusa para viajar." }
+    ],
+    "en": [
+      "Lola: Paula! Guess what? I've got the grant to study in Lisbon. — Paula: You're kidding! Great! I'm so glad they're giving it to you, you deserve it. — Lola: Thanks. I'm excited, but also a bit nervous. I'm scared I won't understand anyone at first. — Paula: That's normal. But I'm surprised you're nervous: you've been studying Portuguese for two years! — Lola: I know… Hey, and how about you? How was the interview? — Paula: Well, they didn't take me. I'm a bit disappointed.",
+      "Lola: What a shame! It's not fair: you were the best candidate. — Paula: What bothers me most is that they don't explain why. But anyway, I'll keep looking. — Lola: I'm sure you'll find something better. And I'm sad that we won't be able to see each other so much next year. — Paula: Then I'll come and visit you in Lisbon! I love that we've got an excuse to travel."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is Lola scared of?", "options": ["not understanding anyone at first", "the interview", "flying"], "answer": 0 },
+    { "type": "choice", "q": "Me alegra ___ aquí. (I'm glad to be here)", "options": ["estar", "que esté", "que estoy"], "answer": 0 },
+    { "type": "gap", "q": "Me da pena que te ___. (ir)", "answer": "vayas" },
+    { "type": "gap", "q": "¡Qué pena que no ___ venir! (poder, tú)", "answer": "puedas" },
+    { "type": "match", "pairs": [["orgulloso", "proud"], ["decepcionado", "disappointed"], ["emocionado", "excited"], ["me preocupa que", "I'm worried that"]] },
+    { "type": "order", "answer": "Me sorprende que no sepas nada.", "en": "I'm surprised you don't know anything." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "A friend tells you five pieces of news (a new job, a break-up, a move abroad, a baby, a failed exam). React to each one with a feeling.",
+    "checklist": [
+      "I used five different emotion expressions",
+      "I used que + subjunctive when the other person does the action",
+      "I used ¡Qué bien que…! or ¡Qué pena que…!"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "A mis padres les preocupa que (yo) ___ sola.", "options": ["viaje", "viajo", "viajar"], "answer": 0 },
+    { "type": "gap", "q": "Me alegra que (vosotros) ___ aquí. (estar)", "answer": "estéis" },
+    { "type": "choice", "q": "\"I'm sad to leave\" =", "options": ["Me da pena irme.", "Me da pena que me vaya.", "Me da pena que me voy."], "answer": 0 },
+    { "type": "gap", "q": "Me sorprende que Ana no ___ nada. (decir)", "answer": "diga" },
+    { "type": "order", "answer": "Estoy muy orgulloso de ti.", "en": "I'm very proud of you." }
+  ]
+}

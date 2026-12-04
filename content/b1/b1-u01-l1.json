@@ -1,0 +1,88 @@
+{
+  "id": "b1-u01-l1",
+  "title": "Predicciones",
+  "goals": [
+    "I can form the future tense, regular and irregular",
+    "I can make predictions about the world and my life",
+    "I can show how sure I am with seguramente, probablemente, seguro que"
+  ],
+  "vocab": [
+    { "es": "el futuro", "en": "the future", "ex": "Nadie sabe qué pasará en el futuro." },
+    { "es": "la predicción", "en": "prediction", "ex": "Sus predicciones casi nunca se cumplen." },
+    { "es": "dentro de diez años", "en": "in ten years' time", "ex": "Dentro de diez años viviré en otro país." },
+    { "es": "seguramente", "en": "most likely, surely", "ex": "Seguramente lloverá mañana." },
+    { "es": "probablemente", "en": "probably", "ex": "Probablemente cambiaré de trabajo." },
+    { "es": "seguro que", "en": "I'm sure that", "ex": "Seguro que aprobarás." },
+    { "es": "desaparecer", "en": "to disappear", "ex": "El dinero en efectivo desaparecerá." },
+    { "es": "sustituir", "en": "to replace", "ex": "Los robots sustituirán a muchos trabajadores." },
+    { "es": "la inteligencia artificial", "en": "artificial intelligence", "ex": "La inteligencia artificial cambiará la educación." },
+    { "es": "el coche eléctrico", "en": "electric car", "ex": "Todos tendremos coches eléctricos." },
+    { "es": "cumplirse", "en": "to come true", "ex": "Al final, su predicción se cumplió." }
+  ],
+  "grammar": {
+    "title": "The future tense (futuro simple)",
+    "explanation": [
+      "The future is easy to form: add the endings -é, -ás, -á, -emos, -éis, -án to the whole infinitive. The endings are the same for -ar, -er and -ir verbs: hablaré, comerás, vivirá.",
+      "Twelve common verbs have an irregular stem, but the endings don't change: tener → tendr-, poner → pondr-, salir → saldr-, venir → vendr-, poder → podr-, saber → sabr-, haber → habr- (habrá = there will be), querer → querr-, decir → dir-, hacer → har-.",
+      "Use the future for predictions and for things you're less sure about. For plans that are already decided, Spanish prefers ir a + infinitive (Voy a viajar en julio). This tense now unlocks in the Verbs drills."
+    ],
+    "table": {
+      "head": ["person", "hablar", "tener", "hacer", "decir"],
+      "rows": [
+        ["yo", "hablaré", "tendré", "haré", "diré"],
+        ["tú", "hablarás", "tendrás", "harás", "dirás"],
+        ["él / ella / usted", "hablará", "tendrá", "hará", "dirá"],
+        ["nosotros", "hablaremos", "tendremos", "haremos", "diremos"],
+        ["vosotros", "hablaréis", "tendréis", "haréis", "diréis"],
+        ["ellos / ustedes", "hablarán", "tendrán", "harán", "dirán"]
+      ]
+    },
+    "examples": [
+      { "es": "En 2050 habrá más personas mayores que jóvenes.", "en": "In 2050 there will be more older people than young people." },
+      { "es": "Seguramente los coches se conducirán solos.", "en": "Cars will most likely drive themselves." },
+      { "es": "No sé si podré ir a tu fiesta.", "en": "I don't know if I'll be able to come to your party." },
+      { "es": "Dentro de unos años, saldremos menos de casa para trabajar.", "en": "In a few years, we'll leave home less to go to work." }
+    ],
+    "note": "The future can also express a guess about the present: ¿Dónde está Ana? — Estará en el trabajo (She's probably at work)."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "¿Cómo viviremos en 2050?",
+    "body": [
+      "Los expertos no se ponen de acuerdo, pero casi todos coinciden en algunas predicciones. En primer lugar, las ciudades serán más verdes. Habrá menos coches privados y más transporte público, bicicletas y patinetes eléctricos. Muchas calles del centro serán peatonales.",
+      "En segundo lugar, trabajaremos de otra manera. La inteligencia artificial hará muchas tareas repetitivas y algunas profesiones desaparecerán. Sin embargo, aparecerán otras nuevas que hoy ni siquiera podemos imaginar. Probablemente pasaremos menos horas en la oficina y más tiempo trabajando desde casa.",
+      "La salud también cambiará. Gracias a la tecnología, los médicos sabrán antes si una persona tendrá una enfermedad y podrán prevenirla. Viviremos más años, así que la población será más mayor.",
+      "¿Y la comida? Seguramente comeremos menos carne. Algunos científicos dicen que la carne se producirá en laboratorios. ¿Te la comerás tú? Quizás no hoy… pero en 2050, ¿quién sabe?"
+    ],
+    "en": [
+      "Experts don't agree, but almost all of them share some predictions. Firstly, cities will be greener. There will be fewer private cars and more public transport, bikes and electric scooters. Many streets in the centre will be pedestrianised.",
+      "Secondly, we will work differently. Artificial intelligence will do many repetitive tasks and some professions will disappear. However, other new ones will appear that we can't even imagine today. We'll probably spend fewer hours in the office and more time working from home.",
+      "Health will change too. Thanks to technology, doctors will know earlier whether a person will get an illness and will be able to prevent it. We'll live longer, so the population will be older.",
+      "And food? We'll most likely eat less meat. Some scientists say that meat will be produced in laboratories. Will you eat it? Maybe not today… but in 2050, who knows?"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "According to the text, what will happen to cities?", "options": ["they will be greener, with fewer private cars", "they will have more cars", "they will disappear"], "answer": 0 },
+    { "type": "choice", "q": "salir → yo, future", "options": ["saldré", "saliré", "salgo"], "answer": 0 },
+    { "type": "gap", "q": "En el futuro ___ más robots en las casas. (haber)", "answer": "habrá" },
+    { "type": "gap", "q": "Mañana te lo ___ todo. (decir, yo)", "answer": "diré" },
+    { "type": "match", "pairs": [["poder", "podré"], ["venir", "vendré"], ["saber", "sabré"], ["querer", "querré"]] },
+    { "type": "order", "answer": "Seguramente trabajaremos menos horas en el futuro.", "en": "We'll most likely work fewer hours in the future." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write your predictions for your own life and your country in 2040 (120–150 words): work, home, technology, travel and the environment.",
+    "checklist": [
+      "I used at least eight verbs in the future, including three irregular ones",
+      "I used seguramente, probablemente or seguro que",
+      "I used habrá at least once"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "El año que viene (nosotros) ___ una casa nueva. (tener)", "answer": "tendremos" },
+    { "type": "choice", "q": "hacer → ellos, future", "options": ["harán", "hacerán", "hicieron"], "answer": 0 },
+    { "type": "gap", "q": "¿___ (tú) venir a la reunión del lunes? (poder)", "answer": "podrás" },
+    { "type": "choice", "q": "\"She's probably at home\" (a guess) =", "options": ["Estará en casa.", "Estaba en casa.", "Está en casa ya."], "answer": 0 },
+    { "type": "order", "answer": "Dentro de diez años viviré en otro país.", "en": "In ten years' time I'll live in another country." }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "b1-u02-l3",
+  "title": "¿Podrías ayudarme?",
+  "goals": [
+    "I can make polite requests with the conditional",
+    "I can ask for favours from friends and strangers",
+    "I can accept or refuse a request politely"
+  ],
+  "vocab": [
+    { "es": "¿podrías…?", "en": "could you…?", "ex": "¿Podrías cerrar la ventana?" },
+    { "es": "¿le importaría…?", "en": "would you mind…?", "ex": "¿Le importaría hablar más despacio?" },
+    { "es": "¿te importaría…?", "en": "would you mind…? (informal)", "ex": "¿Te importaría prestarme el coche?" },
+    { "es": "hacer un favor", "en": "to do a favour", "ex": "¿Me harías un favor?" },
+    { "es": "querría", "en": "I'd like (formal request)", "ex": "Querría hablar con el director." },
+    { "es": "regar las plantas", "en": "to water the plants", "ex": "¿Podrías regar las plantas?" },
+    { "es": "dar de comer", "en": "to feed", "ex": "Hay que dar de comer al gato." },
+    { "es": "con mucho gusto", "en": "with pleasure", "ex": "Con mucho gusto le ayudo." },
+    { "es": "me temo que", "en": "I'm afraid that", "ex": "Me temo que no puedo." },
+    { "es": "estar liado", "en": "to be busy, tied up", "ex": "Esta semana estoy muy liado." }
+  ],
+  "grammar": {
+    "title": "Polite requests",
+    "explanation": [
+      "The conditional softens a request. Compare: ¿Puedes ayudarme? (normal) and ¿Podrías ayudarme? (more polite). With strangers or at work: ¿Podría…? ¿Le importaría + infinitive? Querría / Me gustaría + infinitive.",
+      "Te importaría / le importaría works like gustar: the person is the indirect object (te, le). Answer No, no me importa (= no problem) or Claro, con mucho gusto.",
+      "To refuse politely, apologise and give a reason: Lo siento, me temo que no puedo, es que… / Me encantaría, pero…"
+    ],
+    "table": {
+      "head": ["level", "request"],
+      "rows": [
+        ["direct", "¿Me pasas la sal?"],
+        ["polite", "¿Podrías pasarme la sal?"],
+        ["very polite", "¿Te importaría pasarme la sal?"],
+        ["formal", "¿Le importaría esperar un momento?"],
+        ["formal wish", "Querría reservar una mesa para dos."]
+      ]
+    },
+    "examples": [
+      { "es": "¿Podrías regarme las plantas este fin de semana?", "en": "Could you water my plants this weekend?" },
+      { "es": "¿Le importaría cambiarme el asiento?", "en": "Would you mind swapping seats with me?" },
+      { "es": "Me encantaría, pero esta semana estoy muy liada.", "en": "I'd love to, but I'm really busy this week." },
+      { "es": "Querría hablar con la persona responsable.", "en": "I'd like to speak to the person in charge." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Un favor a la vecina",
+    "lines": [
+      { "who": "Andrés", "es": "Hola, Pilar. Perdona la molestia. ¿Tienes un minuto?" },
+      { "who": "Pilar", "es": "Claro, Andrés. Dime." },
+      { "who": "Andrés", "es": "Mira, la semana que viene me voy de viaje por trabajo y quería pedirte un favor. ¿Te importaría darle de comer a mi gato?" },
+      { "who": "Pilar", "es": "No, no me importa nada. Me encantan los gatos. ¿Qué días te vas?" },
+      { "who": "Andrés", "es": "Del lunes al jueves. Solo habría que ponerle comida y agua por la mañana. ¿Y podrías regar también las plantas del balcón?" },
+      { "who": "Pilar", "es": "Sin problema. Pero me temo que el miércoles no podré: estoy en Valencia todo el día." },
+      { "who": "Andrés", "es": "No pasa nada. El miércoles se lo pido a mi hermano. ¿Te dejo las llaves el domingo?" },
+      { "who": "Pilar", "es": "Perfecto. Y si pasa algo, te mando un mensaje." },
+      { "who": "Andrés", "es": "Muchísimas gracias, Pilar. Te traeré algo del viaje." },
+      { "who": "Pilar", "es": "¡No hace falta, hombre! Para eso estamos los vecinos." }
+    ],
+    "en": [
+      "Andrés: Hi, Pilar. Sorry to bother you. Have you got a minute? — Pilar: Of course, Andrés. Go ahead. — Andrés: Look, next week I'm going away for work and I wanted to ask you a favour. Would you mind feeding my cat? — Pilar: No, I don't mind at all. I love cats. Which days are you away? — Andrés: Monday to Thursday. You'd just have to give him food and water in the morning. And could you also water the plants on the balcony?",
+      "Pilar: No problem. But I'm afraid I won't be able to on Wednesday: I'm in Valencia all day. — Andrés: That's fine. On Wednesday I'll ask my brother. Shall I leave you the keys on Sunday? — Pilar: Perfect. And if anything happens, I'll send you a message. — Andrés: Thank you so much, Pilar. I'll bring you something from the trip. — Pilar: There's no need! That's what neighbours are for."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why can't Pilar help on Wednesday?", "options": ["she'll be in Valencia all day", "she's allergic to cats", "she's working late"], "answer": 0 },
+    { "type": "choice", "q": "The most polite request to a stranger:", "options": ["¿Le importaría ayudarme?", "Ayúdame.", "¿Me ayudas o no?"], "answer": 0 },
+    { "type": "gap", "q": "¿___ cerrar la puerta, por favor? (poder, tú, conditional)", "answer": "podrías" },
+    { "type": "gap", "q": "Me ___ que no puedo ir. (I'm afraid)", "answer": "temo" },
+    { "type": "match", "pairs": [["con mucho gusto", "with pleasure"], ["estar liado", "to be busy"], ["dar de comer", "to feed"], ["hacer un favor", "to do a favour"]] },
+    { "type": "order", "answer": "¿Te importaría prestarme el coche?", "en": "Would you mind lending me the car?" }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Make three requests: to a friend (help moving house), to a stranger on a train (swap seats) and to a hotel receptionist (a late check-out). Then refuse one request politely.",
+    "checklist": [
+      "I used ¿podrías…? with the friend",
+      "I used ¿le importaría…? or ¿podría…? with usted",
+      "I refused with lo siento / me temo que… + a reason"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"No, I don't mind\" (answer to ¿Te importaría…?) =", "options": ["No, no me importa.", "No, no te importa.", "Sí, me importa nada."], "answer": 0 },
+    { "type": "gap", "q": "¿Le ___ hablar más despacio? (importar, conditional)", "answer": "importaría" },
+    { "type": "gap", "q": "___ reservar una mesa para cuatro. (querer, yo, conditional)", "answer": "querría" },
+    { "type": "choice", "q": "Refusing politely:", "options": ["Me encantaría, pero estoy muy liado.", "No quiero.", "Hazlo tú."], "answer": 0 },
+    { "type": "order", "answer": "¿Me harías un favor muy grande?", "en": "Would you do me a big favour?" }
+  ]
+}

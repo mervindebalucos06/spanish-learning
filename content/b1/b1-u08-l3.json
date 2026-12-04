@@ -1,0 +1,89 @@
+{
+  "id": "b1-u08-l3",
+  "title": "Consejos con pronombres",
+  "goals": [
+    "I can place pronouns correctly in affirmative and negative commands",
+    "I can give advice using commands with pronouns",
+    "I can handle reflexive commands: acuéstate / no te acuestes"
+  ],
+  "vocab": [
+    { "es": "acostarse", "en": "to go to bed", "ex": "No te acuestes tan tarde." },
+    { "es": "levantarse", "en": "to get up", "ex": "Levántate, ya son las ocho." },
+    { "es": "preocuparse", "en": "to worry", "ex": "No te preocupes por eso." },
+    { "es": "olvidarse de", "en": "to forget", "ex": "No te olvides de las llaves." },
+    { "es": "tomárselo con calma", "en": "to take it easy", "ex": "Tómatelo con calma." },
+    { "es": "decírselo", "en": "to tell it to him or her", "ex": "No se lo digas todavía." },
+    { "es": "dárselo", "en": "to give it to him or her", "ex": "Dáselo mañana." },
+    { "es": "el insomnio", "en": "insomnia", "ex": "Tengo insomnio desde hace meses." },
+    { "es": "la pantalla", "en": "screen", "ex": "Apaga las pantallas antes de dormir." },
+    { "es": "relajarse", "en": "to relax", "ex": "Relájate antes de dormir." }
+  ],
+  "grammar": {
+    "title": "Pronouns with commands",
+    "explanation": [
+      "In affirmative commands, pronouns are attached to the end of the verb, and you often need a written accent: Dímelo. Levántate. Cómpraselo. Acuéstense.",
+      "In negative commands, pronouns go before the verb, separated: No me lo digas. No te levantes. No se lo compres. No se acuesten.",
+      "Order is always reflexive / indirect before direct: te + lo, me + la, se + lo (le / les become se before lo, la, los, las). Vosotros affirmative reflexive drops the -d: levantad + os → levantaos; sentad + os → sentaos."
+    ],
+    "table": {
+      "head": ["affirmative", "negative"],
+      "rows": [
+        ["Levántate.", "No te levantes."],
+        ["Dímelo.", "No me lo digas."],
+        ["Cómpraselo.", "No se lo compres."],
+        ["Siéntese.", "No se siente."],
+        ["Sentaos.", "No os sentéis."]
+      ]
+    },
+    "examples": [
+      { "es": "Apaga el móvil una hora antes de dormir. No lo dejes en la mesilla.", "en": "Turn your phone off an hour before sleeping. Don't leave it on the bedside table." },
+      { "es": "Si te duele, no te lo tomes a la ligera: ve al médico.", "en": "If it hurts, don't take it lightly: go to the doctor." },
+      { "es": "¿El regalo? No se lo des todavía; dáselo en la cena.", "en": "The present? Don't give it to her yet; give it to her at dinner." },
+      { "es": "Tranquilo, no te preocupes. Tómatelo con calma.", "en": "Relax, don't worry. Take it easy." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "No puedo dormir",
+    "lines": [
+      { "who": "Óscar", "es": "Llevo semanas durmiendo fatal. Me acuesto a la una y me despierto a las cuatro." },
+      { "who": "Nerea", "es": "Yo tuve insomnio el año pasado. Te doy unos consejos que me dio mi médica. Primero: no te acuestes tan tarde. Acuéstate siempre a la misma hora." },
+      { "who": "Óscar", "es": "Vale. ¿Y el móvil? Lo miro en la cama hasta que me duermo." },
+      { "who": "Nerea", "es": "Ese es el problema. No lo mires en la cama. Déjalo en el salón y cómprate un despertador normal." },
+      { "who": "Óscar", "es": "¿Y si me despierto por la noche?" },
+      { "who": "Nerea", "es": "No te quedes en la cama dando vueltas. Levántate, lee un poco con luz suave y vuelve a la cama cuando tengas sueño." },
+      { "who": "Óscar", "es": "¿Y café? Me tomo tres o cuatro al día." },
+      { "who": "Nerea", "es": "¿Cuatro? No te los tomes después de las cuatro de la tarde. Y no te preocupes demasiado: cuanto más te preocupas, peor duermes." },
+      { "who": "Óscar", "es": "Gracias. Lo voy a intentar esta noche." },
+      { "who": "Nerea", "es": "Tómatelo con calma. Y si en un mes no mejoras, pide cita con el médico. No lo dejes." }
+    ],
+    "en": [
+      "Óscar: I've been sleeping terribly for weeks. I go to bed at one and wake up at four. — Nerea: I had insomnia last year. I'll give you some advice my doctor gave me. First: don't go to bed so late. Always go to bed at the same time. — Óscar: OK. And my phone? I look at it in bed until I fall asleep. — Nerea: That's the problem. Don't look at it in bed. Leave it in the living room and buy yourself a normal alarm clock. — Óscar: And if I wake up at night?",
+      "Nerea: Don't stay in bed tossing and turning. Get up, read a bit with soft light and go back to bed when you're sleepy. — Óscar: And coffee? I have three or four a day. — Nerea: Four? Don't have them after four in the afternoon. And don't worry too much: the more you worry, the worse you sleep. — Óscar: Thanks. I'm going to try it tonight. — Nerea: Take it easy. And if you don't get better in a month, make an appointment with the doctor. Don't put it off."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What should Óscar do if he wakes up at night?", "options": ["get up and read a bit", "look at his phone", "have a coffee"], "answer": 0 },
+    { "type": "choice", "q": "levantarse → tú, negative", "options": ["no te levantes", "no levántate", "no te levantas"], "answer": 0 },
+    { "type": "gap", "q": "¿El secreto? No se ___ digas a nadie.", "answer": "lo" },
+    { "type": "gap", "q": "___ ahora mismo, que llegamos tarde. (levantarse, tú)", "answer": "levántate" },
+    { "type": "match", "pairs": [["Dímelo.", "No me lo digas."], ["Siéntate.", "No te sientes."], ["Cómpralo.", "No lo compres."], ["Dáselo.", "No se lo des."]] },
+    { "type": "order", "answer": "No te preocupes tanto por el trabajo.", "en": "Don't worry so much about work." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "A friend is stressed before an important exam. Give them eight pieces of advice, some to do and some not to do.",
+    "checklist": [
+      "I attached pronouns in affirmative commands and wrote the accent",
+      "I put pronouns before the verb in negative commands",
+      "I used at least three reflexive verbs (acostarse, preocuparse, relajarse…)"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "acostarse → tú, affirmative", "options": ["acuéstate", "acostate", "te acuesta"], "answer": 0 },
+    { "type": "gap", "q": "No te ___ de llamarme. (olvidar)", "answer": "olvides" },
+    { "type": "choice", "q": "\"Don't tell it to me\" =", "options": ["No me lo digas.", "No dímelo.", "No lo me digas."], "answer": 0 },
+    { "type": "gap", "q": "¿El libro? ___ a Juan. (dar + se + lo, tú)", "answer": "dáselo" },
+    { "type": "order", "answer": "Tómatelo con calma y no te preocupes.", "en": "Take it easy and don't worry." }
+  ]
+}

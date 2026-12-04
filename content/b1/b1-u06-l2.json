@@ -1,0 +1,85 @@
+{
+  "id": "b1-u06-l2",
+  "title": "Por: causa, medio, lugar",
+  "goals": [
+    "I can use por for cause, means, movement through a place and exchange",
+    "I can use common expressions with por",
+    "I can explain why something happened"
+  ],
+  "vocab": [
+    { "es": "por eso", "en": "that's why", "ex": "Llovía; por eso no salimos." },
+    { "es": "por culpa de", "en": "because of (blame)", "ex": "Llegamos tarde por culpa del tráfico." },
+    { "es": "gracias a", "en": "thanks to", "ex": "Aprobé gracias a tu ayuda." },
+    { "es": "por teléfono", "en": "by phone", "ex": "Hablamos por teléfono cada día." },
+    { "es": "pasear por", "en": "to walk around, through", "ex": "Me encanta pasear por el parque." },
+    { "es": "por la mañana", "en": "in the morning", "ex": "Trabajo por la mañana." },
+    { "es": "cambiar por", "en": "to exchange for", "ex": "¿Puedo cambiar esta camisa por otra?" },
+    { "es": "por ciento", "en": "per cent", "ex": "Hay un veinte por ciento de descuento." },
+    { "es": "por fin", "en": "at last, finally", "ex": "¡Por fin es viernes!" },
+    { "es": "por casualidad", "en": "by chance", "ex": "Lo conocí por casualidad." }
+  ],
+  "grammar": {
+    "title": "Uses of por",
+    "explanation": [
+      "Por looks back to a cause or describes how something happens. Use it for: cause (Lo hice por ti; Se canceló por la lluvia), means (por correo, por teléfono, por internet), movement through or around a place (Paseamos por la playa; Pasa por Madrid), part of the day (por la tarde), exchange and price (Lo compré por 20 euros; Gracias por todo), and rate (dos veces por semana).",
+      "Many expressions use por: por eso, por fin, por favor, por supuesto, por ejemplo, por cierto, por casualidad, por lo menos, por si acaso."
+    ],
+    "table": {
+      "head": ["use", "example"],
+      "rows": [
+        ["cause", "Cerraron la playa por las olas."],
+        ["means", "Te lo mando por correo electrónico."],
+        ["through / around", "Caminamos por el casco antiguo."],
+        ["time of day", "Nos vemos por la tarde."],
+        ["exchange / price", "Lo vendí por cien euros."],
+        ["rate", "Voy al gimnasio tres veces por semana."]
+      ]
+    },
+    "examples": [
+      { "es": "Cancelaron el vuelo por la niebla.", "en": "They cancelled the flight because of the fog." },
+      { "es": "Gracias por invitarme.", "en": "Thanks for inviting me." },
+      { "es": "Llévate el paraguas, por si acaso.", "en": "Take your umbrella, just in case." },
+      { "es": "Me enteré por casualidad, por un amigo.", "en": "I found out by chance, through a friend." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Un día de mala suerte… con final feliz",
+    "body": [
+      "El martes pasado fue un día horrible. Por la mañana, el despertador no sonó por culpa de un apagón y me desperté a las ocho y media. Salí corriendo, pero perdí el autobús por dos minutos.",
+      "Llamé a mi jefe por teléfono para avisarle. Por suerte, fue muy comprensivo. Decidí ir andando y crucé por el parque para llegar antes. Allí, por casualidad, me encontré con Marta, una amiga del colegio a la que no veía desde hacía diez años.",
+      "Estuvimos hablando un rato y me contó que su empresa buscaba a alguien con mi perfil. Me dijo: «Mándame tu currículum por correo electrónico». Lo hice esa misma tarde, por si acaso.",
+      "Dos semanas después, me llamaron para una entrevista. ¡Y por fin, hoy firmo el contrato! Me pagan un veinte por ciento más y trabajo por la tarde. Así que, gracias a aquel día horrible, ahora tengo un trabajo mejor. Por eso digo que no hay mal que por bien no venga."
+    ],
+    "en": [
+      "Last Tuesday was a horrible day. In the morning, the alarm didn't go off because of a power cut and I woke up at half past eight. I rushed out, but missed the bus by two minutes.",
+      "I phoned my boss to let him know. Luckily, he was very understanding. I decided to walk and cut through the park to get there sooner. There, by chance, I ran into Marta, a school friend I hadn't seen for ten years.",
+      "We chatted for a while and she told me her company was looking for someone with my profile. She said: \"Send me your CV by email.\" I did it that same afternoon, just in case.",
+      "Two weeks later, they called me for an interview. And at last, today I sign the contract! They pay me twenty per cent more and I work afternoons. So, thanks to that horrible day, I now have a better job. That's why I say every cloud has a silver lining."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why didn't the alarm go off?", "options": ["because of a power cut", "the battery was dead", "the writer forgot to set it"], "answer": 0 },
+    { "type": "choice", "q": "Llegué tarde ___ el tráfico.", "options": ["por", "para", "a"], "answer": 0 },
+    { "type": "gap", "q": "Gracias ___ tu ayuda.", "answer": "por" },
+    { "type": "gap", "q": "Voy al gimnasio dos veces ___ semana.", "answer": "por" },
+    { "type": "match", "pairs": [["por si acaso", "just in case"], ["por fin", "at last"], ["por casualidad", "by chance"], ["por eso", "that's why"]] },
+    { "type": "order", "answer": "Cancelaron el vuelo por la niebla.", "en": "They cancelled the flight because of the fog." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Tell the story of a day when everything went wrong — but ended well (130–160 words).",
+    "checklist": [
+      "I used por for cause, means and place",
+      "I used at least four expressions with por (por eso, por fin, por suerte…)",
+      "I used the preterite and imperfect correctly"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Paseamos ___ el centro histórico.", "options": ["por", "para", "en por"], "answer": 0 },
+    { "type": "gap", "q": "Te lo envío ___ correo electrónico.", "answer": "por" },
+    { "type": "choice", "q": "\"I bought it for 50 euros\" =", "options": ["Lo compré por 50 euros.", "Lo compré para 50 euros.", "Lo compré a por 50 euros."], "answer": 0 },
+    { "type": "gap", "q": "Estaba cansada; ___ eso me fui a casa.", "answer": "por" },
+    { "type": "order", "answer": "Lo conocí por casualidad en el parque.", "en": "I met him by chance in the park." }
+  ]
+}

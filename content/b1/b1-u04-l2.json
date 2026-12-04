@@ -1,0 +1,90 @@
+{
+  "id": "b1-u04-l2",
+  "title": "Me molesta que…",
+  "goals": [
+    "I can complain about annoying behaviour",
+    "I can use me molesta, me fastidia, no soporto + que + subjunctive",
+    "I can talk about things that get on my nerves"
+  ],
+  "vocab": [
+    { "es": "me molesta que", "en": "it bothers me that", "ex": "Me molesta que la gente grite." },
+    { "es": "me fastidia que", "en": "it annoys me that", "ex": "Me fastidia que llegues tarde." },
+    { "es": "no soporto que", "en": "I can't stand (people) …ing", "ex": "No soporto que me interrumpan." },
+    { "es": "me pone nervioso que", "en": "it gets on my nerves that", "ex": "Me pone nerviosa que miren el móvil." },
+    { "es": "me da rabia que", "en": "it makes me angry that", "ex": "Me da rabia que no me escuchen." },
+    { "es": "interrumpir", "en": "to interrupt", "ex": "Por favor, no me interrumpas." },
+    { "es": "colarse", "en": "to jump the queue", "ex": "Ese señor se ha colado." },
+    { "es": "hacer ruido", "en": "to make noise", "ex": "Los vecinos hacen ruido por la noche." },
+    { "es": "la manía", "en": "pet peeve; habit", "ex": "Cada uno tiene sus manías." },
+    { "es": "maleducado", "en": "rude", "ex": "Es muy maleducado no saludar." }
+  ],
+  "grammar": {
+    "title": "Complaining with the subjunctive",
+    "explanation": [
+      "Molestar, fastidiar, poner nervioso and dar rabia work like gustar. Molestar agrees with what annoys you: Me molesta el ruido. Me molestan los ruidos. When the cause is someone's action, use que + subjunctive: Me molesta que hagan ruido.",
+      "Soportar (to stand, to bear) is a normal verb: No soporto el tabaco. No soporto que fumen a mi lado. In all these, if you are the one doing the action, use the infinitive: Me molesta esperar. Odio llegar tarde.",
+      "To soften a complaint: Me molesta un poco que… / No me gusta mucho que… To make it stronger: Me molesta muchísimo que… / Lo que más me molesta es que…"
+    ],
+    "table": {
+      "head": ["expression", "+ noun", "+ que + subjunctive"],
+      "rows": [
+        ["me molesta(n)", "Me molestan los gritos.", "Me molesta que griten."],
+        ["no soporto", "No soporto la impuntualidad.", "No soporto que lleguen tarde."],
+        ["me pone(n) nervioso", "Me pone nervioso el tráfico.", "Me pone nervioso que piten."],
+        ["me da rabia", "Me da rabia la injusticia.", "Me da rabia que mientan."]
+      ]
+    },
+    "examples": [
+      { "es": "Me molesta que la gente hable por el móvil en el cine.", "en": "It bothers me when people talk on the phone in the cinema." },
+      { "es": "No soporto que alguien se cuele en la cola.", "en": "I can't stand it when someone jumps the queue." },
+      { "es": "Lo que más me fastidia es que no me avisen.", "en": "What annoys me most is that they don't let me know." },
+      { "es": "Odio esperar.", "en": "I hate waiting." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Encuesta: ¿Qué es lo que más te molesta?",
+    "body": [
+      "Hemos preguntado a nuestros lectores qué comportamientos les ponen de mal humor. Estas son algunas de sus respuestas.",
+      "Marisa, 45 años: «A mí me molesta muchísimo que la gente hable por el móvil con el altavoz puesto en el autobús. ¡No me interesan las conversaciones de los demás!»",
+      "Hugo, 23 años: «No soporto que alguien se cuele en la cola del supermercado. Y lo peor es que muchas veces lo hacen como si nada.»",
+      "Teresa, 61 años: «Me da rabia que mis nietos estén siempre mirando el móvil cuando comemos juntos. Los quiero mucho, pero me parece maleducado.»",
+      "Iván, 35 años: «Me pone muy nervioso que mis compañeros de trabajo me interrumpan cuando hablo en las reuniones. Al final, nunca puedo terminar una frase.»",
+      "Celia, 29 años: «A mí lo que más me fastidia es que los vecinos de arriba hagan obras los sábados a las nueve de la mañana. ¡Es el único día que puedo dormir!»",
+      "¿Y a ti? ¿Qué es lo que más te molesta? Escríbenos y cuéntanos tus manías."
+    ],
+    "en": [
+      "We asked our readers what behaviour puts them in a bad mood. These are some of their answers.",
+      "Marisa, 45: \"It really bothers me when people talk on the phone on speaker on the bus. I'm not interested in other people's conversations!\"",
+      "Hugo, 23: \"I can't stand it when someone jumps the queue at the supermarket. And the worst thing is they often do it as if nothing had happened.\"",
+      "Teresa, 61: \"It makes me angry that my grandchildren are always looking at their phones when we eat together. I love them a lot, but I think it's rude.\"",
+      "Iván, 35: \"It really gets on my nerves when my colleagues interrupt me when I'm speaking in meetings. In the end, I can never finish a sentence.\"",
+      "Celia, 29: \"What annoys me most is the upstairs neighbours doing building work on Saturdays at nine in the morning. It's the only day I can sleep in!\"",
+      "And you? What bothers you most? Write to us and tell us your pet peeves."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What bothers Teresa?", "options": ["her grandchildren looking at their phones during meals", "noise from neighbours", "people jumping queues"], "answer": 0 },
+    { "type": "choice", "q": "Me ___ los ruidos fuertes.", "options": ["molestan", "molesta", "molesto"], "answer": 0 },
+    { "type": "gap", "q": "No soporto que la gente ___ tarde. (llegar)", "answer": "llegue" },
+    { "type": "gap", "q": "Me molesta que mis vecinos ___ ruido. (hacer)", "answer": "hagan" },
+    { "type": "match", "pairs": [["colarse", "to jump the queue"], ["maleducado", "rude"], ["la manía", "pet peeve"], ["interrumpir", "to interrupt"]] },
+    { "type": "order", "answer": "Lo que más me molesta es que no me escuchen.", "en": "What bothers me most is that they don't listen to me." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write your answer to the survey (100–130 words): three things that bother you in public places, at work or at home, and why.",
+    "checklist": [
+      "I used three different complaint expressions",
+      "I used que + subjunctive for other people's actions",
+      "I used lo que más me molesta es que…"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Me fastidia que mi hermano ___ mi ropa.", "options": ["coja", "coge", "coger"], "answer": 0 },
+    { "type": "gap", "q": "Me da rabia que la gente ___. (mentir)", "answer": "mienta" },
+    { "type": "choice", "q": "\"I hate waiting\" =", "options": ["Odio esperar.", "Odio que espere.", "Odio que esperar."], "answer": 0 },
+    { "type": "gap", "q": "Me pone nerviosa que me ___. (interrumpir, ellos)", "answer": "interrumpan" },
+    { "type": "order", "answer": "No soporto que se cuelen en la cola.", "en": "I can't stand people jumping the queue." }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "b1-u09-l3",
+  "title": "Un correo formal",
+  "goals": [
+    "I can write a formal email or letter in Spanish",
+    "I can use formal openings, closings and set phrases",
+    "I can write a cover letter or a formal request"
+  ],
+  "vocab": [
+    { "es": "estimado", "en": "dear (formal)", "ex": "Estimada señora López:" },
+    { "es": "me dirijo a usted", "en": "I am writing to you", "ex": "Me dirijo a usted para solicitar información." },
+    { "es": "solicitar", "en": "to apply for, to request", "ex": "Quisiera solicitar el puesto de recepcionista." },
+    { "es": "adjuntar", "en": "to attach", "ex": "Le adjunto mi currículum." },
+    { "es": "quedo a la espera", "en": "I look forward to", "ex": "Quedo a la espera de su respuesta." },
+    { "es": "atentamente", "en": "yours sincerely", "ex": "Atentamente, Ana Ruiz." },
+    { "es": "un cordial saludo", "en": "kind regards", "ex": "Un cordial saludo." },
+    { "es": "le agradecería que", "en": "I would be grateful if", "ex": "Le agradecería que me respondiera pronto." },
+    { "es": "en relación con", "en": "regarding", "ex": "En relación con su anuncio…" },
+    { "es": "la carta de presentación", "en": "cover letter", "ex": "Escribe una carta de presentación breve." }
+  ],
+  "grammar": {
+    "title": "Formal register",
+    "explanation": [
+      "Formal emails use usted / ustedes and set phrases. Opening: Estimado/a señor/a + surname: / Estimados señores: (note the colon). First sentence: Me dirijo a usted para… / Le escribo en relación con…",
+      "Body: Quisiera + infinitive (I would like) is very polite: Quisiera solicitar información. Le adjunto… (I attach…). Le agradecería que + subjunctive is fixed and polite; just learn it as a phrase: Le agradecería que me enviara más información.",
+      "Closing: Quedo a la espera de su respuesta. / Sin otro particular, le saluda atentamente, / Atentamente, / Un cordial saludo, + name. Avoid informal words (hola, besos, un abrazo) and casual phrases like ¿qué tal?"
+    ],
+    "table": {
+      "head": ["part", "formal", "informal"],
+      "rows": [
+        ["opening", "Estimada señora Ruiz:", "Hola, Marta:"],
+        ["reason", "Me dirijo a usted para…", "Te escribo para…"],
+        ["request", "Quisiera… / Le agradecería que…", "¿Me puedes…?"],
+        ["attachment", "Le adjunto…", "Te mando…"],
+        ["closing", "Atentamente / Un cordial saludo", "Un abrazo / Besos"]
+      ]
+    },
+    "examples": [
+      { "es": "Me dirijo a ustedes en relación con la oferta publicada en su página web.", "en": "I am writing to you regarding the offer published on your website." },
+      { "es": "Quisiera solicitar el puesto de recepcionista.", "en": "I would like to apply for the position of receptionist." },
+      { "es": "Le adjunto mi currículum y una carta de recomendación.", "en": "I attach my CV and a letter of recommendation." },
+      { "es": "Quedo a la espera de su respuesta. Atentamente, Laura Méndez.", "en": "I look forward to your reply. Yours sincerely, Laura Méndez." }
+    ],
+    "note": "Le agradecería que + imperfect subjunctive (enviara, respondiera) is a fixed polite formula. You'll study that tense in B2."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Carta de presentación",
+    "body": [
+      "Asunto: Solicitud del puesto de recepcionista (ref. 2024-REC)",
+      "Estimada señora Ortega:",
+      "Me dirijo a usted en relación con la oferta de recepcionista publicada en su página web el pasado 3 de marzo. Quisiera presentar mi candidatura para el puesto.",
+      "Soy graduada en Turismo por la Universidad de Sevilla y tengo cuatro años de experiencia en recepción de hoteles. Actualmente trabajo en el Hostal Triana, donde me encargo de las reservas y de la atención a clientes internacionales. Hablo inglés con un nivel C1 y portugués con un nivel B2.",
+      "Me interesa especialmente su hotel por su compromiso con el turismo sostenible y por la posibilidad de trabajar en un equipo más grande. Estoy convencida de que mi experiencia y mi capacidad de organización serían útiles para su equipo.",
+      "Le adjunto mi currículum. Estoy disponible para una entrevista cuando a usted le venga bien.",
+      "Quedo a la espera de su respuesta.",
+      "Atentamente,",
+      "Laura Méndez Ruiz"
+    ],
+    "en": [
+      "Subject: Application for the post of receptionist (ref. 2024-REC)",
+      "Dear Ms Ortega,",
+      "I am writing to you regarding the receptionist vacancy published on your website on 3 March. I would like to apply for the position.",
+      "I have a degree in Tourism from the University of Seville and four years' experience in hotel reception. I currently work at Hostal Triana, where I am in charge of bookings and of looking after international guests. I speak English at C1 level and Portuguese at B2 level.",
+      "I am particularly interested in your hotel because of its commitment to sustainable tourism and the chance to work in a larger team. I am convinced that my experience and organisational skills would be useful to your team.",
+      "I attach my CV. I am available for an interview whenever is convenient for you.",
+      "I look forward to your reply.",
+      "Yours sincerely,",
+      "Laura Méndez Ruiz"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why is Laura interested in this hotel?", "options": ["sustainable tourism and a bigger team", "a higher salary", "it's near her home"], "answer": 0 },
+    { "type": "choice", "q": "A formal opening:", "options": ["Estimado señor García:", "Hola, señor García:", "Querido García,"], "answer": 0 },
+    { "type": "gap", "q": "Le ___ mi currículum. (attach)", "answer": "adjunto" },
+    { "type": "gap", "q": "Quedo a la ___ de su respuesta.", "answer": "espera" },
+    { "type": "match", "pairs": [["Me dirijo a usted", "I am writing to you"], ["Quisiera", "I would like"], ["Atentamente", "Yours sincerely"], ["en relación con", "regarding"]] },
+    { "type": "order", "answer": "Quisiera solicitar el puesto de recepcionista.", "en": "I would like to apply for the receptionist position." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a formal email (130–160 words): either a cover letter for the job in lesson 1, or a request for information about a Spanish course (prices, dates, accommodation).",
+    "checklist": [
+      "I used a formal opening with a colon and a formal closing",
+      "I used me dirijo a usted / le escribo en relación con, quisiera and le adjunto",
+      "I used usted throughout and no informal expressions"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which closing is formal?", "options": ["Atentamente,", "Besos,", "¡Hasta luego!"], "answer": 0 },
+    { "type": "gap", "q": "Me ___ a ustedes para solicitar información. (dirigir)", "answer": "dirijo" },
+    { "type": "choice", "q": "\"I would like to request…\" (very polite)", "options": ["Quisiera solicitar…", "Quiero que solicito…", "Querré solicitar…"], "answer": 0 },
+    { "type": "gap", "q": "Un cordial ___.", "answer": "saludo" },
+    { "type": "order", "answer": "Le escribo en relación con su anuncio.", "en": "I'm writing to you regarding your advert." }
+  ]
+}

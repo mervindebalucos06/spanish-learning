@@ -1,0 +1,87 @@
+{
+  "id": "b1-u07-l2",
+  "title": "Lo que",
+  "goals": [
+    "I can use lo que to mean \"what\" or \"the thing that\"",
+    "I can highlight information: lo que más me gusta es…",
+    "I can distinguish lo que from qué in questions"
+  ],
+  "vocab": [
+    { "es": "lo que", "en": "what, the thing that", "ex": "No entiendo lo que dices." },
+    { "es": "lo que más me gusta", "en": "what I like most", "ex": "Lo que más me gusta es viajar." },
+    { "es": "lo mejor", "en": "the best thing", "ex": "Lo mejor del viaje fue la comida." },
+    { "es": "todo lo que", "en": "everything that", "ex": "Haz todo lo que puedas." },
+    { "es": "lo de", "en": "the matter of, the thing about", "ex": "¿Te has enterado de lo de Juan?" },
+    { "es": "echar de menos", "en": "to miss", "ex": "Lo que más echo de menos es a mi familia." },
+    { "es": "acostumbrarse a", "en": "to get used to", "ex": "No me acostumbro a cenar tan tarde." },
+    { "es": "el extranjero", "en": "abroad; foreigner", "ex": "Vivo en el extranjero desde 2019." },
+    { "es": "sorprender", "en": "to surprise", "ex": "Lo que más me sorprendió fue el horario." },
+    { "es": "costar", "en": "to be hard (for someone)", "ex": "Lo que más me costó fue el idioma." }
+  ],
+  "grammar": {
+    "title": "Lo que",
+    "explanation": [
+      "Lo que refers to an idea or a whole situation, not a specific noun. It translates \"what\" (in statements) or \"the thing that\": No sé lo que quieres. Lo que necesito es dormir. Todo lo que dices es verdad.",
+      "It's very useful to highlight information: Lo que más me gusta de España es la gente. Lo que me molesta es que no me avisen. The verb ser usually follows.",
+      "In direct and indirect questions, use qué, not lo que: ¿Qué quieres? / No sé qué quieres (both correct in indirect questions: No sé lo que quieres). Lo + adjective gives \"the … thing\": lo mejor, lo peor, lo difícil, lo importante."
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["lo que + verb", "Lo que dices no es verdad."],
+        ["lo que más… es…", "Lo que más echo de menos es el sol."],
+        ["todo lo que", "Te contaré todo lo que sé."],
+        ["lo + adjective", "Lo difícil es empezar."],
+        ["lo de + noun", "¿Sabes lo de Marta?"]
+      ]
+    },
+    "examples": [
+      { "es": "Lo que más me sorprendió de Madrid fue el horario de las comidas.", "en": "What surprised me most about Madrid was the mealtimes." },
+      { "es": "No entiendo lo que pasa.", "en": "I don't understand what's going on." },
+      { "es": "Lo importante es que estáis bien.", "en": "The important thing is that you're all right." },
+      { "es": "Gracias por todo lo que has hecho por mí.", "en": "Thanks for everything you've done for me." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Vivir en el extranjero: lo bueno y lo malo",
+    "body": [
+      "Me llamo Ji-woo, soy coreana y vivo en Valencia desde hace tres años. Mucha gente me pregunta qué es lo que más me gusta de vivir aquí. Lo tengo claro: el estilo de vida. Lo que más me gusta es que la gente pasa mucho tiempo en la calle y que siempre hay algo que hacer.",
+      "Lo que más me sorprendió al llegar fue el horario. ¡Aquí se come a las dos y se cena a las diez! Al principio no podía acostumbrarme, pero ahora lo hago igual que todos.",
+      "Lo que más me costó fue el idioma, claro. Estudiaba español en Seúl, pero lo que se aprende en clase y lo que se habla en la calle son cosas muy diferentes. Los valencianos hablan rápido y además, a veces, en valenciano.",
+      "¿Lo que más echo de menos? Mi familia, por supuesto, y la comida coreana. Lo bueno es que ahora hay un restaurante coreano en mi barrio. Lo malo es que cuesta el doble que en Seúl.",
+      "Lo importante, para mí, es que aquí me siento en casa. Y eso es todo lo que necesito."
+    ],
+    "en": [
+      "My name is Ji-woo, I'm Korean and I've lived in Valencia for three years. Lots of people ask me what I like most about living here. I'm clear about it: the lifestyle. What I like most is that people spend a lot of time out in the street and there's always something to do.",
+      "What surprised me most when I arrived was the timetable. Here people have lunch at two and dinner at ten! At first I couldn't get used to it, but now I do it just like everyone else.",
+      "What I found hardest was the language, of course. I studied Spanish in Seoul, but what you learn in class and what people speak in the street are very different things. Valencians speak fast and, sometimes, in Valencian too.",
+      "What I miss most? My family, of course, and Korean food. The good thing is there's now a Korean restaurant in my neighbourhood. The bad thing is it costs twice as much as in Seoul.",
+      "The important thing, for me, is that I feel at home here. And that's all I need."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What surprised Ji-woo most?", "options": ["the mealtimes", "the weather", "the prices"], "answer": 0 },
+    { "type": "choice", "q": "No entiendo ___ dices.", "options": ["lo que", "que", "el que"], "answer": 0 },
+    { "type": "gap", "q": "Lo ___ más me gusta es la playa.", "answer": "que" },
+    { "type": "gap", "q": "Lo ___ es empezar; después es fácil. (difficult)", "answer": "difícil" },
+    { "type": "match", "pairs": [["echar de menos", "to miss"], ["acostumbrarse a", "to get used to"], ["el extranjero", "abroad"], ["lo de", "the thing about"]] },
+    { "type": "order", "answer": "Lo que más echo de menos es a mi familia.", "en": "What I miss most is my family." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write about a place you've lived in or visited (120–150 words): what you liked most, what surprised you, what was hardest and what you miss.",
+    "checklist": [
+      "I used lo que más… es / fue… at least three times",
+      "I used lo bueno, lo malo or lo importante",
+      "I used todo lo que or lo de once"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"What I need is a holiday\" =", "options": ["Lo que necesito son unas vacaciones.", "Qué necesito son unas vacaciones.", "El que necesito son unas vacaciones."], "answer": 0 },
+    { "type": "gap", "q": "Te contaré todo lo ___ sé.", "answer": "que" },
+    { "type": "choice", "q": "Which is a direct question?", "options": ["¿Qué quieres?", "¿Lo que quieres?", "¿Que lo quieres?"], "answer": 0 },
+    { "type": "gap", "q": "Lo ___ del viaje fue el avión. (worst)", "answer": "peor" },
+    { "type": "order", "answer": "Lo importante es que estás bien.", "en": "The important thing is that you're OK." }
+  ]
+}

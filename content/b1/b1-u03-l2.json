@@ -1,0 +1,88 @@
+{
+  "id": "b1-u03-l2",
+  "title": "Querer que, pedir que",
+  "goals": [
+    "I can say what I want other people to do",
+    "I can choose between infinitive (same subject) and que + subjunctive (different subject)",
+    "I can report requests and orders with pedir, decir and necesitar"
+  ],
+  "vocab": [
+    { "es": "querer que", "en": "to want (someone) to", "ex": "Quiero que me ayudes." },
+    { "es": "pedir que", "en": "to ask (someone) to", "ex": "Te pido que llegues pronto." },
+    { "es": "necesitar que", "en": "to need (someone) to", "ex": "Necesito que me llames." },
+    { "es": "preferir que", "en": "to prefer (someone) to", "ex": "Prefiero que vengas mañana." },
+    { "es": "decir que", "en": "to tell (someone) to", "ex": "Mi madre me dice que me abrigue." },
+    { "es": "permitir", "en": "to allow", "ex": "No permiten que fumemos aquí." },
+    { "es": "prohibir", "en": "to forbid", "ex": "Mis padres me prohíben que salga tarde." },
+    { "es": "recomendar que", "en": "to recommend that", "ex": "El médico recomienda que descanse." },
+    { "es": "el plazo", "en": "deadline, time limit", "ex": "El plazo termina el viernes." },
+    { "es": "entregar", "en": "to hand in", "ex": "Quiero que entreguéis el trabajo el lunes." }
+  ],
+  "grammar": {
+    "title": "Same subject or different subject?",
+    "explanation": [
+      "When the subject is the same person, use the infinitive: Quiero ir (I want to go). When one person wants another person to do something, use que + subjunctive: Quiero que vayas (I want you to go).",
+      "The same rule works with verbs of wanting, asking, needing, recommending, allowing and forbidding: querer, preferir, necesitar, pedir, rogar, recomendar, aconsejar, permitir, prohibir. Pedir que asks; preguntar asks a question: Te pido que vengas. Te pregunto si vienes.",
+      "Decir que has two meanings: to report information (indicative: Dice que viene) or to give an order (subjunctive: Dice que vengas = he says you should come)."
+    ],
+    "table": {
+      "head": ["same subject (infinitive)", "different subject (que + subjunctive)"],
+      "rows": [
+        ["Quiero salir.", "Quiero que salgas."],
+        ["Prefiero cocinar yo.", "Prefiero que cocines tú."],
+        ["Necesito descansar.", "Necesito que me dejes descansar."],
+        ["Dice que viene. (information)", "Dice que vengas. (order)"]
+      ]
+    },
+    "examples": [
+      { "es": "Quiero que me digas la verdad.", "en": "I want you to tell me the truth." },
+      { "es": "La profesora nos pide que hablemos solo en español.", "en": "The teacher asks us to speak only Spanish." },
+      { "es": "Mis padres prefieren que vuelva antes de las doce.", "en": "My parents prefer me to come back before twelve." },
+      { "es": "Necesitamos que el informe esté listo hoy.", "en": "We need the report to be ready today." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Antes de las vacaciones",
+    "lines": [
+      { "who": "Jefa", "es": "Antes de irme de vacaciones, os quiero pedir varias cosas. Jaime, necesito que termines el presupuesto para el cliente de Sevilla." },
+      { "who": "Jaime", "es": "¿Para cuándo lo quieres?" },
+      { "who": "Jefa", "es": "El plazo es el jueves, pero prefiero que me lo mandes el miércoles para revisarlo." },
+      { "who": "Jaime", "es": "Vale, no hay problema." },
+      { "who": "Jefa", "es": "Laura, quiero que te encargues de las redes sociales estas dos semanas. Y te pido que contestes los correos de los clientes el mismo día." },
+      { "who": "Laura", "es": "De acuerdo. ¿Quieres que te informe de algo mientras estás fuera?" },
+      { "who": "Jefa", "es": "Solo si es urgente. Prefiero no mirar el correo, la verdad. Necesito desconectar." },
+      { "who": "Laura", "es": "Lo entiendo. Te recomiendo que borres la aplicación del móvil." },
+      { "who": "Jefa", "es": "¡Buena idea! Ah, y Recursos Humanos dice que entreguéis las fichas de horas el viernes." },
+      { "who": "Jaime", "es": "Tranquila, nosotros nos ocupamos de todo. ¡Que descanses!" }
+    ],
+    "en": [
+      "Boss: Before I go on holiday, I want to ask you a few things. Jaime, I need you to finish the quote for the client in Seville. — Jaime: When do you want it for? — Boss: The deadline is Thursday, but I'd prefer you to send it to me on Wednesday so I can check it. — Jaime: OK, no problem. — Boss: Laura, I want you to take care of social media for these two weeks. And I'm asking you to answer customers' emails the same day.",
+      "Laura: Fine. Do you want me to update you on anything while you're away? — Boss: Only if it's urgent. I'd rather not look at my email, to be honest. I need to switch off. — Laura: I understand. I recommend you delete the app from your phone. — Boss: Good idea! Oh, and HR says you should hand in your timesheets on Friday. — Jaime: Don't worry, we'll take care of everything. Have a good rest!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "When does the boss want the quote?", "options": ["on Wednesday", "on Thursday", "on Friday"], "answer": 0 },
+    { "type": "choice", "q": "Quiero ___ al cine esta noche. (I want to go)", "options": ["ir", "que vaya", "que voy"], "answer": 0 },
+    { "type": "gap", "q": "Quiero que (tú) ___ la verdad. (decir)", "answer": "digas" },
+    { "type": "gap", "q": "Te pido que ___ más despacio. (hablar, tú)", "answer": "hables" },
+    { "type": "match", "pairs": [["Dice que viene.", "He says he's coming."], ["Dice que vengas.", "He says you should come."], ["Quiero salir.", "I want to go out."], ["Quiero que salgas.", "I want you to go out."]] },
+    { "type": "order", "answer": "Necesito que me ayudes con la mudanza.", "en": "I need you to help me with the move." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "You're going away for a month. Write a note to the person looking after your home and work (120–150 words) saying what you want, need and prefer them to do.",
+    "checklist": [
+      "I used quiero que, necesito que, prefiero que and te pido que + subjunctive",
+      "I used at least one infinitive with the same subject (quiero descansar)",
+      "I used at least three irregular subjunctives"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Mis padres quieren que (yo) ___ medicina.", "options": ["estudie", "estudio", "estudiar"], "answer": 0 },
+    { "type": "gap", "q": "El médico me recomienda que ___ más agua. (beber)", "answer": "beba" },
+    { "type": "choice", "q": "\"I'd prefer to stay at home\" =", "options": ["Prefiero quedarme en casa.", "Prefiero que me quede en casa.", "Prefiero que quedarme en casa."], "answer": 0 },
+    { "type": "gap", "q": "Necesitamos que el informe ___ listo hoy. (estar)", "answer": "esté" },
+    { "type": "order", "answer": "La profesora nos pide que hablemos en español.", "en": "The teacher asks us to speak in Spanish." }
+  ]
+}

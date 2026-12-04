@@ -1,0 +1,90 @@
+{
+  "id": "b1-u06-l3",
+  "title": "Viajes y plazos",
+  "goals": [
+    "I can choose between por and para in travel and work situations",
+    "I can talk about routes, destinations, deadlines and durations",
+    "I can avoid the most common por / para mistakes"
+  ],
+  "vocab": [
+    { "es": "hacer escala", "en": "to stop over", "ex": "Hacemos escala en Panamá." },
+    { "es": "el vuelo directo", "en": "direct flight", "ex": "No hay vuelo directo para Cuzco." },
+    { "es": "la conexión", "en": "connection (transport)", "ex": "Tenemos una conexión de dos horas." },
+    { "es": "pasar por", "en": "to go via, to stop by", "ex": "El tren pasa por Zaragoza." },
+    { "es": "por una semana", "en": "for a week (approximate)", "ex": "Me voy por una semana más o menos." },
+    { "es": "la fecha límite", "en": "deadline", "ex": "La fecha límite es el día 30." },
+    { "es": "a tiempo", "en": "on time", "ex": "Llegamos a tiempo para el vuelo." },
+    { "es": "por adelantado", "en": "in advance", "ex": "Hay que pagar por adelantado." },
+    { "es": "el billete de ida y vuelta", "en": "return ticket", "ex": "Compré un billete de ida y vuelta." },
+    { "es": "por persona", "en": "per person", "ex": "Cuesta cien euros por persona." }
+  ],
+  "grammar": {
+    "title": "Por or para? Summary",
+    "explanation": [
+      "A useful image: para is an arrow pointing to a goal (destination, purpose, recipient, deadline). Por is the road or the reason behind (route, cause, means, exchange, approximate time).",
+      "Compare: Salgo para Roma (destination) / Paso por Roma (route). Lo hago para ti (for you to have) / Lo hago por ti (because of you, on your behalf). Para el lunes (deadline) / Por el lunes (around Monday). Para + time = deadline; por + time = approximate duration or part of the day.",
+      "Common mistakes: Gracias por (not para) tu ayuda. Estudio para (not por) aprobar. Te llamo por (not para) teléfono."
+    ],
+    "table": {
+      "head": ["para", "por"],
+      "rows": [
+        ["Salgo para Roma. (destination)", "Paso por Roma. (route)"],
+        ["Es para ti. (recipient)", "Lo hago por ti. (cause / on your behalf)"],
+        ["para el lunes (deadline)", "por la mañana (time of day)"],
+        ["Trabajo para una empresa. (employer)", "Trabajo por la noche. (time)"],
+        ["para aprender (purpose)", "por miedo (cause)"]
+      ]
+    },
+    "examples": [
+      { "es": "El vuelo para Lima pasa por Bogotá.", "en": "The flight to Lima goes via Bogotá." },
+      { "es": "Tengo que entregar el proyecto para el día 15.", "en": "I have to hand in the project by the 15th." },
+      { "es": "Me quedaré en Cuzco por unos días.", "en": "I'll stay in Cuzco for a few days." },
+      { "es": "El paquete cuesta 800 euros por persona.", "en": "The package costs 800 euros per person." }
+    ],
+    "note": "To say \"stop over in\", Spanish uses hacer escala en. Pasar por means \"go via\"."
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "En la agencia de viajes",
+    "lines": [
+      { "who": "Agente", "es": "Buenos días. ¿En qué puedo ayudarle?" },
+      { "who": "Cliente", "es": "Quería un billete de ida y vuelta para Cuzco, para la primera semana de mayo." },
+      { "who": "Agente", "es": "Muy bien. No hay vuelo directo para Cuzco desde Madrid. Tiene que hacer escala en Lima. ¿Prefiere ir por la mañana o por la noche?" },
+      { "who": "Cliente", "es": "Por la noche, para dormir en el avión." },
+      { "who": "Agente", "es": "Hay un vuelo que sale a las 23:50. Llega a Lima por la mañana y tiene una conexión de tres horas para Cuzco." },
+      { "who": "Cliente", "es": "Perfecto. ¿Y cuánto cuesta?" },
+      { "who": "Agente", "es": "Novecientos veinte euros por persona. Si reserva hoy, le hacemos un cinco por ciento de descuento, pero hay que pagar por adelantado." },
+      { "who": "Cliente", "es": "Vale. Una pregunta: ¿necesito visado para entrar en Perú?" },
+      { "who": "Agente", "es": "Con pasaporte español, no, si se queda por menos de noventa días. Le mando todos los documentos por correo electrónico para esta tarde." },
+      { "who": "Cliente", "es": "Muchas gracias por todo." }
+    ],
+    "en": [
+      "Agent: Good morning. How can I help you? — Customer: I'd like a return ticket to Cuzco, for the first week of May. — Agent: Very well. There's no direct flight to Cuzco from Madrid. You have to stop over in Lima. Would you prefer to go in the morning or at night? — Customer: At night, so I can sleep on the plane. — Agent: There's a flight that leaves at 23:50. It arrives in Lima in the morning and has a three-hour connection to Cuzco.",
+      "Customer: Perfect. And how much is it? — Agent: Nine hundred and twenty euros per person. If you book today, we'll give you a five per cent discount, but you have to pay in advance. — Customer: OK. One question: do I need a visa to enter Peru? — Agent: With a Spanish passport, no, if you stay for less than ninety days. I'll send you all the documents by email by this afternoon. — Customer: Thank you very much for everything."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Where does the customer stop over?", "options": ["in Lima", "in Bogotá", "in Panama"], "answer": 0 },
+    { "type": "choice", "q": "El tren para Barcelona pasa ___ Zaragoza.", "options": ["por", "para", "a"], "answer": 0 },
+    { "type": "gap", "q": "Tengo que terminarlo ___ el viernes. (by)", "answer": "para" },
+    { "type": "gap", "q": "Cuesta cincuenta euros ___ persona.", "answer": "por" },
+    { "type": "match", "pairs": [["hacer escala", "to stop over"], ["por adelantado", "in advance"], ["a tiempo", "on time"], ["la fecha límite", "deadline"]] },
+    { "type": "order", "answer": "Quería un billete de ida y vuelta para Cuzco.", "en": "I'd like a return ticket to Cuzco." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Role-play booking a trip at a travel agency: destination, route, times, price, documents and payment.",
+    "checklist": [
+      "I used para for destination and deadline",
+      "I used por for route, time of day, price and means",
+      "I used hacer escala en and por persona"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Lo hago ___ ti. (because I love you)", "options": ["por", "para", "a"], "answer": 0 },
+    { "type": "gap", "q": "Trabajo ___ una empresa alemana. (employer)", "answer": "para" },
+    { "type": "choice", "q": "\"I'll stay for about a week\" =", "options": ["Me quedaré por una semana.", "Me quedaré para una semana más o menos.", "Me quedaré a una semana."], "answer": 0 },
+    { "type": "gap", "q": "Hay que pagar ___ adelantado.", "answer": "por" },
+    { "type": "order", "answer": "El vuelo sale para Lima por la noche.", "en": "The flight leaves for Lima at night." }
+  ]
+}

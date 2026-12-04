@@ -1,0 +1,85 @@
+{
+  "id": "b1-u10-l1",
+  "title": "Leer una noticia",
+  "goals": [
+    "I can understand the main points of a short news article",
+    "I can recognise the passive with se and ser + participle",
+    "I can find who, what, when, where and why in a news item"
+  ],
+  "vocab": [
+    { "es": "la noticia", "en": "news item", "ex": "¿Has leído la noticia?" },
+    { "es": "el titular", "en": "headline", "ex": "El titular es muy llamativo." },
+    { "es": "según", "en": "according to", "ex": "Según la policía, no hubo heridos." },
+    { "es": "el ayuntamiento", "en": "town council, city hall", "ex": "El ayuntamiento ha aprobado el plan." },
+    { "es": "inaugurar", "en": "to open (officially)", "ex": "Inauguraron el puente ayer." },
+    { "es": "los vecinos", "en": "residents, neighbours", "ex": "Los vecinos están contentos." },
+    { "es": "la medida", "en": "measure (action)", "ex": "Es una medida polémica." },
+    { "es": "el portavoz", "en": "spokesperson", "ex": "El portavoz explicó la decisión." },
+    { "es": "la encuesta", "en": "survey, poll", "ex": "Según una encuesta, el 60 % está a favor." },
+    { "es": "polémico", "en": "controversial", "ex": "Es una decisión polémica." }
+  ],
+  "grammar": {
+    "title": "The passive in the news",
+    "explanation": [
+      "News often focuses on what happened, not on who did it. Spanish has two passives. The passive with se is the most common: Se construirán 200 viviendas. Se ha abierto un nuevo hospital. The verb agrees with the thing: se vende / se venden.",
+      "The passive with ser + participle (agreeing with the subject) is more formal, typical of news: El puente fue inaugurado por la alcaldesa. Los ladrones fueron detenidos ayer. The person who does the action is introduced with por.",
+      "News uses the preterite and the present perfect for events, the imperfect for background, and the future for plans: El nuevo parque se abrirá en junio."
+    ],
+    "table": {
+      "head": ["active", "passive with se", "passive with ser"],
+      "rows": [
+        ["El ayuntamiento abrió el parque.", "Se abrió el parque.", "El parque fue abierto por el ayuntamiento."],
+        ["Construirán 200 pisos.", "Se construirán 200 pisos.", "Serán construidos 200 pisos."],
+        ["La policía detuvo a dos hombres.", "—", "Dos hombres fueron detenidos por la policía."]
+      ]
+    },
+    "examples": [
+      { "es": "Se han plantado más de mil árboles en el barrio.", "en": "More than a thousand trees have been planted in the neighbourhood." },
+      { "es": "La biblioteca fue inaugurada el pasado lunes.", "en": "The library was opened last Monday." },
+      { "es": "Según el portavoz, las obras terminarán en marzo.", "en": "According to the spokesperson, the works will finish in March." },
+      { "es": "En España se venden millones de libros cada año.", "en": "Millions of books are sold in Spain every year." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Una ciudad abre sus patios escolares al barrio",
+    "body": [
+      "VALLADOLID. A partir del próximo sábado, los patios de doce colegios públicos de la ciudad se abrirán a los vecinos los fines de semana y durante las vacaciones. La medida fue aprobada ayer por el ayuntamiento y estará en prueba durante un año.",
+      "Según la concejala de Educación, el objetivo es que los niños tengan más espacios para jugar cerca de casa, especialmente en los barrios donde no hay parques. «Los patios están vacíos casi la mitad del año. Es una pena no usarlos», explicó.",
+      "Los patios estarán abiertos de diez de la mañana a ocho de la tarde. Se contratarán monitores para vigilar las instalaciones y organizar actividades.",
+      "La medida ha sido bien recibida por la mayoría de las familias. Sin embargo, algunos vecinos que viven junto a los colegios temen que haya ruido y suciedad. La asociación de directores ha pedido que se refuerce la limpieza los lunes.",
+      "Ciudades como Barcelona y París ya han probado este modelo con buenos resultados."
+    ],
+    "en": [
+      "VALLADOLID. From next Saturday, the playgrounds of twelve state schools in the city will be opened to residents at weekends and during the holidays. The measure was approved yesterday by the council and will be on trial for a year.",
+      "According to the councillor for Education, the aim is for children to have more places to play near home, especially in neighbourhoods where there are no parks. \"Playgrounds are empty almost half the year. It's a shame not to use them,\" she explained.",
+      "The playgrounds will be open from ten in the morning to eight in the evening. Supervisors will be hired to watch over the facilities and organise activities.",
+      "The measure has been well received by most families. However, some residents who live next to the schools fear there will be noise and litter. The head teachers' association has asked for extra cleaning on Mondays.",
+      "Cities such as Barcelona and Paris have already tried this model with good results."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why are some residents worried?", "options": ["noise and litter", "the cost", "children's safety on the roads"], "answer": 0 },
+    { "type": "choice", "q": "\"Flats are sold\" =", "options": ["Se venden pisos.", "Se vende pisos.", "Son vende pisos."], "answer": 0 },
+    { "type": "gap", "q": "El puente fue ___ por el alcalde. (inaugurar, participle)", "answer": "inaugurado" },
+    { "type": "gap", "q": "___ la policía, no hubo heridos. (according to)", "answer": "según" },
+    { "type": "match", "pairs": [["el titular", "headline"], ["la medida", "measure"], ["la encuesta", "survey"], ["polémico", "controversial"]] },
+    { "type": "order", "answer": "La medida fue aprobada ayer por el ayuntamiento.", "en": "The measure was approved yesterday by the council." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a short news item (120–150 words) about something that happened in your town or workplace, real or invented. Include a headline.",
+    "checklist": [
+      "I answered who, what, when, where and why",
+      "I used the passive with se and with ser + participle at least once each",
+      "I used según + a source"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Los ladrones fueron ___ ayer.", "options": ["detenidos", "detenido", "detienen"], "answer": 0 },
+    { "type": "gap", "q": "Se ___ 200 viviendas el año que viene. (construir, future)", "answer": "construirán" },
+    { "type": "choice", "q": "\"The library was opened on Monday\" =", "options": ["La biblioteca fue inaugurada el lunes.", "La biblioteca fue inaugurado el lunes.", "La biblioteca se fue inaugurada el lunes."], "answer": 0 },
+    { "type": "gap", "q": "La noticia ha sido bien ___ por los vecinos. (recibir, participle)", "answer": "recibida" },
+    { "type": "order", "answer": "Se han plantado mil árboles en el barrio.", "en": "A thousand trees have been planted in the neighbourhood." }
+  ]
+}

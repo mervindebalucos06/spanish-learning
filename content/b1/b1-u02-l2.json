@@ -1,0 +1,87 @@
+{
+  "id": "b1-u02-l2",
+  "title": "Yo en tu lugar…",
+  "goals": [
+    "I can give advice with the conditional",
+    "I can use yo que tú, yo en tu lugar, deberías, podrías",
+    "I can answer a letter asking for advice"
+  ],
+  "vocab": [
+    { "es": "yo que tú", "en": "if I were you", "ex": "Yo que tú, hablaría con ella." },
+    { "es": "yo en tu lugar", "en": "in your place, if I were you", "ex": "Yo en tu lugar, no aceptaría." },
+    { "es": "deberías", "en": "you should", "ex": "Deberías descansar más." },
+    { "es": "podrías", "en": "you could", "ex": "Podrías pedir ayuda a tu jefe." },
+    { "es": "sería mejor", "en": "it would be better", "ex": "Sería mejor esperar un poco." },
+    { "es": "el consejo", "en": "piece of advice", "ex": "Te voy a dar un consejo." },
+    { "es": "aconsejar", "en": "to advise", "ex": "¿Qué me aconsejas?" },
+    { "es": "agobiado", "en": "overwhelmed, stressed", "ex": "Estoy agobiado con tanto trabajo." },
+    { "es": "el compañero de piso", "en": "flatmate", "ex": "Mi compañero de piso nunca limpia." },
+    { "es": "atreverse a", "en": "to dare to", "ex": "No me atrevo a decírselo." }
+  ],
+  "grammar": {
+    "title": "Giving advice with the conditional",
+    "explanation": [
+      "The conditional makes advice sound friendly. Deber in the conditional = should: Deberías dormir más. Poder in the conditional = could: Podrías hablar con él. Sería mejor / sería buena idea + infinitive.",
+      "To put yourself in the other person's position: Yo que tú + conditional, or Yo en tu lugar + conditional: Yo que tú, buscaría otro piso. With usted: Usted debería… / Yo en su lugar…",
+      "To ask for advice: ¿Qué harías tú? ¿Qué me aconsejas? ¿Tú qué harías en mi lugar?"
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["deberías + inf.", "Deberías ir al médico."],
+        ["podrías + inf.", "Podrías hablar con tu jefa."],
+        ["yo que tú + conditional", "Yo que tú, no le diría nada."],
+        ["yo en tu lugar + conditional", "Yo en tu lugar, buscaría otro trabajo."],
+        ["sería mejor + inf.", "Sería mejor esperar a mañana."]
+      ]
+    },
+    "examples": [
+      { "es": "Deberías dejar el móvil una hora antes de dormir.", "en": "You should put your phone down an hour before going to sleep." },
+      { "es": "Yo que tú, le diría la verdad.", "en": "If I were you, I'd tell him the truth." },
+      { "es": "¿Tú qué harías en mi lugar?", "en": "What would you do in my place?" },
+      { "es": "Sería buena idea hacer una lista de tareas.", "en": "It would be a good idea to make a to-do list." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Consultorio: «Mi compañero de piso no limpia nunca»",
+    "body": [
+      "Querida Marta: Comparto piso con un chico desde hace seis meses. Es simpático, pero nunca limpia nada. Deja los platos sucios en el fregadero durante días y no saca la basura. Yo trabajo muchas horas y llego a casa agobiada. No me atrevo a decirle nada porque no quiero discutir. ¿Qué harías tú en mi lugar? — Lucía, 27 años.",
+      "Querida Lucía: Te entiendo perfectamente. Muchas personas viven esta situación. Yo en tu lugar, no esperaría más: cuanto más tiempo pasa, más difícil es hablar.",
+      "Primero, deberías elegir un buen momento, un momento tranquilo para los dos, no justo después de ver la cocina sucia. Podrías empezar con algo positivo: «Me gusta vivir contigo, pero hay un tema que me preocupa».",
+      "Después, yo que tú, propondría una solución concreta: un cuadrante con las tareas de cada semana. Sería buena idea ponerlo en la nevera, donde los dos podéis verlo.",
+      "Y si no cambia nada en un mes… quizás deberías buscar otro compañero de piso. ¡Mucho ánimo! — Marta."
+    ],
+    "en": [
+      "Dear Marta: I've been sharing a flat with a guy for six months. He's nice, but he never cleans anything. He leaves the dirty dishes in the sink for days and doesn't take the rubbish out. I work long hours and get home stressed. I don't dare say anything to him because I don't want to argue. What would you do in my place? — Lucía, 27.",
+      "Dear Lucía: I understand you perfectly. Lots of people go through this. In your place, I wouldn't wait any longer: the more time passes, the harder it is to talk.",
+      "First, you should choose a good moment, a calm moment for both of you, not just after seeing the dirty kitchen. You could start with something positive: \"I like living with you, but there's something that worries me.\"",
+      "Then, if I were you, I'd suggest a concrete solution: a rota with each week's chores. It would be a good idea to put it on the fridge, where you can both see it.",
+      "And if nothing changes in a month… maybe you should look for another flatmate. Good luck! — Marta."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What concrete solution does Marta suggest?", "options": ["a weekly chore rota on the fridge", "hiring a cleaner", "moving out immediately"], "answer": 0 },
+    { "type": "choice", "q": "\"You should rest\" =", "options": ["Deberías descansar.", "Debías descansar.", "Deberás a descansar."], "answer": 0 },
+    { "type": "gap", "q": "Yo que tú, ___ con tu jefe. (hablar)", "answer": "hablaría" },
+    { "type": "gap", "q": "Sería ___ esperar hasta mañana. (better)", "answer": "mejor" },
+    { "type": "match", "pairs": [["el consejo", "piece of advice"], ["agobiado", "overwhelmed"], ["atreverse a", "to dare to"], ["aconsejar", "to advise"]] },
+    { "type": "order", "answer": "¿Tú qué harías en mi lugar?", "en": "What would you do in my place?" }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Answer this letter (120–150 words): \"I've been offered a better-paid job in another city, but all my friends and family live here. What should I do?\"",
+    "checklist": [
+      "I used deberías and podrías",
+      "I used yo que tú or yo en tu lugar + conditional",
+      "I organised my advice with primero, después, por último"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which sentence gives advice?", "options": ["Yo en tu lugar, iría al médico.", "Yo en tu lugar fui al médico.", "Yo voy al médico en tu lugar."], "answer": 0 },
+    { "type": "gap", "q": "___ hablar con ella antes de decidir. (poder, tú, conditional)", "answer": "podrías" },
+    { "type": "gap", "q": "Usted ___ dormir más. (deber, conditional)", "answer": "debería" },
+    { "type": "choice", "q": "\"What do you advise me?\" =", "options": ["¿Qué me aconsejas?", "¿Qué te aconsejo yo?", "¿Qué consejo me dar?"], "answer": 0 },
+    { "type": "order", "answer": "Yo que tú, buscaría otro piso.", "en": "If I were you, I'd look for another flat." }
+  ]
+}
