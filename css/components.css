@@ -358,6 +358,32 @@ fieldset.question .options { margin-top: .5rem; }
 .clip-transcript { margin-top: .3rem; background: var(--surface); }
 .accent-notice { margin-bottom: .75rem; }
 
+.writing-prompt { white-space: pre-line; line-height: 1.55; }
+.writing-points { margin: .25rem 0 0; padding-left: 1.2rem; line-height: 1.5; }
+.writing-options { margin: .5rem 0; }
+.writing-area { width: 100%; min-height: 12rem; resize: vertical; font: inherit; line-height: 1.55; padding: .7rem .8rem;
+  border: 1.5px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); }
+.writing-area:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-soft); }
+.writing-area[readonly] { background: var(--surface-2); }
+.word-count { margin-top: .4rem; font-size: .88rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.wc-under { color: var(--muted); }
+.wc-ok { color: var(--ok); }
+.wc-over { color: var(--almost); }
+.wc-ok::before { content: '✓ '; }
+.wc-over::before { content: '▲ '; }
+.selfcheck { scroll-margin-top: 130px; margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed var(--border); display: grid; gap: .75rem; }
+.selfcheck .notice.warn { margin: 0; padding: .6rem .8rem; border-radius: var(--radius-sm); border: 1px solid var(--almost); }
+.model-answer summary { cursor: pointer; font-weight: 600; padding: .3rem 0; }
+.model-answer .dele-text { margin-top: .4rem; }
+.rubric-crit { border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .5rem .7rem .6rem; margin: 0 0 .6rem; }
+.rubric-crit legend { font-weight: 600; padding: 0 .3rem; }
+.rubric-bands { display: grid; gap: .2rem; }
+.rubric-band { display: flex; gap: .5rem; align-items: flex-start; padding: .3rem .4rem; border-radius: 8px; cursor: pointer; line-height: 1.4; }
+.rubric-band:hover { background: var(--surface-2); }
+.rubric-band input { margin-top: .2rem; accent-color: var(--primary); }
+.rubric-band:has(input:checked) { background: var(--primary-soft); }
+.rubric-score { font-weight: 700; min-width: 1ch; }
+
 /* Speaking */
 .flashcard .phrase-prompt { font-size: clamp(1.2rem, 4.8vw, 1.6rem); line-height: 1.35; }
 .mic-btn { min-width: 10rem; font-size: 1.05rem; padding: .8rem 1.4rem; border-radius: 99px; }
