@@ -1,6 +1,7 @@
 import { group, test, eq, ok } from './harness.js';
 import { CONTENT, loadSets } from '../data/dele/index.js';
 import { DELE_CONFIG } from '../data/dele-config.js';
+import { countWords, wordStatus, WRITING_CRITERIA, SPEAKING_CRITERIA, MAX_BAND } from '../js/lib/dele-rubric.js';
 import { validateTask, validateListening, itemOffsets, scoreTask, accentsOf, parseClip, clipsOf } from '../js/lib/dele-tasks.js';
 
 const levels = Object.keys(CONTENT);
@@ -62,6 +63,44 @@ group('DELE content', () => {
       for (const c of clipsOf(tasks)) ok(parseClip(c).every(x => x.lang && x.text), 'every line has a voice');
     });
   }
+});
+
+group('DELE writing', () => {
+  for (const l of levels) for (const set of loaded[l]) {
+    const tasks = set.tests.writing;
+    if (!tasks) continue;
+    const cfg = DELE_CONFIG[l].tests.find(t => t.id === 'writing');
+    test(`${l} ${set.id} writing: structure and timing`, () => {
+      eq(tasks.length, cfg.tasks);
+      eq(tasks.reduce((n, t) => n + t.minutes, 0), cfg.minutes, 'task minutes add up to the test');
+    });
+    test(`${l} ${set.id} writing: prompts and sample answers`, () => {
+      for (const t of tasks) {
+        ok(t.id && t.title && t.prompt && t.minWords > 0 && t.maxWords > t.minWords, `${t.id}: fields`);
+        if (t.audio) eq(validateListening({ id: 'x', title: 'x', instructions: 'x', type: 'mc', audio: t.audio, items: [{ q: 'q', options: ['a', 'b', 'c'], answer: 0 }] }), []);
+        for (const o of t.options || [t]) {
+          ok(o.prompt && o.points?.length >= 3 && o.model, `${t.id}${o.id || ''}: prompt, points, model`);
+          const n = countWords(o.model);
+          ok(n >= t.minWords && n <= t.maxWords, `${t.id}${o.id || ''}: model has ${n} words, outside ${t.minWords}-${t.maxWords}`);
+        }
+        if (t.options) eq(new Set(t.options.map(o => o.id)).size, t.options.length, 'unique option ids');
+      }
+    });
+  }
+  test('countWords', () => {
+    eq(countWords(''), 0);
+    eq(countWords('  Hola, ¿qué tal?  Muy bien.'), 5);
+    eq(countWords('El 14 de marzo, n.º 45821'), 6);
+    eq(countWords('árbol niño pingüino'), 3);
+  });
+  test('wordStatus', () => {
+    eq([wordStatus(59, 60, 70), wordStatus(60, 60, 70), wordStatus(70, 60, 70), wordStatus(71, 60, 70)], ['under', 'ok', 'ok', 'over']);
+  });
+  test('rubric criteria', () => {
+    eq(WRITING_CRITERIA.map(c => c.id), ['task', 'coherence', 'accuracy', 'range']);
+    ok(SPEAKING_CRITERIA.some(c => c.id === 'fluency') && SPEAKING_CRITERIA.some(c => c.id === 'pronunciation'));
+    for (const c of SPEAKING_CRITERIA) eq(c.bands.length, MAX_BAND + 1, c.id);
+  });
 });
 
 group('DELE clips', () => {

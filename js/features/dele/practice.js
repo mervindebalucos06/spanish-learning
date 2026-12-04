@@ -7,6 +7,7 @@ import { loadSets, hasContent } from '../../../data/dele/index.js';
 import { autoTask } from './auto-task.js';
 import { countdown, stopwatch } from './timer.js';
 import { clipPlayer, accentNotice, stopClips } from './clip-player.js';
+import { writingMenu, writingRun } from './writing.js';
 
 const AUTO = ['reading', 'listening'];
 let cleanup = null;
@@ -23,7 +24,11 @@ export function mount(body, level, testId) {
   loadSets(level).then(sets => {
     const set = sets.find(s => s.tests[testId]);
     body.replaceChildren(back);
+    const again = () => { cleanup?.(); cleanup = null; body.replaceChildren(); mount(body, level, testId); };
     if (AUTO.includes(cfg.skill)) menu(body, level, cfg, set);
+    else if (cfg.skill === 'writing') writingMenu(body, level, cfg, set, i => writingRun(body, level, cfg, set, i, {
+      onQuit: again, onDone: again, setCleanup: fn => { cleanup?.(); cleanup = fn; },
+    }));
     else body.append(emptyState('Coming soon', 'This test type is being built.'));
   });
   return () => { cleanup?.(); cleanup = null; };
