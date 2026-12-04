@@ -15,6 +15,7 @@ const ROUTES = {
   reading: () => import('./features/reading.js'),
   calls: () => import('./features/calls.js'),
   dele: () => import('./features/dele.js'),
+  translate: () => import('./features/translate.js'),
   settings: () => import('./features/settings.js'),
   account: () => import('./features/account.js'),
   admin: () => import('./features/admin.js'),

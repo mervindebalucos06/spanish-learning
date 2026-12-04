@@ -564,3 +564,20 @@ a.lesson-link:hover { border-color: var(--primary); background: var(--primary-so
   .match-grid { grid-template-columns: 1fr; }
   .match-left { margin-top: .35rem; }
 }
+
+/* Translator */
+.tr-dir { display: flex; align-items: center; justify-content: center; gap: .75rem; font-weight: 800; }
+.tr-lang { min-width: 6.5rem; text-align: center; }
+.tr-swap { font-size: 1.3rem; border: 1px solid var(--border); }
+.tr-input { width: 100%; min-height: 110px; font-size: 1.05rem; }
+.tr-bar { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; }
+.tr-bar .btn { margin-left: auto; }
+.tr-result { font-size: 1.1rem; }
+.tr-result:empty { display: none; }
+.tr-result p { margin: 0 0 .35rem; }
+.tr-result { padding: .9rem 1rem; border-radius: 14px; background: var(--surface-2); }
+.tr-error { color: var(--bad); }
+.tr-actions { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+.tr-actions:empty { display: none; }
+.tr-listen { display: inline-flex; align-items: center; gap: .5rem; margin-right: auto; }
+@media (max-width: 899px) { .tr-hint { display: none; } }
