@@ -34,7 +34,7 @@ export function mount(root) {
   const totals = Object.values(activity).reduce((t, x) => ({ quizzes: t.quizzes + (x.quizzes || 0), readings: t.readings + (x.readings || 0) }), { quizzes: 0, readings: 0 });
 
   root.append(
-    h('div', { class: 'page-head' }, h('h1', {}, '¡Hola! Your progress'), h('p', {}, 'A2 → B2, one day at a time.')),
+    h('div', { class: 'page-head' }, h('h1', {}, '¡Hola! Your progress'), h('p', {}, 'A1 → C2, one day at a time.')),
 
     h('div', { class: 'card hero' },
       h('div', {},

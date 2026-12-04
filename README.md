@@ -1,4 +1,4 @@
-# ¡Hablemos! — Spanish practice, A2 → B2
+# ¡Hablemos! — Spanish practice, A1 → C2
 
 A static Spanish learning site: plain HTML, CSS and JavaScript, with no build step and no backend.
 Everything you do is saved in your browser's `localStorage`.
@@ -11,10 +11,13 @@ Everything you do is saved in your browser's `localStorage`.
   Flip or type mode, ES→EN / EN→ES / mixed. Add, edit and delete your own cards.
   Two decks: a General starter deck of 100 A2–B1 words, and a Call center deck of 62 terms. Review one deck or both.
   New cards are limited per day for each deck (20 by default; change it in Settings).
-- **Verb drills** in the present, preterite, imperfect, future, conditional and present subjunctive,
-  across 50 regular, stem-changing and irregular verbs. Includes full conjugation tables.
-- **Vocabulary by theme**: travel, work, food, emotions and daily routine, each with a 10-question quiz.
-- **Reading**: six graded passages (A2, A2+, B1). Tap any word for its translation and add it to your flashcards,
+- **Verb drills** in eleven tenses: present, preterite, imperfect, future, conditional, present subjunctive,
+  plus the advanced present perfect, pluperfect, imperfect subjunctive, future perfect and conditional perfect,
+  across 64 regular, stem-changing and irregular verbs (with irregular past participles). Includes full conjugation tables.
+- **Vocabulary by level**: 14 themes from A1 (greetings, family, colours and clothes) through B2 (environment, health)
+  to C1–C2 (society and politics, everyday and advanced idioms, formal and literary words), each with a 10-question quiz.
+  Filter by level.
+- **Reading**: 14 graded passages, two at each level from A1 to C2 (with A2+). Filter by level. Tap any word for its translation and add it to your flashcards,
   then answer the comprehension questions.
 - **Call Center Spanish** for bilingual agents, in neutral Latin American Spanish with *usted*:
   - **Phrases**: 72 phrases grouped by call stage (greeting, verification, hold/transfer, troubleshooting, billing, closing…), each with audio.
@@ -26,7 +29,7 @@ Everything you do is saved in your browser's `localStorage`.
 - **DELE Prep** for the Instituto Cervantes exams:
   - **Overview** of levels A1–C2 with each level's tests, timings and scoring rules (from `data/dele-config.js`),
     and a **placement quiz** to suggest a target level.
-  - **Practice** for A2, B1 and B2, with original content in the official task formats:
+  - **Practice** for every level from A1 to C2, with original content in the official task formats:
     - *Reading* and *listening*: auto-scored, numbered through the paper as in the exam. Recordings play twice
       using the device's voices; from B1, speakers come from several Spanish-speaking countries, and the page
       shows when an accent isn't installed and which voice played instead. Transcripts appear after checking.
@@ -34,11 +37,12 @@ Everything you do is saved in your browser's `localStorage`.
       rubric from the DELE criteria, and a sample answer for each prompt.
     - *Speaking*: preparation timer with notes, speaking timer, microphone recording to play back (kept in the tab,
       never uploaded or saved), examiner questions read aloud, and a self-check rubric including fluency and pronunciation.
-  - **Mock exam**: all four tests in order against the official times. The clock doesn't pause and survives a reload;
+  - **Mock exam**: all of the level's tests in order against the official times. The clock doesn't pause and survives a reload;
     expired tests are handed in automatically. Score out of 100; each group (reading + writing, listening + speaking)
-    needs at least 30 of 50. Writing and speaking scores come from the rubric or are entered by hand.
-  - A1, C1 and C2 have the overview and structure, ready for content. Exam figures marked ⚠ in the overview
-    could not be confirmed against the official guides and should be checked on examenes.cervantes.es.
+    needs its minimum (30 of 50 at A1–B2). Writing and speaking scores come from the rubric or are entered by hand.
+  - C1 and C2 use their combined formats: C1 tests reading with use of language and listening with use of language;
+    C2 combines use of language, reading and listening in one test, then integrated writing and speaking from source texts and audio.
+  - Exam figures marked ⚠ in the overview could not be confirmed against the official guides and should be checked on examenes.cervantes.es.
 - **Progress dashboard**: daily streak, cards reviewed per day, accuracy by tense, DELE scores by test (weakest test highlighted)
   with the latest mock by group, call center scores, and your Leitner boxes.
 
