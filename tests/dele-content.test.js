@@ -103,6 +103,27 @@ group('DELE writing', () => {
   });
 });
 
+group('DELE speaking', () => {
+  for (const l of levels) for (const set of loaded[l]) {
+    const tasks = set.tests.speaking;
+    if (!tasks) continue;
+    const cfg = DELE_CONFIG[l].tests.find(t => t.id === 'speaking');
+    test(`${l} ${set.id} speaking: structure and timing`, () => {
+      eq(tasks.length, cfg.tasks);
+      eq(tasks.reduce((n, t) => n + t.prep, 0), cfg.prep, 'preparation minutes match the exam');
+      ok(tasks.reduce((n, t) => n + t.speak, 0) <= cfg.minutes, 'speaking time fits the exam');
+    });
+    test(`${l} ${set.id} speaking: prompts`, () => {
+      for (const t of tasks) {
+        ok(t.id && t.title && t.prompt && t.speak > 0 && t.prep >= 0, `${t.id}: fields`);
+        ok(t.points?.length >= 2 && t.tips?.length >= 3, `${t.id}: points and tips`);
+        if (t.examiner) ok(t.examiner.length >= 2 && /^es-[A-Z]{2}$/.test(t.voice || ''), `${t.id}: examiner questions and voice`);
+      }
+      eq(new Set(tasks.map(t => t.id)).size, tasks.length);
+    });
+  }
+});
+
 group('DELE clips', () => {
   test('parseClip: speakers, continuation lines', () => {
     const clip = { speakers: { A: ['es-AR', 0], B: ['es-ES', 1] }, script: 'A: Hola.\nB: ¿Qué tal?\nBien, gracias.\n\nA: Chau.' };

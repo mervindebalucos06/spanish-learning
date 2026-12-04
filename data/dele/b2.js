@@ -2,6 +2,7 @@
 // mc items: answer = index of the correct option. match items: answer = option id.
 import { LISTENING } from './b2-listening.js';
 import { WRITING } from './writing.js';
+import { SPEAKING } from './speaking.js';
 
 export const SETS = [{
   id: 'b2-1',
@@ -120,5 +121,6 @@ Si tuviera que dar un consejo a alguien que [33] en mi situación, le diría que
     ],
     listening: LISTENING,
     writing: WRITING.B2,
+    speaking: SPEAKING.B2,
   },
 }];

@@ -2,6 +2,7 @@
 // mc items: answer = index of the correct option. match items: answer = option id.
 import { LISTENING } from './a2-listening.js';
 import { WRITING } from './writing.js';
+import { SPEAKING } from './speaking.js';
 
 export const SETS = [{
   id: 'a2-1',
@@ -96,5 +97,6 @@ Los vecinos mayores están encantados. «Antes el pueblo estaba muy triste. Ahor
     ],
     listening: LISTENING,
     writing: WRITING.A2,
+    speaking: SPEAKING.A2,
   },
 }];
