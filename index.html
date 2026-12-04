@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Hablemos — Spanish practice</title>
   <meta name="description" content="Spanish practice from A2 to B2: flashcards, verb drills, themed vocabulary and graded reading.">
-  <meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141416" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f4f2fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f0d17" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>¡</text></svg>">
   <script>
     // Apply the saved theme before first paint to avoid a flash.
@@ -15,12 +15,15 @@
       if (s.theme === 'light' || s.theme === 'dark') document.documentElement.dataset.theme = s.theme;
     } catch (e) {}
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="#/">¡Hablemos!</a>
+    <a class="brand" href="#/" aria-label="¡Hablemos! home"><span class="brand-mark" aria-hidden="true">¡</span><span>Hablemos</span></a>
     <nav class="nav" aria-label="Main">
       <a href="#/" data-route=""><span class="nav-icon" aria-hidden="true">◎</span><span>Progress</span></a>
       <a href="#/flashcards" data-route="flashcards"><span class="nav-icon" aria-hidden="true">▤</span><span>Cards</span></a>

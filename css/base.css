@@ -1,42 +1,50 @@
 /* ---------- Theme tokens ---------- */
 :root {
-  --bg: #f7f6f3;
+  --bg: #f4f2fb;
   --surface: #ffffff;
-  --surface-2: #f0efeb;
-  --text: #1c1c1e;
-  --muted: #6a6a70;
-  --border: #e3e1dc;
-  --primary: #c2410c;
-  --primary-hover: #a3360a;
-  --primary-soft: #fdeee6;
-  --chart: #c2410c;          /* data marks; validated vs #fff */
+  --surface-2: #efecf9;
+  --text: #1b1530;
+  --muted: #645e7d;
+  --border: #e2ddf2;
+  --primary: #6c47ff;
+  --primary-hover: #5a35f0;
+  --primary-press: #4a28d6;  /* the 3D edge under primary buttons */
+  --primary-soft: #ece7ff;
+  --chart: #6c47ff;          /* data marks; 5.2:1 vs #fff */
   --on-primary: #ffffff;
+  --hero-from: #6c47ff;
+  --hero-to: #c13cf0;
   --ok: #15803d;
-  --ok-soft: #e7f6ec;
+  --ok-soft: #e5f6ea;
   --almost: #a16207;
   --almost-soft: #fdf4dc;
   --bad: #b91c1c;
   --bad-soft: #fdecec;
   --focus: #2563eb;
-  --shadow: 0 1px 2px rgba(0,0,0,.04), 0 2px 8px rgba(0,0,0,.05);
-  --radius: 14px;
-  --radius-sm: 9px;
-  --nav-h: 64px;
+  --shadow: 0 1px 2px rgba(40,20,110,.05), 0 6px 20px rgba(40,20,110,.06);
+  --radius: 20px;
+  --radius-sm: 14px;
+  --nav-h: 66px;
+  --sidebar-w: 248px;
+  --sticky-top: 62px;        /* height of the mobile top bar */
   color-scheme: light;
 }
 
 :root[data-theme="dark"] {
-  --bg: #141416;
-  --surface: #1d1d21;
-  --surface-2: #26262b;
-  --text: #ececf0;
-  --muted: #a0a0a8;
-  --border: #33333a;
-  --primary: #fb8b52;
-  --primary-hover: #fda274;
-  --primary-soft: #3a2419;
-    --chart: #ee7533;        /* data marks; validated vs #1d1d21 */
-  --on-primary: #1a1006;
+  --bg: #0f0d17;
+  --surface: #1a1726;
+  --surface-2: #241f35;
+  --text: #efedf7;
+  --muted: #a7a1bf;
+  --border: #322c47;
+  --primary: #a48dff;
+  --primary-hover: #b9a7ff;
+  --primary-press: #6f55d9;
+  --primary-soft: #2a2346;
+  --chart: #9a82ff;
+  --on-primary: #140d2e;
+  --hero-from: #5b36ea;
+  --hero-to: #a12fcf;
   --ok: #4ade80;
   --ok-soft: #15301f;
   --almost: #fbbf24;
@@ -50,17 +58,20 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #141416;
-    --surface: #1d1d21;
-    --surface-2: #26262b;
-    --text: #ececf0;
-    --muted: #a0a0a8;
-    --border: #33333a;
-    --primary: #fb8b52;
-    --primary-hover: #fda274;
-    --primary-soft: #3a2419;
-    --chart: #ee7533;        /* data marks; validated vs #1d1d21 */
-    --on-primary: #1a1006;
+    --bg: #0f0d17;
+    --surface: #1a1726;
+    --surface-2: #241f35;
+    --text: #efedf7;
+    --muted: #a7a1bf;
+    --border: #322c47;
+    --primary: #a48dff;
+    --primary-hover: #b9a7ff;
+    --primary-press: #6f55d9;
+    --primary-soft: #2a2346;
+    --chart: #9a82ff;
+    --on-primary: #140d2e;
+    --hero-from: #5b36ea;
+    --hero-to: #a12fcf;
     --ok: #4ade80;
     --ok-soft: #15301f;
     --almost: #fbbf24;
@@ -81,7 +92,7 @@ html { -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   font-size: 16px;
   line-height: 1.5;
   background: var(--bg);
@@ -89,10 +100,10 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4 { line-height: 1.2; margin: 0 0 .5em; }
-h1 { font-size: 1.6rem; letter-spacing: -.01em; }
-h2 { font-size: 1.25rem; }
-h3 { font-size: 1.05rem; }
+h1, h2, h3, h4 { line-height: 1.2; margin: 0 0 .5em; font-weight: 800; }
+h1 { font-size: 1.9rem; letter-spacing: -.02em; }
+h2 { font-size: 1.3rem; letter-spacing: -.01em; }
+h3 { font-size: 1.08rem; }
 p { margin: 0 0 1em; }
 a { color: var(--primary); }
 
@@ -105,77 +116,111 @@ a { color: var(--primary); }
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
 }
 
-/* ---------- Layout ---------- */
+/* ---------- Layout: top bar (mobile) / sidebar (desktop) ---------- */
 .topbar {
   position: sticky; top: 0; z-index: 20;
   display: flex; align-items: center; gap: 1rem;
   padding: .6rem max(1rem, env(safe-area-inset-left));
-  background: color-mix(in srgb, var(--bg) 88%, transparent);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: var(--bg);
   border-bottom: 1px solid var(--border);
 }
 
 .brand {
-  font-weight: 800; font-size: 1.15rem; text-decoration: none; color: var(--text);
+  display: inline-flex; align-items: center; gap: .6rem;
+  font-weight: 900; font-size: 1.25rem; text-decoration: none; color: var(--text);
   letter-spacing: -.02em;
+}
+.brand-mark {
+  display: inline-grid; place-items: center; width: 38px; height: 38px; flex: none;
+  border-radius: 12px; color: #fff; font-size: 1.3rem; font-weight: 900;
+  background: linear-gradient(135deg, var(--hero-from), var(--hero-to));
+  box-shadow: 0 3px 0 var(--primary-press);
 }
 
 .topbar-actions { margin-left: auto; display: flex; gap: .25rem; }
 
 .icon-btn {
   display: inline-grid; place-items: center;
-  width: 40px; height: 40px; border-radius: 50%;
+  width: 42px; height: 42px; border-radius: 12px;
   border: none; background: transparent; color: var(--text);
   font-size: 1.15rem; cursor: pointer; text-decoration: none;
 }
 .icon-btn:hover { background: var(--surface-2); }
 
+/* Each section has its own colour, shown on its icon tile */
+.nav a { --tint: var(--primary); }
+.nav a[data-route=""]           { --tint: #7c4dff; }
+.nav a[data-route="flashcards"] { --tint: #f2711c; }
+.nav a[data-route="verbs"]      { --tint: #16a34a; }
+.nav a[data-route="vocab"]      { --tint: #2f7cf6; }
+.nav a[data-route="reading"]    { --tint: #e0407b; }
+.nav a[data-route="calls"]      { --tint: #0d9488; }
+.nav a[data-route="dele"]       { --tint: #d97706; }
+
 .nav { display: flex; gap: .25rem; }
 .nav a {
-  display: flex; align-items: center; gap: .4rem;
-  padding: .45rem .8rem; border-radius: 999px;
-  color: var(--muted); text-decoration: none; font-weight: 600; font-size: .95rem;
+  display: flex; align-items: center; gap: .75rem;
+  padding: .45rem .6rem; border-radius: 14px;
+  color: var(--muted); text-decoration: none; font-weight: 700; font-size: 1rem;
+  transition: background .12s, color .12s;
 }
 .nav a:hover { color: var(--text); background: var(--surface-2); }
-.nav a.active { color: var(--primary); background: var(--primary-soft); }
-.nav-icon { font-size: 1rem; }
-/* Seven links: tighten them on narrow desktops before the bottom bar takes over */
-@media (max-width: 1060px) and (min-width: 761px) {
-  .nav a { padding: .45rem .55rem; font-size: .9rem; gap: .3rem; }
+.nav a.active { color: var(--text); background: var(--primary-soft); }
+.nav-icon {
+  display: inline-grid; place-items: center; width: 34px; height: 34px; flex: none;
+  border-radius: 11px; font-size: 1.05rem; line-height: 1;
+  background: color-mix(in srgb, var(--tint) 15%, transparent); color: var(--tint);
+  transition: background .12s, color .12s;
 }
-@media (max-width: 900px) and (min-width: 761px) {
-  .nav .nav-icon { display: none; }
-}
+.nav a.active .nav-icon { background: var(--tint); color: #fff; }
 
 main {
-  max-width: 760px;
+  max-width: 880px;
   margin: 0 auto;
-  padding: 1.25rem 1rem 3rem;
+  padding: 1.5rem 1rem 3rem;
   outline: none;
 }
 
-/* Mobile: nav becomes a bottom tab bar */
-@media (max-width: 760px) {
-  /* backdrop-filter would make the header the containing block of the
-     fixed nav, pinning the "bottom" bar to the header instead of the screen. */
-  .topbar { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--bg); }
+/* Desktop: the header becomes a fixed left sidebar */
+@media (min-width: 900px) {
+  :root { --sticky-top: 0px; }
+  body { padding-left: var(--sidebar-w); }
+  .topbar {
+    position: fixed; inset: 0 auto 0 0; width: var(--sidebar-w);
+    flex-direction: column; align-items: stretch; gap: 1.5rem;
+    padding: 1.4rem .9rem 1rem;
+    background: var(--surface); border-bottom: none; border-right: 1px solid var(--border);
+    overflow-y: auto;
+  }
+  .brand { padding: 0 .4rem; }
+  .nav { flex-direction: column; gap: .2rem; }
+  .topbar-actions { margin: auto 0 0; padding-top: .75rem; border-top: 1px solid var(--border); }
+  main { padding: 2.25rem 2rem 4rem; }
+}
+
+/* Mobile and tablet: nav becomes a bottom tab bar */
+@media (max-width: 899px) {
   .nav {
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
     height: calc(var(--nav-h) + env(safe-area-inset-bottom));
-    padding-bottom: env(safe-area-inset-bottom);
+    padding: 0 .25rem env(safe-area-inset-bottom);
     background: var(--surface);
     border-top: 1px solid var(--border);
     gap: 0;
   }
   .nav a {
-    flex: 1; flex-direction: column; justify-content: center; gap: 2px;
-    border-radius: 0; font-size: .72rem; padding: .3rem 0; min-width: 0;
+    flex: 1; flex-direction: column; justify-content: center; gap: 3px;
+    border-radius: 0; font-size: .7rem; padding: .3rem 0; min-width: 0;
   }
   .nav a span:last-child { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .nav a.active { background: transparent; }
-  .nav-icon { font-size: 1.25rem; line-height: 1; }
+  .nav a:hover, .nav a.active { background: transparent; }
+  .nav a.active { color: var(--text); }
+  .nav-icon { width: 32px; height: 28px; border-radius: 10px; font-size: 1rem; }
   main { padding-bottom: calc(var(--nav-h) + 2rem + env(safe-area-inset-bottom)); }
   /* Keep focused buttons (e.g. "Next") clear of the fixed bottom bar and the sticky header. */
   html { scroll-padding-bottom: calc(var(--nav-h) + 1rem + env(safe-area-inset-bottom)); scroll-padding-top: 70px; }
+}
+@media (max-width: 400px) {
+  .brand { font-size: 1.1rem; }
+  .nav-icon { width: 28px; }
 }
