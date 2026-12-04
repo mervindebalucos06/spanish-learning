@@ -1,0 +1,90 @@
+{
+  "id": "b2-u07-l3",
+  "title": "Un debate",
+  "goals": [
+    "I can challenge and qualify other people's arguments",
+    "I can use no es que + subjunctive, lo que pasa es que and matizar",
+    "I can keep a debate polite even when I disagree strongly"
+  ],
+  "vocab": [
+    { "es": "matizar", "en": "to qualify, to nuance", "ex": "Me gustaría matizar lo que has dicho." },
+    { "es": "rebatir", "en": "to refute", "ex": "Es difícil rebatir ese argumento." },
+    { "es": "no es que", "en": "it's not that", "ex": "No es que no quiera, es que no puedo." },
+    { "es": "lo que pasa es que", "en": "the thing is that", "ex": "Lo que pasa es que es muy caro." },
+    { "es": "hasta cierto punto", "en": "up to a point", "ex": "Tienes razón hasta cierto punto." },
+    { "es": "dicho esto", "en": "having said that", "ex": "Dicho esto, hay que actuar." },
+    { "es": "en eso discrepo", "en": "I disagree on that", "ex": "En eso discrepo contigo." },
+    { "es": "con todos mis respetos", "en": "with all due respect", "ex": "Con todos mis respetos, no es así." },
+    { "es": "el dato", "en": "piece of data, figure", "ex": "Ese dato no es correcto." },
+    { "es": "el impuesto", "en": "tax", "ex": "Proponen un impuesto sobre los vuelos." }
+  ],
+  "grammar": {
+    "title": "Debating: refuting and qualifying",
+    "explanation": [
+      "To qualify (matizar) someone's view: Tienes razón hasta cierto punto, pero… / Estoy de acuerdo en lo esencial; sin embargo… / Dicho esto,… To refute: No es cierto que + subjunctive / Eso no es del todo así / En eso discrepo / Con todos mis respetos,…",
+      "No es que + subjunctive, sino que / es que + indicative corrects an interpretation: No es que esté en contra, es que no me parece suficiente. Lo que pasa es que + indicative introduces the real reason: Lo que pasa es que nadie quiere pagar más.",
+      "To ask for evidence: ¿En qué te basas? ¿De dónde sacas ese dato? To keep your turn: Déjame terminar. Ahora voy a eso."
+    ],
+    "table": {
+      "head": ["function", "expression"],
+      "rows": [
+        ["partly agree", "Hasta cierto punto sí, pero…"],
+        ["qualify", "Me gustaría matizar una cosa…"],
+        ["correct a misunderstanding", "No es que + subj., es que + ind."],
+        ["refute", "No es cierto que + subj. / En eso discrepo."],
+        ["ask for evidence", "¿En qué te basas?"],
+        ["keep the turn", "Déjame terminar, por favor."]
+      ]
+    },
+    "examples": [
+      { "es": "No es que no me importe el planeta, es que no puedo pagar un coche eléctrico.", "en": "It's not that I don't care about the planet, it's that I can't afford an electric car." },
+      { "es": "No es cierto que los impuestos verdes perjudiquen solo a los pobres.", "en": "It isn't true that green taxes only harm the poor." },
+      { "es": "Tienes razón hasta cierto punto; dicho esto, hay que hacer algo.", "en": "You're right up to a point; having said that, something must be done." },
+      { "es": "¿En qué te basas para decir eso?", "en": "What are you basing that on?" }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Debate: ¿un impuesto a los vuelos cortos?",
+    "lines": [
+      { "who": "Moderador", "es": "Hoy debatimos sobre una propuesta: aplicar un impuesto a los vuelos de menos de 500 kilómetros si hay alternativa en tren. Laura, usted está a favor." },
+      { "who": "Laura", "es": "Sí. Un vuelo corto contamina mucho más por pasajero que el tren. Si el avión fuera más caro, mucha gente elegiría el tren." },
+      { "who": "Diego", "es": "Me gustaría matizar eso. No es que esté en contra de proteger el medio ambiente, es que este impuesto lo pagarían sobre todo las familias con menos dinero." },
+      { "who": "Laura", "es": "Con todos mis respetos, eso no es del todo así. Los que más vuelan son las personas con más ingresos, y los viajes de negocios." },
+      { "who": "Diego", "es": "¿En qué se basa?" },
+      { "who": "Laura", "es": "En varios estudios europeos. Un porcentaje pequeño de la población hace la mayoría de los vuelos." },
+      { "who": "Diego", "es": "Tiene razón hasta cierto punto. Lo que pasa es que en muchas zonas el tren es carísimo o tarda el triple. Primero habría que mejorar el tren." },
+      { "who": "Laura", "es": "En eso estamos de acuerdo. Dicho esto, el dinero del impuesto podría usarse precisamente para eso." },
+      { "who": "Diego", "es": "Si se garantizara que se usa para el tren, me lo pensaría. Pero no es cierto que eso ocurra siempre." },
+      { "who": "Moderador", "es": "Parece que hay más puntos en común de lo que parecía. Gracias a los dos." }
+    ],
+    "en": [
+      "Moderator: Today we're debating a proposal: taxing flights under 500 kilometres where there's a train alternative. Laura, you're in favour. — Laura: Yes. A short flight pollutes much more per passenger than the train. If flying were more expensive, many people would choose the train. — Diego: I'd like to qualify that. It's not that I'm against protecting the environment, it's that this tax would be paid mainly by families with less money. — Laura: With all due respect, that's not quite right. The people who fly most are those with higher incomes, and business travellers. — Diego: What are you basing that on?",
+      "Laura: On several European studies. A small percentage of the population takes most flights. — Diego: You're right up to a point. The thing is that in many areas the train is very expensive or takes three times as long. First the train would need improving. — Laura: We agree on that. Having said that, the tax money could be used precisely for that. — Diego: If it were guaranteed to be used for trains, I'd think about it. But it isn't true that that always happens. — Moderator: It seems there's more common ground than it appeared. Thank you both."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does Diego say must come first?", "options": ["improving the train", "taxing all flights", "banning business trips"], "answer": 0 },
+    { "type": "choice", "q": "No es que no ___, es que no puedo.", "options": ["quiera", "quiero", "querer"], "answer": 0 },
+    { "type": "gap", "q": "No es cierto que el impuesto ___ a los pobres. (perjudicar)", "answer": "perjudique" },
+    { "type": "gap", "q": "Tienes razón hasta cierto ___.", "answer": "punto" },
+    { "type": "match", "pairs": [["matizar", "to qualify"], ["rebatir", "to refute"], ["dicho esto", "having said that"], ["en eso discrepo", "I disagree on that"]] },
+    { "type": "order", "answer": "Lo que pasa es que el tren es muy caro.", "en": "The thing is that the train is very expensive." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Choose one: a tax on short flights, banning cars from city centres, or a meat-free day in schools. Argue one side for a minute, then answer three objections.",
+    "checklist": [
+      "I qualified an argument with hasta cierto punto or me gustaría matizar",
+      "I used no es que + subjunctive and lo que pasa es que + indicative",
+      "I refuted politely with con todos mis respetos or no es cierto que"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "No es que ___ en contra, es que no me convence.", "options": ["esté", "estoy", "estuve"], "answer": 0 },
+    { "type": "gap", "q": "Lo que ___ es que nadie quiere pagar más.", "answer": "pasa" },
+    { "type": "choice", "q": "Asking for evidence:", "options": ["¿En qué te basas?", "¿Qué te basas?", "¿Dónde te basas?"], "answer": 0 },
+    { "type": "gap", "q": "Con todos mis ___, eso no es así.", "answer": "respetos" },
+    { "type": "order", "answer": "Me gustaría matizar lo que has dicho.", "en": "I'd like to qualify what you've said." }
+  ]
+}

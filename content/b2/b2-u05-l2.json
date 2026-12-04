@@ -1,0 +1,89 @@
+{
+  "id": "b2-u05-l2",
+  "title": "Se venden pisos",
+  "goals": [
+    "I can use the passive se with correct agreement",
+    "I can use impersonal se for general statements about people",
+    "I can understand ads, rules and descriptions of customs"
+  ],
+  "vocab": [
+    { "es": "se vende", "en": "for sale", "ex": "Se vende piso céntrico." },
+    { "es": "se alquila", "en": "for rent", "ex": "Se alquilan habitaciones." },
+    { "es": "se busca", "en": "wanted", "ex": "Se busca camarero con experiencia." },
+    { "es": "se habla", "en": "is spoken", "ex": "Aquí se habla inglés." },
+    { "es": "se dice", "en": "it is said, people say", "ex": "Se dice que va a subir el alquiler." },
+    { "es": "se vive bien", "en": "life is good", "ex": "En esta ciudad se vive muy bien." },
+    { "es": "se ruega", "en": "please (formal sign)", "ex": "Se ruega silencio." },
+    { "es": "la costumbre", "en": "custom", "ex": "Es una costumbre muy antigua." },
+    { "es": "la sobremesa", "en": "after-meal conversation", "ex": "La sobremesa puede durar horas." },
+    { "es": "brindar", "en": "to toast", "ex": "Se brinda con cava." }
+  ],
+  "grammar": {
+    "title": "Passive se and impersonal se",
+    "explanation": [
+      "Passive se: se + verb in the 3rd person, agreeing with the thing: Se vende piso / Se venden pisos. Se construyó un puente / Se construyeron dos puentes. It's the most natural passive in Spanish when we don't say who does the action.",
+      "Impersonal se: se + verb in the 3rd person singular, without a subject, for general statements about people: En España se cena tarde. Aquí se vive bien. Se está mejor en casa. With a person as object, use a and a singular verb: Se busca a los responsables.",
+      "Signs and ads use se constantly: Se prohíbe fumar, Se ruega silencio, Se habla español, Se alquila. With se, there's no por + agent."
+    ],
+    "table": {
+      "head": ["type", "example"],
+      "rows": [
+        ["passive se, singular", "Se vende coche."],
+        ["passive se, plural", "Se venden coches."],
+        ["impersonal se", "En verano se duerme la siesta."],
+        ["impersonal se + a + person", "Se entrevistó a los candidatos."],
+        ["sign", "Se ruega no tocar."]
+      ]
+    },
+    "examples": [
+      { "es": "En Navidad se comen doce uvas a medianoche.", "en": "At New Year twelve grapes are eaten at midnight." },
+      { "es": "Se dice que el restaurante va a cerrar.", "en": "People say the restaurant is going to close." },
+      { "es": "En este pueblo se vive muy tranquilo.", "en": "Life in this village is very quiet." },
+      { "es": "Se necesitan voluntarios para el festival.", "en": "Volunteers are needed for the festival." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Guía para sobrevivir a una comida familiar en España",
+    "body": [
+      "Si te invitan a una comida familiar en España, hay algunas cosas que conviene saber.",
+      "Primero, el horario. Normalmente se come entre las dos y las tres, y no se sirve nada antes sin un aperitivo: unas aceitunas, un poco de jamón, algo de queso. No se debe llegar con las manos vacías: se suele llevar vino, un postre o flores.",
+      "En la mesa se habla mucho y en voz alta. No es que la gente esté discutiendo, es simplemente que se habla así. Se interrumpe con frecuencia y se considera normal.",
+      "La comida es abundante y se espera que repitas. Si dices que no quieres más, se insistirá al menos dos veces. Se recomienda dejar un poco en el plato al final para que entiendan que estás lleno.",
+      "Después del café llega la sobremesa: se queda uno sentado charlando durante horas. En algunas casas se juega a las cartas y en otras se ve el fútbol. Lo que no se hace es levantarse e irse corriendo: eso se considera de mala educación.",
+      "Y si es una celebración especial, se brinda con cava al final. ¡Salud!"
+    ],
+    "en": [
+      "If you're invited to a family meal in Spain, there are a few things it's good to know.",
+      "First, the timing. Lunch is usually eaten between two and three, and nothing is served before without an aperitif: some olives, a bit of ham, some cheese. You shouldn't arrive empty-handed: people usually bring wine, a dessert or flowers.",
+      "At the table people talk a lot and loudly. It's not that they're arguing, it's just how people talk. Interrupting is frequent and considered normal.",
+      "The food is plentiful and you're expected to have seconds. If you say you don't want any more, they'll insist at least twice. It's advisable to leave a little on your plate at the end so they understand you're full.",
+      "After coffee comes the sobremesa: you stay sitting and chatting for hours. In some homes people play cards and in others they watch football. What isn't done is getting up and rushing off: that's considered rude.",
+      "And if it's a special celebration, a toast is made with cava at the end. Cheers!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What should you do to show you're full?", "options": ["leave a little on your plate", "say no once", "stand up"], "answer": 0 },
+    { "type": "choice", "q": "Se ___ habitaciones.", "options": ["alquilan", "alquila", "alquilamos"], "answer": 0 },
+    { "type": "gap", "q": "En España se ___ tarde. (cenar)", "answer": "cena" },
+    { "type": "gap", "q": "Se ___ camareros con experiencia. (buscar)", "answer": "buscan" },
+    { "type": "match", "pairs": [["Se vende", "For sale"], ["Se alquila", "For rent"], ["Se ruega silencio", "Please be quiet"], ["Se busca", "Wanted"]] },
+    { "type": "order", "answer": "En Navidad se comen doce uvas.", "en": "At New Year twelve grapes are eaten." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a guide to a social custom in your country (a meal, a wedding, a celebration) for a Spanish-speaking visitor (160–190 words).",
+    "checklist": [
+      "I used the passive se with correct agreement (se come / se comen)",
+      "I used the impersonal se for general statements",
+      "I used se considera, se suele or se recomienda"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Se ___ voluntarios para el festival.", "options": ["necesitan", "necesita", "necesitamos"], "answer": 0 },
+    { "type": "gap", "q": "Aquí se ___ inglés y francés. (hablar)", "answer": "hablan" },
+    { "type": "choice", "q": "\"People say he's leaving\" =", "options": ["Se dice que se va.", "Se dicen que se va.", "Es dicho que se va."], "answer": 0 },
+    { "type": "gap", "q": "Se entrevistó ___ los candidatos.", "answer": "a" },
+    { "type": "order", "answer": "En este pueblo se vive muy bien.", "en": "Life in this village is very good." }
+  ]
+}

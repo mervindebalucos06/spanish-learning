@@ -1,0 +1,85 @@
+{
+  "id": "b2-u08-l1",
+  "title": "Redes sociales",
+  "goals": [
+    "I can talk about social media with precise vocabulary",
+    "I can use verbs of change: hacerse, volverse, ponerse, convertirse en, quedarse",
+    "I can describe how a person or a post changed"
+  ],
+  "vocab": [
+    { "es": "hacerse viral", "en": "to go viral", "ex": "El vídeo se hizo viral en horas." },
+    { "es": "el seguidor", "en": "follower", "ex": "Tiene un millón de seguidores." },
+    { "es": "publicar", "en": "to post, to publish", "ex": "Publicó una foto de sus vacaciones." },
+    { "es": "compartir", "en": "to share", "ex": "Compartieron el vídeo miles de veces." },
+    { "es": "el influencer", "en": "influencer", "ex": "Muchas marcas pagan a influencers." },
+    { "es": "las críticas", "en": "criticism", "ex": "Recibió muchas críticas por su comentario." },
+    { "es": "el acoso", "en": "harassment, bullying", "ex": "El acoso en redes es un problema grave." },
+    { "es": "la privacidad", "en": "privacy", "ex": "Hay que proteger la privacidad." },
+    { "es": "desconectarse", "en": "to unplug", "ex": "Decidió desconectarse un mes." },
+    { "es": "el algoritmo", "en": "algorithm", "ex": "El algoritmo decide lo que ves." }
+  ],
+  "grammar": {
+    "title": "Verbs of change",
+    "explanation": [
+      "Spanish has several verbs for \"to become\". Ponerse + adjective: a temporary change in mood, appearance or state (Se puso nervioso, Se puso rojo). Quedarse + adjective: a result, often after an event (Se quedó sorprendido, Se quedó sin trabajo, Se quedó ciego).",
+      "Volverse + adjective: a deep, often unexpected change in character (Se ha vuelto muy desconfiado). Hacerse + noun or adjective: a change through effort or over time (Se hizo médico, Se hizo famosa, Se hizo viral). Convertirse en + noun: a total transformation (Se convirtió en un fenómeno). Llegar a ser + noun: to reach a position after effort (Llegó a ser directora)."
+    ],
+    "table": {
+      "head": ["verb", "type of change", "example"],
+      "rows": [
+        ["ponerse + adj.", "temporary, sudden", "Se puso muy contenta."],
+        ["quedarse + adj.", "result of an event", "Se quedó sin palabras."],
+        ["volverse + adj.", "deep change of character", "Se volvió muy desconfiado."],
+        ["hacerse + n. / adj.", "gradual, often voluntary", "Se hizo famoso en YouTube."],
+        ["convertirse en + n.", "total transformation", "El vídeo se convirtió en un meme."],
+        ["llegar a ser + n.", "reaching a goal", "Llegó a ser ministra."]
+      ]
+    },
+    "examples": [
+      { "es": "Cuando vio los comentarios, se puso muy triste.", "en": "When she saw the comments, she got very upset." },
+      { "es": "Desde que es famoso, se ha vuelto muy arrogante.", "en": "Since he became famous, he's become very arrogant." },
+      { "es": "Su receta de tortilla se hizo viral en una semana.", "en": "Her omelette recipe went viral in a week." },
+      { "es": "Se quedó sin seguidores después de la polémica.", "en": "He lost his followers after the controversy." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "De la noche a la mañana",
+    "body": [
+      "Hace dos años, Valeria Ruiz era una profesora de matemáticas de Guadalajara (México) con 300 seguidores en redes. Un día, para ayudar a sus alumnos, grabó un vídeo de un minuto explicando las fracciones con una pizza. Lo publicó un domingo por la noche y se fue a dormir.",
+      "A la mañana siguiente, el vídeo se había hecho viral: tenía más de dos millones de visualizaciones. Valeria se quedó sin palabras. «Me puse tan nerviosa que no podía ni leer los comentarios», recuerda.",
+      "En pocos meses se convirtió en una de las profesoras más conocidas de internet. Las marcas empezaron a ofrecerle contratos y llegó a tener un millón de seguidores. Pero no todo fue positivo. También recibió críticas y algunos mensajes de acoso. «Me volví muy desconfiada. Revisaba el móvil cada cinco minutos y dormía fatal.»",
+      "El año pasado decidió desconectarse durante un mes. Hoy publica solo dos vídeos a la semana y ha contratado a una persona para gestionar los comentarios. «Las redes me han dado cosas maravillosas», dice, «pero he aprendido que no pueden ser toda mi vida.»"
+    ],
+    "en": [
+      "Two years ago, Valeria Ruiz was a maths teacher from Guadalajara (Mexico) with 300 followers on social media. One day, to help her students, she recorded a one-minute video explaining fractions with a pizza. She posted it on a Sunday night and went to bed.",
+      "The next morning, the video had gone viral: it had more than two million views. Valeria was speechless. \"I got so nervous I couldn't even read the comments,\" she recalls.",
+      "In a few months she became one of the best-known teachers on the internet. Brands started offering her contracts and she reached a million followers. But not everything was positive. She also received criticism and some harassing messages. \"I became very distrustful. I checked my phone every five minutes and slept terribly.\"",
+      "Last year she decided to unplug for a month. Today she posts only two videos a week and has hired someone to manage the comments. \"Social media has given me wonderful things,\" she says, \"but I've learnt it can't be my whole life.\""
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What was Valeria's first viral video about?", "options": ["explaining fractions with a pizza", "a cooking recipe", "her holidays"], "answer": 0 },
+    { "type": "choice", "q": "Al oír la noticia, ___ muy contento. (temporary)", "options": ["se puso", "se volvió", "se hizo"], "answer": 0 },
+    { "type": "gap", "q": "El vídeo se ___ viral en un día. (hacer, preterite)", "answer": "hizo" },
+    { "type": "gap", "q": "Se ___ en una estrella de la televisión. (convertir, preterite)", "answer": "convirtió" },
+    { "type": "match", "pairs": [["ponerse rojo", "to blush"], ["quedarse sin palabras", "to be speechless"], ["volverse desconfiado", "to become distrustful"], ["hacerse famoso", "to become famous"]] },
+    { "type": "order", "answer": "Desde que es famoso, se ha vuelto muy arrogante.", "en": "Since he became famous, he's become very arrogant." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Tell the story of a person (real or invented) whose life changed because of social media (170–200 words).",
+    "checklist": [
+      "I used at least four different verbs of change",
+      "I used social media vocabulary (publicar, seguidores, hacerse viral…)",
+      "I combined the preterite, imperfect and pluperfect"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Después del accidente, se ___ ciego.", "options": ["quedó", "hizo", "convirtió"], "answer": 0 },
+    { "type": "gap", "q": "Con los años, se ha ___ muy tranquilo. (volver, participle)", "answer": "vuelto" },
+    { "type": "choice", "q": "\"She became a doctor\" (through study) =", "options": ["Se hizo médica.", "Se puso médica.", "Se quedó médica."], "answer": 0 },
+    { "type": "gap", "q": "Llegó a ___ directora de la empresa.", "answer": "ser" },
+    { "type": "order", "answer": "Cuando vio los comentarios, se puso nerviosa.", "en": "When she saw the comments, she got nervous." }
+  ]
+}

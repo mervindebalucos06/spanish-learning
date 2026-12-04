@@ -1,0 +1,86 @@
+{
+  "id": "b2-u01-l3",
+  "title": "Contar un recuerdo",
+  "goals": [
+    "I can tell a vivid memory using all the past tenses",
+    "I can use expressions of memory: recuerdo que, me acuerdo de, no me acuerdo bien",
+    "I can describe sensations and feelings in a memory"
+  ],
+  "vocab": [
+    { "es": "acordarse de", "en": "to remember", "ex": "Me acuerdo muy bien de aquel verano." },
+    { "es": "recordar", "en": "to remember, to recall", "ex": "Recuerdo el olor del pan recién hecho." },
+    { "es": "olvidar", "en": "to forget", "ex": "Nunca olvidaré aquel día." },
+    { "es": "el recuerdo", "en": "memory", "ex": "Es uno de mis mejores recuerdos." },
+    { "es": "vagamente", "en": "vaguely", "ex": "Lo recuerdo vagamente." },
+    { "es": "con nitidez", "en": "clearly, vividly", "ex": "Lo recuerdo con nitidez." },
+    { "es": "el olor", "en": "smell", "ex": "El olor a jazmín me recuerda a mi infancia." },
+    { "es": "me suena", "en": "it rings a bell", "ex": "Ese nombre me suena." },
+    { "es": "emocionarse", "en": "to be moved", "ex": "Me emociono cada vez que lo pienso." },
+    { "es": "la nostalgia", "en": "nostalgia", "ex": "Siento nostalgia de aquellos años." }
+  ],
+  "grammar": {
+    "title": "Remembering: verbs and tenses",
+    "explanation": [
+      "Recordar takes a direct object (Recuerdo aquel día). Acordarse is reflexive and takes de (Me acuerdo de aquel día). Both can be followed by que + indicative: Recuerdo que hacía calor. Me acuerdo de que llovía.",
+      "Recordar a alguien also means to remind someone of something: Me recuerdas a tu padre (You remind me of your father). Esta canción me recuerda el verano.",
+      "In memories, combine the four past tenses: imperfect for the scene and feelings (Hacía frío; estaba emocionada), preterite for events (Abrí la puerta), pluperfect for what happened before (Mi padre había preparado una sorpresa) and present perfect to connect with today (Nunca lo he olvidado)."
+    ],
+    "table": {
+      "head": ["tense", "role in a memory", "example"],
+      "rows": [
+        ["imperfect", "scene, feelings, habits", "Era invierno y nevaba."],
+        ["preterite", "events, actions", "De pronto, sonó el timbre."],
+        ["pluperfect", "what had happened before", "Mi madre había vuelto de viaje."],
+        ["present perfect", "link to the present", "Nunca lo he olvidado."]
+      ]
+    },
+    "examples": [
+      { "es": "Me acuerdo perfectamente de mi primer día de colegio.", "en": "I remember my first day of school perfectly." },
+      { "es": "Recuerdo que mi madre me había comprado una mochila roja.", "en": "I remember my mother had bought me a red backpack." },
+      { "es": "Esa canción siempre me recuerda a mi abuelo.", "en": "That song always reminds me of my grandfather." },
+      { "es": "No me acuerdo bien de cómo se llamaba.", "en": "I don't really remember what he was called." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "La primera vez que vi el mar",
+    "body": [
+      "Me acuerdo con nitidez de la primera vez que vi el mar. Tenía siete años y vivía en un pueblo de Castilla, a cientos de kilómetros de la costa. Había visto el mar en la televisión y en las fotos, pero nunca de verdad.",
+      "Mis padres habían ahorrado durante todo el año para aquel viaje. Salimos de madrugada en un coche viejo que no tenía aire acondicionado. Recuerdo que hacía muchísimo calor y que mi hermano y yo nos peleamos casi todo el camino.",
+      "Después de ocho horas, mi padre paró el coche en una curva y dijo: «Mirad». Abajo, enorme y azul, estaba el Mediterráneo. Me quedé callada. No sabía que había tanta agua en el mundo.",
+      "Bajamos a la playa corriendo. Recuerdo el olor a sal, el ruido de las olas y la arena quemando bajo los pies. Mi madre, que tampoco había visto nunca el mar, se emocionó y se puso a llorar.",
+      "Desde entonces he vivido en muchas ciudades con playa, pero nunca he vuelto a sentir lo que sentí aquel día. Todavía hoy, cuando huelo el mar, me acuerdo de aquella curva."
+    ],
+    "en": [
+      "I vividly remember the first time I saw the sea. I was seven and lived in a village in Castile, hundreds of kilometres from the coast. I had seen the sea on television and in photos, but never for real.",
+      "My parents had saved all year for that trip. We set off at dawn in an old car without air conditioning. I remember it was incredibly hot and my brother and I fought almost the whole way.",
+      "After eight hours, my father stopped the car on a bend and said: \"Look.\" Down below, huge and blue, was the Mediterranean. I went silent. I didn't know there was so much water in the world.",
+      "We ran down to the beach. I remember the smell of salt, the noise of the waves and the sand burning under our feet. My mother, who had never seen the sea either, was moved and started to cry.",
+      "Since then I've lived in many cities with beaches, but I've never felt again what I felt that day. Even today, when I smell the sea, I remember that bend in the road."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "How did the writer's mother react?", "options": ["she was moved and cried", "she ran into the sea", "she fell asleep"], "answer": 0 },
+    { "type": "choice", "q": "Me acuerdo ___ aquel verano.", "options": ["de", "a", "que"], "answer": 0 },
+    { "type": "gap", "q": "Esta canción me ___ a mi abuela. (recordar)", "answer": "recuerda" },
+    { "type": "gap", "q": "Nunca ___ vuelto a sentir algo así. (haber, yo, present perfect)", "answer": "he" },
+    { "type": "match", "pairs": [["vagamente", "vaguely"], ["con nitidez", "vividly"], ["me suena", "it rings a bell"], ["la nostalgia", "nostalgia"]] },
+    { "type": "order", "answer": "Recuerdo que hacía muchísimo calor.", "en": "I remember it was incredibly hot." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write about a vivid childhood memory (170–200 words): a first time, a trip, a celebration or a surprise. Include sensations (smells, sounds, colours).",
+    "checklist": [
+      "I used the imperfect, preterite, pluperfect and present perfect",
+      "I used recordar and acordarse de correctly",
+      "I described at least three sensations"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which is correct?", "options": ["Me acuerdo de tu cumpleaños.", "Me acuerdo tu cumpleaños.", "Recuerdo de tu cumpleaños."], "answer": 0 },
+    { "type": "gap", "q": "Me ___ a tu padre: tienes los mismos ojos. (recordar, tú)", "answer": "recuerdas" },
+    { "type": "choice", "q": "\"That name rings a bell\" =", "options": ["Ese nombre me suena.", "Ese nombre me llama.", "Ese nombre suena a mí."], "answer": 0 },
+    { "type": "gap", "q": "No me ___ bien de su nombre. (acordar)", "answer": "acuerdo" },
+    { "type": "order", "answer": "Nunca olvidaré la primera vez que vi el mar.", "en": "I'll never forget the first time I saw the sea." }
+  ]
+}

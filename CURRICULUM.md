@@ -6,8 +6,8 @@ A structured course that follows the CEFR levels, using the *Plan Curricular del
 
 **Build order:**
 1. The lesson system (player, exercises, progress, unlocking, placement).
-2. Full content for **A1 and A2** (60 lessons), then **B1** (30 more, added later).
-3. **B2–C2** as outlines: the titles and goals below appear in the app marked "coming soon", ready to be filled in.
+2. Full content for **A1 and A2** (60 lessons), then **B1** and **B2** (30 more each, added later).
+3. **C1–C2** as outlines: the titles and goals below appear in the app marked "coming soon", ready to be filled in.
 
 ---
 
@@ -73,7 +73,7 @@ Every lesson has the same seven parts:
 ```
 content/
   curriculum.json          index: every level, unit and lesson title, goals, tense unlocks, status (full / outline)
-  a1/a1-u01-l1.json        one file per lesson (A1, A2 and B1 are written; B2–C2 are outlines in curriculum.json)
+  a1/a1-u01-l1.json        one file per lesson (A1 to B2 are written; C1–C2 are outlines in curriculum.json)
   a2/...
 ```
 
@@ -246,7 +246,7 @@ That way a broken new lesson fails `npm test` before it goes live.
 
 ---
 
-## B1: Umbral *(outline)*
+## B1: Umbral
 **Grammar path:** future · conditional · present subjunctive (wishes, emotions, doubt) · por vs para · relative pronouns · negative commands.
 
 - **U1 · ¿Cómo será el futuro?**
@@ -292,7 +292,7 @@ That way a broken new lesson fails `npm test` before it goes live.
 
 **B1 level test** → unlocks B2 · links to DELE B1
 
-## B2: Avanzado *(outline)*
+## B2: Avanzado
 **Grammar path:** pluperfect · imperfect subjunctive · si clauses (types 1–2) · passive voice · reported speech · connectors for arguing an opinion.
 
 - **U1 · Ya había pasado**

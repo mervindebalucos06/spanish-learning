@@ -1,0 +1,87 @@
+{
+  "id": "b2-u09-l3",
+  "title": "Hablar en público",
+  "goals": [
+    "I can structure a short presentation with signposting language",
+    "I can use discourse markers to gain time and clarify: es decir, o sea, a ver, bueno",
+    "I can handle questions from the audience"
+  ],
+  "vocab": [
+    { "es": "la presentación", "en": "presentation", "ex": "Mañana tengo una presentación." },
+    { "es": "el público", "en": "audience", "ex": "El público hizo muchas preguntas." },
+    { "es": "a continuación", "en": "next, below", "ex": "A continuación, veremos los resultados." },
+    { "es": "para empezar", "en": "to begin with", "ex": "Para empezar, os cuento una anécdota." },
+    { "es": "como veis", "en": "as you can see", "ex": "Como veis en el gráfico, las ventas suben." },
+    { "es": "dicho de otro modo", "en": "in other words", "ex": "Dicho de otro modo, hay que cambiar." },
+    { "es": "a ver", "en": "let's see, well", "ex": "A ver, ¿cómo te lo explico?" },
+    { "es": "es una buena pregunta", "en": "that's a good question", "ex": "Es una buena pregunta, gracias." },
+    { "es": "los nervios", "en": "nerves", "ex": "Me pueden los nervios." },
+    { "es": "el lenguaje corporal", "en": "body language", "ex": "El lenguaje corporal es muy importante." }
+  ],
+  "grammar": {
+    "title": "Signposting and discourse markers",
+    "explanation": [
+      "Signposting tells the audience where you are: Para empezar… / En primer lugar voy a hablar de… / A continuación… / Paso ahora a… / Como veis en esta diapositiva… / Para terminar… / En resumen… / Muchas gracias por vuestra atención.",
+      "Discourse markers help you explain and gain time: es decir, o sea (informal), dicho de otro modo (to reformulate); bueno, pues, a ver (to start or gain time); por cierto (by the way); de hecho (in fact); en realidad (actually).",
+      "Handling questions: Es una buena pregunta. / Si no he entendido mal, me pregunta si… / No tengo el dato exacto, pero se lo puedo enviar. / Como decía antes,…"
+    ],
+    "table": {
+      "head": ["moment", "expression"],
+      "rows": [
+        ["start", "Buenos días. Hoy voy a hablaros de…"],
+        ["structure", "La presentación tiene tres partes…"],
+        ["move on", "Paso ahora a… / A continuación…"],
+        ["reformulate", "Es decir… / Dicho de otro modo…"],
+        ["end", "Para terminar… / Muchas gracias. ¿Alguna pregunta?"],
+        ["question", "Es una buena pregunta. Si no he entendido mal,…"]
+      ]
+    },
+    "examples": [
+      { "es": "Hoy voy a hablaros de cómo vencer el miedo a hablar en público.", "en": "Today I'm going to talk to you about how to overcome the fear of public speaking." },
+      { "es": "Paso ahora a la segunda parte: los consejos prácticos.", "en": "I'll move on now to the second part: practical tips." },
+      { "es": "De hecho, casi todo el mundo siente miedo antes de hablar en público.", "en": "In fact, almost everyone feels afraid before speaking in public." },
+      { "es": "Si no he entendido mal, me pregunta si funciona también en línea.", "en": "If I've understood correctly, you're asking whether it also works online." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Transcripción: «Cómo hablar en público sin morir en el intento»",
+    "body": [
+      "Buenos días a todos y gracias por venir. Hoy voy a hablaros de algo que a casi todos nos da miedo: hablar en público. La presentación tiene tres partes: primero, por qué nos ponemos nerviosos; después, cinco consejos prácticos; y, para terminar, un pequeño ejercicio.",
+      "Bueno, para empezar, os confieso algo: la primera vez que di una charla, me temblaban tanto las manos que se me cayeron los papeles. De hecho, según varias encuestas, hablar en público es uno de los miedos más comunes. Es decir, si estáis nerviosos, no sois los únicos.",
+      "Paso ahora a los consejos. En primer lugar, preparad bien el principio: los dos primeros minutos son los más difíciles. En segundo lugar, no leáis; usad notas con palabras clave. Tercero, cuidad el lenguaje corporal: mirad al público y no os escondáis detrás de la mesa. Cuarto, hablad más despacio de lo normal. Y quinto, practicad en voz alta, a ser posible delante de alguien.",
+      "Como veis, no hace falta tener un talento especial. Dicho de otro modo: hablar bien en público se aprende. Para terminar, os propongo un ejercicio: presentaos a la persona de al lado en treinta segundos. Muchas gracias por vuestra atención. ¿Alguna pregunta?"
+    ],
+    "en": [
+      "Good morning, everyone, and thank you for coming. Today I'm going to talk to you about something that scares almost all of us: speaking in public. The presentation has three parts: first, why we get nervous; then, five practical tips; and, to finish, a short exercise.",
+      "Well, to begin with, I'll confess something: the first time I gave a talk, my hands shook so much that I dropped my papers. In fact, according to several surveys, public speaking is one of the most common fears. That is, if you're nervous, you're not the only ones.",
+      "I'll move on now to the tips. Firstly, prepare the beginning well: the first two minutes are the hardest. Secondly, don't read; use notes with key words. Third, watch your body language: look at the audience and don't hide behind the desk. Fourth, speak more slowly than normal. And fifth, practise out loud, if possible in front of someone.",
+      "As you can see, you don't need a special talent. In other words: speaking well in public can be learnt. To finish, I suggest an exercise: introduce yourself to the person next to you in thirty seconds. Thank you very much for your attention. Any questions?"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What happened in the speaker's first talk?", "options": ["their hands shook and they dropped their papers", "nobody came", "they forgot the topic"], "answer": 0 },
+    { "type": "choice", "q": "To reformulate an idea:", "options": ["dicho de otro modo", "paso ahora a", "muchas gracias"], "answer": 0 },
+    { "type": "gap", "q": "___ ahora a la segunda parte. (pasar, yo)", "answer": "paso" },
+    { "type": "gap", "q": "De ___, es uno de los miedos más comunes. (in fact)", "answer": "hecho" },
+    { "type": "match", "pairs": [["a continuación", "next"], ["como veis", "as you can see"], ["por cierto", "by the way"], ["el lenguaje corporal", "body language"]] },
+    { "type": "order", "answer": "Hoy voy a hablaros de un tema muy importante.", "en": "Today I'm going to talk to you about a very important topic." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Give a three-minute presentation on a topic you know well (your job, a hobby, your city). Record yourself and listen back.",
+    "checklist": [
+      "I announced the structure at the start",
+      "I used at least four signposting expressions",
+      "I reformulated an idea with es decir or dicho de otro modo",
+      "I ended with a thank-you and invited questions"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "You don't know the answer to a question:", "options": ["No tengo el dato exacto, pero se lo puedo enviar.", "No sé. Siguiente.", "Esa pregunta es mala."], "answer": 0 },
+    { "type": "gap", "q": "Es ___, no hace falta ser un experto. (that is)", "answer": "decir" },
+    { "type": "choice", "q": "To end a presentation:", "options": ["Muchas gracias por vuestra atención.", "Para empezar…", "Paso ahora a…"], "answer": 0 },
+    { "type": "gap", "q": "Si no he ___ mal, me pregunta por el precio. (entender, participle)", "answer": "entendido" },
+    { "type": "order", "answer": "Como veis en el gráfico, las ventas han subido.", "en": "As you can see in the graph, sales have gone up." }
+  ]
+}

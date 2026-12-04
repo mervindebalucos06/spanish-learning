@@ -1,0 +1,84 @@
+{
+  "id": "b2-u01-l2",
+  "title": "Antes de aquel día",
+  "goals": [
+    "I can order past events with the pluperfect and time expressions",
+    "I can explain causes in the past with porque + pluperfect",
+    "I can use antes de, después de, cuando and ya in a narrative"
+  ],
+  "vocab": [
+    { "es": "hasta aquel momento", "en": "until that moment", "ex": "Hasta aquel momento, nunca había viajado solo." },
+    { "es": "la víspera", "en": "the day before, the eve", "ex": "La víspera había llovido mucho." },
+    { "es": "unos días antes", "en": "a few days before", "ex": "Unos días antes había dejado el trabajo." },
+    { "es": "a raíz de", "en": "as a result of", "ex": "A raíz de aquel viaje, cambió de vida." },
+    { "es": "de pronto", "en": "suddenly", "ex": "De pronto, todo cambió." },
+    { "es": "el desconocido", "en": "stranger", "ex": "Un desconocido me ayudó." },
+    { "es": "cambiar de vida", "en": "to change one's life", "ex": "Decidió cambiar de vida." },
+    { "es": "atreverse", "en": "to dare", "ex": "Nunca me había atrevido a decírselo." },
+    { "es": "el punto de inflexión", "en": "turning point", "ex": "Aquel día fue un punto de inflexión." },
+    { "es": "arrepentirse", "en": "to regret", "ex": "Nunca se ha arrepentido." }
+  ],
+  "grammar": {
+    "title": "Sequencing past events",
+    "explanation": [
+      "In a story, the preterite moves the action forward, the imperfect describes the scene, and the pluperfect goes back to something earlier: Aquel día conocí a Ana. Estaba nerviosa porque había dormido mal.",
+      "Typical structures: porque + pluperfect (cause): Llegué tarde porque había perdido el autobús. Cuando + preterite, ya + pluperfect: Cuando llegó la policía, el ladrón ya había huido. Hasta entonces / hasta aquel momento + nunca + pluperfect: Hasta entonces nunca había vivido solo.",
+      "With antes de and después de + infinitive, you often don't need the pluperfect: Antes de mudarme, había trabajado en un banco = Antes de mudarme, trabajé en un banco. The pluperfect underlines that it was earlier."
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["porque + pluperfect", "Estaba cansada porque había trabajado diez horas."],
+        ["cuando + preterite, ya + pluperfect", "Cuando llegué, todos se habían ido."],
+        ["hasta entonces nunca + pluperfect", "Hasta entonces nunca había hablado en público."],
+        ["la víspera / unos días antes", "La víspera había nevado."]
+      ]
+    },
+    "examples": [
+      { "es": "No pude entrar porque me había olvidado la tarjeta.", "en": "I couldn't get in because I had forgotten my card." },
+      { "es": "Hasta aquel momento nunca me había atrevido a cantar en público.", "en": "Until that moment I had never dared to sing in public." },
+      { "es": "A raíz de lo que había pasado, decidimos mudarnos.", "en": "As a result of what had happened, we decided to move." },
+      { "es": "Unos días antes, me habían ofrecido un trabajo en Quito.", "en": "A few days before, I had been offered a job in Quito." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "El día que cambió mi vida",
+    "body": [
+      "Tenía treinta y dos años y trabajaba como contable en una empresa de seguros. No era infeliz, pero hacía tiempo que sentía que algo no encajaba. Hasta aquel momento, nunca me había atrevido a hacer nada diferente.",
+      "Unos días antes, mi abuela había muerto. Ella siempre me había dicho que la vida era demasiado corta para pasarla en una oficina gris. La víspera del funeral, mientras ordenábamos su casa, encontré una caja con fotos y cartas. Había viajado por toda América Latina en los años sesenta, sola, algo que nadie de la familia sabía.",
+      "Aquella noche no dormí. Pensé en todo lo que ella había hecho y en todo lo que yo no había hecho. A la mañana siguiente, fui a la oficina y presenté mi dimisión.",
+      "Tres meses después, había vendido el coche, había alquilado mi piso y estaba en un autobús camino de Oaxaca. Hoy tengo una pequeña agencia de viajes allí. Aquel día fue mi punto de inflexión, y nunca me he arrepentido."
+    ],
+    "en": [
+      "I was thirty-two and worked as an accountant in an insurance company. I wasn't unhappy, but for a while I'd felt that something didn't fit. Until that moment, I had never dared to do anything different.",
+      "A few days before, my grandmother had died. She had always told me that life was too short to spend in a grey office. The day before the funeral, while we were tidying her house, I found a box of photos and letters. She had travelled all over Latin America in the sixties, alone, something nobody in the family knew.",
+      "That night I didn't sleep. I thought about everything she had done and everything I hadn't done. The next morning, I went to the office and handed in my resignation.",
+      "Three months later, I had sold my car, rented out my flat and was on a bus heading for Oaxaca. Today I have a small travel agency there. That day was my turning point, and I've never regretted it."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What did the writer discover about the grandmother?", "options": ["she had travelled alone around Latin America", "she had worked in insurance", "she had lived in Oaxaca"], "answer": 0 },
+    { "type": "choice", "q": "No pude entrar porque ___ las llaves.", "options": ["había perdido", "perdía", "pierdo"], "answer": 0 },
+    { "type": "gap", "q": "Hasta entonces nunca ___ vivido sola. (haber, yo)", "answer": "había" },
+    { "type": "gap", "q": "Cuando llegó la policía, el ladrón ya se había ___. (ir, participle)", "answer": "ido" },
+    { "type": "match", "pairs": [["la víspera", "the day before"], ["a raíz de", "as a result of"], ["arrepentirse", "to regret"], ["el punto de inflexión", "turning point"]] },
+    { "type": "order", "answer": "Estaba cansada porque había dormido mal.", "en": "She was tired because she had slept badly." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Tell the story of a day or a decision that changed your life (real or invented) in about two minutes.",
+    "checklist": [
+      "I set the scene with the imperfect",
+      "I went back in time with the pluperfect at least four times",
+      "I used hasta aquel momento, unos días antes or porque + pluperfect"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"Until then I had never travelled alone\" =", "options": ["Hasta entonces nunca había viajado solo.", "Hasta entonces nunca he viajado solo.", "Hasta entonces nunca viajaba solo."], "answer": 0 },
+    { "type": "gap", "q": "Llegué tarde porque ___ perdido el autobús. (haber, yo)", "answer": "había" },
+    { "type": "gap", "q": "Cuando llegué, todos se ___ ido. (haber)", "answer": "habían" },
+    { "type": "choice", "q": "Tres meses después, ya ___ el coche.", "options": ["había vendido", "vendía", "habrá vendido"], "answer": 0 },
+    { "type": "order", "answer": "Aquel día fue un punto de inflexión.", "en": "That day was a turning point." }
+  ]
+}

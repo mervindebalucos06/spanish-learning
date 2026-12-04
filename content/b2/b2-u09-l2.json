@@ -1,0 +1,93 @@
+{
+  "id": "b2-u09-l2",
+  "title": "Una carta de motivación",
+  "goals": [
+    "I can write a persuasive cover letter for a course, grant or job",
+    "I can use relative clauses with prepositions: en el que, a través del cual, lo cual",
+    "I can present my achievements in a formal register"
+  ],
+  "vocab": [
+    { "es": "la carta de motivación", "en": "cover letter, statement of purpose", "ex": "El máster pide una carta de motivación." },
+    { "es": "la trayectoria", "en": "career path, track record", "ex": "Tiene una trayectoria brillante." },
+    { "es": "el logro", "en": "achievement", "ex": "Mi mayor logro fue dirigir el proyecto." },
+    { "es": "desempeñar", "en": "to carry out, to hold (a role)", "ex": "Desempeñé el cargo de coordinadora." },
+    { "es": "adquirir", "en": "to acquire", "ex": "Adquirí experiencia en gestión de equipos." },
+    { "es": "contribuir", "en": "to contribute", "ex": "Me gustaría contribuir a su programa." },
+    { "es": "el candidato idóneo", "en": "ideal candidate", "ex": "Creo que soy el candidato idóneo." },
+    { "es": "a través de", "en": "through, by means of", "ex": "Lo aprendí a través de la experiencia." },
+    { "es": "lo cual", "en": "which (referring to a whole idea)", "ex": "Hablo cuatro idiomas, lo cual me permite…" },
+    { "es": "agradecer de antemano", "en": "to thank in advance", "ex": "Les agradezco de antemano su atención." }
+  ],
+  "grammar": {
+    "title": "Relative clauses in formal writing",
+    "explanation": [
+      "After a preposition, formal Spanish uses article + que or article + cual: el proyecto en el que trabajé = el proyecto en el cual trabajé. La empresa para la que trabajo. Las razones por las cuales solicito… El cual / la cual / los cuales / las cuales is more formal and common after longer prepositions: a través del cual, gracias a la cual, durante el cual.",
+      "Lo que / lo cual refer to a whole previous idea: He vivido en tres países, lo cual me ha permitido adaptarme a contextos diversos. (Lo cual is only used after a comma.)",
+      "Quien / quienes can replace el que for people: la profesora con quien colaboré. Cuyo / cuya / cuyos / cuyas (whose) agrees with what follows: un programa cuyo objetivo es…"
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["prep. + el / la que", "el departamento en el que trabajé"],
+        ["prep. + el / la cual", "un proyecto a través del cual adquirí experiencia"],
+        [", lo cual", "Hablo francés, lo cual facilita el trabajo internacional."],
+        ["con quien", "el investigador con quien colaboré"],
+        ["cuyo / cuya", "una organización cuya misión comparto"]
+      ]
+    },
+    "examples": [
+      { "es": "Trabajé en una ONG gracias a la cual descubrí mi vocación.", "en": "I worked at an NGO thanks to which I discovered my vocation." },
+      { "es": "Estas son las razones por las cuales solicito la beca.", "en": "These are the reasons why I am applying for the grant." },
+      { "es": "Dirigí un equipo de diez personas, lo cual me enseñó a delegar.", "en": "I led a team of ten people, which taught me to delegate." },
+      { "es": "Me interesa un programa cuyo enfoque es práctico.", "en": "I'm interested in a programme whose approach is practical." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Carta de motivación para un máster",
+    "body": [
+      "Estimado comité de selección:",
+      "Me dirijo a ustedes para solicitar una plaza en el Máster en Cooperación Internacional de su universidad, cuyo enfoque práctico y cuya red de colaboraciones con ONG me parecen especialmente valiosos.",
+      "Me gradué en Ciencias Políticas en 2019. Durante la carrera realicé unas prácticas en una organización de ayuda a refugiados, a través de la cual descubrí mi interés por la cooperación. Desde entonces he trabajado tres años en proyectos de educación en Guatemala y Bolivia, en los que desempeñé el puesto de coordinadora local.",
+      "Mi mayor logro fue poner en marcha un programa de alfabetización para adultos en el que participaron más de trescientas personas. Esta experiencia me permitió adquirir competencias en gestión de equipos y presupuestos, lo cual considero fundamental para el máster.",
+      "Sin embargo, soy consciente de que necesito una formación más sólida en evaluación de proyectos, que es precisamente una de las especialidades de su programa. Estoy convencida de que podría contribuir con mi experiencia sobre el terreno y, al mismo tiempo, aprender de profesores e investigadores con quienes comparto valores.",
+      "Les agradezco de antemano su atención y quedo a su disposición para cualquier entrevista.",
+      "Atentamente,",
+      "Sofía Herrera"
+    ],
+    "en": [
+      "Dear selection committee,",
+      "I am writing to apply for a place on the Master's in International Cooperation at your university, whose practical approach and network of partnerships with NGOs I find particularly valuable.",
+      "I graduated in Political Science in 2019. During my degree I did an internship at a refugee aid organisation, through which I discovered my interest in cooperation. Since then I have worked for three years on education projects in Guatemala and Bolivia, in which I held the post of local coordinator.",
+      "My greatest achievement was launching an adult literacy programme in which more than three hundred people took part. This experience allowed me to acquire skills in managing teams and budgets, which I consider essential for the master's.",
+      "However, I am aware that I need more solid training in project evaluation, which is precisely one of your programme's specialisms. I am convinced that I could contribute my experience in the field and, at the same time, learn from lecturers and researchers with whom I share values.",
+      "I thank you in advance for your attention and remain available for any interview.",
+      "Yours faithfully,",
+      "Sofía Herrera"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does Sofía want to improve?", "options": ["project evaluation", "managing teams", "speaking English"], "answer": 0 },
+    { "type": "choice", "q": "Es un programa ___ objetivo es ayudar a los jóvenes.", "options": ["cuyo", "cuya", "que su"], "answer": 0 },
+    { "type": "gap", "q": "Hice unas prácticas a través de las ___ descubrí mi vocación.", "answer": "cuales" },
+    { "type": "gap", "q": "Hablo cuatro idiomas, lo ___ me ayuda mucho.", "answer": "cual" },
+    { "type": "match", "pairs": [["el logro", "achievement"], ["la trayectoria", "track record"], ["desempeñar", "to hold a role"], ["adquirir", "to acquire"]] },
+    { "type": "order", "answer": "Les agradezco de antemano su atención.", "en": "I thank you in advance for your attention." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a cover letter (200–230 words) for a course, grant or job you'd really like to get.",
+    "checklist": [
+      "I used formal opening and closing formulas",
+      "I used at least three relatives with prepositions (en el que, a través del cual…)",
+      "I used lo cual and cuyo / cuya once each"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "La empresa para ___ trabajo es alemana.", "options": ["la que", "que", "cual"], "answer": 0 },
+    { "type": "gap", "q": "Es el profesor con ___ hice la tesis. (whom)", "answer": ["quien", "el que", "el cual"] },
+    { "type": "choice", "q": "\"A project whose aim is…\" =", "options": ["un proyecto cuyo objetivo es…", "un proyecto cuyos objetivo es…", "un proyecto que su objetivo es… (formal)"], "answer": 0 },
+    { "type": "gap", "q": "___ el puesto de coordinadora durante dos años. (desempeñar, preterite)", "answer": "desempeñé" },
+    { "type": "order", "answer": "Estas son las razones por las cuales solicito la beca.", "en": "These are the reasons why I'm applying for the grant." }
+  ]
+}

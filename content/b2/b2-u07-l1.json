@@ -1,0 +1,87 @@
+{
+  "id": "b2-u07-l1",
+  "title": "Problemas",
+  "goals": [
+    "I can describe environmental problems with precise vocabulary",
+    "I can express trends: cada vez más, ir + gerund, seguir + gerund",
+    "I can explain causes and effects of a problem"
+  ],
+  "vocab": [
+    { "es": "el cambio climático", "en": "climate change", "ex": "El cambio climático afecta a todos." },
+    { "es": "el calentamiento global", "en": "global warming", "ex": "El calentamiento global derrite los glaciares." },
+    { "es": "la sequía", "en": "drought", "ex": "La sequía ha arruinado la cosecha." },
+    { "es": "la contaminación", "en": "pollution", "ex": "La contaminación del aire es grave." },
+    { "es": "los residuos", "en": "waste", "ex": "Generamos demasiados residuos." },
+    { "es": "la deforestación", "en": "deforestation", "ex": "La deforestación amenaza la Amazonia." },
+    { "es": "las emisiones", "en": "emissions", "ex": "Hay que reducir las emisiones de CO2." },
+    { "es": "en peligro de extinción", "en": "endangered", "ex": "El lince estuvo en peligro de extinción." },
+    { "es": "el deshielo", "en": "melting (of ice)", "ex": "El deshielo eleva el nivel del mar." },
+    { "es": "agotarse", "en": "to run out", "ex": "Los recursos se están agotando." }
+  ],
+  "grammar": {
+    "title": "Expressing trends and change",
+    "explanation": [
+      "Cada vez más / menos + adjective, noun or verb = more and more / less and less: Los veranos son cada vez más calurosos. Hay cada vez menos agua. Llueve cada vez menos.",
+      "Verbal periphrases show how a process develops: ir + gerund (gradual change: El nivel del mar va subiendo), seguir + gerund (continuation: Seguimos usando demasiado plástico), seguir sin + infinitive (still not: Seguimos sin reciclar bien), dejar de + infinitive (to stop: Muchas especies han dejado de existir), llevar + time + gerund (Llevamos décadas hablando del problema).",
+      "To compare with the past: cuanto más… más… (Cuanto más consumimos, más residuos generamos)."
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["cada vez más / menos", "Los incendios son cada vez más frecuentes."],
+        ["ir + gerund", "Los glaciares van desapareciendo."],
+        ["seguir + gerund", "Seguimos contaminando los ríos."],
+        ["seguir sin + inf.", "Muchos países siguen sin cumplir los acuerdos."],
+        ["llevar + time + gerund", "Llevamos treinta años hablando de ello."],
+        ["cuanto más…, más…", "Cuanto más calor hace, más agua se consume."]
+      ]
+    },
+    "examples": [
+      { "es": "Las sequías son cada vez más largas en el sur de Europa.", "en": "Droughts are getting longer and longer in southern Europe." },
+      { "es": "Los glaciares de los Andes van perdiendo masa cada año.", "en": "The Andean glaciers are losing mass every year." },
+      { "es": "Seguimos sin saber qué hacer con tantos residuos.", "en": "We still don't know what to do with so much waste." },
+      { "es": "Cuanto más tardemos en actuar, más caro será.", "en": "The longer we take to act, the more expensive it will be." }
+    ],
+    "note": "In cuanto más… más about the future, the first part takes the subjunctive: Cuanto más tardemos…"
+  },
+  "text": {
+    "kind": "reading",
+    "title": "El agua, un recurso cada vez más escaso",
+    "body": [
+      "En muchas regiones de América Latina y del sur de Europa, el agua se está convirtiendo en un problema serio. Las lluvias son cada vez más irregulares y las sequías, cada vez más largas.",
+      "En los Andes, los glaciares van perdiendo superficie año tras año. Estos glaciares funcionan como enormes depósitos: en la estación seca, el deshielo alimenta los ríos de los que dependen millones de personas en ciudades como La Paz o Lima. Si siguen desapareciendo al ritmo actual, muchas comunidades se quedarán sin su principal fuente de agua.",
+      "En España, la situación también preocupa. Algunos embalses llevan meses por debajo del 20 % de su capacidad y en varios pueblos el agua del grifo ha dejado de ser potable en verano. Al mismo tiempo, la agricultura intensiva sigue consumiendo cerca del 80 % del agua disponible.",
+      "Los expertos coinciden en que el problema no es solo la falta de lluvia, sino cómo usamos el agua. Seguimos sin reparar muchas tuberías que pierden agua, y en muchas ciudades se riegan parques con agua potable. Cuanto más tardemos en cambiar nuestros hábitos, más difícil será adaptarse."
+    ],
+    "en": [
+      "In many regions of Latin America and southern Europe, water is becoming a serious problem. Rainfall is increasingly irregular and droughts increasingly long.",
+      "In the Andes, glaciers are losing area year after year. These glaciers work like huge reservoirs: in the dry season, the meltwater feeds the rivers that millions of people depend on in cities such as La Paz or Lima. If they keep disappearing at the current rate, many communities will lose their main source of water.",
+      "In Spain, the situation is also worrying. Some reservoirs have been below 20% of their capacity for months and in several villages the tap water has stopped being drinkable in summer. At the same time, intensive farming still uses around 80% of the available water.",
+      "Experts agree that the problem isn't only the lack of rain but how we use water. We still haven't repaired many leaking pipes, and in many cities parks are watered with drinking water. The longer we take to change our habits, the harder it will be to adapt."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why are Andean glaciers important?", "options": ["their meltwater feeds rivers in the dry season", "they attract tourists", "they produce electricity"], "answer": 0 },
+    { "type": "choice", "q": "\"Summers are getting hotter and hotter\" =", "options": ["Los veranos son cada vez más calurosos.", "Los veranos son más y más calurosos cada.", "Los veranos van más calurosos."], "answer": 0 },
+    { "type": "gap", "q": "Seguimos ___ reciclar bien. (still not)", "answer": "sin" },
+    { "type": "gap", "q": "Los glaciares van ___. (desaparecer, gerund)", "answer": "desapareciendo" },
+    { "type": "match", "pairs": [["la sequía", "drought"], ["los residuos", "waste"], ["el deshielo", "melting"], ["agotarse", "to run out"]] },
+    { "type": "order", "answer": "Llevamos treinta años hablando del problema.", "en": "We've been talking about the problem for thirty years." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Describe an environmental problem that affects your region (170–200 words): what is happening, how it has changed and what causes it.",
+    "checklist": [
+      "I used cada vez más / menos at least twice",
+      "I used at least three periphrases (ir + gerund, seguir + gerund, dejar de…)",
+      "I used cuanto más…, más…"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Muchas especies han ___ existir.", "options": ["dejado de", "dejado a", "seguido sin"], "answer": 0 },
+    { "type": "gap", "q": "Cuanto más consumimos, ___ residuos generamos.", "answer": "más" },
+    { "type": "gap", "q": "Hay cada ___ menos agua en los embalses.", "answer": "vez" },
+    { "type": "choice", "q": "\"We're still using too much plastic\" =", "options": ["Seguimos usando demasiado plástico.", "Seguimos usar demasiado plástico.", "Seguimos sin usar demasiado plástico."], "answer": 0 },
+    { "type": "order", "answer": "El cambio climático afecta a todo el planeta.", "en": "Climate change affects the whole planet." }
+  ]
+}

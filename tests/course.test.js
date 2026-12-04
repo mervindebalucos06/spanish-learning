@@ -7,7 +7,7 @@ import { tenseLocks } from '../js/features/verbs.js';
 
 const words = t => (t.match(/[\p{L}]+/gu) || []).length;
 const textOf = t => (t.lines ? t.lines.map(l => l.es).join(' ') : [].concat(t.body).join(' '));
-const TEXT_WORDS = { A1: [35, 130], A2: [70, 200], B1: [110, 280] };
+const TEXT_WORDS = { A1: [35, 130], A2: [70, 200], B1: [110, 280], B2: [140, 330] };
 
 // Shape and answer checks for one gradeable question. Returns a list of problems.
 function itemProblems(q) {
@@ -58,9 +58,9 @@ group('course: curriculum index', () => {
     eq(ids.size, 180);
   });
 
-  test('A1 to B1 are written; B2–C2 are outlines', async () => {
+  test('A1 to B2 are written; C1–C2 are outlines', async () => {
     const cur = await loadCurriculum();
-    eq(cur.levels.map(l => l.status), ['full', 'full', 'full', 'outline', 'outline', 'outline']);
+    eq(cur.levels.map(l => l.status), ['full', 'full', 'full', 'full', 'outline', 'outline']);
   });
 
   test('tense unlocks point at real lessons and real tenses', async () => {
@@ -148,7 +148,7 @@ group('course: progress and unlocking', () => {
     ok(!C.canTakeLevelTest(cur, p, 'A1'));
     p = C.recordReview(p, 'a1-u10', 70, D);
     ok(C.canTakeLevelTest(cur, p, 'A1'));
-    ok(!C.canTakeLevelTest(cur, C.unlockUpTo(p, 'B2'), 'B2'), 'outline levels have no test');
+    ok(!C.canTakeLevelTest(cur, C.unlockUpTo(p, 'C1'), 'C1'), 'outline levels have no test');
   });
   test('next lesson skips finished lessons and locked or unwritten levels', async () => {
     const cur = await loadCurriculum();

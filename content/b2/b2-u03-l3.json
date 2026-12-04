@@ -1,0 +1,84 @@
+{
+  "id": "b2-u03-l3",
+  "title": "Como si…",
+  "goals": [
+    "I can use como si + imperfect subjunctive to mean \"as if\"",
+    "I can describe how people behave or look",
+    "I can use ni que and expressions of comparison with unreal situations"
+  ],
+  "vocab": [
+    { "es": "como si", "en": "as if", "ex": "Habla como si lo supiera todo." },
+    { "es": "comportarse", "en": "to behave", "ex": "Se comporta como si fuera el jefe." },
+    { "es": "presumir", "en": "to show off", "ex": "Presume como si fuera millonario." },
+    { "es": "hacer como si", "en": "to pretend", "ex": "Hizo como si no me viera." },
+    { "es": "¡ni que fuera…!", "en": "anyone would think it was…!", "ex": "¡Ni que fuera tu cumpleaños!" },
+    { "es": "tratar", "en": "to treat", "ex": "Me trata como si fuera un niño." },
+    { "es": "ignorar", "en": "to ignore", "ex": "Me ignoró como si no existiera." },
+    { "es": "el cuñado", "en": "brother-in-law", "ex": "Mi cuñado siempre tiene opinión de todo." },
+    { "es": "sabelotodo", "en": "know-it-all", "ex": "No soporto a los sabelotodo." },
+    { "es": "dar lecciones", "en": "to lecture (someone)", "ex": "Siempre nos da lecciones." }
+  ],
+  "grammar": {
+    "title": "Como si + imperfect subjunctive",
+    "explanation": [
+      "Como si (as if) always takes the subjunctive, normally the imperfect subjunctive, whatever the tense of the main verb: Habla como si fuera experto. Hablaba como si fuera experto. The situation is unreal or imagined.",
+      "Common uses: describing behaviour (Me mira como si estuviera loco), pretending with hacer como si (Hice como si no lo oyera) and complaining with ¡Ni que + imperfect subjunctive! (¡Ni que fuera millonario! = He's acting as if he were a millionaire).",
+      "For something that happened before, you'll later use como si + pluperfect subjunctive: Me miró como si hubiera visto un fantasma (C1). At B2, recognise it."
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["como si + imp. subj.", "Gasta como si fuera rico."],
+        ["hacer como si", "Hizo como si no me conociera."],
+        ["tratar como si", "Me trata como si fuera su secretaria."],
+        ["¡Ni que + imp. subj.!", "¡Ni que fueras mi madre!"]
+      ]
+    },
+    "examples": [
+      { "es": "Mi cuñado habla de economía como si fuera ministro.", "en": "My brother-in-law talks about economics as if he were a minister." },
+      { "es": "Cuando me vio, hizo como si no me conociera.", "en": "When he saw me, he pretended not to know me." },
+      { "es": "Come como si estuviera muerto de hambre.", "en": "He eats as if he were starving." },
+      { "es": "¡No me hables así! ¡Ni que yo tuviera la culpa!", "en": "Don't talk to me like that! Anyone would think it was my fault!" }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "El cuñado sabelotodo",
+    "body": [
+      "Todas las familias tienen uno. En la mía se llama Ernesto y es el marido de mi hermana. Ernesto habla de todo como si fuera un experto: de fútbol, de política, de medicina, de cocina… Y siempre con el mismo tono, como si los demás no supiéramos nada.",
+      "En la cena de Navidad del año pasado, mi madre había preparado su famoso cordero. Ernesto lo probó y dijo, muy serio, que le faltaba sal y que la temperatura del horno no era la correcta. ¡Ni que fuera un chef con estrellas Michelin! Mi madre hizo como si no lo oyera y siguió sirviendo.",
+      "Después, cuando mi sobrina contó que quería estudiar Bellas Artes, Ernesto empezó a darle lecciones sobre el mercado laboral, como si ella no supiera nada del tema. La pobre lo miraba como si quisiera desaparecer.",
+      "Lo curioso es que, en el fondo, Ernesto es buena persona. Cuando mi padre estuvo en el hospital, fue el primero en llegar y se quedó con él todas las noches. Sin decir nada. Como si fuera lo más normal del mundo."
+    ],
+    "en": [
+      "Every family has one. In mine he's called Ernesto and he's my sister's husband. Ernesto talks about everything as if he were an expert: football, politics, medicine, cooking… And always in the same tone, as if the rest of us knew nothing.",
+      "At last year's Christmas dinner, my mother had made her famous lamb. Ernesto tried it and said, very seriously, that it needed salt and that the oven temperature wasn't right. Anyone would think he was a Michelin-starred chef! My mother pretended not to hear him and kept serving.",
+      "Later, when my niece said she wanted to study Fine Arts, Ernesto started lecturing her about the job market, as if she knew nothing about it. The poor girl looked at him as if she wanted to disappear.",
+      "The funny thing is that, deep down, Ernesto is a good person. When my father was in hospital, he was the first to arrive and stayed with him every night. Without saying a word. As if it were the most normal thing in the world."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "How did the writer's mother react to Ernesto's comment?", "options": ["she pretended not to hear", "she got angry", "she added more salt"], "answer": 0 },
+    { "type": "choice", "q": "Habla como si lo ___ todo.", "options": ["supiera", "sabe", "sepa"], "answer": 0 },
+    { "type": "gap", "q": "Hizo como si no me ___. (conocer)", "answer": ["conociera", "conociese"] },
+    { "type": "gap", "q": "¡Ni que ___ millonario! (ser, él)", "answer": ["fuera", "fuese"] },
+    { "type": "match", "pairs": [["presumir", "to show off"], ["sabelotodo", "know-it-all"], ["dar lecciones", "to lecture someone"], ["hacer como si", "to pretend"]] },
+    { "type": "order", "answer": "Me trata como si fuera un niño.", "en": "He treats me as if I were a child." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Describe a person you know (or invent one) who behaves in an annoying or funny way (150–180 words). Tell one short anecdote.",
+    "checklist": [
+      "I used como si + imperfect subjunctive at least three times",
+      "I used hacer como si or ¡ni que…!",
+      "I used past tenses for the anecdote"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Me miraba como si ___ loca.", "options": ["estuviera", "estaba", "esté"], "answer": 0 },
+    { "type": "gap", "q": "Gasta dinero como si ___ rico. (ser)", "answer": ["fuera", "fuese"] },
+    { "type": "choice", "q": "\"He pretended not to see me\" =", "options": ["Hizo como si no me viera.", "Hizo que no me veía.", "Hizo como si no me ve."], "answer": 0 },
+    { "type": "gap", "q": "¡Ni que ___ mi madre! (ser, tú)", "answer": ["fueras", "fueses"] },
+    { "type": "order", "answer": "Habla de todo como si fuera un experto.", "en": "He talks about everything as if he were an expert." }
+  ]
+}

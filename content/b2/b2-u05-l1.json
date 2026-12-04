@@ -1,0 +1,85 @@
+{
+  "id": "b2-u05-l1",
+  "title": "La pasiva con ser",
+  "goals": [
+    "I can form the passive with ser + participle in any tense",
+    "I can distinguish ser + participle (action) from estar + participle (result)",
+    "I can describe the history of a building or a work of art"
+  ],
+  "vocab": [
+    { "es": "construir", "en": "to build", "ex": "La catedral fue construida en el siglo XIII." },
+    { "es": "diseñar", "en": "to design", "ex": "El edificio fue diseñado por una arquitecta." },
+    { "es": "restaurar", "en": "to restore", "ex": "El castillo está siendo restaurado." },
+    { "es": "destruir", "en": "to destroy", "ex": "El puente fue destruido en la guerra." },
+    { "es": "declarar", "en": "to declare", "ex": "Fue declarado Patrimonio de la Humanidad." },
+    { "es": "el siglo", "en": "century", "ex": "Es del siglo XVI." },
+    { "es": "el encargo", "en": "commission", "ex": "Fue un encargo del rey." },
+    { "es": "inacabado", "en": "unfinished", "ex": "La obra quedó inacabada." },
+    { "es": "las obras", "en": "building works", "ex": "Las obras durarán dos años." },
+    { "es": "el arquitecto", "en": "architect", "ex": "El arquitecto murió antes de terminarla." }
+  ],
+  "grammar": {
+    "title": "The passive with ser; estar + participle",
+    "explanation": [
+      "The passive with ser focuses on the action and is typical of formal, historical and news texts: ser (in any tense) + participle agreeing with the subject + por + agent. La Alhambra fue construida por los nazaríes. El museo será inaugurado en mayo. Los cuadros han sido restaurados.",
+      "In everyday speech, Spanish prefers the active voice or the passive with se. Avoid the ser passive with a direct object pronoun or with verbs of feeling.",
+      "Estar + participle describes the state that results from an action: La puerta fue abierta a las nueve (action) / La puerta está abierta (state). El museo está cerrado los lunes."
+    ],
+    "table": {
+      "head": ["tense", "passive with ser"],
+      "rows": [
+        ["present", "El edificio es visitado por miles de turistas."],
+        ["preterite", "La iglesia fue construida en 1520."],
+        ["present perfect", "Las pinturas han sido restauradas."],
+        ["future", "El puente será inaugurado en junio."],
+        ["estar (state)", "La iglesia está cerrada por obras."]
+      ]
+    },
+    "examples": [
+      { "es": "El Guernica fue pintado por Picasso en 1937.", "en": "Guernica was painted by Picasso in 1937." },
+      { "es": "La ciudad fue declarada Patrimonio de la Humanidad en 1985.", "en": "The city was declared a World Heritage Site in 1985." },
+      { "es": "El teatro está siendo restaurado y será reabierto el año que viene.", "en": "The theatre is being restored and will be reopened next year." },
+      { "es": "Cuando llegamos, la tienda ya estaba cerrada.", "en": "When we arrived, the shop was already closed." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Una catedral que tardó siglos",
+    "body": [
+      "La Sagrada Familia de Barcelona es uno de los edificios más visitados de España: cada año es recorrida por más de cuatro millones de personas. Pero su historia es larga y poco común.",
+      "La primera piedra fue colocada en 1882. Al principio, el proyecto fue dirigido por otro arquitecto, pero un año después fue encargado a un joven Antoni Gaudí, que cambió completamente el diseño. Gaudí dedicó más de cuarenta años a la obra, y en sus últimos años vivía prácticamente en el taller.",
+      "Cuando murió, en 1926, la basílica estaba lejos de estar terminada. Durante la Guerra Civil, el taller fue incendiado y muchos de sus planos y maquetas fueron destruidos. Las obras continuaron después gracias a los fragmentos que fueron recuperados.",
+      "En 2005, la parte construida por Gaudí fue declarada Patrimonio de la Humanidad, y en 2010 el templo fue consagrado. Hoy las obras siguen: varias torres han sido terminadas en los últimos años y otras están siendo construidas. ¿Cuándo estará acabada? Nadie lo sabe con certeza."
+    ],
+    "en": [
+      "The Sagrada Família in Barcelona is one of the most visited buildings in Spain: each year more than four million people go round it. But its history is long and unusual.",
+      "The first stone was laid in 1882. At first, the project was directed by another architect, but a year later it was entrusted to a young Antoni Gaudí, who completely changed the design. Gaudí devoted more than forty years to the work, and in his last years he practically lived in the workshop.",
+      "When he died, in 1926, the basilica was far from finished. During the Civil War, the workshop was set on fire and many of his plans and models were destroyed. The work continued afterwards thanks to the fragments that were recovered.",
+      "In 2005, the part built by Gaudí was declared a World Heritage Site, and in 2010 the church was consecrated. Today the works go on: several towers have been finished in recent years and others are being built. When will it be finished? Nobody knows for certain."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What happened to the workshop during the Civil War?", "options": ["it was set on fire", "it was moved", "it was sold"], "answer": 0 },
+    { "type": "choice", "q": "La puerta ___ abierta. (state: it's open now)", "options": ["está", "es", "fue"], "answer": 0 },
+    { "type": "gap", "q": "La iglesia fue ___ en el siglo XV. (construir, participle)", "answer": "construida" },
+    { "type": "gap", "q": "Los cuadros han ___ restaurados. (ser, participle)", "answer": "sido" },
+    { "type": "match", "pairs": [["destruir", "destruido"], ["abrir", "abierto"], ["hacer", "hecho"], ["descubrir", "descubierto"]] },
+    { "type": "order", "answer": "El puente será inaugurado en junio.", "en": "The bridge will be opened in June." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write the history of a famous building, monument or work of art from your country (160–190 words).",
+    "checklist": [
+      "I used the passive with ser in at least three different tenses",
+      "The participles agree with the subject",
+      "I used estar + participle for a state at least once"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"The novel was written in 1605\" =", "options": ["La novela fue escrita en 1605.", "La novela fue escrito en 1605.", "La novela estuvo escribida en 1605."], "answer": 0 },
+    { "type": "gap", "q": "Las ruinas fueron ___ por un pastor. (descubrir, participle)", "answer": "descubiertas" },
+    { "type": "choice", "q": "El museo ___ cerrado los lunes.", "options": ["está", "es", "será por"], "answer": 0 },
+    { "type": "gap", "q": "El castillo está ___ restaurado. (being)", "answer": "siendo" },
+    { "type": "order", "answer": "Fue declarada Patrimonio de la Humanidad en 1985.", "en": "It was declared a World Heritage Site in 1985." }
+  ]
+}

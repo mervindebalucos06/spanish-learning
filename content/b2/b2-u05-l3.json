@@ -1,0 +1,84 @@
+{
+  "id": "b2-u05-l3",
+  "title": "El lenguaje de las noticias",
+  "goals": [
+    "I can recognise the features of news language: nominalisation, passives, reported speech",
+    "I can use the conditional to report unconfirmed information",
+    "I can rewrite a headline as a full sentence"
+  ],
+  "vocab": [
+    { "es": "al parecer", "en": "apparently", "ex": "Al parecer, no hubo heridos." },
+    { "es": "según fuentes", "en": "according to sources", "ex": "Según fuentes policiales, el detenido es vecino." },
+    { "es": "el suceso", "en": "incident", "ex": "El suceso ocurrió de madrugada." },
+    { "es": "el detenido", "en": "person arrested", "ex": "El detenido tiene 30 años." },
+    { "es": "la investigación", "en": "investigation", "ex": "La investigación sigue abierta." },
+    { "es": "confirmar", "en": "to confirm", "ex": "El ayuntamiento no ha confirmado la noticia." },
+    { "es": "el incendio", "en": "fire", "ex": "El incendio quemó 300 hectáreas." },
+    { "es": "desalojar", "en": "to evacuate", "ex": "Fueron desalojadas cien personas." },
+    { "es": "los bomberos", "en": "firefighters", "ex": "Los bomberos controlaron el fuego." },
+    { "es": "presuntamente", "en": "allegedly", "ex": "Presuntamente, el fuego fue provocado." }
+  ],
+  "grammar": {
+    "title": "News language",
+    "explanation": [
+      "Headlines are short: they often use nouns instead of verbs (nominalisation), the present tense for past events and no articles. «Detenido un hombre por el robo de un cuadro» = Han detenido a un hombre por robar un cuadro. «Subida del precio de la luz» = El precio de la luz ha subido.",
+      "Journalists use the conditional to report information that isn't confirmed (condicional de rumor): Según fuentes policiales, el incendio habría sido provocado (it may have been started deliberately). El sospechoso tendría unos 30 años. It's like adding \"reportedly\".",
+      "Other typical features: the passive with ser (fueron desalojadas), se (se investiga), según + source, al parecer, presuntamente (allegedly)."
+    ],
+    "table": {
+      "head": ["headline", "full sentence"],
+      "rows": [
+        ["Aprobada la nueva ley de vivienda", "Se ha aprobado la nueva ley de vivienda."],
+        ["Cierre temporal del aeropuerto", "El aeropuerto ha cerrado temporalmente."],
+        ["Detenidas tres personas en Málaga", "Tres personas han sido detenidas en Málaga."],
+        ["El fuego habría sido provocado", "Es posible que el fuego fuera provocado."]
+      ]
+    },
+    "examples": [
+      { "es": "Según fuentes de la investigación, el ladrón habría entrado por el tejado.", "en": "According to sources close to the investigation, the thief reportedly came in through the roof." },
+      { "es": "Al parecer, el accidente se produjo por la niebla.", "en": "Apparently, the accident was caused by fog." },
+      { "es": "Más de cien vecinos fueron desalojados de sus casas.", "en": "More than a hundred residents were evacuated from their homes." },
+      { "es": "El detenido, presuntamente, trabajaba en la empresa.", "en": "The man arrested allegedly worked at the company." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Controlado el incendio de la sierra tras dos días",
+    "body": [
+      "Los bomberos dieron ayer por controlado el incendio que desde el lunes ha quemado más de 800 hectáreas en la sierra de Gredos. Según el último balance, no hay víctimas mortales, aunque dos bomberos sufrieron heridas leves.",
+      "El fuego comenzó el lunes por la tarde cerca de un área recreativa. Las altas temperaturas y el viento hicieron que las llamas avanzaran rápidamente hacia dos pueblos. Unas 300 personas fueron desalojadas durante la noche y pasaron la noche en un polideportivo de la zona.",
+      "Las causas del incendio todavía se investigan. Según fuentes de la Guardia Civil, el fuego habría sido provocado por una barbacoa en una zona donde estaba prohibido encender fuego. Al parecer, un grupo de jóvenes habría abandonado el lugar al ver las llamas. Las autoridades no han confirmado esta información.",
+      "Los vecinos pudieron volver ayer a sus casas. «Hemos pasado mucho miedo, pero estamos bien», declaró una vecina. El alcalde agradeció el trabajo de los bomberos y anunció que se pedirán ayudas para la recuperación de la zona."
+    ],
+    "en": [
+      "Firefighters yesterday declared under control the fire that since Monday has burnt more than 800 hectares in the Gredos mountains. According to the latest figures, there are no fatalities, although two firefighters suffered minor injuries.",
+      "The fire started on Monday afternoon near a picnic area. High temperatures and wind made the flames spread quickly towards two villages. Around 300 people were evacuated during the night and spent the night in a local sports centre.",
+      "The causes of the fire are still being investigated. According to Civil Guard sources, the fire was reportedly started by a barbecue in an area where lighting fires was banned. Apparently, a group of young people reportedly left the place when they saw the flames. The authorities have not confirmed this information.",
+      "Residents were able to return to their homes yesterday. \"We were very scared, but we're fine,\" said one resident. The mayor thanked the firefighters for their work and announced that aid will be requested for the area's recovery."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is the possible cause of the fire?", "options": ["a barbecue in a no-fire zone", "lightning", "an electrical fault"], "answer": 0 },
+    { "type": "choice", "q": "\"The fire was reportedly started deliberately\" =", "options": ["El fuego habría sido provocado.", "El fuego fue provocado seguro.", "El fuego será provocado."], "answer": 0 },
+    { "type": "gap", "q": "Cien personas fueron ___ de sus casas. (desalojar, participle)", "answer": "desalojadas" },
+    { "type": "gap", "q": "Las causas todavía se ___. (investigar)", "answer": "investigan" },
+    { "type": "match", "pairs": [["al parecer", "apparently"], ["presuntamente", "allegedly"], ["el suceso", "incident"], ["desalojar", "to evacuate"]] },
+    { "type": "order", "answer": "Según fuentes policiales, no hubo heridos.", "en": "According to police sources, there were no injuries." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a short news article (160–190 words) about an invented incident: a fire, a robbery, an unusual event. Include a headline in news style.",
+    "checklist": [
+      "My headline uses a noun or participle without an article",
+      "I used the conditional for unconfirmed information",
+      "I used según, al parecer and at least two passives"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Headline «Detenido un hombre en Cádiz» means:", "options": ["A man has been arrested in Cádiz.", "A man is stopping in Cádiz.", "A man will be arrested in Cádiz."], "answer": 0 },
+    { "type": "gap", "q": "El sospechoso ___ unos treinta años. (tener, conditional of rumour)", "answer": "tendría" },
+    { "type": "choice", "q": "«Subida del precio del pan» =", "options": ["El precio del pan ha subido.", "El precio del pan va a bajar.", "Suben al pan."], "answer": 0 },
+    { "type": "gap", "q": "El ayuntamiento no ha ___ la noticia. (confirmar, participle)", "answer": "confirmado" },
+    { "type": "order", "answer": "Al parecer, el accidente se produjo por la niebla.", "en": "Apparently, the accident was caused by fog." }
+  ]
+}
