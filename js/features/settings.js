@@ -3,6 +3,47 @@ import { getSettings, updateSettings } from '../store.js';
 import { exportAll, importAll, clearAll } from '../lib/storage.js';
 import { applyTheme } from '../ui/theme.js';
 import { today } from '../lib/dates.js';
+import { ttsSupported, voicesReady, spanishVoices, pickVoice, isLatinAmerican, setPreferredVoice, speak, ACCENTS } from '../ui/speech.js';
+
+const region = v => (isLatinAmerican(v) ? (ACCENTS[v.lang.replace('_', '-')] || 'Latin America') : 'Spain');
+
+function voiceCard(current) {
+  const card = h('section', { class: 'card stack', style: 'margin-top:1rem', 'aria-labelledby': 'voice-title' },
+    h('h2', { id: 'voice-title' }, 'Spanish voice'),
+    h('p', { class: 'muted small', style: 'margin:0' }, 'Finding the voices on this device…'));
+  if (!ttsSupported()) {
+    card.lastChild.textContent = 'This browser has no speech engine, so audio can\'t play here.';
+    return card;
+  }
+  voicesReady().then(all => {
+    const voices = spanishVoices(all);
+    const auto = pickVoice(all);
+    const select = h('select', { id: 'voice', class: 'dele-select', style: 'max-width:100%' },
+      h('option', { value: '' }, `Automatic${auto ? ` (${auto.name})` : ''}`),
+      voices.map(v => h('option', { value: v.voiceURI, selected: v.voiceURI === current },
+        `${v.name} · ${region(v)}${v.localService === false ? ' · online' : ''}`)));
+    const note = h('p', { class: 'small muted', role: 'status', style: 'margin:0' });
+    const test = h('button', { class: 'btn small', type: 'button', onclick: () => speak('Hola, buenas tardes. ¿En qué le puedo ayudar?') }, '▶ Test');
+    select.addEventListener('change', () => {
+      updateSettings({ voiceURI: select.value });
+      setPreferredVoice(select.value);
+      note.textContent = select.value ? 'Saved. This voice is used everywhere, except where a DELE recording needs another accent.' : 'Saved. The best Latin American voice is chosen automatically.';
+    });
+    const hasLatam = voices.some(isLatinAmerican);
+    card.lastChild.replaceWith(
+      voices.length
+        ? h('div', { class: 'option-row' }, h('label', { class: 'option-label', for: 'voice' }, 'Voice'), h('div', { class: 'btn-row', style: 'align-items:center' }, select, test))
+        : h('p', { class: 'small', style: 'margin:0' }, 'No Spanish voice is installed.'),
+      note,
+      h('details', { class: 'model-answer', open: !hasLatam },
+        h('summary', {}, hasLatam ? 'How to get more voices' : 'No Latin American voice found: how to add one'),
+        h('ul', { class: 'small', style: 'margin:.4rem 0 0;padding-left:1.1rem;line-height:1.5' },
+          h('li', {}, h('strong', {}, 'Chrome: '), '"Google español de Estados Unidos" is a Latin American voice built into Chrome on computers. It needs an internet connection, so it may be missing while offline.'),
+          h('li', {}, h('strong', {}, 'Windows: '), 'Settings → Time & language → Language & region → Add a language → Español (México), and tick "Text-to-speech". Restart the browser to see Microsoft Sabina or Raúl (Mexico).'),
+          h('li', {}, h('strong', {}, 'Microsoft Edge '), 'has online voices for most Spanish-speaking countries, which suits the DELE listening tests best.'))));
+  });
+  return card;
+}
 
 export function mount(root) {
   const s = getSettings();
@@ -57,6 +98,7 @@ export function mount(root) {
         h('label', { class: 'option-label', for: 'npd' }, 'New flashcards per day'),
         Object.assign(newPerDay, { id: 'npd' })),
     ),
+    voiceCard(s.voiceURI),
     h('div', { class: 'card stack', style: 'margin-top:1rem' },
       h('h2', {}, 'Backup'),
       h('p', { class: 'muted small' }, 'Move your progress to another device, or keep a safe copy. Clearing browser data deletes everything.'),

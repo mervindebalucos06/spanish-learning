@@ -53,7 +53,8 @@ async function voiceNotice(el) {
   const voice = ttsSupported() ? await getSpanishVoice() : null;
   if (voice) {
     if (!/^es-(?!ES)/i.test(voice.lang)) {
-      el.append(h('p', { class: 'small muted notice' }, `Using a ${voice.lang} voice: no Latin American voice is installed on this device.`));
+      el.append(h('p', { class: 'small muted notice' }, `Using a ${voice.lang} voice (${voice.name}). `,
+        h('a', { href: '#/settings' }, 'Choose a voice or see how to add a Latin American one'), '.'));
     }
     return;
   }

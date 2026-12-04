@@ -34,17 +34,20 @@ const norm = l => (l || '').replace('_', '-').toLowerCase();
  */
 export function pickAccentVoice(voices, lang, n = 0) {
   const ranked = v => (/natural|online|neural|google/i.test(v.name || '') ? 1 : 0);
+  const pref = n === 0 && preferredURI && voices.find(v => v.voiceURI === preferredURI && norm(v.lang) === norm(lang));
+  if (pref) return { voice: pref, exact: true };
   const same = [...voices].filter(v => norm(v.lang) === norm(lang)).sort((a, b) => ranked(b) - ranked(a));
   if (same.length) return { voice: same[n % same.length], exact: true };
-  const anySpanish = [...voices].filter(v => rankVoice(v) >= 0).sort((a, b) => rankVoice(b) - rankVoice(a));
+  const anySpanish = spanishVoices(voices);
+  const p = preferredURI && anySpanish.findIndex(v => v.voiceURI === preferredURI);
+  if (p > 0) anySpanish.unshift(...anySpanish.splice(p, 1)); // your chosen voice stands in first
   return { voice: anySpanish.length ? anySpanish[n % anySpanish.length] : null, exact: false };
 }
 
 let lastVoices = [];
 export async function getVoices() {
   if (!ttsSupported()) return [];
-  await getSpanishVoice();
-  lastVoices = window.speechSynthesis.getVoices();
+  lastVoices = await voicesReady();
   return lastVoices;
 }
 
@@ -64,17 +67,49 @@ export async function speakAs(text, { lang = 'es-MX', n = 0, rate = 0.95 } = {})
   return { ok: ok && token === speakingToken, voice, exact };
 }
 
-// Voices load asynchronously in Chrome; wait briefly for them.
-export function getSpanishVoice(timeout = 1500) {
-  if (!ttsSupported()) return Promise.resolve(null);
+// The voice chosen in Settings (voiceURI), or '' for automatic.
+let preferredURI = '';
+export function setPreferredVoice(uri) { preferredURI = uri || ''; }
+export const isLatinAmerican = v => /^es[-_](?!ES)/i.test(v?.lang || '');
+
+/** Spanish voices, best first. */
+export const spanishVoices = voices => [...voices].filter(v => rankVoice(v) >= 0).sort((a, b) => rankVoice(b) - rankVoice(a));
+
+function choose(voices) {
+  const pref = preferredURI && voices.find(v => v.voiceURI === preferredURI && rankVoice(v) >= 0);
+  return pref || pickVoice(voices);
+}
+
+// Chrome loads voices in stages: local (Microsoft) voices first, Google's online voices a moment
+// later. So unless a Latin American voice is already listed, wait for the list to settle once.
+let settled = false;
+export function voicesReady(timeout = 2500) {
+  if (!ttsSupported()) return Promise.resolve([]);
   const synth = window.speechSynthesis;
-  const now = pickVoice(synth.getVoices());
-  if (now) return Promise.resolve(now);
+  const list = synth.getVoices();
+  if (settled || list.some(isLatinAmerican)) { settled = true; return Promise.resolve(list); }
   return new Promise(resolve => {
-    const done = () => { clearTimeout(t); synth.removeEventListener?.('voiceschanged', done); resolve(pickVoice(synth.getVoices())); };
-    const t = setTimeout(done, timeout);
-    synth.addEventListener?.('voiceschanged', done);
+    let quiet = null;
+    const finish = () => {
+      clearTimeout(t); clearTimeout(quiet);
+      synth.removeEventListener?.('voiceschanged', changed);
+      settled = true;
+      resolve(synth.getVoices());
+    };
+    // Each change may be followed by another; finish when a Latin American voice appears or things go quiet.
+    const changed = () => {
+      clearTimeout(quiet);
+      if (synth.getVoices().some(isLatinAmerican)) finish();
+      else quiet = setTimeout(finish, 400);
+    };
+    const t = setTimeout(finish, timeout);
+    synth.addEventListener?.('voiceschanged', changed);
   });
+}
+
+export async function getSpanishVoice(timeout) {
+  if (!ttsSupported()) return null;
+  return choose(await voicesReady(timeout));
 }
 
 let speakingToken = 0;
