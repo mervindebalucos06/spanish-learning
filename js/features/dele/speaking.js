@@ -6,7 +6,7 @@ import { rubricToPoints } from '../../lib/dele.js';
 import { SPEAKING_CRITERIA, MAX_BAND } from '../../lib/dele-rubric.js';
 import { speakAs, stopSpeaking, ttsSupported } from '../../ui/speech.js';
 import { countdown, fmtClock } from './timer.js';
-import { rubricForm } from './rubric.js';
+import { rubricForm, manualScore } from './rubric.js';
 import { recSupported, startRecording, micError } from './recorder.js';
 
 const TASK_CRIT = SPEAKING_CRITERIA.find(c => c.id === 'task');
@@ -45,7 +45,8 @@ function taskBrief(t) {
   ];
 }
 
-export function speakingRun(body, level, cfg, set, taskIndex, { onQuit, onDone, setCleanup }) {
+// The mock exam passes onScore(points) instead of saving, and its own quit label.
+export function speakingRun(body, level, cfg, set, taskIndex, { onQuit, onDone, setCleanup, onScore, quitLabel = '← Quit' }) {
   const all = set.tests.speaking;
   const tasks = taskIndex == null ? all : [all[taskIndex]];
   const results = tasks.map(() => ({ url: null, seconds: 0, done: false }));
@@ -56,7 +57,7 @@ export function speakingRun(body, level, cfg, set, taskIndex, { onQuit, onDone, 
   setCleanup(() => { stopAll(); results.forEach(r => r.url && URL.revokeObjectURL(r.url)); });
 
   const bar = (label, timerEl) => h('div', { class: 'dele-bar' },
-    h('button', { class: 'btn ghost small', type: 'button', onclick: onQuit }, '← Quit'),
+    h('button', { class: 'btn ghost small', type: 'button', onclick: onQuit }, quitLabel),
     h('span', { class: 'small muted' }, label), timerEl || h('span'));
 
   function show(i) {
@@ -176,7 +177,7 @@ export function speakingRun(body, level, cfg, set, taskIndex, { onQuit, onDone, 
       : SPEAKING_CRITERIA;
     const r = rubricForm(criteria, { title: 'Self-check', onChange: refresh });
     const scoreBox = h('div', { class: 'card stack dele-result', role: 'status' });
-    const saveBtn = h('button', { class: 'btn primary block', type: 'button', disabled: true, onclick: save }, 'Save my score');
+    const saveBtn = h('button', { class: 'btn primary block', type: 'button', disabled: true, onclick: save }, onScore ? 'Use my rating and see the results' : 'Save my score');
     body.replaceChildren(bar('Self-check'),
       h('section', { class: 'card stack' },
         h('h3', { style: 'margin:0' }, 'Listen to yourself'),
@@ -187,7 +188,7 @@ export function speakingRun(body, level, cfg, set, taskIndex, { onQuit, onDone, 
           h('details', { class: 'model-answer' }, h('summary', {}, 'Useful phrases'), h('ul', { class: 'writing-points', lang: 'es' }, t.tips.map(p => h('li', {}, p)))))),
         h('p', { class: 'small muted', style: 'margin:0' }, 'In the exam each task is marked against what it asked for. Rate the task completion for each task, then the other criteria for your speaking overall.')),
       h('section', { class: 'card' }, r.el),
-      scoreBox, saveBtn);
+      scoreBox, saveBtn, ...(onScore ? [manualScore(cfg.points, v => onScore(v))] : []));
     window.scrollTo(0, 0);
     refresh();
 
@@ -203,6 +204,7 @@ export function speakingRun(body, level, cfg, set, taskIndex, { onQuit, onDone, 
     }
     function save() {
       const b = r.bands();
+      if (onScore) { onScore(rubricToPoints(b, cfg.points, MAX_BAND)); return; }
       if (taskIndex == null) store.addDeleAttempt({ level, test: 'speaking', mode: 'practice', score: rubricToPoints(b, cfg.points, MAX_BAND), max: cfg.points });
       else store.addDeleAttempt({ level, test: 'speaking', mode: 'practice', task: tasks[0].id, score: b.reduce((a, x) => a + x, 0), max: b.length * MAX_BAND });
       saveBtn.replaceWith(h('div', { class: 'btn-row' },

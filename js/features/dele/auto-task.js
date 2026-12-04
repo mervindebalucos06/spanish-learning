@@ -17,8 +17,8 @@ function richText(body, gapLabel) {
  * (e.g. the audio player for listening) shown above the questions.
  * Returns { el, answers, score(), reveal(), answeredCount() }
  */
-export function autoTask(task, { start = 1, media = null, itemMedia = null, onChange } = {}) {
-  const answers = task.items.map(() => null);
+export function autoTask(task, { start = 1, media = null, itemMedia = null, onChange, initial = [] } = {}) {
+  const answers = task.items.map((_, i) => initial[i] ?? null);
   const gapItems = new Map(); // gap number -> item index, for showing chosen fragments in the text
   task.items.forEach((it, i) => { const m = /(\d+)$/.exec(it.q); if (m && /^Hueco/.test(it.q)) gapItems.set(m[1], i); });
   const gapLabel = n => (gapItems.has(n) && answers[gapItems.get(n)] != null
@@ -41,12 +41,12 @@ export function autoTask(task, { start = 1, media = null, itemMedia = null, onCh
     if (task.type === 'mc') {
       control = h('div', { class: 'dele-choices', role: 'radiogroup', 'aria-label': `Question ${num}` },
         it.options.map((o, k) => h('label', { class: 'dele-choice' },
-          h('input', { type: 'radio', name: `${task.id}-${num}`, value: String(k), onchange: () => set(k) }),
+          h('input', { type: 'radio', name: `${task.id}-${num}`, value: String(k), checked: answers[i] === k, onchange: () => set(k) }),
           h('span', { class: 'dele-letter' }, `${LETTERS[k]})`), h('span', { lang: 'es' }, o))));
     } else {
       control = h('select', { class: 'dele-select', 'aria-label': `Answer for ${num}`, onchange: e => set(e.target.value || null) },
         h('option', { value: '' }, '—'),
-        task.options.map(o => h('option', { value: o.id }, longOptions ? o.id : `${o.id} · ${o.text}`)));
+        task.options.map(o => h('option', { value: o.id, selected: answers[i] === o.id }, longOptions ? o.id : `${o.id} · ${o.text}`)));
     }
     const mark = h('div', { class: 'dele-mark', hidden: true });
     return h('li', { class: 'dele-item' },

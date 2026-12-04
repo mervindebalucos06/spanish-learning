@@ -78,7 +78,9 @@ export function mount(body, levelParam) {
           h('strong', {}, `${g.name}: `), `at least ${g.min} of ${fmtPoints(g.max)}`,
           ` (${g.tests.map(nameOf).join(' + ')})`))),
         mockReady
-          ? h('a', { class: 'btn primary block', href: `#/dele/${level}/mock` }, `Start a ${fmtMinutes(totalMinutes(level))} mock exam`)
+          ? h('a', { class: 'btn primary block', href: `#/dele/${level}/mock` }, store.getRecord('dele-mock').level === level
+            ? 'Resume your mock exam (the clock is running)'
+            : `Start a ${fmtMinutes(totalMinutes(level))} mock exam`)
           : h('p', { class: 'small muted', style: 'margin:0' }, ready
             ? 'The mock exam opens once every test has practice content.'
             : `Practice content for ${level} will be added later; the structure above is ready for it.`)));
