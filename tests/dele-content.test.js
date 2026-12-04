@@ -1,7 +1,7 @@
 import { group, test, eq, ok } from './harness.js';
 import { CONTENT, loadSets } from '../data/dele/index.js';
 import { DELE_CONFIG } from '../data/dele-config.js';
-import { validateTask, itemOffsets, scoreTask } from '../js/lib/dele-tasks.js';
+import { validateTask, validateListening, itemOffsets, scoreTask, accentsOf, parseClip, clipsOf } from '../js/lib/dele-tasks.js';
 
 const levels = Object.keys(CONTENT);
 const loaded = Object.fromEntries(await Promise.all(levels.map(async l => [l, await loadSets(l)])));
@@ -22,7 +22,8 @@ group('DELE content', () => {
       eq(new Set(tasks.map(t => t.id)).size, tasks.length, 'unique task ids');
     });
     test(`${l} ${set.id} ${testId}: every task is valid`, () => {
-      for (const t of tasks) eq([t.id, validateTask(t)], [t.id, []]);
+      const check = cfg.skill === 'listening' ? validateListening : validateTask;
+      for (const t of tasks) eq([t.id, check(t)], [t.id, []]);
     });
     test(`${l} ${set.id} ${testId}: numbering (instructions, gaps) follows the paper`, () => {
       const offs = itemOffsets(tasks);
@@ -54,5 +55,26 @@ group('DELE content', () => {
         eq(scoreTask(t, ans), { correct: t.items.length, total: t.items.length });
       }
     });
+    if (cfg.skill === 'listening') test(`${l} ${set.id} listening: accents`, () => {
+      const acc = accentsOf(tasks);
+      if (l === 'A2') eq(acc, ['es-MX']);
+      else ok(acc.length >= 4, `several countries from B1 (${acc})`);
+      for (const c of clipsOf(tasks)) ok(parseClip(c).every(x => x.lang && x.text), 'every line has a voice');
+    });
   }
+});
+
+group('DELE clips', () => {
+  test('parseClip: speakers, continuation lines', () => {
+    const clip = { speakers: { A: ['es-AR', 0], B: ['es-ES', 1] }, script: 'A: Hola.\nB: ¿Qué tal?\nBien, gracias.\n\nA: Chau.' };
+    eq(parseClip(clip).map(x => [x.who, x.lang, x.n, x.text]), [
+      ['A', 'es-AR', 0, 'Hola.'], ['B', 'es-ES', 1, '¿Qué tal?'], ['B', 'es-ES', 1, 'Bien, gracias.'], ['A', 'es-AR', 0, 'Chau.']]);
+  });
+  test('validateListening catches missing audio and unknown speakers', () => {
+    const base = { id: 't', title: 'T', instructions: 'x', type: 'mc' };
+    const item = { q: 'q', options: ['a', 'b', 'c'], answer: 0 };
+    ok(validateListening({ ...base, items: [item] }).some(e => /no audio/.test(e)));
+    ok(validateListening({ ...base, audio: { speakers: { A: ['es-MX', 0] }, script: 'C: hola' }, items: [item] }).some(e => /unknown speaker/.test(e)));
+    eq(validateListening({ ...base, audio: { speakers: { A: ['es-MX', 0] }, script: 'A: hola' }, items: [item] }), []);
+  });
 });

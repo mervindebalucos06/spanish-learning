@@ -11,9 +11,9 @@
 //   writing tasks:  { id, title, prompt, minWords, maxWords, minutes, options? }
 //   speaking tasks: { id, title, prompt, prep, speak, options? }
 export const CONTENT = {
-  A2: { tests: ['reading'], load: () => import('./a2.js') },
-  B1: { tests: ['reading'], load: () => import('./b1.js') },
-  B2: { tests: ['reading'], load: () => import('./b2.js') },
+  A2: { tests: ['reading', 'listening'], load: () => import('./a2.js') },
+  B1: { tests: ['reading', 'listening'], load: () => import('./b1.js') },
+  B2: { tests: ['reading', 'listening'], load: () => import('./b2.js') },
 };
 
 export const hasContent = (level, test) => !!CONTENT[level] && (!test || CONTENT[level].tests.includes(test));

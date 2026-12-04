@@ -17,7 +17,7 @@ function richText(body, gapLabel) {
  * (e.g. the audio player for listening) shown above the questions.
  * Returns { el, answers, score(), reveal(), answeredCount() }
  */
-export function autoTask(task, { start = 1, media = null, onChange } = {}) {
+export function autoTask(task, { start = 1, media = null, itemMedia = null, onChange } = {}) {
   const answers = task.items.map(() => null);
   const gapItems = new Map(); // gap number -> item index, for showing chosen fragments in the text
   task.items.forEach((it, i) => { const m = /(\d+)$/.exec(it.q); if (m && /^Hueco/.test(it.q)) gapItems.set(m[1], i); });
@@ -51,6 +51,7 @@ export function autoTask(task, { start = 1, media = null, onChange } = {}) {
     const mark = h('div', { class: 'dele-mark', hidden: true });
     return h('li', { class: 'dele-item' },
       it.text && h('div', { class: 'dele-text small-text', lang: 'es' }, richText(it.text, n => n)),
+      itemMedia?.(it, i),
       h('div', { class: 'dele-q' }, h('span', { class: 'dele-num' }, num), h('span', { lang: 'es' }, it.q)),
       control, mark);
   });

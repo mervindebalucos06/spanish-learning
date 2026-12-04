@@ -1,5 +1,6 @@
 // DELE B1 practice content. Original texts written for this site in the DELE task formats.
 // mc items: answer = index of the correct option. match items: answer = option id.
+import { LISTENING } from './b1-listening.js';
 
 export const SETS = [{
   id: 'b1-1',
@@ -131,5 +132,6 @@ Clara` }],
         ],
       },
     ],
+    listening: LISTENING,
   },
 }];

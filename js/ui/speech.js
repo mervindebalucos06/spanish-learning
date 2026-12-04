@@ -21,6 +21,49 @@ export function pickVoice(voices) {
   return [...voices].filter(v => rankVoice(v) >= 0).sort((a, b) => rankVoice(b) - rankVoice(a))[0] || null;
 }
 
+export const ACCENTS = {
+  'es-MX': 'Mexico', 'es-ES': 'Spain', 'es-AR': 'Argentina', 'es-CO': 'Colombia',
+  'es-CL': 'Chile', 'es-PE': 'Peru', 'es-US': 'United States', 'es-CU': 'Cuba', 'es-VE': 'Venezuela',
+};
+const norm = l => (l || '').replace('_', '-').toLowerCase();
+
+/**
+ * Voice for a given accent (e.g. 'es-AR'). `n` picks a different voice of the same accent when
+ * there are several, so two speakers in a dialogue sound different.
+ * Returns { voice, exact } where exact=false means the accent wasn't installed and we fell back.
+ */
+export function pickAccentVoice(voices, lang, n = 0) {
+  const ranked = v => (/natural|online|neural|google/i.test(v.name || '') ? 1 : 0);
+  const same = [...voices].filter(v => norm(v.lang) === norm(lang)).sort((a, b) => ranked(b) - ranked(a));
+  if (same.length) return { voice: same[n % same.length], exact: true };
+  const anySpanish = [...voices].filter(v => rankVoice(v) >= 0).sort((a, b) => rankVoice(b) - rankVoice(a));
+  return { voice: anySpanish.length ? anySpanish[n % anySpanish.length] : null, exact: false };
+}
+
+let lastVoices = [];
+export async function getVoices() {
+  if (!ttsSupported()) return [];
+  await getSpanishVoice();
+  lastVoices = window.speechSynthesis.getVoices();
+  return lastVoices;
+}
+
+/**
+ * Speak with a chosen accent. Resolves { ok, voice, exact }.
+ */
+export async function speakAs(text, { lang = 'es-MX', n = 0, rate = 0.95 } = {}) {
+  if (!ttsSupported()) return { ok: false, voice: null, exact: false };
+  const token = ++speakingToken;
+  const { voice, exact } = pickAccentVoice(await getVoices(), lang, n);
+  if (!voice || token !== speakingToken) return { ok: false, voice, exact };
+  const synth = window.speechSynthesis;
+  synth.cancel();
+  const u = new window.SpeechSynthesisUtterance(text);
+  u.voice = voice; u.lang = voice.lang; u.rate = rate;
+  const ok = await new Promise(resolve => { u.onend = () => resolve(true); u.onerror = () => resolve(false); synth.speak(u); });
+  return { ok: ok && token === speakingToken, voice, exact };
+}
+
 // Voices load asynchronously in Chrome; wait briefly for them.
 export function getSpanishVoice(timeout = 1500) {
   if (!ttsSupported()) return Promise.resolve(null);
