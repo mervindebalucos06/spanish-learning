@@ -1,0 +1,86 @@
+{
+  "id": "a2-u06-l2",
+  "title": "Una anécdota",
+  "goals": [
+    "I can tell a short anecdote from beginning to end",
+    "I can use story connectors: un día, entonces, al final",
+    "I can react to someone else's story"
+  ],
+  "vocab": [
+    { "es": "la anécdota", "en": "anecdote, funny story", "ex": "Te voy a contar una anécdota." },
+    { "es": "una vez", "en": "once, one time", "ex": "Una vez me perdí en Roma." },
+    { "es": "un día", "en": "one day", "ex": "Un día llegué tarde a una boda." },
+    { "es": "entonces", "en": "then, so", "ex": "Entonces llamé a la policía." },
+    { "es": "por suerte", "en": "luckily", "ex": "Por suerte, no pasó nada." },
+    { "es": "por desgracia", "en": "unfortunately", "ex": "Por desgracia, perdimos el vuelo." },
+    { "es": "equivocarse", "en": "to make a mistake, to get it wrong", "ex": "Me equivoqué de tren." },
+    { "es": "perderse", "en": "to get lost", "ex": "Nos perdimos en el bosque." },
+    { "es": "¡no me digas!", "en": "you're kidding!, no way!", "ex": "—Me encontré a Brad Pitt. —¡No me digas!" },
+    { "es": "¡qué vergüenza!", "en": "how embarrassing!", "ex": "¡Qué vergüenza! Todo el mundo me miraba." }
+  ],
+  "grammar": {
+    "title": "Structuring an anecdote",
+    "explanation": [
+      "A good anecdote has three parts. 1. Start: Una vez… / Un día… / Hace unos años… + background in the imperfect. 2. Events in the preterite, linked with entonces, luego, de repente, en ese momento. 3. Ending: al final, por suerte, por desgracia.",
+      "Listeners react with short expressions: ¿Y qué pasó? ¡No me digas! ¡Qué horror! ¡Qué gracia! ¡Qué vergüenza! ¿En serio?"
+    ],
+    "table": {
+      "head": ["part", "useful expressions"],
+      "rows": [
+        ["start", "Una vez… / Hace un par de años… / Un día que…"],
+        ["events", "entonces, luego, de repente, en ese momento"],
+        ["ending", "al final, por suerte, por desgracia, total, que…"],
+        ["reactions", "¿Y qué pasó? / ¡No me digas! / ¡Qué gracia!"]
+      ]
+    },
+    "examples": [
+      { "es": "Una vez, en un viaje a Londres, me perdí en el metro.", "en": "Once, on a trip to London, I got lost on the Underground." },
+      { "es": "Entonces me di cuenta de que estaba en el tren equivocado.", "en": "Then I realised I was on the wrong train." },
+      { "es": "Al final llegué dos horas tarde.", "en": "In the end I arrived two hours late." },
+      { "es": "—Y me caí delante de todos. —¡Qué vergüenza!", "en": "And I fell over in front of everyone. — How embarrassing!" }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "La entrevista de trabajo",
+    "lines": [
+      { "who": "Raquel", "es": "¿Te cuento lo que me pasó una vez en una entrevista de trabajo?" },
+      { "who": "Iker", "es": "¡Sí, cuenta!" },
+      { "who": "Raquel", "es": "Pues hace unos años tenía una entrevista en una empresa muy importante. Estaba muy nerviosa. Llegué temprano y entré en el ascensor con un señor mayor." },
+      { "who": "Iker", "es": "¿Y qué pasó?" },
+      { "who": "Raquel", "es": "El ascensor se paró entre dos pisos. El señor estaba tranquilo, pero yo no. Empecé a hablar sin parar: le conté que tenía una entrevista, que el jefe era muy estricto…" },
+      { "who": "Iker", "es": "No me digas que…" },
+      { "who": "Raquel", "es": "¡Sí! Por fin salimos y, diez minutos después, entré en la sala de la entrevista. ¿Y quién estaba allí? ¡El señor del ascensor! Era el director." },
+      { "who": "Iker", "es": "¡Qué vergüenza! ¿Y al final?" },
+      { "who": "Raquel", "es": "Al final me dieron el trabajo. Dijo que le gustó mi sinceridad." }
+    ],
+    "en": [
+      "Raquel: Shall I tell you what happened to me once at a job interview? — Iker: Yes, tell me! — Raquel: Well, a few years ago I had an interview at a very important company. I was very nervous. I arrived early and got into the lift with an older man. — Iker: And what happened?",
+      "Raquel: The lift stopped between two floors. The man was calm, but I wasn't. I started talking non-stop: I told him I had an interview, that the boss was very strict… — Iker: Don't tell me that… — Raquel: Yes! We finally got out and, ten minutes later, I walked into the interview room. And who was there? The man from the lift! He was the director. — Iker: How embarrassing! And in the end? — Raquel: In the end they gave me the job. He said he liked my honesty."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Who was the man in the lift?", "options": ["the director", "another candidate", "a technician"], "answer": 0 },
+    { "type": "choice", "q": "How did the story end?", "options": ["she got the job", "she left the building", "she lost the job"], "answer": 0 },
+    { "type": "gap", "q": "Por ___, no nos pasó nada. (luck)", "answer": "suerte" },
+    { "type": "gap", "q": "Me ___ de autobús y llegué tarde. (equivocarse)", "answer": "equivoqué" },
+    { "type": "match", "pairs": [["por desgracia", "unfortunately"], ["entonces", "then"], ["perderse", "to get lost"], ["¡no me digas!", "no way!"]] },
+    { "type": "order", "answer": "Al final me dieron el trabajo.", "en": "In the end they gave me the job." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Tell a funny or embarrassing anecdote of your own (real or invented) in about one minute, using the three-part structure.",
+    "checklist": [
+      "I started with Una vez… / Hace unos años…",
+      "I used the imperfect for background and the preterite for events",
+      "I finished with al final, por suerte or por desgracia"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "A friend tells you something surprising. You say:", "options": ["¡No me digas!", "¡Qué pena!", "¡Hasta luego!"], "answer": 0 },
+    { "type": "gap", "q": "Nos ___ en el centro de la ciudad. (perderse, preterite)", "answer": "perdimos" },
+    { "type": "choice", "q": "\"unfortunately\" =", "options": ["por desgracia", "por suerte", "al final"], "answer": 0 },
+    { "type": "gap", "q": "Una ___, me quedé encerrado en un ascensor. (once)", "answer": "vez" },
+    { "type": "order", "answer": "Entonces me di cuenta del error.", "en": "Then I realised the mistake." }
+  ]
+}

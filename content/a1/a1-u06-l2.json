@@ -1,0 +1,82 @@
+{
+  "id": "a1-u06-l2",
+  "title": "Trabajo, como, vivo",
+  "goals": [
+    "I can conjugate regular -ar, -er and -ir verbs in the present",
+    "I can talk about my daily activities",
+    "I can ask what someone does"
+  ],
+  "vocab": [
+    { "es": "trabajar", "en": "to work", "ex": "Trabajo en un hospital." },
+    { "es": "estudiar", "en": "to study", "ex": "Estudio inglés y español." },
+    { "es": "hablar", "en": "to speak, to talk", "ex": "Hablo con mi madre todos los días." },
+    { "es": "comer", "en": "to eat, to have lunch", "ex": "Comemos a la una." },
+    { "es": "beber", "en": "to drink", "ex": "Bebo mucha agua." },
+    { "es": "leer", "en": "to read", "ex": "Leo el periódico en el metro." },
+    { "es": "vivir", "en": "to live", "ex": "Vivimos en un piso pequeño." },
+    { "es": "escribir", "en": "to write", "ex": "Escribo correos todo el día." },
+    { "es": "cenar", "en": "to have dinner", "ex": "Cenamos a las nueve." },
+    { "es": "escuchar", "en": "to listen (to)", "ex": "Escucho música en el coche." }
+  ],
+  "grammar": {
+    "title": "The present tense: regular verbs",
+    "explanation": [
+      "Spanish verbs end in -ar, -er or -ir. Take off the ending and add the endings for each person. The verb ending shows who does the action, so subject pronouns (yo, tú…) are often left out: Trabajo en un banco.",
+      "-er and -ir verbs have the same endings except for nosotros and vosotros: comemos / vivimos, coméis / vivís. This is the tense you can now practise in the Verbs page."
+    ],
+    "table": {
+      "head": ["person", "trabajar", "comer", "vivir"],
+      "rows": [
+        ["yo", "trabajo", "como", "vivo"],
+        ["tú", "trabajas", "comes", "vives"],
+        ["él / ella / usted", "trabaja", "come", "vive"],
+        ["nosotros", "trabajamos", "comemos", "vivimos"],
+        ["vosotros", "trabajáis", "coméis", "vivís"],
+        ["ellos / ellas / ustedes", "trabajan", "comen", "viven"]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Dónde trabajas? —Trabajo en una tienda.", "en": "Where do you work? — I work in a shop." },
+      { "es": "Mis padres viven en el campo.", "en": "My parents live in the countryside." },
+      { "es": "¿Ustedes hablan inglés?", "en": "Do you speak English? (plural)" },
+      { "es": "Nunca bebo café por la noche.", "en": "I never drink coffee at night." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Un día de Marisol",
+    "body": [
+      "Marisol vive en Guadalajara y trabaja en una agencia de viajes. Todos los días habla por teléfono con muchos clientes y escribe correos en inglés y en español.",
+      "A las dos come con sus compañeros en un restaurante cerca de la oficina. Por la tarde estudia francés en una academia. Por la noche cena con su novio, y después leen o escuchan música. Marisol está muy ocupada, pero contenta."
+    ],
+    "en": [
+      "Marisol lives in Guadalajara and works in a travel agency. Every day she talks on the phone with lots of customers and writes emails in English and Spanish.",
+      "At two she has lunch with her colleagues in a restaurant near the office. In the afternoon she studies French at a language school. In the evening she has dinner with her boyfriend, and afterwards they read or listen to music. Marisol is very busy, but happy."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does Marisol study?", "options": ["French", "English", "Spanish"], "answer": 0 },
+    { "type": "choice", "q": "Nosotros ___ en Manila.", "options": ["vivimos", "vivemos", "viven"], "answer": 0 },
+    { "type": "gap", "q": "Yo ___ en una oficina. (trabajar)", "answer": "trabajo" },
+    { "type": "gap", "q": "¿Tú ___ mucha agua? (beber)", "answer": "bebes" },
+    { "type": "match", "pairs": [["leer", "to read"], ["escribir", "to write"], ["cenar", "to have dinner"], ["escuchar", "to listen"]] },
+    { "type": "order", "answer": "Mis amigos comen en casa.", "en": "My friends eat at home." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write 5–6 sentences about a normal weekday: where you live, where you work or study, when you eat, and what you do in the evening.",
+    "checklist": [
+      "I used at least six different verbs",
+      "I used the yo form correctly (-o)",
+      "I wrote one sentence about another person (-a / -e)"
+    ],
+    "model": "Vivo en Quezon City. Trabajo en un centro de llamadas. Como a las doce con mis compañeros. Por la tarde estudio español. Por la noche ceno con mi familia y leo un poco."
+  },
+  "quiz": [
+    { "type": "gap", "q": "Ellos ___ español muy bien. (hablar)", "answer": "hablan" },
+    { "type": "gap", "q": "Mi hermano ___ un libro. (leer)", "answer": "lee" },
+    { "type": "choice", "q": "Vosotros ___ en Madrid.", "options": ["vivís", "vivéis", "viváis"], "answer": 0 },
+    { "type": "choice", "q": "\"We have dinner at nine\" =", "options": ["Cenamos a las nueve.", "Cenan a las nueve.", "Ceno a las nueve."], "answer": 0 },
+    { "type": "order", "answer": "Escribo correos todos los días.", "en": "I write emails every day." }
+  ]
+}

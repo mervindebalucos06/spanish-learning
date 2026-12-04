@@ -1,0 +1,88 @@
+{
+  "id": "a1-u08-l3",
+  "title": "En el restaurante",
+  "goals": [
+    "I can understand a simple menu",
+    "I can order food and drink politely",
+    "I can ask for the bill"
+  ],
+  "vocab": [
+    { "es": "la carta", "en": "menu", "ex": "¿Me trae la carta, por favor?" },
+    { "es": "el menú del día", "en": "set menu of the day", "ex": "El menú del día cuesta doce euros." },
+    { "es": "de primero", "en": "for the first course, as a starter", "ex": "De primero, sopa." },
+    { "es": "de segundo", "en": "for the main course", "ex": "De segundo, pescado." },
+    { "es": "el postre", "en": "dessert", "ex": "De postre, flan." },
+    { "es": "la bebida", "en": "drink", "ex": "¿Y de bebida?" },
+    { "es": "el agua con gas", "en": "sparkling water", "ex": "Para mí, agua con gas." },
+    { "es": "la cuenta", "en": "the bill, the check", "ex": "La cuenta, por favor." },
+    { "es": "el camarero", "en": "waiter", "ex": "El camarero es muy amable." },
+    { "es": "para mí", "en": "for me", "ex": "Para mí, una ensalada." },
+    { "es": "quisiera", "en": "I would like", "ex": "Quisiera una mesa para dos." }
+  ],
+  "grammar": {
+    "title": "Ordering politely",
+    "explanation": [
+      "To order, use quiero, quisiera (more polite) or para mí: Quisiera el pollo. Para mí, la ensalada. A set menu has three parts: de primero, de segundo and de postre.",
+      "Polite requests to the waiter: ¿Me trae…? (Can you bring me…?), ¿Me pone…? (Spain), ¿Nos trae la cuenta? Remember por favor and gracias."
+    ],
+    "table": {
+      "head": ["waiter asks", "you answer"],
+      "rows": [
+        ["¿Qué van a tomar?", "De primero, sopa de verduras."],
+        ["¿Y de segundo?", "Para mí, pescado a la plancha."],
+        ["¿Y para beber?", "Agua sin gas, por favor."],
+        ["¿Algo de postre?", "Un flan, por favor."],
+        ["¿Algo más?", "No, gracias. ¿Nos trae la cuenta?"]
+      ]
+    },
+    "examples": [
+      { "es": "Quisiera una mesa para cuatro, por favor.", "en": "I'd like a table for four, please." },
+      { "es": "Para mí, el menú del día.", "en": "For me, the set menu." },
+      { "es": "¿Me trae un poco más de pan?", "en": "Could you bring me a bit more bread?" },
+      { "es": "La cuenta, por favor.", "en": "The bill, please." }
+    ],
+    "note": "In Spain lunch is usually between 1:30 and 3:30 and dinner after 9. A tip (la propina) is welcome but small."
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "El menú del día",
+    "lines": [
+      { "who": "Camarero", "es": "Buenas tardes. ¿Qué van a tomar?" },
+      { "who": "Ana", "es": "Dos menús del día, por favor. De primero, para mí, gazpacho." },
+      { "who": "Luis", "es": "Y para mí, ensalada mixta." },
+      { "who": "Camarero", "es": "¿Y de segundo?" },
+      { "who": "Ana", "es": "Quisiera el pollo asado." },
+      { "who": "Luis", "es": "Yo, el pescado, por favor." },
+      { "who": "Camarero", "es": "¿Y para beber?" },
+      { "who": "Luis", "es": "Una botella de agua y un refresco de limón." },
+      { "who": "Camarero", "es": "Muy bien. El postre está incluido: hay flan, fruta o helado." }
+    ],
+    "en": [
+      "Waiter: Good afternoon. What will you have? — Ana: Two set menus, please. As a starter, for me, gazpacho. — Luis: And for me, mixed salad. — Waiter: And for the main course? — Ana: I'd like the roast chicken. — Luis: The fish for me, please. — Waiter: And to drink? — Luis: A bottle of water and a lemon soft drink. — Waiter: Very good. Dessert is included: there's crème caramel, fruit or ice cream."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does Ana have as a main course?", "options": ["roast chicken", "fish", "gazpacho"], "answer": 0 },
+    { "type": "choice", "q": "Which is the most polite?", "options": ["Quisiera un café.", "Dame un café.", "Un café."], "answer": 0 },
+    { "type": "gap", "q": "De ___, quiero un helado. (dessert)", "answer": "postre" },
+    { "type": "gap", "q": "La ___, por favor. (the bill)", "answer": "cuenta" },
+    { "type": "match", "pairs": [["la carta", "menu"], ["el camarero", "waiter"], ["la bebida", "drink"], ["la propina", "tip"]] },
+    { "type": "order", "answer": "Quisiera una mesa para dos.", "en": "I'd like a table for two." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a dialogue (8–10 lines) between you and a waiter: ask for a table, order a three-course menu and a drink, and ask for the bill.",
+    "checklist": [
+      "I used quisiera or para mí",
+      "I ordered de primero, de segundo and de postre",
+      "I asked for the bill politely"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"I'd like\" (polite) =", "options": ["quisiera", "quiero que", "gusto"], "answer": 0 },
+    { "type": "gap", "q": "De ___, sopa. De segundo, carne. (first course)", "answer": "primero" },
+    { "type": "choice", "q": "The waiter asks ¿Y para beber? You answer:", "options": ["Agua con gas, por favor.", "Pescado, por favor.", "La cuenta, por favor."], "answer": 0 },
+    { "type": "gap", "q": "Para ___, la ensalada. (me)", "answer": "mí" },
+    { "type": "order", "answer": "¿Nos trae la cuenta, por favor?", "en": "Could you bring us the bill, please?" }
+  ]
+}

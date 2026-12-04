@@ -1,0 +1,86 @@
+{
+  "id": "a2-u08-l3",
+  "title": "Se lo doy",
+  "goals": [
+    "I can use two object pronouns together",
+    "I can change le / les to se before lo, la, los, las",
+    "I can answer questions about who gave what to whom"
+  ],
+  "vocab": [
+    { "es": "se lo", "en": "it to him / her / them", "ex": "¿El libro? Se lo di a Ana." },
+    { "es": "me lo", "en": "it to me", "ex": "¿La foto? Me la envió Luis." },
+    { "es": "te lo", "en": "it to you", "ex": "Te lo explico otra vez." },
+    { "es": "traer", "en": "to bring", "ex": "¿Me traes un vaso de agua?" },
+    { "es": "mostrar", "en": "to show", "ex": "Te muestro las fotos del viaje." },
+    { "es": "recomendar", "en": "to recommend", "ex": "Te lo recomiendo." },
+    { "es": "dejar", "en": "to lend, to let; to leave", "ex": "¿Me dejas tu bici?" },
+    { "es": "firmar", "en": "to sign", "ex": "Tiene que firmárnoslo." },
+    { "es": "entregar", "en": "to hand over, to deliver", "ex": "Se lo entregué ayer." },
+    { "es": "el paquete", "en": "parcel, package", "ex": "¿Quién trajo el paquete?" }
+  ],
+  "grammar": {
+    "title": "Double object pronouns",
+    "explanation": [
+      "When you use both pronouns, the indirect one (person) comes first, then the direct one (thing): Me lo das. Te la envío. Nos los explicó.",
+      "Le and les become se before lo, la, los, las: Le doy el libro → Se lo doy (never le lo). Because se can mean him, her, you or them, add a + person if needed: Se lo doy a ella. With an infinitive, attach both and add an accent: Voy a dárselo. Puedes explicármela."
+    ],
+    "table": {
+      "head": ["sentence", "with pronouns"],
+      "rows": [
+        ["Mi madre me compra el pan.", "Mi madre me lo compra."],
+        ["Te envío las fotos.", "Te las envío."],
+        ["Le doy la llave a Pablo.", "Se la doy."],
+        ["Les explico el problema a mis padres.", "Se lo explico."],
+        ["Voy a dar el regalo a Ana.", "Voy a dárselo. / Se lo voy a dar."]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Me prestas tu diccionario? —Sí, te lo presto.", "en": "Will you lend me your dictionary? — Yes, I'll lend it to you." },
+      { "es": "—¿Le has dado el informe al jefe? —Sí, se lo di ayer.", "en": "Have you given the report to the boss? — Yes, I gave it to him yesterday." },
+      { "es": "Esta película es genial. Te la recomiendo.", "en": "This film is great. I recommend it to you." },
+      { "es": "¿Las llaves? Voy a dejárselas a la vecina.", "en": "The keys? I'm going to leave them with the neighbour." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "En la oficina",
+    "lines": [
+      { "who": "Jefa", "es": "Carlos, ¿le has enviado el contrato al cliente?" },
+      { "who": "Carlos", "es": "Sí, se lo envié esta mañana. Pero todavía no nos lo ha devuelto firmado." },
+      { "who": "Jefa", "es": "Vale. ¿Y las facturas de octubre? ¿Me las puedes pasar?" },
+      { "who": "Carlos", "es": "Claro, te las mando ahora por correo." },
+      { "who": "Jefa", "es": "Gracias. Ah, y ha llegado un paquete para Marta. ¿Se lo puedes llevar a su mesa?" },
+      { "who": "Carlos", "es": "Ahora mismo se lo llevo. Por cierto, ¿te ha dado Luis la presentación nueva?" },
+      { "who": "Jefa", "es": "No, todavía no me la ha dado. ¿La has visto tú?" },
+      { "who": "Carlos", "es": "Sí, me la enseñó ayer. Está muy bien. Si quieres, te la explico yo." }
+    ],
+    "en": [
+      "Boss: Carlos, have you sent the contract to the client? — Carlos: Yes, I sent it to him this morning. But he hasn't sent it back to us signed yet. — Boss: OK. And the October invoices? Can you pass them to me? — Carlos: Of course, I'll email them to you now.",
+      "Boss: Thanks. Oh, and a parcel has arrived for Marta. Can you take it to her desk? — Carlos: I'll take it to her right now. By the way, has Luis given you the new presentation? — Boss: No, he hasn't given it to me yet. Have you seen it? — Carlos: Yes, he showed it to me yesterday. It's very good. If you like, I'll explain it to you."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What hasn't the client done yet?", "options": ["send back the signed contract", "receive the contract", "pay the invoices"], "answer": 0 },
+    { "type": "choice", "q": "Le doy el libro a Ana. → ___ doy.", "options": ["Se lo", "Le lo", "Lo le"], "answer": 0 },
+    { "type": "gap", "q": "¿La sal? Ahora ___ la paso. (to you)", "answer": "te" },
+    { "type": "gap", "q": "¿Las fotos? Voy a ___. (enviar + to her + them)", "answer": "enviárselas" },
+    { "type": "match", "pairs": [["Me lo das.", "You give it to me."], ["Te la doy.", "I give it to you."], ["Se los doy.", "I give them to him."], ["Nos lo dan.", "They give it to us."]] },
+    { "type": "order", "answer": "Se lo envié ayer por correo.", "en": "I sent it to him yesterday by email." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write six short question-and-answer exchanges about favours and objects (lending, sending, giving, explaining). Answer each with two pronouns.",
+    "checklist": [
+      "The person pronoun comes before the thing pronoun",
+      "I changed le / les to se",
+      "I attached pronouns to an infinitive once and added the accent"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Les explico la gramática. → ___ explico.", "options": ["Se la", "Les la", "La se"], "answer": 0 },
+    { "type": "gap", "q": "¿El coche? Mi padre ___ lo presta. (to me)", "answer": "me" },
+    { "type": "choice", "q": "Which is correct?", "options": ["Te lo recomiendo.", "Lo te recomiendo.", "Te le recomiendo."], "answer": 0 },
+    { "type": "gap", "q": "¿El paquete? Se ___ entregué a la vecina.", "answer": "lo" },
+    { "type": "order", "answer": "Te las mando ahora por correo.", "en": "I'll email them to you now." }
+  ]
+}

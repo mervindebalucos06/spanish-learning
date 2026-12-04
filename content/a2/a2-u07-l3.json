@@ -1,0 +1,86 @@
+{
+  "id": "a2-u07-l3",
+  "title": "¿Ciudad o pueblo?",
+  "goals": [
+    "I can give my opinion with creo que, para mí, en mi opinión",
+    "I can agree and disagree politely",
+    "I can list advantages and disadvantages"
+  ],
+  "vocab": [
+    { "es": "creo que", "en": "I think that", "ex": "Creo que la ciudad es más interesante." },
+    { "es": "para mí", "en": "for me, in my view", "ex": "Para mí, lo más importante es la tranquilidad." },
+    { "es": "en mi opinión", "en": "in my opinion", "ex": "En mi opinión, el pueblo es más sano." },
+    { "es": "estoy de acuerdo", "en": "I agree", "ex": "Estoy de acuerdo contigo." },
+    { "es": "no estoy de acuerdo", "en": "I disagree", "ex": "No estoy de acuerdo, la ciudad es mejor." },
+    { "es": "la ventaja", "en": "advantage", "ex": "La ventaja es que hay muchos servicios." },
+    { "es": "el inconveniente", "en": "disadvantage, drawback", "ex": "El inconveniente es el ruido." },
+    { "es": "la contaminación", "en": "pollution", "ex": "En la ciudad hay mucha contaminación." },
+    { "es": "el estrés", "en": "stress", "ex": "La vida en la ciudad da mucho estrés." },
+    { "es": "aburrirse", "en": "to get bored", "ex": "En el pueblo me aburro." }
+  ],
+  "grammar": {
+    "title": "Giving and discussing opinions",
+    "explanation": [
+      "Give an opinion with creo que / pienso que + indicative (Creo que es caro), para mí / en mi opinión + sentence, or me parece + adjective (Me parece interesante).",
+      "Agree: Estoy de acuerdo (contigo). Yo también. Tienes razón. Disagree politely: No estoy de acuerdo. Yo no lo veo así. Sí, pero… List pros and cons with: la ventaja / el inconveniente es que…, por un lado… por otro lado…"
+    ],
+    "table": {
+      "head": ["function", "expressions"],
+      "rows": [
+        ["opinion", "Creo que… / Para mí… / Me parece que…"],
+        ["agree", "Estoy de acuerdo. / Tienes razón. / Yo también."],
+        ["disagree", "No estoy de acuerdo. / Yo no lo veo así."],
+        ["pros and cons", "La ventaja es que… / El inconveniente es que…"],
+        ["balance", "Por un lado… por otro lado…"]
+      ]
+    },
+    "examples": [
+      { "es": "Creo que vivir en el campo es más sano.", "en": "I think living in the countryside is healthier." },
+      { "es": "Tienes razón, pero en el pueblo no hay trabajo.", "en": "You're right, but there's no work in the village." },
+      { "es": "Por un lado, la ciudad tiene más cultura; por otro lado, es más cara.", "en": "On the one hand, the city has more culture; on the other hand, it's more expensive." },
+      { "es": "Me parece que hay demasiado tráfico.", "en": "I think there's too much traffic." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Un debate en casa",
+    "lines": [
+      { "who": "Marcos", "es": "Me han ofrecido un trabajo en un pueblo de la sierra. Creo que es una buena oportunidad." },
+      { "who": "Lidia", "es": "¿En un pueblo? Para mí, eso es un error. En la ciudad tenemos todo: cines, museos, restaurantes…" },
+      { "who": "Marcos", "es": "Sí, pero también tenemos contaminación, tráfico y estrés. En el pueblo la vida es más tranquila y más barata." },
+      { "who": "Lidia", "es": "Tienes razón en eso. Las casas son más grandes y el aire es más limpio. Pero, ¿y los niños? El colegio de la ciudad es mejor." },
+      { "who": "Marcos", "es": "No estoy de acuerdo. El colegio del pueblo es pequeño, pero las clases tienen menos alumnos." },
+      { "who": "Lidia", "es": "Bueno, por un lado me gusta la idea; por otro lado, creo que me voy a aburrir." },
+      { "who": "Marcos", "es": "¿Por qué no vamos un fin de semana a verlo?" },
+      { "who": "Lidia", "es": "Vale, estoy de acuerdo. Pero no prometo nada." }
+    ],
+    "en": [
+      "Marcos: I've been offered a job in a mountain village. I think it's a good opportunity. — Lidia: In a village? For me, that's a mistake. In the city we have everything: cinemas, museums, restaurants… — Marcos: Yes, but we also have pollution, traffic and stress. In the village life is quieter and cheaper. — Lidia: You're right about that. The houses are bigger and the air is cleaner. But what about the children? The school in the city is better.",
+      "Marcos: I disagree. The village school is small, but the classes have fewer pupils. — Lidia: Well, on the one hand I like the idea; on the other hand, I think I'm going to get bored. — Marcos: Why don't we go for a weekend to see it? — Lidia: OK, agreed. But I'm not promising anything."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is Lidia worried about?", "options": ["getting bored and the children's school", "the price of houses", "the pollution"], "answer": 0 },
+    { "type": "choice", "q": "You agree with someone:", "options": ["Tienes razón.", "No lo veo así.", "Me aburro."], "answer": 0 },
+    { "type": "gap", "q": "___ que la ciudad es más divertida. (I think)", "answer": "creo" },
+    { "type": "gap", "q": "La ___ del pueblo es la tranquilidad. (advantage)", "answer": "ventaja" },
+    { "type": "match", "pairs": [["el inconveniente", "drawback"], ["la contaminación", "pollution"], ["aburrirse", "to get bored"], ["en mi opinión", "in my opinion"]] },
+    { "type": "order", "answer": "No estoy de acuerdo contigo.", "en": "I don't agree with you." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "City or countryside? Write your opinion (100–120 words) with two advantages and two disadvantages of each, and a conclusion.",
+    "checklist": [
+      "I used three different ways to give an opinion",
+      "I used la ventaja / el inconveniente es que…",
+      "I used comparatives (más… que, menos… que, mejor, peor)"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"In my opinion\" =", "options": ["En mi opinión", "Para mi opinión", "Con mi opinión"], "answer": 0 },
+    { "type": "gap", "q": "Estoy de ___ contigo.", "answer": "acuerdo" },
+    { "type": "choice", "q": "Me ___ que el pueblo es aburrido.", "options": ["parece", "parezco", "creo"], "answer": 0 },
+    { "type": "gap", "q": "Por un lado es barato; por ___ lado, está lejos.", "answer": "otro" },
+    { "type": "order", "answer": "Creo que la vida en el pueblo es más sana.", "en": "I think life in the village is healthier." }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "a1-u05-l2",
+  "title": "¿Cómo es?",
+  "goals": [
+    "I can describe what someone looks like",
+    "I can describe someone's personality",
+    "I can make adjectives agree with the noun"
+  ],
+  "vocab": [
+    { "es": "alto", "en": "tall", "ex": "Mi hermano es muy alto." },
+    { "es": "bajo", "en": "short (height)", "ex": "Mi abuela es baja." },
+    { "es": "delgado", "en": "slim, thin", "ex": "Mi padre es delgado." },
+    { "es": "el pelo", "en": "hair", "ex": "Tiene el pelo largo y negro." },
+    { "es": "los ojos", "en": "eyes", "ex": "Tiene los ojos verdes." },
+    { "es": "rubio", "en": "blond, fair-haired", "ex": "Mi prima es rubia." },
+    { "es": "moreno", "en": "dark-haired, tanned", "ex": "Mi madre es morena." },
+    { "es": "simpático", "en": "nice, friendly", "ex": "Tu novio es muy simpático." },
+    { "es": "trabajador", "en": "hard-working", "ex": "Mis padres son muy trabajadores." },
+    { "es": "divertido", "en": "fun, funny", "ex": "Mi tío es muy divertido." },
+    { "es": "tímido", "en": "shy", "ex": "Mi hermana pequeña es tímida." }
+  ],
+  "grammar": {
+    "title": "Adjective agreement",
+    "explanation": [
+      "Adjectives go after the noun and agree with it: un chico alto, una chica alta, unos chicos altos, unas chicas altas.",
+      "Adjectives in -o have four forms. Adjectives in -e or a consonant have only singular and plural (inteligente, inteligentes; joven, jóvenes). Adjectives in -or add -a for feminine (trabajador, trabajadora). Use ser for descriptions, and tener for hair and eyes."
+    ],
+    "table": {
+      "head": ["", "masculine", "feminine"],
+      "rows": [
+        ["-o / -a", "alto, altos", "alta, altas"],
+        ["-e", "inteligente, inteligentes", "inteligente, inteligentes"],
+        ["consonant", "joven, jóvenes", "joven, jóvenes"],
+        ["-or", "trabajador, trabajadores", "trabajadora, trabajadoras"]
+      ]
+    },
+    "examples": [
+      { "es": "Mi hermana es alta y morena.", "en": "My sister is tall and dark-haired." },
+      { "es": "Tiene el pelo corto y los ojos marrones.", "en": "He has short hair and brown eyes." },
+      { "es": "Mis amigas son muy divertidas.", "en": "My friends are very funny." },
+      { "es": "Es un hombre joven y trabajador.", "en": "He's a young, hard-working man." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Mis mejores amigos",
+    "body": [
+      "Mis mejores amigos se llaman Carla y Bruno. Carla es alta y delgada. Tiene el pelo rizado y los ojos negros. Es muy simpática y un poco tímida con la gente nueva.",
+      "Bruno es bajo y moreno. Tiene barba y lleva gafas. Es muy divertido y trabajador: estudia y trabaja en un restaurante. Los tres somos muy diferentes, ¡pero somos inseparables!"
+    ],
+    "en": [
+      "My best friends are called Carla and Bruno. Carla is tall and slim. She has curly hair and dark eyes. She's very nice and a bit shy with new people.",
+      "Bruno is short and dark-haired. He has a beard and wears glasses. He's very funny and hard-working: he studies and works in a restaurant. The three of us are very different, but we're inseparable!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Who wears glasses?", "options": ["Bruno", "Carla", "both"], "answer": 0 },
+    { "type": "choice", "q": "Mis primas son…", "options": ["altas", "alto", "altos"], "answer": 0 },
+    { "type": "gap", "q": "Mi madre es muy ___. (hard-working)", "answer": "trabajadora" },
+    { "type": "gap", "q": "Mis hermanos son ___. (young)", "answer": "jóvenes" },
+    { "type": "match", "pairs": [["tímido", "shy"], ["divertido", "funny"], ["delgado", "slim"], ["rubio", "blond"]] },
+    { "type": "order", "answer": "Tiene el pelo largo y los ojos verdes.", "en": "She has long hair and green eyes." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Describe your best friend or a family member in 5–6 sentences: appearance (ser + tener) and personality.",
+    "checklist": [
+      "I used ser for height and personality",
+      "I used tener for hair and eyes",
+      "My adjectives agree (masculine / feminine, singular / plural)"
+    ],
+    "model": "Mi mejor amiga se llama Jessa. Es baja y morena. Tiene el pelo largo y los ojos marrones. Es muy divertida y trabajadora, pero un poco tímida."
+  },
+  "quiz": [
+    { "type": "choice", "q": "una chica…", "options": ["inteligente", "inteligenta", "inteligentes"], "answer": 0 },
+    { "type": "gap", "q": "Mis abuelos son muy ___. (nice = simpático)", "answer": "simpáticos" },
+    { "type": "choice", "q": "\"He has blue eyes\" =", "options": ["Tiene los ojos azules.", "Es los ojos azules.", "Está los ojos azules."], "answer": 0 },
+    { "type": "gap", "q": "Mi tía es ___ (blond).", "answer": "rubia" },
+    { "type": "order", "answer": "Mi hermano es alto y muy divertido.", "en": "My brother is tall and very funny." }
+  ]
+}

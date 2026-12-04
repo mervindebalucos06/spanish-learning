@@ -1,0 +1,82 @@
+{
+  "id": "a2-u05-l3",
+  "title": "¿Cómo era?",
+  "goals": [
+    "I can describe people and places in the past",
+    "I can talk about someone I admired as a child",
+    "I can use the imperfect of ser, estar, tener and llevar for descriptions"
+  ],
+  "vocab": [
+    { "es": "llevar", "en": "to wear; to have (beard, glasses)", "ex": "Llevaba gafas y bigote." },
+    { "es": "el bigote", "en": "moustache", "ex": "Mi abuelo tenía bigote." },
+    { "es": "la barba", "en": "beard", "ex": "El profesor llevaba barba." },
+    { "es": "rizado", "en": "curly", "ex": "Tenía el pelo rizado." },
+    { "es": "liso", "en": "straight (hair)", "ex": "Mi madre tenía el pelo liso." },
+    { "es": "cariñoso", "en": "affectionate, loving", "ex": "Mi abuela era muy cariñosa." },
+    { "es": "estricto", "en": "strict", "ex": "Mi profesor de matemáticas era estricto." },
+    { "es": "paciente", "en": "patient", "ex": "Era una maestra muy paciente." },
+    { "es": "admirar", "en": "to admire", "ex": "Admiraba mucho a mi tío." },
+    { "es": "el maestro", "en": "primary school teacher", "ex": "Mi maestro se llamaba Don Felipe." }
+  ],
+  "grammar": {
+    "title": "Describing in the past",
+    "explanation": [
+      "Descriptions in the past use the imperfect: appearance (era alto, tenía el pelo rizado, llevaba gafas), personality (era muy paciente), age (tenía cuarenta años) and states (estaba siempre contento).",
+      "The same applies to places: La casa era pequeña y tenía un patio. Había muchas flores. Hacía mucho calor."
+    ],
+    "table": {
+      "head": ["verb", "use", "example"],
+      "rows": [
+        ["ser → era", "description, personality", "Era alta y muy divertida."],
+        ["tener → tenía", "age, hair, eyes", "Tenía treinta años y los ojos azules."],
+        ["llevar → llevaba", "clothes, glasses, beard", "Siempre llevaba un sombrero."],
+        ["estar → estaba", "states, location", "Estaba siempre de buen humor."],
+        ["haber → había", "what there was", "Había un piano en el salón."]
+      ]
+    },
+    "examples": [
+      { "es": "Mi abuelo era bajo y tenía bigote.", "en": "My grandfather was short and had a moustache." },
+      { "es": "La maestra llevaba siempre un vestido azul.", "en": "The teacher always wore a blue dress." },
+      { "es": "La casa tenía tres dormitorios y un patio.", "en": "The house had three bedrooms and a courtyard." },
+      { "es": "Era una persona muy cariñosa y paciente.", "en": "He / She was a very affectionate and patient person." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "La persona que más admiraba",
+    "body": [
+      "Cuando era niño, la persona que más admiraba era mi tío Ramiro. Tenía unos cuarenta años, era alto y delgado, y tenía el pelo rizado y canoso. Siempre llevaba una gorra roja y una camisa de cuadros.",
+      "Era mecánico y tenía un taller pequeño al lado de nuestra casa. El taller olía a aceite y había herramientas por todas partes. Mi tío era muy paciente: me explicaba cómo funcionaban los motores y me dejaba ayudarle.",
+      "Además, era muy divertido. Contaba chistes malísimos, pero todos nos reíamos. Estaba siempre de buen humor, incluso cuando tenía problemas. Hoy soy ingeniero, y creo que es gracias a él."
+    ],
+    "en": [
+      "When I was a child, the person I admired most was my uncle Ramiro. He was about forty, he was tall and thin, and he had curly grey hair. He always wore a red cap and a checked shirt.",
+      "He was a mechanic and had a small workshop next to our house. The workshop smelt of oil and there were tools everywhere. My uncle was very patient: he explained how engines worked and let me help him.",
+      "He was also very funny. He told terrible jokes, but we all laughed. He was always in a good mood, even when he had problems. Today I'm an engineer, and I think it's thanks to him."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What did uncle Ramiro always wear?", "options": ["a red cap", "glasses", "a suit"], "answer": 0 },
+    { "type": "choice", "q": "Mi abuela ___ el pelo blanco.", "options": ["tenía", "era", "llevó"], "answer": 0 },
+    { "type": "gap", "q": "Mi profesor ___ gafas y barba. (wore = llevar)", "answer": "llevaba" },
+    { "type": "gap", "q": "La casa ___ muy grande. (ser)", "answer": "era" },
+    { "type": "match", "pairs": [["rizado", "curly"], ["cariñoso", "affectionate"], ["estricto", "strict"], ["el bigote", "moustache"]] },
+    { "type": "order", "answer": "Mi abuelo era bajo y tenía bigote.", "en": "My grandfather was short and had a moustache." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Describe a person you admired when you were a child (90–120 words): appearance, clothes, personality, and what you used to do together.",
+    "checklist": [
+      "I used era, tenía and llevaba for the description",
+      "I used the imperfect for things we used to do together",
+      "I used at least four adjectives that agree with the person"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "Mis abuelos ___ una casa en el campo. (tener)", "answer": "tenían" },
+    { "type": "choice", "q": "\"She always wore a hat\" =", "options": ["Siempre llevaba un sombrero.", "Siempre llevó un sombrero.", "Siempre era un sombrero."], "answer": 0 },
+    { "type": "gap", "q": "En la plaza ___ una fuente. (there was)", "answer": "había" },
+    { "type": "choice", "q": "My teacher was strict:", "options": ["Mi maestra era estricta.", "Mi maestra estaba estricta.", "Mi maestra tenía estricta."], "answer": 0 },
+    { "type": "order", "answer": "Era una persona muy paciente y cariñosa.", "en": "He was a very patient, affectionate person." }
+  ]
+}

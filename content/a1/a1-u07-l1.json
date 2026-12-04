@@ -1,0 +1,87 @@
+{
+  "id": "a1-u07-l1",
+  "title": "Voy, hago, salgo",
+  "goals": [
+    "I can use the common irregular verbs ir, hacer, salir, tener and venir",
+    "I can say where I go and what I do",
+    "I can ask what someone does in their free time"
+  ],
+  "vocab": [
+    { "es": "ir", "en": "to go", "ex": "Voy al trabajo en metro." },
+    { "es": "hacer", "en": "to do, to make", "ex": "¿Qué haces esta tarde?" },
+    { "es": "salir", "en": "to go out, to leave", "ex": "Salgo de casa a las ocho." },
+    { "es": "venir", "en": "to come", "ex": "¿Vienes a la fiesta?" },
+    { "es": "poner", "en": "to put, to turn on", "ex": "Pongo la tele después de cenar." },
+    { "es": "hacer deporte", "en": "to do sport, to exercise", "ex": "Hago deporte tres veces a la semana." },
+    { "es": "hacer la compra", "en": "to do the food shopping", "ex": "Los sábados hago la compra." },
+    { "es": "salir con amigos", "en": "to go out with friends", "ex": "Los viernes salgo con amigos." },
+    { "es": "el gimnasio", "en": "gym", "ex": "Voy al gimnasio por la mañana." },
+    { "es": "al", "en": "to the (a + el)", "ex": "Vamos al cine esta noche." }
+  ],
+  "grammar": {
+    "title": "Irregular verbs in the present",
+    "explanation": [
+      "Some very common verbs are irregular only in the yo form: hago (hacer), salgo (salir), pongo (poner). The other forms are regular: haces, hace, hacemos…",
+      "Ir is completely irregular: voy, vas, va, vamos, vais, van. Tener and venir are irregular in yo (tengo, vengo) and also change e → ie in tú, él and ellos. Remember a + el = al: Voy al parque."
+    ],
+    "table": {
+      "head": ["person", "ir", "hacer", "salir", "tener", "venir"],
+      "rows": [
+        ["yo", "voy", "hago", "salgo", "tengo", "vengo"],
+        ["tú", "vas", "haces", "sales", "tienes", "vienes"],
+        ["él / ella / usted", "va", "hace", "sale", "tiene", "viene"],
+        ["nosotros", "vamos", "hacemos", "salimos", "tenemos", "venimos"],
+        ["vosotros", "vais", "hacéis", "salís", "tenéis", "venís"],
+        ["ellos / ustedes", "van", "hacen", "salen", "tienen", "vienen"]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Qué haces los sábados? —Hago la compra y salgo con amigos.", "en": "What do you do on Saturdays? — I do the shopping and go out with friends." },
+      { "es": "Voy al gimnasio y después vengo a casa.", "en": "I go to the gym and then I come home." },
+      { "es": "Mis padres van a la playa en verano.", "en": "My parents go to the beach in summer." },
+      { "es": "¿A qué hora sales del trabajo?", "en": "What time do you leave work?" }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "¿Qué haces hoy?",
+    "lines": [
+      { "who": "Nico", "es": "Oye, Bea, ¿qué haces esta tarde?" },
+      { "who": "Bea", "es": "Primero voy al gimnasio. Hago yoga los miércoles." },
+      { "who": "Nico", "es": "¿Y después?" },
+      { "who": "Bea", "es": "Después hago la compra. ¿Por qué?" },
+      { "who": "Nico", "es": "Porque salgo con Marcos y Elisa. Vamos al cine a las nueve. ¿Vienes?" },
+      { "who": "Bea", "es": "¡Sí, claro! ¿Dónde quedamos?" },
+      { "who": "Nico", "es": "En la puerta del cine, a las nueve menos cuarto." },
+      { "who": "Bea", "es": "Perfecto. ¡Hasta luego!" }
+    ],
+    "en": [
+      "Nico: Hey, Bea, what are you doing this afternoon? — Bea: First I'm going to the gym. I do yoga on Wednesdays. — Nico: And afterwards? — Bea: Afterwards I'm doing the shopping. Why? — Nico: Because I'm going out with Marcos and Elisa. We're going to the cinema at nine. Are you coming? — Bea: Yes, of course! Where shall we meet? — Nico: At the cinema entrance, at quarter to nine. — Bea: Perfect. See you later!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does Bea do on Wednesdays?", "options": ["yoga", "the cinema", "work"], "answer": 0 },
+    { "type": "choice", "q": "Yo ___ de casa a las siete.", "options": ["salgo", "salo", "sale"], "answer": 0 },
+    { "type": "gap", "q": "Nosotros ___ al cine. (ir)", "answer": "vamos" },
+    { "type": "gap", "q": "Yo ___ deporte los lunes. (hacer)", "answer": "hago" },
+    { "type": "match", "pairs": [["voy", "ir"], ["tengo", "tener"], ["vengo", "venir"], ["pongo", "poner"]] },
+    { "type": "order", "answer": "¿Qué haces los fines de semana?", "en": "What do you do at weekends?" }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Talk about a typical Saturday for 30–60 seconds: where you go, what you do and when you go out or come home.",
+    "checklist": [
+      "I used voy, hago and salgo",
+      "I used al (a + el) at least once",
+      "I said at what time I do two things"
+    ],
+    "model": "Los sábados me levanto tarde. Hago la compra por la mañana y voy al gimnasio. Por la tarde salgo con mis amigos: vamos al centro o al cine. Vengo a casa a las once."
+  },
+  "quiz": [
+    { "type": "gap", "q": "¿Tú ___ a la fiesta? (venir)", "answer": "vienes" },
+    { "type": "choice", "q": "Ellos ___ al parque.", "options": ["van", "vamos", "ven"], "answer": 0 },
+    { "type": "gap", "q": "Yo ___ dos hermanos. (tener)", "answer": "tengo" },
+    { "type": "choice", "q": "Voy ___ supermercado.", "options": ["al", "a el", "el"], "answer": 0 },
+    { "type": "order", "answer": "Salgo del trabajo a las cinco.", "en": "I leave work at five." }
+  ]
+}

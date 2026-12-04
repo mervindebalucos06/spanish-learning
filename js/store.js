@@ -3,6 +3,7 @@
 import { load, save } from './lib/storage.js';
 import { createCard } from './lib/leitner.js';
 import { today } from './lib/dates.js';
+import { normalizeProgress } from './lib/course.js';
 import { recordCardReview, recordVerb, recordEvent, recordRoleplay, recordListen, recordSpell, recordSpeak } from './lib/stats.js';
 import { STARTER_DECK } from '../data/starter-deck.js';
 import { CALLCENTER_DECK } from '../data/callcenter-deck.js';
@@ -169,4 +170,15 @@ export function getRecord(name) {
 
 export function setRecord(name, value) {
   save('rec:' + name, value);
+}
+
+// ---- Course progress (see js/lib/course.js for the shape) ----------------------
+
+export function getCourse() {
+  return normalizeProgress(load('course', null));
+}
+
+export function saveCourse(progress) {
+  save('course', progress);
+  return progress;
 }

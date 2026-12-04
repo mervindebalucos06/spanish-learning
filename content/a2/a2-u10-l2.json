@@ -1,0 +1,87 @@
+{
+  "id": "a2-u10-l2",
+  "title": "En la farmacia",
+  "goals": [
+    "I can explain a health problem at the pharmacy",
+    "I can understand instructions for taking medicine",
+    "I can give simple health advice"
+  ],
+  "vocab": [
+    { "es": "el medicamento", "en": "medicine, drug", "ex": "Este medicamento es muy fuerte." },
+    { "es": "la pastilla", "en": "pill, tablet", "ex": "Tómese una pastilla cada ocho horas." },
+    { "es": "el jarabe", "en": "syrup", "ex": "El jarabe es para la tos." },
+    { "es": "la receta", "en": "prescription; recipe", "ex": "Para este antibiótico necesita receta." },
+    { "es": "la crema", "en": "cream", "ex": "Póngase esta crema dos veces al día." },
+    { "es": "la tirita", "en": "plaster, band-aid", "ex": "Necesito unas tiritas." },
+    { "es": "en ayunas", "en": "on an empty stomach", "ex": "Tómelo en ayunas." },
+    { "es": "cada ocho horas", "en": "every eight hours", "ex": "Una pastilla cada ocho horas." },
+    { "es": "la alergia", "en": "allergy", "ex": "Tengo alergia al polen." },
+    { "es": "mejorarse", "en": "to get better", "ex": "¡Que se mejore!" }
+  ],
+  "grammar": {
+    "title": "Advice and instructions about health",
+    "explanation": [
+      "Give advice with tener que / deber + infinitive (Tiene que descansar), with usted commands (Tómese una pastilla, Beba mucha agua) or with es mejor + infinitive (Es mejor no salir).",
+      "Reflexive commands attach the pronoun: tomarse → tómese (usted), tómate (tú); ponerse → póngase, ponte. Frequency: una vez al día, dos veces al día, cada ocho horas, antes / después de comer."
+    ],
+    "table": {
+      "head": ["instruction", "meaning"],
+      "rows": [
+        ["Tómese una pastilla cada ocho horas.", "Take one pill every eight hours."],
+        ["Póngase la crema dos veces al día.", "Apply the cream twice a day."],
+        ["Tome el jarabe después de comer.", "Take the syrup after meals."],
+        ["Es mejor no tomar alcohol.", "It's better not to drink alcohol."],
+        ["Si no mejora, vaya al médico.", "If you don't get better, go to the doctor."]
+      ]
+    },
+    "examples": [
+      { "es": "¿Tiene algo para el dolor de cabeza?", "en": "Do you have anything for a headache?" },
+      { "es": "Tómese este jarabe tres veces al día.", "en": "Take this syrup three times a day." },
+      { "es": "Para este medicamento necesita receta.", "en": "You need a prescription for this medicine." },
+      { "es": "Tienes que beber mucha agua y descansar.", "en": "You have to drink lots of water and rest." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "¿Tiene algo para la tos?",
+    "lines": [
+      { "who": "Farmacéutica", "es": "Hola, buenas tardes. ¿En qué puedo ayudarle?" },
+      { "who": "Cliente", "es": "Buenas tardes. ¿Tiene algo para la tos? Toso mucho por la noche y no puedo dormir." },
+      { "who": "Farmacéutica", "es": "¿Es tos seca o con mucosidad?" },
+      { "who": "Cliente", "es": "Seca. Y me duele un poco la garganta." },
+      { "who": "Farmacéutica", "es": "¿Tiene alergia a algún medicamento?" },
+      { "who": "Cliente", "es": "No, a ninguno." },
+      { "who": "Farmacéutica", "es": "Entonces le recomiendo este jarabe. Tómese una cucharada cada ocho horas, después de comer. Y para la garganta, estas pastillas: chupe una cada tres o cuatro horas." },
+      { "who": "Cliente", "es": "¿Necesito receta?" },
+      { "who": "Farmacéutica", "es": "No, no hace falta. Beba mucha agua y, si en cinco días no mejora, vaya al médico. Son nueve euros con cuarenta. ¡Que se mejore!" }
+    ],
+    "en": [
+      "Pharmacist: Hello, good afternoon. How can I help you? — Customer: Good afternoon. Do you have anything for a cough? I cough a lot at night and I can't sleep. — Pharmacist: Is it a dry cough or a chesty one? — Customer: Dry. And my throat hurts a bit. — Pharmacist: Are you allergic to any medicine? — Customer: No, none.",
+      "Pharmacist: Then I recommend this syrup. Take a spoonful every eight hours, after meals. And for your throat, these lozenges: suck one every three or four hours. — Customer: Do I need a prescription? — Pharmacist: No, there's no need. Drink lots of water and, if you don't get better in five days, go to the doctor. That's nine euros forty. Get well soon!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "How often should the customer take the syrup?", "options": ["every 8 hours", "once a day", "every 5 days"], "answer": 0 },
+    { "type": "choice", "q": "ponerse (usted command) →", "options": ["póngase", "pónese", "ponese"], "answer": 0 },
+    { "type": "gap", "q": "Para este antibiótico necesita ___. (prescription)", "answer": "receta" },
+    { "type": "gap", "q": "___ mucha agua. (beber, usted)", "answer": "beba" },
+    { "type": "match", "pairs": [["la pastilla", "pill"], ["el jarabe", "syrup"], ["la tirita", "plaster"], ["en ayunas", "on an empty stomach"]] },
+    { "type": "order", "answer": "¿Tiene algo para el dolor de cabeza?", "en": "Do you have anything for a headache?" }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "A friend has a cold. Write them a message (60–80 words) with five pieces of advice and how to take a medicine.",
+    "checklist": [
+      "I used tú commands or tienes que / debes",
+      "I used one frequency expression (cada… horas, dos veces al día)",
+      "I ended with a wish, such as ¡Que te mejores!"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"Get well soon!\" (usted) =", "options": ["¡Que se mejore!", "¡Mejórese mucho!", "¡Buena suerte!"], "answer": 0 },
+    { "type": "gap", "q": "Tengo ___ al polen. (allergy)", "answer": "alergia" },
+    { "type": "gap", "q": "___ una pastilla después de comer. (tomarse, usted)", "answer": "tómese" },
+    { "type": "choice", "q": "\"twice a day\" =", "options": ["dos veces al día", "dos días a la vez", "cada dos días"], "answer": 0 },
+    { "type": "order", "answer": "Si no mejora, vaya al médico.", "en": "If you don't get better, go to the doctor." }
+  ]
+}

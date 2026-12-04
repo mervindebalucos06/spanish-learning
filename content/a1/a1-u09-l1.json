@@ -1,0 +1,88 @@
+{
+  "id": "a1-u09-l1",
+  "title": "¿Qué, quién, cuál, dónde?",
+  "goals": [
+    "I can use the main question words",
+    "I can form yes/no questions",
+    "I can ask for basic personal information"
+  ],
+  "vocab": [
+    { "es": "¿qué?", "en": "what?", "ex": "¿Qué estudias?" },
+    { "es": "¿quién?", "en": "who?", "ex": "¿Quién es tu profesor?" },
+    { "es": "¿cuál?", "en": "which?, what?", "ex": "¿Cuál es tu dirección?" },
+    { "es": "¿dónde?", "en": "where?", "ex": "¿Dónde vives?" },
+    { "es": "¿adónde?", "en": "where to?", "ex": "¿Adónde vas?" },
+    { "es": "¿cuándo?", "en": "when?", "ex": "¿Cuándo es tu cumpleaños?" },
+    { "es": "¿cómo?", "en": "how?", "ex": "¿Cómo vas al trabajo?" },
+    { "es": "¿cuánto?", "en": "how much?", "ex": "¿Cuánto cuesta?" },
+    { "es": "¿cuántos?", "en": "how many?", "ex": "¿Cuántos hermanos tienes?" },
+    { "es": "¿por qué?", "en": "why?", "ex": "¿Por qué estudias español?" }
+  ],
+  "grammar": {
+    "title": "Question words",
+    "explanation": [
+      "Question words always have an accent and questions open with ¿. Put the question word first, then the verb: ¿Dónde trabaja tu hermana?",
+      "Yes/no questions keep normal word order; only the intonation rises: ¿Tienes coche? Use ¿cuál? before ser when asking for one item of information (¿Cuál es tu número?) and ¿qué? for definitions (¿Qué es una arepa?). Cuánto agrees: cuántos libros, cuántas horas."
+    ],
+    "table": {
+      "head": ["word", "example"],
+      "rows": [
+        ["¿qué?", "¿Qué haces?"],
+        ["¿quién? / ¿quiénes?", "¿Quiénes son?"],
+        ["¿cuál? / ¿cuáles?", "¿Cuál prefieres?"],
+        ["¿cuánto / cuánta / cuántos / cuántas?", "¿Cuántas personas hay?"],
+        ["¿de dónde?", "¿De dónde eres?"],
+        ["¿a qué hora?", "¿A qué hora empieza?"]
+      ]
+    },
+    "examples": [
+      { "es": "¿Quién es esa chica?", "en": "Who is that girl?" },
+      { "es": "¿Cuál es tu película favorita?", "en": "What's your favourite film?" },
+      { "es": "¿Cuántas horas trabajas al día?", "en": "How many hours do you work a day?" },
+      { "es": "—¿Por qué estudias español? —Porque me gusta viajar.", "en": "Why do you study Spanish? — Because I like travelling." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Entrevista para el club de idiomas",
+    "lines": [
+      { "who": "Coordinadora", "es": "Hola. ¿Cómo te llamas?" },
+      { "who": "Kai", "es": "Me llamo Kai Tan." },
+      { "who": "Coordinadora", "es": "¿De dónde eres y dónde vives?" },
+      { "who": "Kai", "es": "Soy de Singapur, pero vivo aquí, en Valencia." },
+      { "who": "Coordinadora", "es": "¿Cuál es tu número de teléfono?" },
+      { "who": "Kai", "es": "Es el 611 234 509." },
+      { "who": "Coordinadora", "es": "¿Qué idiomas hablas?" },
+      { "who": "Kai", "es": "Inglés, chino y un poco de español." },
+      { "who": "Coordinadora", "es": "¿Y por qué quieres venir al club?" },
+      { "who": "Kai", "es": "Porque quiero practicar y conocer gente." }
+    ],
+    "en": [
+      "Coordinator: Hi. What's your name? — Kai: My name is Kai Tan. — Coordinator: Where are you from and where do you live? — Kai: I'm from Singapore, but I live here, in Valencia. — Coordinator: What's your phone number? — Kai: It's 611 234 509. — Coordinator: What languages do you speak? — Kai: English, Chinese and a bit of Spanish. — Coordinator: And why do you want to come to the club? — Kai: Because I want to practise and meet people."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why does Kai want to join the club?", "options": ["to practise and meet people", "to teach Chinese", "to find a job"], "answer": 0 },
+    { "type": "choice", "q": "¿___ es tu dirección?", "options": ["Cuál", "Qué", "Quién"], "answer": 0 },
+    { "type": "gap", "q": "¿___ hermanos tienes? (how many)", "answer": "cuántos" },
+    { "type": "gap", "q": "¿___ es ese señor? —Es mi jefe. (who)", "answer": "quién" },
+    { "type": "match", "pairs": [["¿cuándo?", "when?"], ["¿dónde?", "where?"], ["¿cómo?", "how?"], ["¿por qué?", "why?"]] },
+    { "type": "order", "answer": "¿A qué hora empieza la clase?", "en": "What time does the class start?" }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "You're going to interview a new classmate. Write eight questions using eight different question words. Then answer them about yourself.",
+    "checklist": [
+      "Every question starts with ¿ and ends with ?",
+      "Every question word has its accent",
+      "I used cuál with ser for information (¿Cuál es…?)"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "—¿___ vives? —En Lima.", "options": ["Dónde", "Cuándo", "Quién"], "answer": 0 },
+    { "type": "gap", "q": "¿___ horas duermes? (how many, f.)", "answer": "cuántas" },
+    { "type": "choice", "q": "—¿___ vas? —Al supermercado.", "options": ["Adónde", "De dónde", "Cuál"], "answer": 0 },
+    { "type": "gap", "q": "¿___ es tu cumpleaños? —El 5 de mayo. (when)", "answer": "cuándo" },
+    { "type": "order", "answer": "¿Por qué estudias español?", "en": "Why do you study Spanish?" }
+  ]
+}

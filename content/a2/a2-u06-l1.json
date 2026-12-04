@@ -1,0 +1,82 @@
+{
+  "id": "a2-u06-l1",
+  "title": "Estaba en casa cuando…",
+  "goals": [
+    "I can combine the imperfect and the preterite in one sentence",
+    "I can describe the background and the main event of a story",
+    "I can use cuando and mientras to connect them"
+  ],
+  "vocab": [
+    { "es": "de repente", "en": "suddenly", "ex": "De repente se fue la luz." },
+    { "es": "sonar", "en": "to ring, to sound", "ex": "Sonó el teléfono." },
+    { "es": "caerse", "en": "to fall (over)", "ex": "Me caí en la calle." },
+    { "es": "romperse", "en": "to break", "ex": "Se rompió el vaso." },
+    { "es": "encontrar", "en": "to find", "ex": "Encontré una cartera en el suelo." },
+    { "es": "darse cuenta", "en": "to realise", "ex": "Me di cuenta de que no tenía llaves." },
+    { "es": "irse la luz", "en": "to have a power cut", "ex": "Se fue la luz durante la tormenta." },
+    { "es": "la tormenta", "en": "storm", "ex": "Había una tormenta muy fuerte." },
+    { "es": "asustarse", "en": "to get scared", "ex": "Los niños se asustaron." },
+    { "es": "mientras", "en": "while", "ex": "Mientras cocinaba, escuchaba la radio." }
+  ],
+  "grammar": {
+    "title": "Imperfect vs preterite",
+    "explanation": [
+      "In a story, the imperfect sets the scene: what was happening, what things were like (the background). The preterite tells what happened: the events that move the story forward.",
+      "Typical pattern: background in the imperfect + cuando + event in the preterite: Estaba en la ducha cuando sonó el teléfono. With mientras, both actions are usually in the imperfect: Mientras yo cocinaba, él ponía la mesa."
+    ],
+    "table": {
+      "head": ["imperfect (background)", "preterite (event)"],
+      "rows": [
+        ["Estaba en casa…", "…cuando llamó mi hermano."],
+        ["Llovía mucho…", "…y se fue la luz."],
+        ["Eran las tres de la mañana…", "…cuando oí un ruido."],
+        ["Mientras caminaba por el parque…", "…encontré una cartera."]
+      ]
+    },
+    "examples": [
+      { "es": "Dormía tranquilamente cuando sonó la alarma.", "en": "I was sleeping peacefully when the alarm went off." },
+      { "es": "Hacía sol, así que fuimos a la playa.", "en": "It was sunny, so we went to the beach." },
+      { "es": "Mientras esperaba el autobús, vi a un viejo amigo.", "en": "While I was waiting for the bus, I saw an old friend." },
+      { "es": "No fui a clase porque estaba enfermo.", "en": "I didn't go to class because I was ill." }
+    ],
+    "note": "Estaba + gerund is also used for the background: Estaba viendo la tele cuando llegaste."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "La noche de la tormenta",
+    "body": [
+      "Era una noche de invierno. Hacía mucho frío y llovía sin parar. Yo estaba sola en casa porque mis padres estaban de viaje. Estaba viendo una película de miedo en el salón cuando, de repente, se fue la luz.",
+      "Busqué el móvil para usar la linterna, pero no tenía batería. Mientras buscaba unas velas en la cocina, oí un ruido muy fuerte en el piso de arriba. Me asusté muchísimo.",
+      "Subí la escalera muy despacio. La puerta de mi habitación estaba abierta y la ventana también. El viento la abrió y tiró una lámpara al suelo. Cerré la ventana, encendí una vela y me reí: ¡demasiadas películas de miedo!"
+    ],
+    "en": [
+      "It was a winter night. It was very cold and raining non-stop. I was alone at home because my parents were away. I was watching a horror film in the living room when, suddenly, the power went out.",
+      "I looked for my phone to use the torch, but it had no battery. While I was looking for some candles in the kitchen, I heard a very loud noise upstairs. I got really scared.",
+      "I went up the stairs very slowly. My bedroom door was open, and the window too. The wind had opened it and knocked a lamp onto the floor. I closed the window, lit a candle and laughed: too many horror films!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What caused the noise?", "options": ["the wind knocked over a lamp", "a burglar", "her parents came home"], "answer": 0 },
+    { "type": "choice", "q": "Estaba en la ducha cuando ___ el teléfono.", "options": ["sonó", "sonaba", "ha sonado"], "answer": 0 },
+    { "type": "gap", "q": "___ mucho frío y nevaba. (hacer)", "answer": "hacía" },
+    { "type": "gap", "q": "Mientras yo ___, mi hermano jugaba. (estudiar)", "answer": "estudiaba" },
+    { "type": "match", "pairs": [["de repente", "suddenly"], ["darse cuenta", "to realise"], ["asustarse", "to get scared"], ["la tormenta", "storm"]] },
+    { "type": "order", "answer": "Dormía cuando sonó la alarma.", "en": "I was sleeping when the alarm went off." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write about a moment when something unexpected happened (90–120 words). Set the scene first (time, weather, where you were, what you were doing), then tell what happened.",
+    "checklist": [
+      "The background is in the imperfect",
+      "The events are in the preterite",
+      "I used cuando, mientras or de repente"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Background or event? \"Eran las once de la noche.\"", "options": ["background (imperfect)", "event (preterite)", "neither"], "answer": 0 },
+    { "type": "gap", "q": "Caminaba por la calle cuando ___ a Marta. (ver, yo)", "answer": "vi" },
+    { "type": "choice", "q": "No fui a la fiesta porque ___ cansada.", "options": ["estaba", "estuve", "he estado"], "answer": 0 },
+    { "type": "gap", "q": "Mientras ella ___ la cena, él ponía la mesa. (preparar)", "answer": "preparaba" },
+    { "type": "order", "answer": "Estaba viendo la tele cuando llegaste.", "en": "I was watching TV when you arrived." }
+  ]
+}

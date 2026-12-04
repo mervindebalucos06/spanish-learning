@@ -1,0 +1,85 @@
+{
+  "id": "a2-u03-l3",
+  "title": "Ya, todavía no",
+  "goals": [
+    "I can say what I have already done and what I haven't done yet",
+    "I can use ya, todavía no and aún no",
+    "I can check a to-do list with someone"
+  ],
+  "vocab": [
+    { "es": "ya", "en": "already, yet (in questions)", "ex": "Ya he comprado los billetes." },
+    { "es": "todavía no", "en": "not yet", "ex": "Todavía no he terminado." },
+    { "es": "aún no", "en": "not yet", "ex": "Aún no han llegado." },
+    { "es": "la lista", "en": "list", "ex": "Tengo una lista de tareas." },
+    { "es": "preparar", "en": "to prepare, to get ready", "ex": "Ya he preparado la comida." },
+    { "es": "comprar", "en": "to buy", "ex": "¿Has comprado el regalo?" },
+    { "es": "enviar", "en": "to send", "ex": "Todavía no he enviado la invitación." },
+    { "es": "decorar", "en": "to decorate", "ex": "Ya hemos decorado el salón." },
+    { "es": "confirmar", "en": "to confirm", "ex": "Diez personas han confirmado." },
+    { "es": "la sorpresa", "en": "surprise", "ex": "Es una fiesta sorpresa." }
+  ],
+  "grammar": {
+    "title": "Ya and todavía no",
+    "explanation": [
+      "Ya + present perfect = already done: Ya he hecho la compra. In questions, ya means \"yet\": ¿Ya has comido?",
+      "Todavía no / aún no + present perfect = not done yet: Todavía no he llamado al fontanero. Ya usually goes before haber; todavía no can go at the start or the end: No he terminado todavía."
+    ],
+    "table": {
+      "head": ["question", "yes", "no"],
+      "rows": [
+        ["¿Ya has hecho la maleta?", "Sí, ya la he hecho.", "No, todavía no."],
+        ["¿Ya habéis comido?", "Sí, ya hemos comido.", "No, aún no hemos comido."],
+        ["¿Han llegado los invitados?", "Sí, ya han llegado.", "No, todavía no han llegado."]
+      ]
+    },
+    "examples": [
+      { "es": "Ya he enviado el correo.", "en": "I've already sent the email." },
+      { "es": "Todavía no hemos decidido el destino.", "en": "We haven't decided on the destination yet." },
+      { "es": "—¿Ya has visto la nueva serie? —No, aún no.", "en": "Have you seen the new series yet? — No, not yet." },
+      { "es": "Los niños ya se han acostado.", "en": "The children have already gone to bed." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "La fiesta sorpresa de Elena",
+    "lines": [
+      { "who": "Jaime", "es": "Bueno, repasamos la lista. ¿Ya has comprado la tarta?" },
+      { "who": "Carla", "es": "Sí, ya la he encargado. La recogemos mañana a las cinco." },
+      { "who": "Jaime", "es": "Perfecto. ¿Y las bebidas?" },
+      { "who": "Carla", "es": "Todavía no. Las compro esta tarde. ¿Tú ya has enviado las invitaciones?" },
+      { "who": "Jaime", "es": "Sí, ya las he enviado a todos. Doce personas han confirmado, pero Pedro aún no ha contestado." },
+      { "who": "Carla", "es": "¿Y el regalo? ¿Ya habéis decidido qué comprar?" },
+      { "who": "Jaime", "es": "Todavía no. Marta dice un libro, yo prefiero unas entradas para un concierto." },
+      { "who": "Carla", "es": "¡Entradas! Le encanta la música. Y sobre todo, ¿Elena todavía no sabe nada?" },
+      { "who": "Jaime", "es": "Nada de nada. ¡Va a ser una gran sorpresa!" }
+    ],
+    "en": [
+      "Jaime: Right, let's go over the list. Have you bought the cake yet? — Carla: Yes, I've already ordered it. We'll pick it up tomorrow at five. — Jaime: Perfect. And the drinks? — Carla: Not yet. I'll buy them this afternoon. Have you sent the invitations yet? — Jaime: Yes, I've already sent them to everyone. Twelve people have confirmed, but Pedro hasn't replied yet.",
+      "Carla: And the present? Have you decided what to buy yet? — Jaime: Not yet. Marta says a book; I'd rather get concert tickets. — Carla: Tickets! She loves music. And above all, Elena still doesn't know anything? — Jaime: Absolutely nothing. It's going to be a great surprise!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What hasn't Carla bought yet?", "options": ["the drinks", "the cake", "the present"], "answer": 0 },
+    { "type": "choice", "q": "Who hasn't replied yet?", "options": ["Pedro", "Marta", "Elena"], "answer": 0 },
+    { "type": "gap", "q": "—¿Has comido? —No, ___ no. (yet)", "answer": ["todavía", "aún"] },
+    { "type": "gap", "q": "___ he terminado el trabajo. Me voy a casa. (already)", "answer": "ya" },
+    { "type": "match", "pairs": [["enviar", "to send"], ["confirmar", "to confirm"], ["decorar", "to decorate"], ["preparar", "to prepare"]] },
+    { "type": "order", "answer": "Todavía no he enviado las invitaciones.", "en": "I haven't sent the invitations yet." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "You're preparing a trip, a party or a move. Write a to-do list of six items, then write what you've already done and what you haven't done yet.",
+    "checklist": [
+      "I used ya with three items",
+      "I used todavía no / aún no with three items",
+      "I used at least two irregular participles"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"I haven't finished yet\" =", "options": ["Todavía no he terminado.", "Ya no he terminado.", "Ya he terminado."], "answer": 0 },
+    { "type": "gap", "q": "Los invitados ___ han llegado. Están en el salón. (already)", "answer": "ya" },
+    { "type": "choice", "q": "¿___ has hecho los deberes? (yet)", "options": ["Ya", "Todavía", "Nunca"], "answer": 0 },
+    { "type": "gap", "q": "Aún no ___ confirmado. (ellos)", "answer": "han" },
+    { "type": "order", "answer": "Ya hemos comprado la tarta.", "en": "We've already bought the cake." }
+  ]
+}

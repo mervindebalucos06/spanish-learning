@@ -1,0 +1,81 @@
+{
+  "id": "a1-u03-l3",
+  "title": "¿Qué hay en tu barrio?",
+  "goals": [
+    "I can say what there is in my neighbourhood with hay",
+    "I can name common places in a town",
+    "I can ask if there is a place nearby"
+  ],
+  "vocab": [
+    { "es": "el barrio", "en": "neighbourhood", "ex": "Mi barrio es muy tranquilo." },
+    { "es": "hay", "en": "there is, there are", "ex": "Hay un parque cerca de mi casa." },
+    { "es": "el supermercado", "en": "supermarket", "ex": "Hay un supermercado en la esquina." },
+    { "es": "la farmacia", "en": "pharmacy, chemist's", "ex": "¿Hay una farmacia por aquí?" },
+    { "es": "el parque", "en": "park", "ex": "Los niños juegan en el parque." },
+    { "es": "el banco", "en": "bank; bench", "ex": "El banco abre a las nueve." },
+    { "es": "el restaurante", "en": "restaurant", "ex": "Hay muchos restaurantes en el centro." },
+    { "es": "la parada de autobús", "en": "bus stop", "ex": "La parada de autobús está aquí." },
+    { "es": "el hospital", "en": "hospital", "ex": "No hay hospital en mi barrio." },
+    { "es": "la iglesia", "en": "church", "ex": "La iglesia es muy antigua." }
+  ],
+  "grammar": {
+    "title": "Hay: there is, there are",
+    "explanation": [
+      "Hay means both \"there is\" and \"there are\". It never changes: hay un parque, hay dos parques.",
+      "After hay, use un / una / unos / unas, a number, or no article (hay farmacias, hay mucha gente). Don't use el / la after hay. For \"there isn't / aren't\", put no before hay: No hay hospital."
+    ],
+    "table": {
+      "head": ["", "example"],
+      "rows": [
+        ["hay + un / una", "Hay una farmacia."],
+        ["hay + number", "Hay tres bancos."],
+        ["hay + plural noun", "Hay restaurantes."],
+        ["no hay", "No hay metro."],
+        ["¿hay…?", "¿Hay un banco por aquí?"]
+      ]
+    },
+    "examples": [
+      { "es": "En mi barrio hay dos supermercados.", "en": "In my neighbourhood there are two supermarkets." },
+      { "es": "—¿Hay una farmacia por aquí? —Sí, en la plaza.", "en": "Is there a pharmacy around here? — Yes, in the square." },
+      { "es": "No hay cine, pero hay un parque grande.", "en": "There's no cinema, but there's a big park." },
+      { "es": "¿Qué hay en tu barrio?", "en": "What is there in your neighbourhood?" }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Mi barrio",
+    "body": [
+      "Vivo en un barrio pequeño de Bogotá. Es tranquilo y bonito. En mi calle hay una panadería, una farmacia y una parada de autobús. Cerca hay un parque con árboles y muchos bancos para sentarse.",
+      "En la plaza hay una iglesia antigua y dos restaurantes. No hay cine ni hospital, pero el centro está a quince minutos en autobús. ¡Me gusta mucho mi barrio!"
+    ],
+    "en": [
+      "I live in a small neighbourhood in Bogotá. It's quiet and pretty. On my street there's a bakery, a pharmacy and a bus stop. Nearby there's a park with trees and lots of benches to sit on.",
+      "In the square there's an old church and two restaurants. There's no cinema or hospital, but the centre is fifteen minutes away by bus. I really like my neighbourhood!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is NOT in the neighbourhood?", "options": ["un cine", "una farmacia", "un parque"], "answer": 0 },
+    { "type": "choice", "q": "How many restaurants are in the square?", "options": ["dos", "uno", "ninguno"], "answer": 0 },
+    { "type": "gap", "q": "En mi calle ___ un banco. (there is)", "answer": "hay" },
+    { "type": "gap", "q": "No ___ hospital en mi barrio.", "answer": "hay" },
+    { "type": "match", "pairs": [["el parque", "park"], ["la farmacia", "pharmacy"], ["la iglesia", "church"], ["el barrio", "neighbourhood"]] },
+    { "type": "order", "answer": "¿Hay un supermercado por aquí?", "en": "Is there a supermarket around here?" }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Describe your neighbourhood in 4–6 sentences: what there is, what there isn't, and whether you like it.",
+    "checklist": [
+      "I used hay at least three times",
+      "I used no hay once",
+      "I used un / una or numbers after hay (not el / la)"
+    ],
+    "model": "Vivo en un barrio grande. Hay dos supermercados, una farmacia y muchas tiendas. Hay un parque pequeño. No hay hospital, pero hay una clínica. Me gusta mi barrio."
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"There are three parks\" =", "options": ["Hay tres parques.", "Son tres parques.", "Hay los tres parques."], "answer": 0 },
+    { "type": "gap", "q": "¿___ una farmacia cerca?", "answer": "hay" },
+    { "type": "choice", "q": "Which is correct?", "options": ["Hay un banco en la plaza.", "Hay el banco en la plaza.", "Hay la banco en la plaza."], "answer": 0 },
+    { "type": "gap", "q": "En mi barrio no hay ___. (cinema = cine)", "answer": "cine" },
+    { "type": "order", "answer": "Hay una parada de autobús en mi calle.", "en": "There's a bus stop on my street." }
+  ]
+}

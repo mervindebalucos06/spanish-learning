@@ -1,0 +1,81 @@
+{
+  "id": "a1-u03-l1",
+  "title": "El, la, los, las",
+  "goals": [
+    "I can tell if a noun is masculine or feminine",
+    "I can use the right word for \"the\": el, la, los, las",
+    "I can name common objects in a classroom or office"
+  ],
+  "vocab": [
+    { "es": "el libro", "en": "book", "ex": "El libro está en la mesa." },
+    { "es": "la mesa", "en": "table, desk", "ex": "La mesa es grande." },
+    { "es": "la silla", "en": "chair", "ex": "La silla es de madera." },
+    { "es": "el bolígrafo", "en": "pen", "ex": "¿Tienes un bolígrafo?" },
+    { "es": "el cuaderno", "en": "notebook", "ex": "El cuaderno es azul." },
+    { "es": "la ventana", "en": "window", "ex": "Abre la ventana, por favor." },
+    { "es": "la puerta", "en": "door", "ex": "La puerta está cerrada." },
+    { "es": "el ordenador", "en": "computer (Spain)", "ex": "El ordenador es nuevo." },
+    { "es": "la computadora", "en": "computer (Latin America)", "ex": "La computadora no funciona." },
+    { "es": "el mapa", "en": "map", "ex": "El mapa de España está en la pared." }
+  ],
+  "grammar": {
+    "title": "Gender and the definite article",
+    "explanation": [
+      "Every Spanish noun is masculine or feminine. Most nouns ending in -o are masculine (el libro) and most ending in -a are feminine (la mesa). Learn each noun with its article.",
+      "\"The\" has four forms: el (masculine singular), la (feminine singular), los (masculine plural), las (feminine plural). Some common exceptions: el día, el mapa, el problema, la mano, la foto."
+    ],
+    "table": {
+      "head": ["", "singular", "plural"],
+      "rows": [
+        ["masculine", "el libro", "los libros"],
+        ["feminine", "la silla", "las sillas"],
+        ["exception", "el mapa", "los mapas"],
+        ["exception", "la mano", "las manos"]
+      ]
+    },
+    "examples": [
+      { "es": "La puerta y las ventanas son blancas.", "en": "The door and the windows are white." },
+      { "es": "Los cuadernos están en la mochila.", "en": "The notebooks are in the backpack." },
+      { "es": "El problema es el ordenador.", "en": "The problem is the computer." },
+      { "es": "Las fotos son de Cuba.", "en": "The photos are from Cuba." }
+    ],
+    "note": "Nouns ending in -e or a consonant can be either: el café, la clase, el hotel, la ciudad. Learn them with el or la."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Mi oficina",
+    "body": [
+      "Me llamo Andrea y trabajo en una oficina pequeña. En mi mesa hay un ordenador, un teléfono y muchos papeles. La silla es muy cómoda. Los bolígrafos y los cuadernos están en un cajón.",
+      "La ventana es grande y la luz es bonita. En la pared hay un mapa del mundo y dos fotos de mi familia. ¡Me gusta mi oficina!"
+    ],
+    "en": [
+      "My name is Andrea and I work in a small office. On my desk there's a computer, a phone and lots of papers. The chair is very comfortable. The pens and notebooks are in a drawer.",
+      "The window is big and the light is nice. On the wall there's a map of the world and two photos of my family. I like my office!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "___ mapa", "options": ["el", "la", "las"], "answer": 0 },
+    { "type": "choice", "q": "___ sillas", "options": ["las", "los", "la"], "answer": 0 },
+    { "type": "gap", "q": "___ ventana es grande. (the)", "answer": "la" },
+    { "type": "gap", "q": "___ cuadernos están en la mesa. (the)", "answer": "los" },
+    { "type": "match", "pairs": [["la puerta", "door"], ["el bolígrafo", "pen"], ["la silla", "chair"], ["el cuaderno", "notebook"]] },
+    { "type": "order", "answer": "Los libros están en la mesa.", "en": "The books are on the table." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Look at the room you are in. Write a list of eight things you can see, each with el, la, los or las. Then write two sentences about them.",
+    "checklist": [
+      "Every noun has an article",
+      "I used at least one plural (los / las)",
+      "I checked exceptions like el mapa and la mano"
+    ],
+    "model": "la mesa, el ordenador, las ventanas, la puerta, los libros, el móvil, la silla, las fotos. La mesa es grande. Los libros son de español."
+  },
+  "quiz": [
+    { "type": "choice", "q": "___ día", "options": ["el", "la", "los"], "answer": 0 },
+    { "type": "choice", "q": "___ mano", "options": ["la", "el", "los"], "answer": 0 },
+    { "type": "gap", "q": "___ puertas son blancas. (the)", "answer": "las" },
+    { "type": "gap", "q": "el libro → los ___", "answer": "libros" },
+    { "type": "order", "answer": "La silla es muy cómoda.", "en": "The chair is very comfortable." }
+  ]
+}

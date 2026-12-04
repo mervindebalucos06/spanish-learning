@@ -1,0 +1,80 @@
+{
+  "id": "a1-u03-l2",
+  "title": "Un, una, unos, unas",
+  "goals": [
+    "I can use the words for \"a\" and \"some\": un, una, unos, unas",
+    "I can make nouns plural",
+    "I can say what's in my bag"
+  ],
+  "vocab": [
+    { "es": "la mochila", "en": "backpack, school bag", "ex": "Mi mochila es negra." },
+    { "es": "las llaves", "en": "keys", "ex": "¿Dónde están las llaves?" },
+    { "es": "la cartera", "en": "wallet", "ex": "Tengo la cartera en la mochila." },
+    { "es": "el paraguas", "en": "umbrella", "ex": "Hoy necesito un paraguas." },
+    { "es": "las gafas", "en": "glasses", "ex": "Llevo unas gafas de sol." },
+    { "es": "la botella", "en": "bottle", "ex": "Tengo una botella de agua." },
+    { "es": "el lápiz", "en": "pencil", "ex": "Necesito un lápiz." },
+    { "es": "el pañuelo", "en": "tissue, handkerchief", "ex": "¿Tienes un pañuelo?" },
+    { "es": "la tarjeta", "en": "card", "ex": "Pago con tarjeta." },
+    { "es": "el cargador", "en": "charger", "ex": "Siempre llevo un cargador." }
+  ],
+  "grammar": {
+    "title": "Indefinite articles and plurals",
+    "explanation": [
+      "\"A / an\" is un (masculine) or una (feminine). In the plural, unos / unas mean \"some\" or \"a few\".",
+      "To make a noun plural: add -s after a vowel (libro → libros) and -es after a consonant (papel → papeles). A final -z becomes -ces (lápiz → lápices). Words ending in -s with no stress on the last syllable don't change (el paraguas → los paraguas)."
+    ],
+    "table": {
+      "head": ["", "singular", "plural"],
+      "rows": [
+        ["masculine", "un libro", "unos libros"],
+        ["feminine", "una llave", "unas llaves"],
+        ["+ es", "un papel", "unos papeles"],
+        ["z → ces", "un lápiz", "unos lápices"]
+      ]
+    },
+    "examples": [
+      { "es": "En mi mochila hay un libro y unas llaves.", "en": "In my bag there's a book and some keys." },
+      { "es": "Tengo una botella de agua.", "en": "I have a bottle of water." },
+      { "es": "Necesito unos lápices para la clase.", "en": "I need some pencils for class." },
+      { "es": "Es un paraguas muy pequeño.", "en": "It's a very small umbrella." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "¿Qué hay en tu mochila?",
+    "body": [
+      "Esta es la mochila de Iván. Es grande y verde. Dentro hay muchas cosas: un ordenador portátil, un cargador, unos cuadernos y dos bolígrafos. También hay una botella de agua y un plátano para la merienda.",
+      "En el bolsillo pequeño hay unas llaves, una cartera con dos tarjetas y unos pañuelos. ¿Y el paraguas? ¡No está! Hoy llueve… ¡qué problema!"
+    ],
+    "en": [
+      "This is Iván's backpack. It's big and green. Inside there are lots of things: a laptop, a charger, some notebooks and two pens. There's also a bottle of water and a banana for a snack.",
+      "In the small pocket there are some keys, a wallet with two cards and some tissues. And the umbrella? It's not there! It's raining today… what a problem!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What's missing from Iván's bag?", "options": ["el paraguas", "el cargador", "las llaves"], "answer": 0 },
+    { "type": "choice", "q": "___ gafas", "options": ["unas", "unos", "una"], "answer": 0 },
+    { "type": "gap", "q": "un papel → unos ___", "answer": "papeles" },
+    { "type": "gap", "q": "un lápiz → unos ___", "answer": "lápices" },
+    { "type": "match", "pairs": [["la cartera", "wallet"], ["las llaves", "keys"], ["el cargador", "charger"], ["la botella", "bottle"]] },
+    { "type": "order", "answer": "En mi mochila hay unas llaves.", "en": "In my bag there are some keys." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "What's in your bag or pocket right now? Write 4–5 sentences starting with \"En mi mochila hay…\".",
+    "checklist": [
+      "I used un / una for single things",
+      "I used unos / unas or a number for plurals",
+      "My plurals end in -s or -es correctly"
+    ],
+    "model": "En mi mochila hay un móvil, un cargador y una cartera. También hay unas llaves y dos bolígrafos. No hay paraguas."
+  },
+  "quiz": [
+    { "type": "choice", "q": "___ tarjeta", "options": ["una", "un", "unos"], "answer": 0 },
+    { "type": "gap", "q": "Necesito ___ paraguas. (an)", "answer": "un" },
+    { "type": "gap", "q": "una ciudad → unas ___", "answer": "ciudades" },
+    { "type": "choice", "q": "\"some pencils\" =", "options": ["unos lápices", "unas lápices", "unos lápizs"], "answer": 0 },
+    { "type": "order", "answer": "Tengo una botella de agua.", "en": "I have a bottle of water." }
+  ]
+}

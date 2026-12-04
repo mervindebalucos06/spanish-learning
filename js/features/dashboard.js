@@ -8,6 +8,8 @@ import { CATEGORIES } from '../lib/listening.js';
 import { ROLEPLAYS } from '../../data/roleplays.js';
 import { deleSummary, RECENT, levelConfig } from '../lib/dele.js';
 import { hasContent } from '../../data/dele/index.js';
+import { loadCurriculum } from '../lib/content.js';
+import * as C from '../lib/course.js';
 
 const fmtDay = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
 const initial = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'narrow' });
@@ -55,6 +57,7 @@ export function mount(root) {
       stat(cardAcc.pct == null ? '—' : `${cardAcc.pct}%`, 'flashcard accuracy'),
       stat(cards.length, 'cards in your deck')),
 
+    courseCard(),
     reviewsChart(reviewsSeries(activity, d, 14), d),
     tenseCard(tenseAccuracy(activity)),
     deleCard(store.getSettings().deleLevel),
@@ -68,6 +71,36 @@ export function mount(root) {
         stat(totals.quizzes, 'theme quizzes taken'),
         stat(totals.readings, 'passages read'))),
   );
+}
+
+// Course progress: filled in once the curriculum index has loaded.
+function courseCard() {
+  const card = h('div', { class: 'card', style: 'margin-top:1rem' }, h('h2', {}, 'Course'), h('p', { class: 'muted small' }, 'Loading…'));
+  loadCurriculum().then(cur => card.replaceChildren(...courseSummary(cur, store.getCourse())), () => card.remove());
+  return card;
+}
+
+export function courseSummary(cur, p) {
+  const next = C.nextLesson(cur, p);
+  const level = next ? next.level.id : C.highestUnlocked(p);
+  const s = C.levelStats(cur, p, level);
+  const avg = C.averageScore(p);
+  return [
+    h('div', { class: 'row spread' },
+      h('h2', { style: 'margin:0' }, 'Course'),
+      h('a', { class: 'btn ghost small', href: `#/course/${level.toLowerCase()}` }, `Level ${level} →`)),
+    h('div', { class: 'stat-row', style: 'margin:.75rem 0' },
+      stat(level, 'current level'),
+      stat(`${s.done} / ${s.total}`, `${level} lessons done`),
+      stat(`${s.reviewsPassed} / ${s.units}`, 'unit reviews passed'),
+      stat(avg == null ? '—' : `${avg}%`, 'lesson quiz average')),
+    next
+      ? h('div', { class: 'row spread' },
+        h('div', {}, h('div', { class: 'small muted' }, `Next: ${next.level.id} · Unit ${next.unitIndex + 1} · Lesson ${next.lessonIndex + 1}`),
+          h('strong', { lang: 'es' }, next.lesson.title)),
+        h('a', { class: 'btn primary', href: `#/course/${next.level.id.toLowerCase()}/${next.lesson.id}` }, Object.keys(p.lessons).length ? 'Continue' : 'Start the course'))
+      : h('p', { class: 'small muted', style: 'margin:0' }, 'Every written lesson you can open is done. ', h('a', { href: '#/course' }, 'See the course'), '.'),
+  ];
 }
 
 function stat(value, label) {

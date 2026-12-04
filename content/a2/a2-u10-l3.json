@@ -1,0 +1,88 @@
+{
+  "id": "a2-u10-l3",
+  "title": "Hay un problema con la habitación",
+  "goals": [
+    "I can explain a problem at a hotel or in a shop",
+    "I can make a polite complaint and ask for a solution",
+    "I can use everything from A2 in a real situation"
+  ],
+  "vocab": [
+    { "es": "la queja", "en": "complaint", "ex": "Quiero poner una queja." },
+    { "es": "quejarse", "en": "to complain", "ex": "Se quejó del ruido." },
+    { "es": "funcionar", "en": "to work (machine)", "ex": "El aire acondicionado no funciona." },
+    { "es": "estar roto", "en": "to be broken", "ex": "La ducha está rota." },
+    { "es": "estar sucio", "en": "to be dirty", "ex": "Las toallas están sucias." },
+    { "es": "el ruido", "en": "noise", "ex": "Hay mucho ruido en la calle." },
+    { "es": "cambiar de habitación", "en": "to change rooms", "ex": "¿Puedo cambiar de habitación?" },
+    { "es": "la solución", "en": "solution", "ex": "Necesito una solución hoy." },
+    { "es": "el reembolso", "en": "refund", "ex": "Quiero un reembolso." },
+    { "es": "disculpe", "en": "excuse me, I'm sorry (formal)", "ex": "Disculpe, hay un problema." }
+  ],
+  "grammar": {
+    "title": "Complaining politely",
+    "explanation": [
+      "Start politely: Disculpe… / Perdone, tengo un problema con… Describe the problem with estar + adjective (está roto, está sucia), no funciona, or the past (Esta mañana no ha salido agua caliente. Anoche no pude dormir por el ruido).",
+      "Ask for a solution with ¿Podría…? (could you…?) or ¿Sería posible…? — they sound more polite than ¿Puede…?: ¿Podría cambiarme de habitación? ¿Sería posible tener un descuento? Thank the person at the end: Muchas gracias por su ayuda."
+    ],
+    "table": {
+      "head": ["step", "expressions"],
+      "rows": [
+        ["start", "Disculpe, tengo un problema con…"],
+        ["describe", "… no funciona. / … está roto. / Anoche…"],
+        ["ask", "¿Podría…? / ¿Sería posible…?"],
+        ["insist", "Lo siento, pero necesito una solución hoy."],
+        ["close", "Muchas gracias por su ayuda."]
+      ]
+    },
+    "examples": [
+      { "es": "Disculpe, el aire acondicionado de la habitación no funciona.", "en": "Excuse me, the air conditioning in the room isn't working." },
+      { "es": "Anoche no pudimos dormir por el ruido de la discoteca.", "en": "Last night we couldn't sleep because of the noise from the club." },
+      { "es": "¿Podría cambiarnos a una habitación más tranquila?", "en": "Could you move us to a quieter room?" },
+      { "es": "¿Sería posible tener un descuento?", "en": "Would it be possible to have a discount?" }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "En la recepción del hotel",
+    "lines": [
+      { "who": "Huésped", "es": "Buenos días. Disculpe, tengo un problema con la habitación 312." },
+      { "who": "Recepcionista", "es": "Buenos días. Dígame, ¿qué ha pasado?" },
+      { "who": "Huésped", "es": "Pues anoche el aire acondicionado no funcionó y hacía muchísimo calor. Además, la habitación da a la calle y había mucho ruido. Casi no he dormido." },
+      { "who": "Recepcionista", "es": "Lo siento mucho. ¿Ha visto algo más?" },
+      { "who": "Huésped", "es": "Sí, esta mañana no ha salido agua caliente en la ducha. Y las toallas estaban sucias." },
+      { "who": "Recepcionista", "es": "Le pido disculpas. Ahora mismo llamo al técnico." },
+      { "who": "Huésped", "es": "Gracias, pero ¿podría cambiarme a otra habitación? Me quedo tres noches más." },
+      { "who": "Recepcionista", "es": "Por supuesto. Tenemos una habitación en el quinto piso, interior y muy tranquila. Y, por las molestias, el desayuno de hoy está incluido." },
+      { "who": "Huésped", "es": "Perfecto. Muchas gracias por su ayuda." }
+    ],
+    "en": [
+      "Guest: Good morning. Excuse me, I have a problem with room 312. — Receptionist: Good morning. Tell me, what happened? — Guest: Well, last night the air conditioning didn't work and it was really hot. Also, the room faces the street and there was a lot of noise. I've hardly slept. — Receptionist: I'm very sorry. Have you noticed anything else? — Guest: Yes, this morning there was no hot water in the shower. And the towels were dirty.",
+      "Receptionist: I do apologise. I'll call the technician right now. — Guest: Thanks, but could you move me to another room? I'm staying three more nights. — Receptionist: Of course. We have a room on the fifth floor, facing inwards and very quiet. And, for the inconvenience, today's breakfast is included. — Guest: Perfect. Thank you very much for your help."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does the hotel offer for the inconvenience?", "options": ["free breakfast today", "a refund", "a free night"], "answer": 0 },
+    { "type": "choice", "q": "Which is the most polite request?", "options": ["¿Podría cambiarme de habitación?", "Cámbieme de habitación.", "Quiero otra habitación ya."], "answer": 0 },
+    { "type": "gap", "q": "La ducha no ___. (funcionar)", "answer": "funciona" },
+    { "type": "gap", "q": "Anoche no ___ dormir por el ruido. (poder, yo)", "answer": "pude" },
+    { "type": "match", "pairs": [["la queja", "complaint"], ["el reembolso", "refund"], ["estar sucio", "to be dirty"], ["el ruido", "noise"]] },
+    { "type": "order", "answer": "¿Sería posible tener un descuento?", "en": "Would it be possible to have a discount?" }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write an email to a hotel or an online shop (100–130 words) complaining about three problems during a stay or with an order, and asking for a solution.",
+    "checklist": [
+      "I used past tenses to say what happened (preterite / present perfect / imperfect)",
+      "I used ¿Podría…? or ¿Sería posible…?",
+      "I opened and closed the email politely"
+    ],
+    "model": "Estimados señores: Les escribo porque tuve varios problemas durante mi estancia del 3 al 6 de mayo. Primero, la habitación estaba sucia cuando llegué. Además, el wifi no funcionó ningún día. Por último, el desayuno no estaba incluido, aunque la reserva lo decía. ¿Sería posible recibir un reembolso parcial? Quedo a la espera de su respuesta. Un saludo, Ana López."
+  },
+  "quiz": [
+    { "type": "choice", "q": "You begin a complaint politely:", "options": ["Disculpe, tengo un problema con…", "¡Oiga, esto es horrible!", "Hasta luego, gracias."], "answer": 0 },
+    { "type": "gap", "q": "Las toallas ___ sucias. (estar, present)", "answer": "están" },
+    { "type": "choice", "q": "\"Could you help me?\" (usted) =", "options": ["¿Podría ayudarme?", "¿Puedes ayudarme?", "¿Me ayuda ya?"], "answer": 0 },
+    { "type": "gap", "q": "Quiero cambiar ___ habitación.", "answer": "de" },
+    { "type": "order", "answer": "Muchas gracias por su ayuda.", "en": "Thank you very much for your help." }
+  ]
+}

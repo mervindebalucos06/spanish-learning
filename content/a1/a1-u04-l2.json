@@ -1,0 +1,86 @@
+{
+  "id": "a1-u04-l2",
+  "title": "Cerca, lejos, al lado",
+  "goals": [
+    "I can say where things are with prepositions of place",
+    "I can say if a place is near or far",
+    "I can ask where something is"
+  ],
+  "vocab": [
+    { "es": "cerca de", "en": "near, close to", "ex": "El banco está cerca de mi casa." },
+    { "es": "lejos de", "en": "far from", "ex": "El aeropuerto está lejos de la ciudad." },
+    { "es": "al lado de", "en": "next to", "ex": "La farmacia está al lado del banco." },
+    { "es": "delante de", "en": "in front of", "ex": "El coche está delante de la casa." },
+    { "es": "detrás de", "en": "behind", "ex": "El jardín está detrás de la casa." },
+    { "es": "encima de", "en": "on, on top of", "ex": "El libro está encima de la mesa." },
+    { "es": "debajo de", "en": "under, underneath", "ex": "El gato está debajo de la cama." },
+    { "es": "entre", "en": "between", "ex": "El café está entre el cine y el banco." },
+    { "es": "enfrente de", "en": "opposite, across from", "ex": "Vivo enfrente del parque." },
+    { "es": "¿dónde está?", "en": "where is it?", "ex": "Perdone, ¿dónde está la estación?" }
+  ],
+  "grammar": {
+    "title": "Prepositions of place and de + el = del",
+    "explanation": [
+      "Most prepositions of place end in de: cerca de, al lado de, debajo de… Use them with estar: El gato está debajo de la mesa.",
+      "When de comes before el, they join into del: al lado del banco (not de el banco). With la, los and las nothing changes: al lado de la farmacia, cerca de los parques."
+    ],
+    "table": {
+      "head": ["de +", "result"],
+      "rows": [
+        ["de + el", "del: cerca del parque"],
+        ["de + la", "de la: cerca de la plaza"],
+        ["de + los", "de los: cerca de los bancos"],
+        ["de + las", "de las: cerca de las tiendas"]
+      ]
+    },
+    "examples": [
+      { "es": "El metro está cerca del hotel.", "en": "The metro is near the hotel." },
+      { "es": "Mi móvil está encima de la cama.", "en": "My phone is on the bed." },
+      { "es": "La parada está enfrente del supermercado.", "en": "The stop is opposite the supermarket." },
+      { "es": "El baño está entre la cocina y el dormitorio.", "en": "The bathroom is between the kitchen and the bedroom." }
+    ],
+    "note": "Entre doesn't take de: entre la casa y el parque."
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "¿Dónde está la estación?",
+    "lines": [
+      { "who": "Turista", "es": "Perdone, ¿dónde está la estación de tren?" },
+      { "who": "Señora", "es": "Está cerca, a diez minutos. Está al lado del museo." },
+      { "who": "Turista", "es": "¿Y el museo dónde está?" },
+      { "who": "Señora", "es": "Enfrente de la catedral. ¿Ve la catedral? Allí, detrás de los árboles." },
+      { "who": "Turista", "es": "Ah, sí. ¿Hay un cajero cerca de la estación?" },
+      { "who": "Señora", "es": "Sí, hay uno entre la estación y la farmacia." },
+      { "who": "Turista", "es": "Muchas gracias." },
+      { "who": "Señora", "es": "De nada. ¡Buen viaje!" }
+    ],
+    "en": [
+      "Tourist: Excuse me, where's the train station? — Woman: It's close, ten minutes away. It's next to the museum. — Tourist: And where's the museum? — Woman: Opposite the cathedral. Can you see the cathedral? Over there, behind the trees. — Tourist: Ah, yes. Is there a cash machine near the station? — Woman: Yes, there's one between the station and the pharmacy. — Tourist: Thank you very much. — Woman: You're welcome. Have a good trip!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Where is the station?", "options": ["al lado del museo", "detrás de la catedral", "lejos del centro"], "answer": 0 },
+    { "type": "choice", "q": "al lado ___ banco", "options": ["del", "de el", "de"], "answer": 0 },
+    { "type": "gap", "q": "El gato está ___ de la cama. (under)", "answer": "debajo" },
+    { "type": "gap", "q": "Vivo ___ del trabajo, a dos minutos. (near)", "answer": "cerca" },
+    { "type": "match", "pairs": [["delante de", "in front of"], ["detrás de", "behind"], ["encima de", "on top of"], ["lejos de", "far from"]] },
+    { "type": "order", "answer": "La farmacia está al lado del banco.", "en": "The pharmacy is next to the bank." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Pick five objects in your room and say where each one is, using a different preposition each time. Then explain where your home is in relation to two places nearby.",
+    "checklist": [
+      "I used five different prepositions",
+      "I said del (not de el) where needed",
+      "I used está / están"
+    ],
+    "model": "Mi móvil está encima de la mesa. Las zapatillas están debajo de la cama… Mi casa está cerca del metro y enfrente de un supermercado."
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"between\" =", "options": ["entre", "enfrente", "encima"], "answer": 0 },
+    { "type": "gap", "q": "El parque está cerca ___ hospital. (of the)", "answer": "del" },
+    { "type": "choice", "q": "\"The car is behind the house\" =", "options": ["El coche está detrás de la casa.", "El coche está delante de la casa.", "El coche está debajo de la casa."], "answer": 0 },
+    { "type": "gap", "q": "Perdone, ¿dónde ___ el museo?", "answer": "está" },
+    { "type": "order", "answer": "El libro está encima de la mesa.", "en": "The book is on the table." }
+  ]
+}

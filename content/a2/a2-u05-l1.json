@@ -1,0 +1,83 @@
+{
+  "id": "a2-u05-l1",
+  "title": "Cuando era pequeña…",
+  "goals": [
+    "I can form the imperfect tense",
+    "I can talk about my childhood",
+    "I can use the three irregular imperfects: ser, ir, ver"
+  ],
+  "vocab": [
+    { "es": "cuando era pequeño", "en": "when I was little", "ex": "Cuando era pequeño vivía en el campo." },
+    { "es": "de niño", "en": "as a child", "ex": "De niña jugaba en la calle." },
+    { "es": "el colegio", "en": "school (primary / secondary)", "ex": "Iba al colegio a pie." },
+    { "es": "el juguete", "en": "toy", "ex": "Mi juguete favorito era un tren." },
+    { "es": "jugar al escondite", "en": "to play hide-and-seek", "ex": "Jugábamos al escondite en el parque." },
+    { "es": "los dibujos animados", "en": "cartoons", "ex": "Veía dibujos animados los sábados." },
+    { "es": "travieso", "en": "naughty, mischievous", "ex": "Era un niño muy travieso." },
+    { "es": "el pueblo", "en": "village, small town", "ex": "Pasábamos el verano en el pueblo." },
+    { "es": "la infancia", "en": "childhood", "ex": "Tuve una infancia muy feliz." },
+    { "es": "el vecino", "en": "neighbour", "ex": "Jugaba con los hijos del vecino." }
+  ],
+  "grammar": {
+    "title": "The imperfect (pretérito imperfecto)",
+    "explanation": [
+      "Use the imperfect for how things used to be and what you used to do: habits and descriptions in the past. -ar verbs take -aba; -er and -ir verbs take -ía. The yo and él forms are the same, so use a subject if needed.",
+      "Only three verbs are irregular: ser (era), ir (iba), ver (veía). Typical time expressions: antes, de niño, cuando era pequeño, siempre, todos los días, a menudo. This tense now unlocks in the Verbs drills."
+    ],
+    "table": {
+      "head": ["person", "jugar", "tener", "ser", "ir"],
+      "rows": [
+        ["yo", "jugaba", "tenía", "era", "iba"],
+        ["tú", "jugabas", "tenías", "eras", "ibas"],
+        ["él / ella / usted", "jugaba", "tenía", "era", "iba"],
+        ["nosotros", "jugábamos", "teníamos", "éramos", "íbamos"],
+        ["vosotros", "jugabais", "teníais", "erais", "ibais"],
+        ["ellos / ustedes", "jugaban", "tenían", "eran", "iban"]
+      ]
+    },
+    "examples": [
+      { "es": "Cuando era pequeña, vivía con mis abuelos.", "en": "When I was little, I lived with my grandparents." },
+      { "es": "Todos los veranos íbamos a la playa.", "en": "Every summer we used to go to the beach." },
+      { "es": "Mi hermano era muy travieso.", "en": "My brother was very naughty." },
+      { "es": "Los sábados veíamos dibujos animados.", "en": "On Saturdays we used to watch cartoons." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Mi infancia en el pueblo",
+    "body": [
+      "Cuando era pequeña, vivía en un pueblo de la costa con mis padres y mis dos hermanos. Nuestra casa era vieja, pero muy grande, y tenía un jardín con un limonero.",
+      "Iba al colegio a pie con mis amigas. Las clases empezaban a las nueve y terminaban a las cinco. Por la tarde jugábamos al escondite en la plaza o íbamos a la playa en bicicleta. Yo era bastante tímida, pero mi hermano Toni era muy travieso: siempre tenía problemas con los vecinos.",
+      "Los domingos comíamos en casa de mi abuela. Ella cocinaba arroz con pescado y nos contaba historias. No teníamos móvil ni internet, pero no nos aburríamos nunca."
+    ],
+    "en": [
+      "When I was little, I lived in a coastal village with my parents and my two brothers. Our house was old, but very big, and it had a garden with a lemon tree.",
+      "I used to walk to school with my friends. Classes started at nine and finished at five. In the afternoon we played hide-and-seek in the square or went to the beach by bike. I was quite shy, but my brother Toni was very naughty: he always had problems with the neighbours.",
+      "On Sundays we had lunch at my grandmother's house. She cooked rice with fish and told us stories. We didn't have mobiles or the internet, but we were never bored."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Who was naughty?", "options": ["Toni", "the writer", "the grandmother"], "answer": 0 },
+    { "type": "choice", "q": "De niños, nosotros ___ en Cebú.", "options": ["vivíamos", "vivimos", "vivábamos"], "answer": 0 },
+    { "type": "gap", "q": "Cuando era pequeño, ___ al colegio en autobús. (ir, yo)", "answer": "iba" },
+    { "type": "gap", "q": "Mis abuelos ___ muy simpáticos. (ser)", "answer": "eran" },
+    { "type": "match", "pairs": [["la infancia", "childhood"], ["el juguete", "toy"], ["travieso", "naughty"], ["el pueblo", "village"]] },
+    { "type": "order", "answer": "Cuando era pequeña, vivía en el campo.", "en": "When I was little, I lived in the countryside." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write about your childhood (80–110 words): where you lived, what your home and school were like, what you used to do after school and at weekends.",
+    "checklist": [
+      "I used the imperfect for habits and descriptions",
+      "I used era, iba and veía at least once",
+      "I used time expressions like siempre, todos los días, los domingos"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "Antes (yo) ___ mucha televisión. (ver)", "answer": "veía" },
+    { "type": "choice", "q": "ellos / tener (imperfect) →", "options": ["tenían", "tenieron", "tuvieron"], "answer": 0 },
+    { "type": "gap", "q": "Nosotros ___ al fútbol en la calle. (jugar)", "answer": "jugábamos" },
+    { "type": "choice", "q": "Which sentence describes a habit?", "options": ["De niño comía mucho chocolate.", "Ayer comí chocolate.", "Hoy he comido chocolate."], "answer": 0 },
+    { "type": "order", "answer": "Mi abuela nos contaba historias.", "en": "My grandmother used to tell us stories." }
+  ]
+}

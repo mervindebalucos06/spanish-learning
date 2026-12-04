@@ -1,0 +1,86 @@
+{
+  "id": "a1-u01-l1",
+  "title": "¡Hola! Saludos y despedidas",
+  "goals": [
+    "I can say hello and goodbye at different times of day",
+    "I can ask someone how they are and answer",
+    "I can choose between tú and usted"
+  ],
+  "vocab": [
+    { "es": "hola", "en": "hello, hi", "ex": "¡Hola, Marta! ¿Qué tal?" },
+    { "es": "buenos días", "en": "good morning", "ex": "Buenos días, señor García." },
+    { "es": "buenas tardes", "en": "good afternoon", "ex": "Buenas tardes, ¿cómo está usted?" },
+    { "es": "buenas noches", "en": "good evening, good night", "ex": "Buenas noches y hasta mañana." },
+    { "es": "adiós", "en": "goodbye", "ex": "Adiós, Pedro. ¡Buen fin de semana!" },
+    { "es": "hasta luego", "en": "see you later", "ex": "Me voy. ¡Hasta luego!" },
+    { "es": "hasta mañana", "en": "see you tomorrow", "ex": "Hasta mañana, profesora." },
+    { "es": "¿qué tal?", "en": "how are you?, how's it going?", "ex": "Hola, Luis, ¿qué tal?" },
+    { "es": "bien", "en": "well, fine", "ex": "Estoy bien, gracias." },
+    { "es": "gracias", "en": "thank you, thanks", "ex": "Muy bien, gracias. ¿Y tú?" }
+  ],
+  "grammar": {
+    "title": "Tú or usted?",
+    "explanation": [
+      "Spanish has two ways to say \"you\" to one person. Use tú with friends, family, children and people your age in relaxed situations. Use usted with people you don't know, older people, and in formal situations such as a bank or a hotel.",
+      "The question \"How are you?\" changes too: ¿Cómo estás? with tú, ¿Cómo está usted? with usted. ¿Qué tal? works with both."
+    ],
+    "table": {
+      "head": ["", "tú (informal)", "usted (formal)"],
+      "rows": [
+        ["How are you?", "¿Cómo estás?", "¿Cómo está usted?"],
+        ["And you?", "¿Y tú?", "¿Y usted?"],
+        ["What's your name?", "¿Cómo te llamas?", "¿Cómo se llama usted?"]
+      ]
+    },
+    "examples": [
+      { "es": "—Hola, Ana, ¿cómo estás? —Bien, ¿y tú?", "en": "Hi, Ana, how are you? — Fine, and you?" },
+      { "es": "—Buenos días, señora. ¿Cómo está usted?", "en": "Good morning, madam. How are you?" },
+      { "es": "—Muy bien, gracias. ¿Y usted?", "en": "Very well, thank you. And you?" },
+      { "es": "Hasta luego, chicos.", "en": "See you later, guys." }
+    ],
+    "note": "In much of Latin America ustedes is the only plural \"you\". In Spain, vosotros is the informal plural."
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "En la oficina",
+    "lines": [
+      { "who": "Lucía", "es": "¡Buenos días, señor Ruiz!" },
+      { "who": "Sr. Ruiz", "es": "Buenos días, Lucía. ¿Cómo está usted?" },
+      { "who": "Lucía", "es": "Muy bien, gracias. ¿Y usted?" },
+      { "who": "Sr. Ruiz", "es": "Bien, bien. Mucho trabajo hoy." },
+      { "who": "Diego", "es": "¡Hola, Lucía! ¿Qué tal?" },
+      { "who": "Lucía", "es": "¡Hola, Diego! Muy bien. ¿Y tú?" },
+      { "who": "Diego", "es": "Regular… un poco cansado. ¡Hasta luego!" },
+      { "who": "Lucía", "es": "¡Hasta luego, Diego!" }
+    ],
+    "en": [
+      "Lucía: Good morning, Mr Ruiz! — Mr Ruiz: Good morning, Lucía. How are you? — Lucía: Very well, thank you. And you? — Mr Ruiz: Fine, fine. Lots of work today.",
+      "Diego: Hi, Lucía! How's it going? — Lucía: Hi, Diego! Very well. And you? — Diego: So-so… a bit tired. See you later! — Lucía: See you later, Diego!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "It's 9 a.m. You meet your neighbour. You say…", "options": ["Buenos días", "Buenas noches", "Hasta mañana"], "answer": 0 },
+    { "type": "choice", "q": "You meet your new boss for the first time. You ask…", "options": ["¿Cómo está usted?", "¿Cómo estás?", "¿Y tú?"], "answer": 0 },
+    { "type": "gap", "q": "—Hola, ¿qué tal? —Muy bien, ___. ¿Y tú?", "answer": "gracias" },
+    { "type": "gap", "q": "Me voy a casa. ¡Hasta ___! (see you tomorrow)", "answer": "mañana" },
+    { "type": "match", "pairs": [["hola", "hello"], ["adiós", "goodbye"], ["buenas tardes", "good afternoon"], ["gracias", "thank you"]] },
+    { "type": "order", "answer": "Buenos días, ¿cómo está usted?", "en": "Good morning, how are you? (formal)" }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Imagine three people: a friend at 10 a.m., your doctor at 4 p.m. and a neighbour at 9 p.m. Greet each one, ask how they are, and say goodbye.",
+    "checklist": [
+      "I used buenos días, buenas tardes and buenas noches at the right times",
+      "I used tú with my friend and usted with the doctor",
+      "I said goodbye in two different ways"
+    ],
+    "model": "Hola, Carlos, ¿qué tal? … ¡Hasta luego! / Buenas tardes, doctora. ¿Cómo está usted? … Adiós. / Buenas noches, señora Pérez. ¿Cómo está? … Hasta mañana."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which greeting do you use in the evening?", "options": ["Buenas noches", "Buenos días", "Buenas tardes"], "answer": 0 },
+    { "type": "choice", "q": "Which is informal?", "options": ["¿Cómo estás?", "¿Cómo está usted?", "¿Y usted?"], "answer": 0 },
+    { "type": "gap", "q": "—¿Qué tal? —Muy ___, gracias.", "answer": "bien" },
+    { "type": "gap", "q": "Hasta ___. (see you later)", "answer": "luego" },
+    { "type": "order", "answer": "Muy bien, gracias. ¿Y tú?", "en": "Very well, thanks. And you?" }
+  ]
+}

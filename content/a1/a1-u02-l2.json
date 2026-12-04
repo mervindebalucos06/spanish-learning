@@ -1,0 +1,85 @@
+{
+  "id": "a1-u02-l2",
+  "title": "¿Cuántos años tienes?",
+  "goals": [
+    "I can say how old I am and ask someone's age",
+    "I can use tener with yo, tú and él / ella",
+    "I can talk about birthdays in a simple way"
+  ],
+  "vocab": [
+    { "es": "tener", "en": "to have", "ex": "Tengo un hermano." },
+    { "es": "el año", "en": "year", "ex": "Tengo veinte años." },
+    { "es": "¿cuántos años tienes?", "en": "how old are you?", "ex": "Hola, Pablo, ¿cuántos años tienes?" },
+    { "es": "el cumpleaños", "en": "birthday", "ex": "Hoy es mi cumpleaños." },
+    { "es": "¡feliz cumpleaños!", "en": "happy birthday!", "ex": "¡Feliz cumpleaños, abuela!" },
+    { "es": "el niño", "en": "boy, child", "ex": "El niño tiene seis años." },
+    { "es": "la niña", "en": "girl, child", "ex": "La niña tiene ocho años." },
+    { "es": "joven", "en": "young", "ex": "Mi profesor es muy joven." },
+    { "es": "mayor", "en": "older, elderly", "ex": "Mi hermano es mayor que yo." },
+    { "es": "la tarta", "en": "cake", "ex": "Hay una tarta de chocolate." }
+  ],
+  "grammar": {
+    "title": "Tener for age",
+    "explanation": [
+      "In English you \"are\" 20 years old. In Spanish you \"have\" 20 years: tengo veinte años. Use tener, not ser, for age.",
+      "Tener is irregular: tengo, tienes, tiene. The question is ¿Cuántos años tienes? (informal) or ¿Cuántos años tiene usted? (formal)."
+    ],
+    "table": {
+      "head": ["person", "tener", "example"],
+      "rows": [
+        ["yo", "tengo", "Tengo diecinueve años."],
+        ["tú", "tienes", "¿Cuántos años tienes?"],
+        ["él / ella / usted", "tiene", "Mi abuela tiene noventa años."]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Cuántos años tienes? —Tengo dieciocho.", "en": "How old are you? — I'm eighteen." },
+      { "es": "Mi hija tiene un año.", "en": "My daughter is one year old." },
+      { "es": "¿Cuántos años tiene usted, señor Gómez?", "en": "How old are you, Mr Gómez?" },
+      { "es": "Hoy cumplo veinte años.", "en": "I turn twenty today." }
+    ],
+    "note": "Cumplir años means to have a birthday: Hoy cumplo 20 = I turn 20 today. Keep the ñ in años: anos means something very different!"
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "La fiesta de cumpleaños",
+    "lines": [
+      { "who": "Elena", "es": "¡Feliz cumpleaños, Hugo!" },
+      { "who": "Hugo", "es": "¡Gracias, Elena! Pasa, pasa." },
+      { "who": "Elena", "es": "¿Cuántos años tienes hoy?" },
+      { "who": "Hugo", "es": "Tengo veinte años. ¡Ya soy mayor!" },
+      { "who": "Elena", "es": "¡Qué va! Eres muy joven. ¿Y esa niña?" },
+      { "who": "Hugo", "es": "Es mi prima Lola. Tiene seis años." },
+      { "who": "Elena", "es": "¡Qué guapa! ¿Hay tarta?" },
+      { "who": "Hugo", "es": "Sí, ¡una tarta de chocolate enorme!" }
+    ],
+    "en": [
+      "Elena: Happy birthday, Hugo! — Hugo: Thanks, Elena! Come in, come in. — Elena: How old are you today? — Hugo: I'm twenty. I'm old now! — Elena: No way! You're very young. And that girl? — Hugo: She's my cousin Lola. She's six. — Elena: How pretty! Is there cake? — Hugo: Yes, a huge chocolate cake!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "How old is Lola?", "options": ["6", "20", "16"], "answer": 0 },
+    { "type": "choice", "q": "\"I'm 12 years old\" =", "options": ["Tengo doce años.", "Soy doce años.", "Estoy doce años."], "answer": 0 },
+    { "type": "gap", "q": "—¿Cuántos años ___ tú? —Diecisiete.", "answer": "tienes" },
+    { "type": "gap", "q": "Mi padre ___ cincuenta años.", "answer": "tiene" },
+    { "type": "match", "pairs": [["el cumpleaños", "birthday"], ["la tarta", "cake"], ["joven", "young"], ["el año", "year"]] },
+    { "type": "order", "answer": "¿Cuántos años tiene tu hermano?", "en": "How old is your brother?" }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write about three people in your life: their names and how old they are. Add one sentence about when your birthday is or how old you are.",
+    "checklist": [
+      "I used tener (not ser) for age",
+      "I used tengo, tiene correctly",
+      "I wrote años with ñ"
+    ],
+    "model": "Me llamo Ria y tengo veintidós años. Mi madre se llama Joy y tiene cuarenta y ocho años. Mi hermano Paul tiene quince años y mi abuelo tiene setenta."
+  },
+  "quiz": [
+    { "type": "gap", "q": "Yo ___ dieciséis años.", "answer": "tengo" },
+    { "type": "choice", "q": "Ask your teacher's age politely:", "options": ["¿Cuántos años tiene usted?", "¿Cuántos años tienes?", "¿Cuántos años es usted?"], "answer": 0 },
+    { "type": "choice", "q": "\"Happy birthday!\" =", "options": ["¡Feliz cumpleaños!", "¡Buenas noches!", "¡Mucho gusto!"], "answer": 0 },
+    { "type": "gap", "q": "La niña ___ cinco años.", "answer": "tiene" },
+    { "type": "order", "answer": "Mi abuela tiene ochenta años.", "en": "My grandmother is eighty." }
+  ]
+}

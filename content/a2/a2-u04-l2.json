@@ -1,0 +1,83 @@
+{
+  "id": "a2-u04-l2",
+  "title": "Fui, tuve, hice",
+  "goals": [
+    "I can use the most common irregular preterites",
+    "I can say where I went and what I did",
+    "I can tell the difference between fui (ir) and fui (ser) from context"
+  ],
+  "vocab": [
+    { "es": "fui", "en": "I went; I was (ir / ser)", "ex": "Ayer fui al dentista." },
+    { "es": "tuve", "en": "I had (tener)", "ex": "Tuve un examen el martes." },
+    { "es": "hice", "en": "I did, I made (hacer)", "ex": "El sábado hice una tarta." },
+    { "es": "estuve", "en": "I was (estar)", "ex": "Estuve en Lima una semana." },
+    { "es": "pude", "en": "I could, I managed to (poder)", "ex": "No pude dormir." },
+    { "es": "puse", "en": "I put (poner)", "ex": "Puse las llaves en la mesa." },
+    { "es": "vine", "en": "I came (venir)", "ex": "Vine en taxi." },
+    { "es": "dije", "en": "I said, I told (decir)", "ex": "Le dije la verdad." },
+    { "es": "quise", "en": "I wanted, I tried (querer)", "ex": "Quise llamarte, pero no tenía batería." },
+    { "es": "di", "en": "I gave (dar)", "ex": "Le di un regalo a mi madre." }
+  ],
+  "grammar": {
+    "title": "Irregular preterites",
+    "explanation": [
+      "Many common verbs have an irregular stem in the preterite and share a special set of endings with no accents: -e, -iste, -o, -imos, -isteis, -ieron. Learn the stems: tuv- (tener), estuv- (estar), hic- (hacer; hizo), pud- (poder), pus- (poner), vin- (venir), quis- (querer), sup- (saber).",
+      "Decir and traer use j-: dije, dijeron; traje, trajeron. Ir and ser have the same preterite: fui, fuiste, fue, fuimos, fuisteis, fueron. Dar uses -er endings without accents: di, dio."
+    ],
+    "table": {
+      "head": ["person", "tener", "hacer", "ir / ser", "decir"],
+      "rows": [
+        ["yo", "tuve", "hice", "fui", "dije"],
+        ["tú", "tuviste", "hiciste", "fuiste", "dijiste"],
+        ["él / ella / usted", "tuvo", "hizo", "fue", "dijo"],
+        ["nosotros", "tuvimos", "hicimos", "fuimos", "dijimos"],
+        ["vosotros", "tuvisteis", "hicisteis", "fuisteis", "dijisteis"],
+        ["ellos / ustedes", "tuvieron", "hicieron", "fueron", "dijeron"]
+      ]
+    },
+    "examples": [
+      { "es": "El fin de semana pasado fuimos a la playa.", "en": "Last weekend we went to the beach." },
+      { "es": "La fiesta fue increíble.", "en": "The party was incredible." },
+      { "es": "¿Qué hiciste ayer?", "en": "What did you do yesterday?" },
+      { "es": "No pudieron venir porque tuvieron un problema.", "en": "They couldn't come because they had a problem." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Un fin de semana en la montaña",
+    "body": [
+      "El viernes pasado mis amigos y yo fuimos a la sierra. Hicimos el viaje en coche y tardamos tres horas porque hubo mucho tráfico.",
+      "El sábado estuvimos todo el día en el campo. Hicimos una ruta de quince kilómetros. Andrea no pudo terminarla porque tuvo un problema con el tobillo, así que volvió al albergue con Jorge. Por la noche pusimos música, hicimos una barbacoa y estuvimos hablando hasta las dos.",
+      "El domingo vinieron dos amigos más desde la ciudad. Dijeron que el paisaje era precioso y quisieron hacer fotos en todas partes. Fue un fin de semana estupendo."
+    ],
+    "en": [
+      "Last Friday my friends and I went to the mountains. We made the trip by car and it took us three hours because there was a lot of traffic.",
+      "On Saturday we spent the whole day in the countryside. We did a fifteen-kilometre trail. Andrea couldn't finish it because she had a problem with her ankle, so she went back to the hostel with Jorge. In the evening we put on music, had a barbecue and were chatting until two.",
+      "On Sunday two more friends came from the city. They said the scenery was beautiful and wanted to take photos everywhere. It was a great weekend."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why didn't Andrea finish the trail?", "options": ["she had a problem with her ankle", "it rained", "she was tired"], "answer": 0 },
+    { "type": "choice", "q": "In \"La fiesta fue genial\", fue is from…", "options": ["ser", "ir", "hacer"], "answer": 0 },
+    { "type": "gap", "q": "Ayer (yo) ___ mucho trabajo. (tener)", "answer": "tuve" },
+    { "type": "gap", "q": "¿Qué ___ (tú) el domingo? (hacer)", "answer": "hiciste" },
+    { "type": "match", "pairs": [["estar", "estuve"], ["poder", "pude"], ["venir", "vine"], ["poner", "puse"]] },
+    { "type": "order", "answer": "El sábado fuimos al cine con mis primos.", "en": "On Saturday we went to the cinema with my cousins." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Tell someone about your last weekend: where you went, what you did, who you were with, and how it was.",
+    "checklist": [
+      "I used fui / fuimos (ir) and fue (ser)",
+      "I used at least four other irregular preterites",
+      "I said how it was: fue genial / fue aburrido…"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "Mis padres ___ a Japón en mayo. (ir)", "answer": "fueron" },
+    { "type": "choice", "q": "hacer (él, preterite) →", "options": ["hizo", "hició", "hace"], "answer": 0 },
+    { "type": "gap", "q": "Ella me ___ la verdad. (decir)", "answer": "dijo" },
+    { "type": "choice", "q": "No ___ venir porque estaba enferma. (poder, yo)", "options": ["pude", "podí", "pudo"], "answer": 0 },
+    { "type": "order", "answer": "Estuve en Buenos Aires dos semanas.", "en": "I was in Buenos Aires for two weeks." }
+  ]
+}

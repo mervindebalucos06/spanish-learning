@@ -1,0 +1,87 @@
+{
+  "id": "a1-u07-l2",
+  "title": "Quiero, puedo, prefiero",
+  "goals": [
+    "I can use stem-changing verbs: e → ie and o → ue",
+    "I can say what I want, prefer and can do",
+    "I can use querer and poder with an infinitive"
+  ],
+  "vocab": [
+    { "es": "querer", "en": "to want; to love", "ex": "Quiero un café, por favor." },
+    { "es": "poder", "en": "can, to be able to", "ex": "¿Puedo abrir la ventana?" },
+    { "es": "preferir", "en": "to prefer", "ex": "Prefiero el té." },
+    { "es": "empezar", "en": "to start, to begin", "ex": "La clase empieza a las seis." },
+    { "es": "cerrar", "en": "to close", "ex": "La tienda cierra a las ocho." },
+    { "es": "dormir", "en": "to sleep", "ex": "Duermo ocho horas." },
+    { "es": "volver", "en": "to return, to come back", "ex": "Vuelvo a casa a las siete." },
+    { "es": "costar", "en": "to cost", "ex": "¿Cuánto cuestan los zapatos?" },
+    { "es": "jugar", "en": "to play (a game or sport)", "ex": "Juego al baloncesto los domingos." },
+    { "es": "pensar", "en": "to think", "ex": "Pienso que es una buena idea." }
+  ],
+  "grammar": {
+    "title": "Stem-changing verbs: e → ie, o → ue",
+    "explanation": [
+      "In some verbs the vowel in the stem changes when it is stressed: querer → quiero, poder → puedo. The change happens in yo, tú, él and ellos, but not in nosotros and vosotros (queremos, podemos). The endings are regular.",
+      "Jugar changes u → ue (juego). Querer, poder and preferir are often followed by an infinitive: Quiero viajar. ¿Puedes venir? Prefiero quedarme en casa."
+    ],
+    "table": {
+      "head": ["person", "querer (e → ie)", "poder (o → ue)", "jugar (u → ue)"],
+      "rows": [
+        ["yo", "quiero", "puedo", "juego"],
+        ["tú", "quieres", "puedes", "juegas"],
+        ["él / ella / usted", "quiere", "puede", "juega"],
+        ["nosotros", "queremos", "podemos", "jugamos"],
+        ["vosotros", "queréis", "podéis", "jugáis"],
+        ["ellos / ustedes", "quieren", "pueden", "juegan"]
+      ]
+    },
+    "examples": [
+      { "es": "Quiero aprender a cocinar.", "en": "I want to learn to cook." },
+      { "es": "¿Puedes hablar más despacio, por favor?", "en": "Can you speak more slowly, please?" },
+      { "es": "Mis hijos prefieren la pizza.", "en": "My children prefer pizza." },
+      { "es": "Hoy no podemos salir: volvemos tarde.", "en": "We can't go out today: we're coming back late." }
+    ],
+    "note": "Pick verbs up with their change marked, e.g. dormir (ue), empezar (ie). The Verbs page groups them as \"stem-changing\"."
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "¿Qué quieres hacer?",
+    "lines": [
+      { "who": "Alba", "es": "El sábado tengo el día libre. ¿Qué quieres hacer?" },
+      { "who": "Raúl", "es": "Pues… ¿podemos ir a la montaña?" },
+      { "who": "Alba", "es": "Uf, no puedo caminar mucho. Me duele la rodilla. Prefiero algo tranquilo." },
+      { "who": "Raúl", "es": "Vale. ¿Quieres ver una película?" },
+      { "who": "Alba", "es": "Sí, buena idea. ¿A qué hora empieza?" },
+      { "who": "Raúl", "es": "Hay una a las seis. Y después podemos cenar en el centro." },
+      { "who": "Alba", "es": "Perfecto, pero vuelvo pronto: el domingo juego al tenis a las nueve." }
+    ],
+    "en": [
+      "Alba: I have Saturday off. What do you want to do? — Raúl: Well… can we go to the mountains? — Alba: Ugh, I can't walk much. My knee hurts. I prefer something quiet. — Raúl: OK. Do you want to watch a film? — Alba: Yes, good idea. What time does it start? — Raúl: There's one at six. And afterwards we can have dinner in the centre. — Alba: Perfect, but I'm coming back early: on Sunday I'm playing tennis at nine."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why can't Alba go to the mountains?", "options": ["her knee hurts", "she works", "she plays tennis"], "answer": 0 },
+    { "type": "choice", "q": "Nosotros ___ ir a la playa.", "options": ["queremos", "quieremos", "quieren"], "answer": 0 },
+    { "type": "gap", "q": "Yo ___ ocho horas cada noche. (dormir)", "answer": "duermo" },
+    { "type": "gap", "q": "¿A qué hora ___ la película? (empezar)", "answer": "empieza" },
+    { "type": "match", "pairs": [["volver", "to come back"], ["cerrar", "to close"], ["preferir", "to prefer"], ["pensar", "to think"]] },
+    { "type": "order", "answer": "¿Puedes hablar más despacio?", "en": "Can you speak more slowly?" }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a short message to a friend proposing a plan for the weekend. Say what you want to do, what you can't do, and what you prefer.",
+    "checklist": [
+      "I used quiero / puedo / prefiero + infinitive",
+      "I used one stem-changing verb with nosotros (no change)",
+      "I asked my friend a question with ¿Quieres…? or ¿Puedes…?"
+    ],
+    "model": "¡Hola, Mia! El domingo quiero ir a la playa. El sábado no puedo porque trabajo. ¿Quieres venir? Prefiero salir temprano. Podemos comer allí y volver a las seis."
+  },
+  "quiz": [
+    { "type": "gap", "q": "Ella ___ un té. (querer)", "answer": "quiere" },
+    { "type": "choice", "q": "Ellos ___ al fútbol.", "options": ["juegan", "jugan", "juego"], "answer": 0 },
+    { "type": "gap", "q": "¿___ abrir la ventana? (poder, yo)", "answer": "puedo" },
+    { "type": "choice", "q": "Vosotros ___ a casa tarde.", "options": ["volvéis", "vuelvéis", "vuelven"], "answer": 0 },
+    { "type": "order", "answer": "Prefiero quedarme en casa hoy.", "en": "I prefer to stay at home today." }
+  ]
+}

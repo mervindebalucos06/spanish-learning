@@ -1,0 +1,81 @@
+{
+  "id": "a1-u10-l1",
+  "title": "¿Qué haces los fines de semana?",
+  "goals": [
+    "I can talk about my hobbies and sports",
+    "I can use jugar, tocar and hacer correctly",
+    "I can ask about other people's free time"
+  ],
+  "vocab": [
+    { "es": "el tiempo libre", "en": "free time", "ex": "¿Qué haces en tu tiempo libre?" },
+    { "es": "el fin de semana", "en": "weekend", "ex": "El fin de semana descanso." },
+    { "es": "nadar", "en": "to swim", "ex": "Nado en la piscina los sábados." },
+    { "es": "correr", "en": "to run", "ex": "Corro en el parque por la mañana." },
+    { "es": "tocar la guitarra", "en": "to play the guitar", "ex": "Mi hermano toca la guitarra." },
+    { "es": "jugar al fútbol", "en": "to play football", "ex": "Juego al fútbol con mis amigos." },
+    { "es": "ver series", "en": "to watch series", "ex": "Por la noche veo series." },
+    { "es": "cocinar", "en": "to cook", "ex": "Me encanta cocinar para mi familia." },
+    { "es": "pasear", "en": "to go for a walk, to stroll", "ex": "Los domingos paseo por la playa." },
+    { "es": "sacar fotos", "en": "to take photos", "ex": "Saco fotos de la naturaleza." }
+  ],
+  "grammar": {
+    "title": "Jugar, tocar, hacer",
+    "explanation": [
+      "English \"play\" has two Spanish verbs: jugar for games and sports (jugar al tenis, jugar a las cartas) and tocar for instruments (tocar el piano).",
+      "Hacer is used with many activities: hacer deporte, hacer yoga, hacer senderismo, hacer fotos (Spain). In Latin America people usually say sacar fotos. Ver is irregular in the yo form: veo."
+    ],
+    "table": {
+      "head": ["verb", "with", "example"],
+      "rows": [
+        ["jugar (ue) a", "sports, games", "Juego al baloncesto."],
+        ["tocar", "instruments", "Toco el violín."],
+        ["hacer", "activities", "Hago yoga y natación."],
+        ["ir a / ir de", "places / outings", "Voy a la piscina. Voy de compras."]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Qué haces los fines de semana? —Juego al pádel y paseo.", "en": "What do you do at weekends? — I play padel and go for walks." },
+      { "es": "Mi hija toca el piano muy bien.", "en": "My daughter plays the piano very well." },
+      { "es": "Los domingos hacemos senderismo en la montaña.", "en": "On Sundays we go hiking in the mountains." },
+      { "es": "No veo mucho la tele, prefiero leer.", "en": "I don't watch TV much, I prefer reading." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Foro: ¿Qué haces en tu tiempo libre?",
+    "body": [
+      "Carmen, 34: Trabajo mucho durante la semana, así que el fin de semana descanso. Los sábados hago yoga y paseo por el parque con mi perro. Los domingos cocino para toda la familia.",
+      "Rafa, 19: Yo soy muy activo. Juego al fútbol tres veces a la semana y corro todas las mañanas. También toco la batería en un grupo con unos amigos.",
+      "Mei, 27: Me gusta la fotografía. Los fines de semana voy a la montaña y saco fotos. Por la noche veo series coreanas."
+    ],
+    "en": [
+      "Carmen, 34: I work a lot during the week, so at the weekend I rest. On Saturdays I do yoga and walk my dog in the park. On Sundays I cook for the whole family.",
+      "Rafa, 19: I'm very active. I play football three times a week and run every morning. I also play the drums in a band with some friends.",
+      "Mei, 27: I like photography. At weekends I go to the mountains and take photos. In the evening I watch Korean series."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Who plays an instrument?", "options": ["Rafa", "Carmen", "Mei"], "answer": 0 },
+    { "type": "choice", "q": "Mi padre ___ la guitarra.", "options": ["toca", "juega", "hace"], "answer": 0 },
+    { "type": "gap", "q": "Nosotros ___ al tenis los lunes. (jugar)", "answer": "jugamos" },
+    { "type": "gap", "q": "Por la noche (yo) ___ series. (ver)", "answer": "veo" },
+    { "type": "match", "pairs": [["nadar", "to swim"], ["correr", "to run"], ["pasear", "to go for a walk"], ["cocinar", "to cook"]] },
+    { "type": "order", "answer": "¿Qué haces en tu tiempo libre?", "en": "What do you do in your free time?" }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a post for the forum (5–6 sentences): what you do in your free time, how often, and with whom.",
+    "checklist": [
+      "I used jugar, tocar or hacer correctly",
+      "I used frequency words (siempre, a veces, los sábados…)",
+      "I used me gusta / me encanta at least once"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"I play the piano\" =", "options": ["Toco el piano.", "Juego el piano.", "Hago el piano."], "answer": 0 },
+    { "type": "gap", "q": "Mis hijos ___ al baloncesto. (jugar)", "answer": "juegan" },
+    { "type": "choice", "q": "\"weekend\" =", "options": ["el fin de semana", "el tiempo libre", "la semana"], "answer": 0 },
+    { "type": "gap", "q": "Los sábados ___ yoga. (hacer, yo)", "answer": "hago" },
+    { "type": "order", "answer": "Corro en el parque todas las mañanas.", "en": "I run in the park every morning." }
+  ]
+}

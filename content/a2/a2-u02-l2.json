@@ -1,0 +1,82 @@
+{
+  "id": "a2-u02-l2",
+  "title": "Voy a viajar a…",
+  "goals": [
+    "I can talk about travel plans: destination, transport, accommodation",
+    "I can use travel vocabulary",
+    "I can ask practical questions about a trip"
+  ],
+  "vocab": [
+    { "es": "el viaje", "en": "trip, journey", "ex": "El viaje dura dos semanas." },
+    { "es": "el vuelo", "en": "flight", "ex": "El vuelo sale a las seis." },
+    { "es": "el alojamiento", "en": "accommodation", "ex": "Ya tengo el alojamiento." },
+    { "es": "reservar", "en": "to book", "ex": "Voy a reservar un hotel." },
+    { "es": "la maleta", "en": "suitcase", "ex": "Tengo que hacer la maleta." },
+    { "es": "el pasaporte", "en": "passport", "ex": "¡No olvides el pasaporte!" },
+    { "es": "el albergue", "en": "hostel", "ex": "Vamos a dormir en un albergue." },
+    { "es": "alquilar", "en": "to rent, to hire", "ex": "Vamos a alquilar un coche." },
+    { "es": "de ida y vuelta", "en": "return (ticket)", "ex": "Un billete de ida y vuelta, por favor." },
+    { "es": "durar", "en": "to last", "ex": "¿Cuánto dura el viaje?" }
+  ],
+  "grammar": {
+    "title": "Talking about a trip",
+    "explanation": [
+      "Use ir a + infinitive for plans and pensar + infinitive for intentions (Pienso visitar Cuzco). Querer + infinitive says what you'd like to do.",
+      "Useful prepositions: ir a + destination (voy a Perú), viajar en + transport (en avión), quedarse en + place (en un hotel), durante + time (durante una semana), del… al… for dates (del 3 al 17 de mayo)."
+    ],
+    "table": {
+      "head": ["question", "answer"],
+      "rows": [
+        ["¿Adónde vas a ir?", "Voy a ir a Colombia."],
+        ["¿Cómo vas a viajar?", "En avión y después en autobús."],
+        ["¿Dónde vas a quedarte?", "En casa de unos amigos."],
+        ["¿Cuánto tiempo vas a estar?", "Dos semanas, del 3 al 17."],
+        ["¿Qué piensas hacer?", "Pienso visitar el Eje Cafetero."]
+      ]
+    },
+    "examples": [
+      { "es": "En agosto voy a viajar a Perú con mi hermana.", "en": "In August I'm going to travel to Peru with my sister." },
+      { "es": "Pensamos quedarnos en un albergue barato.", "en": "We're planning to stay in a cheap hostel." },
+      { "es": "El viaje va a durar diez días.", "en": "The trip is going to last ten days." },
+      { "es": "Quiero ver Machu Picchu al amanecer.", "en": "I want to see Machu Picchu at sunrise." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Mi gran viaje",
+    "body": [
+      "¡Por fin tengo vacaciones! El mes que viene voy a hacer mi primer gran viaje por Latinoamérica. Voy a estar tres semanas fuera, del 2 al 23 de octubre.",
+      "Primero voy a volar a Ciudad de México. Allí voy a quedarme cinco días en casa de mi amiga Paula, que me va a enseñar la ciudad. Después pienso ir en autobús a Oaxaca, porque quiero probar la comida y visitar los mercados.",
+      "La segunda parte del viaje va a ser en Guatemala. Voy a dormir en albergues para ahorrar dinero y voy a hacer un curso de español de una semana en Antigua. Ya tengo el vuelo de ida y vuelta y el pasaporte. Solo me falta hacer la maleta… ¡y no llevar demasiada ropa!"
+    ],
+    "en": [
+      "I finally have holidays! Next month I'm going to take my first big trip around Latin America. I'm going to be away for three weeks, from 2 to 23 October.",
+      "First I'm going to fly to Mexico City. There I'm going to stay five days at my friend Paula's house; she's going to show me the city. Then I'm planning to go by bus to Oaxaca, because I want to try the food and visit the markets.",
+      "The second part of the trip is going to be in Guatemala. I'm going to sleep in hostels to save money and do a one-week Spanish course in Antigua. I already have the return flight and my passport. All I need to do is pack… and not take too many clothes!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why is the writer going to Oaxaca?", "options": ["for the food and markets", "to do a Spanish course", "to visit Paula"], "answer": 0 },
+    { "type": "choice", "q": "Where is the Spanish course?", "options": ["Antigua", "Oaxaca", "Ciudad de México"], "answer": 0 },
+    { "type": "gap", "q": "Vamos a ___ un coche para el viaje. (hire)", "answer": "alquilar" },
+    { "type": "gap", "q": "Pienso quedarme ___ un albergue.", "answer": "en" },
+    { "type": "match", "pairs": [["el vuelo", "flight"], ["la maleta", "suitcase"], ["reservar", "to book"], ["durar", "to last"]] },
+    { "type": "order", "answer": "Voy a estar fuera tres semanas.", "en": "I'm going to be away for three weeks." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Describe your dream trip as if it's already planned: where you're going, when, how long, how you'll travel, where you'll stay and what you want to do.",
+    "checklist": [
+      "I answered all the questions in the grammar table",
+      "I used ir a + infinitive and pensar + infinitive",
+      "I used dates with del… al…"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"a return ticket\" =", "options": ["un billete de ida y vuelta", "un billete de ida", "un vuelo de vuelta"], "answer": 0 },
+    { "type": "gap", "q": "¿Cuánto ___ el vuelo? —Doce horas. (durar)", "answer": "dura" },
+    { "type": "choice", "q": "Viajamos ___ avión.", "options": ["en", "a", "por"], "answer": 0 },
+    { "type": "gap", "q": "___ visitar Cuzco. (I'm planning to)", "answer": "pienso" },
+    { "type": "order", "answer": "¿Dónde vas a quedarte en Lima?", "en": "Where are you going to stay in Lima?" }
+  ]
+}

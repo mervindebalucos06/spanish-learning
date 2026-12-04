@@ -1,0 +1,83 @@
+{
+  "id": "a1-u04-l3",
+  "title": "¿Ser o estar?",
+  "goals": [
+    "I can use ser to say what or who something is",
+    "I can use estar to say where something is or how someone is",
+    "I can choose between ser and estar in simple sentences"
+  ],
+  "vocab": [
+    { "es": "ser", "en": "to be (identity, origin, description)", "ex": "Soy profesora." },
+    { "es": "estar", "en": "to be (location, state)", "ex": "Estoy en casa." },
+    { "es": "el profesor", "en": "teacher (man)", "ex": "El profesor es de Cuba." },
+    { "es": "el estudiante", "en": "student", "ex": "Soy estudiante de medicina." },
+    { "es": "grande", "en": "big", "ex": "Madrid es una ciudad grande." },
+    { "es": "pequeño", "en": "small", "ex": "El pueblo es pequeño." },
+    { "es": "cansado", "en": "tired", "ex": "Hoy estoy muy cansado." },
+    { "es": "aquí", "en": "here", "ex": "Estamos aquí, en la plaza." },
+    { "es": "allí", "en": "there", "ex": "El hotel está allí." },
+    { "es": "ahora", "en": "now", "ex": "Ahora estoy en el trabajo." }
+  ],
+  "grammar": {
+    "title": "Ser vs estar: the basics",
+    "explanation": [
+      "Both mean \"to be\". Use ser for what something is: identity, job, origin, nationality and descriptions (Es médico. Es de Lima. La casa es grande).",
+      "Use estar for where something is and for how someone is right now (Está en Lima. Estoy cansada). A simple test: \"where?\" or \"how are you feeling?\" → estar."
+    ],
+    "table": {
+      "head": ["ser", "estar"],
+      "rows": [
+        ["soy, eres, es, somos, sois, son", "estoy, estás, está, estamos, estáis, están"],
+        ["identity: Es Laura.", "location: Está en el parque."],
+        ["job: Es enfermera.", "feelings: Está contenta."],
+        ["origin: Es de Chile.", "condition: Está cansada."],
+        ["description: Es alta.", "result: La puerta está abierta."],
+        ["time and days: Es lunes.", "position: Está sentado."]
+      ]
+    },
+    "examples": [
+      { "es": "Somos estudiantes y estamos en clase.", "en": "We're students and we're in class." },
+      { "es": "La casa es grande y está cerca del mar.", "en": "The house is big and it's near the sea." },
+      { "es": "Mi padre es médico. Ahora está en el hospital.", "en": "My father is a doctor. He's at the hospital now." },
+      { "es": "—¿Cómo estás? —Estoy bien, pero cansado.", "en": "How are you? — I'm fine, but tired." }
+    ],
+    "note": "Jobs don't take un / una after ser: Soy profesor (not soy un profesor)."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Un mensaje de Clara",
+    "body": [
+      "¡Hola, mamá! Estoy en Valencia con Marta. El hotel es pequeño pero muy bonito, y está al lado de la playa. Valencia es una ciudad grande y alegre.",
+      "Marta es muy simpática, pero hoy está un poco cansada: el viaje es largo. Ahora estamos en un restaurante. La paella es deliciosa. Mañana estamos en Barcelona. ¡Besos!"
+    ],
+    "en": [
+      "Hi, Mum! I'm in Valencia with Marta. The hotel is small but very pretty, and it's next to the beach. Valencia is a big, lively city.",
+      "Marta is very nice, but today she's a bit tired: the journey is long. Right now we're in a restaurant. The paella is delicious. Tomorrow we're in Barcelona. Kisses!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why is Marta tired?", "options": ["because of the long journey", "because the hotel is small", "because she works a lot"], "answer": 0 },
+    { "type": "choice", "q": "El hotel ___ al lado de la playa.", "options": ["está", "es", "hay"], "answer": 0 },
+    { "type": "gap", "q": "Mi hermana ___ enfermera. (ser)", "answer": "es" },
+    { "type": "gap", "q": "Hoy (yo) ___ muy cansada. (estar)", "answer": "estoy" },
+    { "type": "match", "pairs": [["Es de México.", "origin"], ["Está en México.", "location"], ["Es alto.", "description"], ["Está contento.", "feeling"]] },
+    { "type": "order", "answer": "La casa es grande y está cerca del mar.", "en": "The house is big and it's near the sea." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a short message (4–6 sentences) to a friend from a trip: where you are, what the place is like, and how you are.",
+    "checklist": [
+      "I used ser for descriptions (es bonito, es grande)",
+      "I used estar for location (estoy en…) and feelings (estoy contento/a)",
+      "I used at least two forms of each verb"
+    ],
+    "model": "¡Hola, Pedro! Estoy en Cebú con mi familia. La ciudad es muy bonita y la gente es simpática. El hotel está cerca del mar. Estoy muy contento, pero un poco cansado. ¡Hasta pronto!"
+  },
+  "quiz": [
+    { "type": "choice", "q": "Lima ___ en Perú.", "options": ["está", "es", "son"], "answer": 0 },
+    { "type": "choice", "q": "Mis padres ___ de Bolivia.", "options": ["son", "están", "es"], "answer": 0 },
+    { "type": "gap", "q": "¿Cómo ___ (tú)? (estar)", "answer": "estás" },
+    { "type": "gap", "q": "Nosotros ___ estudiantes. (ser)", "answer": "somos" },
+    { "type": "order", "answer": "Mi padre es médico y está en el hospital.", "en": "My father is a doctor and he's at the hospital." }
+  ]
+}

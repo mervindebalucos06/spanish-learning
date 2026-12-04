@@ -3,6 +3,8 @@ import * as store from '../store.js';
 import { VERBS, TENSES, PERSONS, conjugate, getVerb, stripPronoun } from '../lib/conjugate.js';
 import { checkAnswer, WRONG } from '../lib/answer-check.js';
 import { tenseAccuracy } from '../lib/stats.js';
+import { loadCurriculum } from '../lib/content.js';
+import { tenseStatus } from '../lib/course.js';
 
 const SETS = [['all', 'All'], ['regular', 'Regular'], ['stem', 'Stem-changing'], ['irregular', 'Irregular']];
 const tenseName = id => TENSES.find(t => t.id === id);
@@ -18,7 +20,8 @@ export function mount(root, params) {
       h('button', { role: 'tab', 'aria-selected': String(view === 'drill'), class: view === 'drill' ? 'active' : '', onclick: () => (location.hash = '#/verbs') }, 'Drill'),
       h('button', { role: 'tab', 'aria-selected': String(view === 'table'), class: view === 'table' ? 'active' : '', onclick: () => (location.hash = '#/verbs/table') }, 'Conjugation tables')),
     body);
-  if (view === 'table') renderTables(body, params[1]); else renderSetup(body);
+  if (view === 'table') renderTables(body, params[1]);
+  else loadCurriculum().then(cur => renderSetup(body, cur), () => renderSetup(body, null));
   return () => { cleanupKeys?.(); cleanupKeys = null; };
 }
 
@@ -26,11 +29,23 @@ export function mount(root, params) {
 // Setup
 // ---------------------------------------------------------------------------
 
-function renderSetup(body) {
+// Which tenses the drill offers: the course unlocks them as you reach them. Tenses you have
+// already practised stay open, and "Unlock all" opens everything.
+export function tenseLocks(cur, progress, acc, unlockAll) {
+  return Object.fromEntries(TENSES.map(t => {
+    const st = cur ? tenseStatus(cur, progress, t.id) : { unlocked: true, where: null };
+    return [t.id, { locked: !(unlockAll || st.unlocked || acc[t.id]), where: st.where }];
+  }));
+}
+
+function renderSetup(body, cur) {
+  if (!body.isConnected) return; // the page was left while the course index loaded
   const s = store.getSettings();
-  const selected = new Set(s.vbTenses.filter(t => tenseName(t)));
-  let set = s.vbSet, vos = s.vbVosotros, length = s.vbLength;
   const acc = tenseAccuracy(store.getActivity());
+  const locks = tenseLocks(cur, store.getCourse(), acc, s.vbUnlockAll);
+  const selected = new Set(s.vbTenses.filter(t => tenseName(t) && !locks[t].locked));
+  if (!selected.size) selected.add('present');
+  let set = s.vbSet, vos = s.vbVosotros, length = s.vbLength;
 
   const startBtn = h('button', { class: 'btn primary block', type: 'button' });
   const updateStart = () => {
@@ -40,6 +55,10 @@ function renderSetup(body) {
 
   const tenseChips = h('div', { class: 'row' }, TENSES.map(t => {
     const a = acc[t.id];
+    if (locks[t.id].locked) {
+      return h('button', { type: 'button', class: 'chip-toggle', disabled: true, title: `Unlocks in the course at ${locks[t.id].where}` },
+        '🔒 ', t.name, h('span', { class: 'muted small' }, ` · ${locks[t.id].where}`));
+    }
     return h('button', {
       type: 'button', class: 'chip-toggle', 'aria-pressed': String(selected.has(t.id)),
       title: t.es,
@@ -59,7 +78,12 @@ function renderSetup(body) {
 
   body.append(h('div', { class: 'card stack' },
     h('div', {}, h('div', { class: 'option-label', style: 'margin-bottom:.5rem' }, 'Tenses'), tenseChips,
-      Object.keys(acc).length > 0 && h('p', { class: 'small muted', style: 'margin:.5rem 0 0' }, '% = your accuracy so far (accent slips count as right).')),
+      Object.keys(acc).length > 0 && h('p', { class: 'small muted', style: 'margin:.5rem 0 0' }, '% = your accuracy so far (accent slips count as right).'),
+      Object.values(locks).some(l => l.locked)
+        ? h('p', { class: 'small muted', style: 'margin:.5rem 0 0' }, 'Locked tenses open as you reach them in the ', h('a', { href: '#/course' }, 'course'), '. Know them already? ',
+          h('button', { type: 'button', class: 'btn ghost small', onclick: () => { store.updateSettings({ vbUnlockAll: true }); body.replaceChildren(); renderSetup(body, cur); } }, 'Unlock all tenses'))
+        : s.vbUnlockAll && cur && h('p', { class: 'small muted', style: 'margin:.5rem 0 0' }, 'All tenses unlocked. ',
+          h('button', { type: 'button', class: 'btn ghost small', onclick: () => { store.updateSettings({ vbUnlockAll: false }); body.replaceChildren(); renderSetup(body, cur); } }, 'Follow the course instead'))),
     h('div', { class: 'option-row' }, h('span', { class: 'option-label' }, 'Verbs'),
       segmented('Verbs', SETS.map(([k, l]) => [k, `${l} (${counts[k]})`]), set, v => { set = v; store.updateSettings({ vbSet: v }); })),
     h('div', { class: 'option-row' }, h('span', { class: 'option-label' }, 'Include vosotros'),

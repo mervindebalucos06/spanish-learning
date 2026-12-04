@@ -1,0 +1,84 @@
+{
+  "id": "a2-u09-l3",
+  "title": "Corte las patatas",
+  "goals": [
+    "I can understand and write a simple recipe",
+    "I can use usted commands for instructions",
+    "I can name cooking verbs and kitchen items"
+  ],
+  "vocab": [
+    { "es": "cortar", "en": "to cut", "ex": "Corte la cebolla en trozos pequeños." },
+    { "es": "pelar", "en": "to peel", "ex": "Pele las patatas." },
+    { "es": "freír", "en": "to fry", "ex": "Fría las patatas en aceite." },
+    { "es": "batir", "en": "to beat, to whisk", "ex": "Bata los huevos." },
+    { "es": "añadir", "en": "to add", "ex": "Añada sal al gusto." },
+    { "es": "mezclar", "en": "to mix", "ex": "Mezcle todo bien." },
+    { "es": "la sartén", "en": "frying pan", "ex": "Ponga aceite en la sartén." },
+    { "es": "el fuego", "en": "heat, flame", "ex": "Cocine a fuego lento." },
+    { "es": "el aceite", "en": "oil", "ex": "Use aceite de oliva." },
+    { "es": "dar la vuelta", "en": "to turn over, to flip", "ex": "Dele la vuelta a la tortilla." }
+  ],
+  "grammar": {
+    "title": "Usted commands in recipes and instructions",
+    "explanation": [
+      "Recipes, manuals and signs often use usted (or ustedes) commands: corte, añada, mezcle. Form: yo present − o + opposite vowel. Stem changes stay: freír → fría, calentar → caliente, servir → sirva.",
+      "Pronouns attach to the end with an accent: Córtela. Añádalo. Dele la vuelta. Recipes in some countries use the infinitive or se + verb instead: Cortar las patatas. Se cortan las patatas."
+    ],
+    "table": {
+      "head": ["infinitive", "usted", "with pronoun"],
+      "rows": [
+        ["cortar", "corte", "córtela"],
+        ["añadir", "añada", "añádalo"],
+        ["freír", "fría", "fríalas"],
+        ["poner", "ponga", "póngalo"],
+        ["calentar", "caliente", "caliéntelo"]
+      ]
+    },
+    "examples": [
+      { "es": "Pele las patatas y córtelas en rodajas finas.", "en": "Peel the potatoes and cut them into thin slices." },
+      { "es": "Ponga la sartén a fuego medio.", "en": "Put the frying pan on a medium heat." },
+      { "es": "Añada los huevos y mézclelo todo.", "en": "Add the eggs and mix everything." },
+      { "es": "Sirva la tortilla caliente o fría.", "en": "Serve the omelette hot or cold." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Receta: tortilla de patatas",
+    "body": [
+      "Ingredientes (para 4 personas): 4 patatas medianas, 1 cebolla, 6 huevos, aceite de oliva y sal.",
+      "1. Pele las patatas y córtelas en láminas finas. Corte también la cebolla. 2. Caliente bastante aceite en una sartén y fría las patatas y la cebolla a fuego lento unos veinte minutos. No deben quedar crujientes, sino blandas.",
+      "3. Mientras tanto, bata los huevos en un bol grande y añada un poco de sal. 4. Saque las patatas, quíteles el aceite y mézclelas con el huevo. Espere cinco minutos.",
+      "5. Ponga un poco de aceite en la sartén y eche la mezcla. Cocine tres o cuatro minutos. 6. Ahora viene lo difícil: ponga un plato encima, dele la vuelta a la tortilla y vuelva a ponerla en la sartén. Cocínela dos minutos más. ¡Y ya está! Sírvala caliente o fría."
+    ],
+    "en": [
+      "Ingredients (for 4 people): 4 medium potatoes, 1 onion, 6 eggs, olive oil and salt.",
+      "1. Peel the potatoes and cut them into thin slices. Cut the onion too. 2. Heat plenty of oil in a frying pan and fry the potatoes and onion on a low heat for about twenty minutes. They shouldn't be crunchy, but soft.",
+      "3. Meanwhile, beat the eggs in a big bowl and add a bit of salt. 4. Take out the potatoes, drain off the oil and mix them with the egg. Wait five minutes.",
+      "5. Put a little oil in the pan and pour in the mixture. Cook for three or four minutes. 6. Now comes the hard part: put a plate on top, flip the omelette and put it back in the pan. Cook it for two more minutes. And that's it! Serve it hot or cold."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "How long do the potatoes fry?", "options": ["about 20 minutes", "2 minutes", "5 minutes"], "answer": 0 },
+    { "type": "choice", "q": "freír → usted command", "options": ["fría", "fríe", "frea"], "answer": 0 },
+    { "type": "gap", "q": "___ los huevos en un bol. (batir, usted)", "answer": "bata" },
+    { "type": "gap", "q": "___ un poco de sal. (añadir, usted)", "answer": "añada" },
+    { "type": "match", "pairs": [["pelar", "to peel"], ["mezclar", "to mix"], ["la sartén", "frying pan"], ["dar la vuelta", "to flip"]] },
+    { "type": "order", "answer": "Pele las patatas y córtelas.", "en": "Peel the potatoes and cut them." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write the recipe for a dish you know well (100–130 words): ingredients, then numbered steps with usted commands.",
+    "checklist": [
+      "I listed the ingredients with quantities",
+      "Every step starts with a usted command",
+      "I attached a pronoun at least twice (córtelas, añádalo…)"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "___ la sartén a fuego medio. (poner, usted)", "answer": "ponga" },
+    { "type": "choice", "q": "calentar → usted command", "options": ["caliente", "calente", "calienta"], "answer": 0 },
+    { "type": "gap", "q": "___ la tortilla caliente. (servir, usted)", "answer": "sirva" },
+    { "type": "choice", "q": "\"Cut it (the onion)\" =", "options": ["Córtela.", "Córtelo.", "Corte la."], "answer": 0 },
+    { "type": "order", "answer": "Mezcle todo bien y espere cinco minutos.", "en": "Mix everything well and wait five minutes." }
+  ]
+}

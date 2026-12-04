@@ -1,0 +1,82 @@
+{
+  "id": "a1-u09-l3",
+  "title": "Hace calor",
+  "goals": [
+    "I can talk about the weather",
+    "I can name the months and seasons",
+    "I can say the date"
+  ],
+  "vocab": [
+    { "es": "el tiempo", "en": "weather; time", "ex": "¿Qué tiempo hace hoy?" },
+    { "es": "hace calor", "en": "it's hot", "ex": "En agosto hace mucho calor." },
+    { "es": "hace frío", "en": "it's cold", "ex": "En enero hace frío." },
+    { "es": "hace sol", "en": "it's sunny", "ex": "Hoy hace sol." },
+    { "es": "llueve", "en": "it's raining, it rains", "ex": "En noviembre llueve mucho." },
+    { "es": "nieva", "en": "it's snowing, it snows", "ex": "En las montañas nieva en invierno." },
+    { "es": "está nublado", "en": "it's cloudy", "ex": "Está nublado, pero no llueve." },
+    { "es": "el verano", "en": "summer", "ex": "En verano voy a la playa." },
+    { "es": "el invierno", "en": "winter", "ex": "El invierno es muy largo aquí." },
+    { "es": "la primavera", "en": "spring", "ex": "Me encanta la primavera." },
+    { "es": "el otoño", "en": "autumn, fall", "ex": "En otoño los árboles cambian de color." }
+  ],
+  "grammar": {
+    "title": "Weather expressions and dates",
+    "explanation": [
+      "Most weather expressions use hace: hace calor, hace frío, hace sol, hace viento, hace buen / mal tiempo. Rain and snow have their own verbs: llueve, nieva. Use está with adjectives: está nublado.",
+      "Months are written with a small letter. Dates use el + number + de + month: el 15 de agosto. The first of the month is el uno or el primero."
+    ],
+    "table": {
+      "head": ["months", "", ""],
+      "rows": [
+        ["enero", "mayo", "septiembre"],
+        ["febrero", "junio", "octubre"],
+        ["marzo", "julio", "noviembre"],
+        ["abril", "agosto", "diciembre"]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Qué tiempo hace? —Hace sol, pero hace viento.", "en": "What's the weather like? — It's sunny, but it's windy." },
+      { "es": "En Manila hace calor todo el año.", "en": "In Manila it's hot all year round." },
+      { "es": "Mi cumpleaños es el 3 de marzo.", "en": "My birthday is on 3 March." },
+      { "es": "En diciembre es invierno en España y verano en Argentina.", "en": "In December it's winter in Spain and summer in Argentina." }
+    ],
+    "note": "With hace, use mucho, not muy: hace mucho calor (not muy calor)."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "El tiempo en dos ciudades",
+    "body": [
+      "Me llamo Lena. Soy de Buenos Aires, pero ahora vivo en Madrid. El clima es muy diferente. En Madrid hace mucho calor en julio y agosto, y en invierno hace frío, pero casi nunca nieva.",
+      "En Buenos Aires las estaciones son al revés: en diciembre es verano y hace calor, y en julio es invierno. Allí llueve más y hay mucha humedad. Mi estación favorita es la primavera: no hace ni frío ni calor."
+    ],
+    "en": [
+      "My name is Lena. I'm from Buenos Aires, but now I live in Madrid. The climate is very different. In Madrid it's very hot in July and August, and in winter it's cold, but it almost never snows.",
+      "In Buenos Aires the seasons are the other way round: in December it's summer and hot, and in July it's winter. It rains more there and it's very humid. My favourite season is spring: it's neither cold nor hot."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What season is it in Buenos Aires in July?", "options": ["winter", "summer", "spring"], "answer": 0 },
+    { "type": "choice", "q": "\"It's very hot\" =", "options": ["Hace mucho calor.", "Hace muy calor.", "Está mucho calor."], "answer": 0 },
+    { "type": "gap", "q": "En invierno ___ frío. (it's cold)", "answer": "hace" },
+    { "type": "gap", "q": "Hoy ___ nublado.", "answer": "está" },
+    { "type": "match", "pairs": [["llueve", "it's raining"], ["nieva", "it's snowing"], ["hace sol", "it's sunny"], ["hace viento", "it's windy"]] },
+    { "type": "order", "answer": "Mi cumpleaños es el diez de mayo.", "en": "My birthday is on 10 May." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write about the weather where you live: what it's like today, in two different seasons, and your favourite season and why.",
+    "checklist": [
+      "I used hace with at least two weather words",
+      "I used llueve or está nublado",
+      "I wrote a date or month correctly (small letter)"
+    ],
+    "model": "Hoy hace sol y mucho calor. En mi país hay dos estaciones: la seca y la de lluvias. De junio a octubre llueve mucho. Mi estación favorita es la seca porque puedo ir a la playa."
+  },
+  "quiz": [
+    { "type": "choice", "q": "The month after junio is…", "options": ["julio", "mayo", "agosto"], "answer": 0 },
+    { "type": "gap", "q": "¿Qué tiempo ___ hoy?", "answer": "hace" },
+    { "type": "choice", "q": "\"It's raining\" =", "options": ["Llueve.", "Hace lluvia.", "Está llover."], "answer": 0 },
+    { "type": "gap", "q": "Diciembre, enero y febrero son el ___ en España. (winter)", "answer": "invierno" },
+    { "type": "order", "answer": "En verano hace mucho calor.", "en": "In summer it's very hot." }
+  ]
+}

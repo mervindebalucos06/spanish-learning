@@ -1,0 +1,89 @@
+{
+  "id": "a1-u05-l3",
+  "title": "¿Cómo estás?",
+  "goals": [
+    "I can say how I feel today",
+    "I can ask how someone feels",
+    "I can use estar with moods and states"
+  ],
+  "vocab": [
+    { "es": "contento", "en": "happy, pleased", "ex": "Estoy muy contenta hoy." },
+    { "es": "triste", "en": "sad", "ex": "¿Por qué estás triste?" },
+    { "es": "enfadado", "en": "angry", "ex": "Mi jefe está enfadado." },
+    { "es": "nervioso", "en": "nervous", "ex": "Estoy nervioso por el examen." },
+    { "es": "aburrido", "en": "bored", "ex": "Los niños están aburridos." },
+    { "es": "enfermo", "en": "ill, sick", "ex": "Mi padre está enfermo." },
+    { "es": "ocupado", "en": "busy", "ex": "Hoy estoy muy ocupada." },
+    { "es": "preocupado", "en": "worried", "ex": "Estamos preocupados por el abuelo." },
+    { "es": "tranquilo", "en": "calm, relaxed", "ex": "En vacaciones estoy tranquilo." },
+    { "es": "regular", "en": "so-so, not great", "ex": "—¿Qué tal? —Regular." },
+    { "es": "porque", "en": "because", "ex": "Estoy contento porque es viernes." }
+  ],
+  "grammar": {
+    "title": "Estar + feelings",
+    "explanation": [
+      "Use estar for how someone feels or is right now: Estoy cansado, Está triste. These states can change.",
+      "The adjective agrees with the person: Ana está contenta, los niños están contentos. To explain why, add porque: Estoy nerviosa porque tengo un examen. To ask why, use ¿por qué? (two words, with an accent)."
+    ],
+    "table": {
+      "head": ["person", "estar", "example"],
+      "rows": [
+        ["yo", "estoy", "Estoy cansada."],
+        ["tú", "estás", "¿Estás bien?"],
+        ["él / ella / usted", "está", "Está enfermo."],
+        ["nosotros", "estamos", "Estamos contentos."],
+        ["vosotros", "estáis", "¿Estáis nerviosos?"],
+        ["ellos / ellas / ustedes", "están", "Están aburridas."]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Cómo estás? —Un poco triste.", "en": "How are you? — A bit sad." },
+      { "es": "¿Por qué estás enfadado?", "en": "Why are you angry?" },
+      { "es": "Estamos muy contentos porque mañana es fiesta.", "en": "We're very happy because tomorrow is a holiday." },
+      { "es": "Mi madre está preocupada porque mi hermano está enfermo.", "en": "My mother is worried because my brother is ill." }
+    ],
+    "note": "Compare: Es aburrido = he's boring (ser, personality). Está aburrido = he's bored (estar, right now)."
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Un lunes difícil",
+    "lines": [
+      { "who": "Sara", "es": "Hola, Leo. ¿Qué tal? ¿Estás bien?" },
+      { "who": "Leo", "es": "Regular. Estoy cansado y un poco preocupado." },
+      { "who": "Sara", "es": "¿Por qué?" },
+      { "who": "Leo", "es": "Porque mi madre está enferma y hoy tengo mucho trabajo." },
+      { "who": "Sara", "es": "Lo siento. ¿Y tu hermana?" },
+      { "who": "Leo", "es": "Ella está en el hospital con mamá. Está tranquila." },
+      { "who": "Sara", "es": "Bueno, si necesitas algo, aquí estoy." },
+      { "who": "Leo", "es": "Gracias, Sara. Eres muy buena amiga." }
+    ],
+    "en": [
+      "Sara: Hi, Leo. How's it going? Are you OK? — Leo: So-so. I'm tired and a bit worried. — Sara: Why? — Leo: Because my mother is ill and I have a lot of work today. — Sara: I'm sorry. And your sister? — Leo: She's at the hospital with Mum. She's calm. — Sara: Well, if you need anything, I'm here. — Leo: Thanks, Sara. You're a very good friend."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why is Leo worried?", "options": ["his mother is ill", "he's bored", "his sister is angry"], "answer": 0 },
+    { "type": "choice", "q": "Las niñas están…", "options": ["contentas", "contentos", "contenta"], "answer": 0 },
+    { "type": "gap", "q": "Nosotros ___ muy ocupados hoy.", "answer": "estamos" },
+    { "type": "gap", "q": "Estoy contenta ___ es mi cumpleaños. (because)", "answer": "porque" },
+    { "type": "match", "pairs": [["triste", "sad"], ["enfadado", "angry"], ["nervioso", "nervous"], ["preocupado", "worried"]] },
+    { "type": "order", "answer": "¿Por qué estás tan triste?", "en": "Why are you so sad?" }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Say how you feel today and why. Then say how two people you know are today (invent if you like), with a reason for each.",
+    "checklist": [
+      "I used estoy, está or están with a feeling",
+      "I gave a reason with porque",
+      "The adjectives agree with each person"
+    ],
+    "model": "Hoy estoy contento porque es viernes. Mi madre está cansada porque trabaja mucho. Mis amigos están nerviosos porque tienen un examen."
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"She's bored\" =", "options": ["Está aburrida.", "Es aburrida.", "Está aburrido."], "answer": 0 },
+    { "type": "gap", "q": "¿Tú ___ nervioso?", "answer": "estás" },
+    { "type": "gap", "q": "Mis padres ___ preocupados.", "answer": "están" },
+    { "type": "choice", "q": "Which asks \"why\"?", "options": ["¿Por qué?", "¿Porque?", "¿Qué tal?"], "answer": 0 },
+    { "type": "order", "answer": "Estoy cansado porque trabajo mucho.", "en": "I'm tired because I work a lot." }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "a2-u01-l2",
+  "title": "Primero, luego, después",
+  "goals": [
+    "I can put a sequence of actions in order",
+    "I can use antes de and después de + infinitive",
+    "I can describe a typical day in a connected way"
+  ],
+  "vocab": [
+    { "es": "primero", "en": "first", "ex": "Primero me ducho." },
+    { "es": "luego", "en": "then, later", "ex": "Luego desayuno." },
+    { "es": "después", "en": "afterwards, then", "ex": "Después salgo de casa." },
+    { "es": "más tarde", "en": "later", "ex": "Más tarde voy al gimnasio." },
+    { "es": "al final", "en": "in the end, finally", "ex": "Al final me acuesto." },
+    { "es": "antes de", "en": "before", "ex": "Antes de dormir leo un poco." },
+    { "es": "después de", "en": "after", "ex": "Después de comer duermo la siesta." },
+    { "es": "mientras", "en": "while", "ex": "Escucho la radio mientras cocino." },
+    { "es": "enseguida", "en": "straight away, at once", "ex": "Vuelvo enseguida." },
+    { "es": "la rutina", "en": "routine", "ex": "Mi rutina es muy aburrida." }
+  ],
+  "grammar": {
+    "title": "Sequencing: primero, luego, antes de + infinitive",
+    "explanation": [
+      "Use primero, luego, después, más tarde and al final to put actions in order. They usually go at the start of the sentence.",
+      "Antes de and después de are followed by an infinitive, never a conjugated verb: antes de salir (before leaving), después de cenar (after having dinner). With reflexive verbs, attach the pronoun: antes de acostarme, después de ducharte."
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["antes de + infinitive", "Antes de salir, cierro las ventanas."],
+        ["después de + infinitive", "Después de comer, tomo un café."],
+        ["antes de + reflexive", "Leo antes de dormirme."],
+        ["mientras + present", "Mientras desayuno, leo las noticias."]
+      ]
+    },
+    "examples": [
+      { "es": "Primero me levanto, luego me ducho y después desayuno.", "en": "First I get up, then I shower and then I have breakfast." },
+      { "es": "Después de trabajar, voy al gimnasio.", "en": "After work, I go to the gym." },
+      { "es": "Antes de acostarme, preparo la ropa.", "en": "Before going to bed, I get my clothes ready." },
+      { "es": "Al final del día estoy agotada.", "en": "At the end of the day I'm exhausted." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Un día de teletrabajo",
+    "body": [
+      "Desde hace un año, Andrés trabaja desde casa. Su día es muy organizado. Primero, a las siete y media, sale a correr por el barrio. Luego se ducha, se viste —¡nunca trabaja en pijama!— y desayuna mientras lee las noticias.",
+      "A las nueve enciende el ordenador. Antes de empezar, revisa su agenda y escribe una lista de tareas. Trabaja hasta la una y media. Después de comer, da un paseo corto para despejarse.",
+      "Por la tarde tiene reuniones por videollamada. Más tarde, sobre las seis, apaga el ordenador y prepara la cena. Al final del día, antes de acostarse, lee una novela. Dice que la rutina le ayuda a separar el trabajo de la vida personal."
+    ],
+    "en": [
+      "For a year now, Andrés has worked from home. His day is very organised. First, at half past seven, he goes for a run around the neighbourhood. Then he showers, gets dressed — he never works in pyjamas! — and has breakfast while he reads the news.",
+      "At nine he turns on the computer. Before starting, he checks his diary and writes a to-do list. He works until half past one. After lunch, he takes a short walk to clear his head.",
+      "In the afternoon he has video-call meetings. Later, around six, he turns off the computer and makes dinner. At the end of the day, before going to bed, he reads a novel. He says routine helps him separate work from his personal life."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does Andrés do after lunch?", "options": ["he goes for a short walk", "he goes for a run", "he reads a novel"], "answer": 0 },
+    { "type": "choice", "q": "Antes de ___, me lavo los dientes.", "options": ["dormir", "duermo", "dormido"], "answer": 0 },
+    { "type": "gap", "q": "Después ___ cenar, veo la tele.", "answer": "de" },
+    { "type": "gap", "q": "Escucho música ___ cocino. (while)", "answer": "mientras" },
+    { "type": "match", "pairs": [["primero", "first"], ["luego", "then"], ["al final", "finally"], ["enseguida", "straight away"]] },
+    { "type": "order", "answer": "Antes de salir, cierro las ventanas.", "en": "Before going out, I close the windows." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Tell someone, step by step, what you do on a Saturday from the moment you wake up until you go to bed. Talk for about one minute.",
+    "checklist": [
+      "I used at least four sequencing words",
+      "I used antes de or después de + infinitive",
+      "I used at least three reflexive verbs"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Después de ___, voy a la oficina.", "options": ["desayunar", "desayuno", "desayunando"], "answer": 0 },
+    { "type": "gap", "q": "Leo un poco antes de ___. (acostarse, yo)", "answer": "acostarme" },
+    { "type": "choice", "q": "\"while\" =", "options": ["mientras", "luego", "después"], "answer": 0 },
+    { "type": "gap", "q": "___, me levanto. Luego me ducho. (first)", "answer": "primero" },
+    { "type": "order", "answer": "Después de comer, tomo un café.", "en": "After lunch, I have a coffee." }
+  ]
+}

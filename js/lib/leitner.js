@@ -10,7 +10,7 @@ export function newId() {
   return Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 }
 
-export const DECKS = ['general', 'callcenter'];
+export const DECKS = ['general', 'callcenter', 'course'];
 
 export function createCard({ es, en, example = '', tag = '', deck = 'general' }, today, id = newId()) {
   return {

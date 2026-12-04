@@ -1,0 +1,86 @@
+{
+  "id": "a1-u09-l2",
+  "title": "¿Cuánto cuesta esta camisa?",
+  "goals": [
+    "I can name clothes and colours",
+    "I can use este, ese and aquel to point at things",
+    "I can buy clothes in a shop"
+  ],
+  "vocab": [
+    { "es": "la camisa", "en": "shirt", "ex": "Esta camisa es muy bonita." },
+    { "es": "la camiseta", "en": "T-shirt", "ex": "Llevo una camiseta blanca." },
+    { "es": "los pantalones", "en": "trousers, pants", "ex": "Estos pantalones son caros." },
+    { "es": "la falda", "en": "skirt", "ex": "¿Tiene esta falda en azul?" },
+    { "es": "los zapatos", "en": "shoes", "ex": "Necesito unos zapatos negros." },
+    { "es": "el vestido", "en": "dress", "ex": "Ese vestido rojo es precioso." },
+    { "es": "la chaqueta", "en": "jacket", "ex": "Aquella chaqueta es de cuero." },
+    { "es": "la talla", "en": "size (clothes)", "ex": "¿Qué talla usa?" },
+    { "es": "probarse", "en": "to try on", "ex": "¿Puedo probarme estos pantalones?" },
+    { "es": "barato", "en": "cheap", "ex": "Esta tienda es muy barata." },
+    { "es": "caro", "en": "expensive", "ex": "Los zapatos son un poco caros." }
+  ],
+  "grammar": {
+    "title": "Demonstratives: este, ese, aquel",
+    "explanation": [
+      "Este = this (near me), ese = that (near you), aquel = that over there (far from both of us). They agree with the noun: este vestido, esta falda, estos zapatos, estas camisas.",
+      "Colours agree like other adjectives: una camisa roja, unos pantalones negros. Colours ending in -e or a consonant have no feminine form: verde, azul, gris. Rosa and naranja usually don't change."
+    ],
+    "table": {
+      "head": ["", "this / these", "that / those", "that / those (over there)"],
+      "rows": [
+        ["masc. sing.", "este", "ese", "aquel"],
+        ["fem. sing.", "esta", "esa", "aquella"],
+        ["masc. plural", "estos", "esos", "aquellos"],
+        ["fem. plural", "estas", "esas", "aquellas"]
+      ]
+    },
+    "examples": [
+      { "es": "¿Cuánto cuesta esta camiseta?", "en": "How much is this T-shirt?" },
+      { "es": "Me gustan esos zapatos negros.", "en": "I like those black shoes." },
+      { "es": "Aquella chaqueta verde es muy cara.", "en": "That green jacket over there is very expensive." },
+      { "es": "¿Tiene estos pantalones en la talla 40?", "en": "Do you have these trousers in size 40?" }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "En la tienda de ropa",
+    "lines": [
+      { "who": "Dependienta", "es": "Hola, ¿puedo ayudarle?" },
+      { "who": "Cliente", "es": "Sí, ¿cuánto cuesta esta camisa azul?" },
+      { "who": "Dependienta", "es": "Veinticinco euros. ¿Qué talla usa?" },
+      { "who": "Cliente", "es": "La mediana. ¿Puedo probármela?" },
+      { "who": "Dependienta", "es": "Claro, los probadores están allí." },
+      { "who": "Cliente", "es": "Me queda bien. ¿Y aquellos pantalones grises?" },
+      { "who": "Dependienta", "es": "Están rebajados: cuestan treinta euros." },
+      { "who": "Cliente", "es": "¡Qué baratos! Me llevo la camisa y los pantalones." }
+    ],
+    "en": [
+      "Shop assistant: Hello, can I help you? — Customer: Yes, how much is this blue shirt? — Assistant: Twenty-five euros. What size are you? — Customer: Medium. Can I try it on? — Assistant: Of course, the fitting rooms are over there. — Customer: It fits well. And those grey trousers over there? — Assistant: They're on sale: they cost thirty euros. — Customer: How cheap! I'll take the shirt and the trousers."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "How much is the shirt?", "options": ["25 €", "30 €", "55 €"], "answer": 0 },
+    { "type": "choice", "q": "___ zapatos (these)", "options": ["estos", "estas", "este"], "answer": 0 },
+    { "type": "gap", "q": "Quiero ___ falda. (that, near you)", "answer": "esa" },
+    { "type": "gap", "q": "unos pantalones ___ (black)", "answer": "negros" },
+    { "type": "match", "pairs": [["la falda", "skirt"], ["la chaqueta", "jacket"], ["la talla", "size"], ["caro", "expensive"]] },
+    { "type": "order", "answer": "¿Puedo probarme esta chaqueta?", "en": "Can I try on this jacket?" }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Describe what you are wearing today, with colours. Then imagine you're in a shop: point at three items using este, ese and aquel and ask their prices.",
+    "checklist": [
+      "I used llevo + clothes",
+      "Colours agree with the clothes",
+      "I used three different demonstratives"
+    ],
+    "model": "Hoy llevo unos pantalones azules, una camiseta blanca y unos zapatos negros. ¿Cuánto cuesta esta chaqueta? ¿Y esos vaqueros? ¿Y aquel vestido rojo?"
+  },
+  "quiz": [
+    { "type": "choice", "q": "___ camisas (those over there)", "options": ["aquellas", "aquellos", "esas"], "answer": 0 },
+    { "type": "gap", "q": "Una camisa ___ (white)", "answer": "blanca" },
+    { "type": "choice", "q": "\"What size are you?\" =", "options": ["¿Qué talla usa?", "¿Cuánto cuesta?", "¿Qué color usa?"], "answer": 0 },
+    { "type": "gap", "q": "___ vestido es muy bonito. (this)", "answer": "este" },
+    { "type": "order", "answer": "Me gustan esos zapatos negros.", "en": "I like those black shoes." }
+  ]
+}

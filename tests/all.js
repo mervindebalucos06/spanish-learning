@@ -14,5 +14,6 @@ import './dele.test.js';
 import './dele-content.test.js';
 import './voices.test.js';
 import './account.test.js';
+import './course.test.js';
 
 export { runAll } from './harness.js';

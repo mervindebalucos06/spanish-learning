@@ -1,0 +1,88 @@
+{
+  "id": "a2-u10-l1",
+  "title": "Me duele la cabeza",
+  "goals": [
+    "I can name the parts of the body",
+    "I can say what hurts with doler",
+    "I can describe how I feel when I'm ill"
+  ],
+  "vocab": [
+    { "es": "la cabeza", "en": "head", "ex": "Me duele la cabeza." },
+    { "es": "la garganta", "en": "throat", "ex": "Me duele la garganta." },
+    { "es": "el estómago", "en": "stomach", "ex": "Le duele el estómago." },
+    { "es": "la espalda", "en": "back", "ex": "Me duele la espalda de estar sentado." },
+    { "es": "las muelas", "en": "back teeth, molars", "ex": "Me duelen las muelas." },
+    { "es": "el brazo", "en": "arm", "ex": "Me he roto el brazo." },
+    { "es": "la pierna", "en": "leg", "ex": "Me duele la pierna derecha." },
+    { "es": "los oídos", "en": "ears (inner)", "ex": "A mi hijo le duelen los oídos." },
+    { "es": "tener fiebre", "en": "to have a temperature", "ex": "Tengo fiebre desde ayer." },
+    { "es": "estar resfriado", "en": "to have a cold", "ex": "Estoy resfriada." },
+    { "es": "toser", "en": "to cough", "ex": "Toso mucho por la noche." }
+  ],
+  "grammar": {
+    "title": "Doler",
+    "explanation": [
+      "Doler (o → ue) works like gustar: the body part is the subject. Use duele with one body part and duelen with plural: Me duele la cabeza. Me duelen los pies. The pronoun shows whose body: me, te, le, nos, os, les.",
+      "Use the article, not a possessive: Me duele la espalda (not mi espalda). Other ways to say you feel ill: tengo fiebre / tos / gripe, estoy resfriado / mareado, me encuentro mal."
+    ],
+    "table": {
+      "head": ["who", "one part", "several parts"],
+      "rows": [
+        ["(a mí)", "me duele la cabeza", "me duelen los pies"],
+        ["(a ti)", "te duele la garganta", "te duelen los ojos"],
+        ["(a él / ella)", "le duele el estómago", "le duelen las muelas"],
+        ["(a nosotros)", "nos duele la espalda", "nos duelen las piernas"],
+        ["(a ellos)", "les duele el brazo", "les duelen los oídos"]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Qué te pasa? —Me duele mucho la garganta.", "en": "What's wrong? — My throat really hurts." },
+      { "es": "A mi padre le duelen las rodillas cuando llueve.", "en": "My father's knees hurt when it rains." },
+      { "es": "Estoy resfriado y tengo un poco de fiebre.", "en": "I've got a cold and a slight temperature." },
+      { "es": "Hoy no me encuentro bien.", "en": "I don't feel well today." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "En la consulta del médico",
+    "lines": [
+      { "who": "Médica", "es": "Buenos días. Siéntese, por favor. ¿Qué le pasa?" },
+      { "who": "Paciente", "es": "No me encuentro bien. Me duele mucho la cabeza y también la garganta." },
+      { "who": "Médica", "es": "¿Desde cuándo?" },
+      { "who": "Paciente", "es": "Desde el lunes. Y anoche tuve fiebre: treinta y ocho y medio." },
+      { "who": "Médica", "es": "¿Tiene tos?" },
+      { "who": "Paciente", "es": "Sí, toso mucho, sobre todo por la noche. Y me duelen mucho los músculos." },
+      { "who": "Médica", "es": "Abra la boca, por favor… Sí, tiene la garganta muy roja. Es una gripe. Tiene que descansar, beber mucha agua y tomar este medicamento cada ocho horas." },
+      { "who": "Paciente", "es": "¿Puedo ir a trabajar?" },
+      { "who": "Médica", "es": "No, quédese en casa tres o cuatro días. Le doy un justificante para la empresa." }
+    ],
+    "en": [
+      "Doctor: Good morning. Sit down, please. What's the matter? — Patient: I don't feel well. My head really hurts and my throat too. — Doctor: Since when? — Patient: Since Monday. And last night I had a temperature: thirty-eight and a half. — Doctor: Do you have a cough? — Patient: Yes, I cough a lot, especially at night. And my muscles really ache.",
+      "Doctor: Open your mouth, please… Yes, your throat is very red. It's flu. You have to rest, drink lots of water and take this medicine every eight hours. — Patient: Can I go to work? — Doctor: No, stay at home for three or four days. I'll give you a sick note for your company."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does the doctor say it is?", "options": ["flu", "a cold", "a stomach problem"], "answer": 0 },
+    { "type": "choice", "q": "Me ___ los pies.", "options": ["duelen", "duele", "dolen"], "answer": 0 },
+    { "type": "gap", "q": "A mi hermana ___ duele el estómago.", "answer": "le" },
+    { "type": "gap", "q": "Tengo ___. Treinta y nueve grados. (a temperature)", "answer": "fiebre" },
+    { "type": "match", "pairs": [["la garganta", "throat"], ["la espalda", "back"], ["la pierna", "leg"], ["toser", "to cough"]] },
+    { "type": "order", "answer": "Me duele mucho la cabeza desde ayer.", "en": "My head has been hurting a lot since yesterday." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Role-play a visit to the doctor. Explain three symptoms, since when you've had them, and answer the doctor's questions.",
+    "checklist": [
+      "I used me duele / me duelen correctly",
+      "I used tengo fiebre / tos or estoy resfriado",
+      "I said since when with desde…"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "¿Te ___ la cabeza? (doler)", "answer": "duele" },
+    { "type": "choice", "q": "\"My back hurts\" =", "options": ["Me duele la espalda.", "Me duele mi espalda.", "Mi espalda me duelo."], "answer": 0 },
+    { "type": "gap", "q": "A los niños les ___ los oídos. (doler)", "answer": "duelen" },
+    { "type": "choice", "q": "\"I have a cold\" =", "options": ["Estoy resfriado.", "Soy resfriado.", "Tengo resfriado."], "answer": 0 },
+    { "type": "order", "answer": "Hoy no me encuentro bien.", "en": "I don't feel well today." }
+  ]
+}

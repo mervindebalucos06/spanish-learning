@@ -1,0 +1,83 @@
+{
+  "id": "a1-u06-l3",
+  "title": "Los lunes y los martes",
+  "goals": [
+    "I can say the days of the week",
+    "I can say how often I do things",
+    "I can talk about my weekly timetable"
+  ],
+  "vocab": [
+    { "es": "el lunes", "en": "Monday", "ex": "El lunes tengo clase de español." },
+    { "es": "el martes", "en": "Tuesday", "ex": "Los martes voy al gimnasio." },
+    { "es": "el miércoles", "en": "Wednesday", "ex": "El miércoles ceno con mis padres." },
+    { "es": "el jueves", "en": "Thursday", "ex": "Los jueves trabajo en casa." },
+    { "es": "el viernes", "en": "Friday", "ex": "¡Por fin es viernes!" },
+    { "es": "el sábado", "en": "Saturday", "ex": "El sábado limpio la casa." },
+    { "es": "el domingo", "en": "Sunday", "ex": "Los domingos como con mi familia." },
+    { "es": "siempre", "en": "always", "ex": "Siempre desayuno café con leche." },
+    { "es": "a veces", "en": "sometimes", "ex": "A veces estudio en la biblioteca." },
+    { "es": "nunca", "en": "never", "ex": "Nunca trabajo los domingos." },
+    { "es": "todos los días", "en": "every day", "ex": "Hablo español todos los días." }
+  ],
+  "grammar": {
+    "title": "Days of the week and frequency",
+    "explanation": [
+      "Days are masculine and written with a small letter. El lunes = on Monday (this Monday). Los lunes = on Mondays (every Monday). Don't use en before a day.",
+      "Frequency words: siempre (always), normalmente (usually), a menudo (often), a veces (sometimes), casi nunca (hardly ever), nunca (never). Nunca can go before the verb, or after it with no: Nunca como carne = No como carne nunca."
+    ],
+    "table": {
+      "head": ["expression", "meaning"],
+      "rows": [
+        ["el sábado", "on Saturday (this one)"],
+        ["los sábados", "on Saturdays (every week)"],
+        ["el fin de semana", "the weekend"],
+        ["de lunes a viernes", "from Monday to Friday"],
+        ["dos veces a la semana", "twice a week"]
+      ]
+    },
+    "examples": [
+      { "es": "Los martes y los jueves voy a yoga.", "en": "On Tuesdays and Thursdays I go to yoga." },
+      { "es": "El viernes ceno con unos amigos.", "en": "On Friday I'm having dinner with some friends." },
+      { "es": "Trabajo de lunes a viernes.", "en": "I work Monday to Friday." },
+      { "es": "Normalmente como en casa, pero a veces como fuera.", "en": "I usually eat at home, but sometimes I eat out." }
+    ],
+    "note": "Lunes to viernes are the same in plural: el lunes, los lunes. Sábado and domingo add -s: los sábados, los domingos."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "La semana de Jorge",
+    "body": [
+      "Jorge es enfermero y trabaja de lunes a jueves en un hospital. Los lunes y los miércoles trabaja por la mañana, y los martes y los jueves, por la tarde.",
+      "Los viernes no trabaja: siempre nada en la piscina y a veces come con su hermana. El sábado por la noche normalmente sale con sus amigos. Los domingos son tranquilos: lee, cocina y descansa. Nunca trabaja los domingos."
+    ],
+    "en": [
+      "Jorge is a nurse and works Monday to Thursday in a hospital. On Mondays and Wednesdays he works in the morning, and on Tuesdays and Thursdays, in the afternoon.",
+      "On Fridays he doesn't work: he always swims at the pool and sometimes has lunch with his sister. On Saturday night he usually goes out with his friends. Sundays are quiet: he reads, cooks and rests. He never works on Sundays."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "When does Jorge work in the afternoon?", "options": ["Tuesdays and Thursdays", "Mondays and Wednesdays", "Fridays"], "answer": 0 },
+    { "type": "choice", "q": "\"On Sundays I rest\" =", "options": ["Los domingos descanso.", "En domingo descanso.", "El domingos descanso."], "answer": 0 },
+    { "type": "gap", "q": "Lunes, martes, ___, jueves…", "answer": "miércoles" },
+    { "type": "gap", "q": "No como carne ___. (never)", "answer": "nunca" },
+    { "type": "match", "pairs": [["siempre", "always"], ["a veces", "sometimes"], ["nunca", "never"], ["todos los días", "every day"]] },
+    { "type": "order", "answer": "Los sábados como con mi familia.", "en": "On Saturdays I have lunch with my family." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write your weekly routine in 5–6 sentences. Say what you do on different days and how often.",
+    "checklist": [
+      "I used el + day and los + day correctly",
+      "I used at least three frequency words",
+      "I didn't use en before a day"
+    ],
+    "model": "Trabajo de lunes a viernes. Los martes y los jueves estudio español. Los sábados siempre limpio la casa y a veces salgo con amigos. Los domingos nunca trabajo."
+  },
+  "quiz": [
+    { "type": "choice", "q": "The day after viernes is…", "options": ["sábado", "jueves", "domingo"], "answer": 0 },
+    { "type": "gap", "q": "___ martes tengo clase. (every Tuesday)", "answer": "los" },
+    { "type": "choice", "q": "\"sometimes\" =", "options": ["a veces", "siempre", "nunca"], "answer": 0 },
+    { "type": "gap", "q": "Trabajo de lunes ___ viernes.", "answer": "a" },
+    { "type": "order", "answer": "Siempre desayuno a las siete.", "en": "I always have breakfast at seven." }
+  ]
+}

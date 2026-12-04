@@ -1,0 +1,86 @@
+{
+  "id": "a1-u08-l2",
+  "title": "En el mercado",
+  "goals": [
+    "I can name common foods",
+    "I can ask for quantities: un kilo, medio kilo, una docena",
+    "I can ask how much something costs and pay"
+  ],
+  "vocab": [
+    { "es": "la fruta", "en": "fruit", "ex": "Como fruta todos los días." },
+    { "es": "la manzana", "en": "apple", "ex": "Un kilo de manzanas, por favor." },
+    { "es": "el plátano", "en": "banana", "ex": "Los plátanos están muy maduros." },
+    { "es": "el tomate", "en": "tomato", "ex": "¿A cuánto están los tomates?" },
+    { "es": "la cebolla", "en": "onion", "ex": "Necesito dos cebollas." },
+    { "es": "el huevo", "en": "egg", "ex": "Una docena de huevos, por favor." },
+    { "es": "el pan", "en": "bread", "ex": "Compro pan en la panadería." },
+    { "es": "el pollo", "en": "chicken", "ex": "Quiero medio kilo de pollo." },
+    { "es": "el kilo", "en": "kilo", "ex": "Un kilo de arroz cuesta un euro." },
+    { "es": "¿algo más?", "en": "anything else?", "ex": "—¿Algo más? —No, nada más, gracias." }
+  ],
+  "grammar": {
+    "title": "Quantities and prices",
+    "explanation": [
+      "Quantity + de + food: un kilo de tomates, medio kilo de queso, una docena de huevos, una botella de aceite, un paquete de arroz, una lata de atún.",
+      "Ask the price with ¿Cuánto cuesta? (one thing) / ¿Cuánto cuestan? (several), or at the market ¿A cuánto está / están…? (price per kilo today). Finish with ¿Cuánto es? (how much is it all?)."
+    ],
+    "table": {
+      "head": ["container", "example"],
+      "rows": [
+        ["un kilo de", "un kilo de naranjas"],
+        ["medio kilo de", "medio kilo de carne"],
+        ["una docena de", "una docena de huevos"],
+        ["una barra de", "una barra de pan"],
+        ["una botella de", "una botella de agua"]
+      ]
+    },
+    "examples": [
+      { "es": "—¿A cuánto están las manzanas? —A dos euros el kilo.", "en": "How much are the apples? — Two euros a kilo." },
+      { "es": "Póngame medio kilo de queso, por favor.", "en": "Give me half a kilo of cheese, please." },
+      { "es": "—¿Algo más? —No, nada más. ¿Cuánto es?", "en": "Anything else? — No, nothing else. How much is it?" },
+      { "es": "Son siete euros con cincuenta.", "en": "That's seven euros fifty." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "En la frutería",
+    "lines": [
+      { "who": "Frutero", "es": "Buenos días. ¿Qué le pongo?" },
+      { "who": "Clienta", "es": "Buenos días. ¿A cuánto están los tomates?" },
+      { "who": "Frutero", "es": "A un euro ochenta el kilo. Son muy buenos." },
+      { "who": "Clienta", "es": "Pues un kilo de tomates y dos cebollas, por favor." },
+      { "who": "Frutero", "es": "Aquí tiene. ¿Algo más?" },
+      { "who": "Clienta", "es": "Sí, medio kilo de fresas y unos plátanos." },
+      { "who": "Frutero", "es": "Muy bien. ¿Nada más?" },
+      { "who": "Clienta", "es": "Nada más, gracias. ¿Cuánto es?" },
+      { "who": "Frutero", "es": "Son seis euros con veinte." }
+    ],
+    "en": [
+      "Greengrocer: Good morning. What can I get you? — Customer: Good morning. How much are the tomatoes? — Greengrocer: One euro eighty a kilo. They're very good. — Customer: Then a kilo of tomatoes and two onions, please. — Greengrocer: Here you are. Anything else? — Customer: Yes, half a kilo of strawberries and some bananas. — Greengrocer: Very good. Nothing else? — Customer: Nothing else, thanks. How much is it? — Greengrocer: That's six euros twenty."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "How much does the customer pay?", "options": ["6,20 €", "1,80 €", "2,60 €"], "answer": 0 },
+    { "type": "choice", "q": "una ___ de huevos", "options": ["docena", "barra", "lata"], "answer": 0 },
+    { "type": "gap", "q": "Un kilo ___ naranjas, por favor.", "answer": "de" },
+    { "type": "gap", "q": "¿Cuánto ___ los plátanos? (costar)", "answer": "cuestan" },
+    { "type": "match", "pairs": [["la cebolla", "onion"], ["el pollo", "chicken"], ["el huevo", "egg"], ["la manzana", "apple"]] },
+    { "type": "order", "answer": "Medio kilo de queso, por favor.", "en": "Half a kilo of cheese, please." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Role-play shopping at a market stall. Write a list of four things you need, then say the whole conversation aloud: greet, ask prices, order quantities, say nothing else and pay.",
+    "checklist": [
+      "I used quantity + de + food",
+      "I asked ¿A cuánto está / están…? or ¿Cuánto cuesta…?",
+      "I finished with ¿Cuánto es? and said thank you"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"Anything else?\" =", "options": ["¿Algo más?", "¿Cuánto es?", "¿Qué tal?"], "answer": 0 },
+    { "type": "gap", "q": "una ___ de agua (bottle)", "answer": "botella" },
+    { "type": "choice", "q": "¿Cuánto ___ el pan?", "options": ["cuesta", "cuestan", "costa"], "answer": 0 },
+    { "type": "gap", "q": "Quiero ___ kilo de pollo. (half)", "answer": "medio" },
+    { "type": "order", "answer": "¿A cuánto están los tomates?", "en": "How much are the tomatoes?" }
+  ]
+}

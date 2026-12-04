@@ -1,0 +1,86 @@
+{
+  "id": "a2-u09-l2",
+  "title": "Abre la ventana, por favor",
+  "goals": [
+    "I can give instructions and make requests with tú commands",
+    "I can use the eight irregular tú commands",
+    "I can attach pronouns to commands"
+  ],
+  "vocab": [
+    { "es": "abrir", "en": "to open", "ex": "Abre la ventana, por favor." },
+    { "es": "cerrar", "en": "to close", "ex": "Cierra la puerta." },
+    { "es": "encender", "en": "to turn on, to light", "ex": "Enciende la luz." },
+    { "es": "apagar", "en": "to turn off", "ex": "Apaga la tele, por favor." },
+    { "es": "traer", "en": "to bring", "ex": "Tráeme un vaso de agua." },
+    { "es": "ven", "en": "come! (venir)", "ex": "Ven aquí un momento." },
+    { "es": "pon", "en": "put! (poner)", "ex": "Pon la mesa, por favor." },
+    { "es": "haz", "en": "do! make! (hacer)", "ex": "Haz los deberes." },
+    { "es": "di", "en": "say! tell! (decir)", "ex": "Dime la verdad." },
+    { "es": "sal", "en": "go out! leave! (salir)", "ex": "Sal de ahí." }
+  ],
+  "grammar": {
+    "title": "Affirmative tú commands",
+    "explanation": [
+      "For a regular tú command, use the él / ella form of the present: hablar → habla, comer → come, abrir → abre, cerrar → cierra. Add por favor to soften a request.",
+      "Eight common verbs are irregular: decir → di, hacer → haz, ir → ve, poner → pon, salir → sal, ser → sé, tener → ten, venir → ven. Pronouns attach to the end, and you often need an accent to keep the stress: dime, tráemelo, siéntate, cómelo. The vosotros command (Spain) is infinitive − r + d: abrid, venid."
+    ],
+    "table": {
+      "head": ["infinitive", "tú command", "with pronoun"],
+      "rows": [
+        ["llamar", "llama", "llámame"],
+        ["comer", "come", "cómelo"],
+        ["decir", "di", "dime"],
+        ["poner", "pon", "ponlo aquí"],
+        ["sentarse", "siéntate", "siéntate"],
+        ["ir / irse", "ve", "vete"]
+      ]
+    },
+    "examples": [
+      { "es": "Ven a mi casa el sábado.", "en": "Come to my house on Saturday." },
+      { "es": "Llámame esta noche.", "en": "Call me tonight." },
+      { "es": "Pon las llaves en la mesa, por favor.", "en": "Put the keys on the table, please." },
+      { "es": "Haz la cama antes de salir.", "en": "Make your bed before you go out." }
+    ],
+    "note": "Negative commands (no abras, no vengas) use a different form. You'll learn them in B1."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Una nota para la canguro",
+    "body": [
+      "Hola, Laura: muchas gracias por quedarte con los niños esta noche. Aquí tienes algunas instrucciones.",
+      "Prepara la cena a las siete y media: hay pasta en la nevera. Caliéntala en el microondas dos minutos. Después de cenar, pon los platos en el lavavajillas.",
+      "Lucas tiene que hacer los deberes de matemáticas. Ayúdale un poco, pero él tiene que hacerlos solo. A las ocho y media, báñalos y ponles el pijama. Léeles un cuento y apaga la luz a las nueve y media.",
+      "Si hay algún problema, llámame al móvil. Si no contesto, escríbeme un mensaje. Volvemos sobre las doce. ¡Ah! Y no te olvides: ¡ponte cómoda y come lo que hay en la nevera!"
+    ],
+    "en": [
+      "Hi, Laura: thank you very much for looking after the children tonight. Here are some instructions.",
+      "Make dinner at half past seven: there's pasta in the fridge. Heat it in the microwave for two minutes. After dinner, put the plates in the dishwasher.",
+      "Lucas has to do his maths homework. Help him a bit, but he has to do it on his own. At half past eight, bath them and put their pyjamas on. Read them a story and turn off the light at half past nine.",
+      "If there's any problem, call my mobile. If I don't answer, send me a message. We'll be back around twelve. Oh! And don't forget: make yourself comfortable and eat anything in the fridge!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "When should the children's light go off?", "options": ["at 9:30", "at 8:30", "at 12"], "answer": 0 },
+    { "type": "choice", "q": "hacer → tú command", "options": ["haz", "hace", "haga"], "answer": 0 },
+    { "type": "gap", "q": "___ la ventana, por favor. Hace calor. (abrir)", "answer": "abre" },
+    { "type": "gap", "q": "___ aquí, quiero enseñarte algo. (venir)", "answer": "ven" },
+    { "type": "match", "pairs": [["decir", "di"], ["poner", "pon"], ["salir", "sal"], ["tener", "ten"]] },
+    { "type": "order", "answer": "Llámame esta noche, por favor.", "en": "Call me tonight, please." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "A friend is staying in your home while you're away. Write a note with eight instructions (plants, pets, keys, rubbish, etc.).",
+    "checklist": [
+      "I used at least eight tú commands",
+      "I used at least three irregular commands",
+      "I attached a pronoun at least twice and wrote the accent"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "___ la tele, por favor. Quiero dormir. (apagar)", "answer": "apaga" },
+    { "type": "choice", "q": "decir + me →", "options": ["dime", "dígame", "díme"], "answer": 0 },
+    { "type": "gap", "q": "___ la mesa, vamos a cenar. (poner)", "answer": "pon" },
+    { "type": "choice", "q": "sentarse → tú command", "options": ["siéntate", "siéntase", "sientes"], "answer": 0 },
+    { "type": "order", "answer": "Haz la cama antes de salir.", "en": "Make your bed before you go out." }
+  ]
+}
