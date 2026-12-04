@@ -8,3 +8,9 @@
 
 export const SUPABASE_URL = 'https://ylktgtychkgmrvlpozbp.supabase.co';
 export const SUPABASE_ANON_KEY = 'sb_publishable_pvcFrAbBG81f1ymr5XanKg_OeKJ1tSf';
+
+// Donation link (e.g. 'https://ko-fi.com/yourname'). The ♥ Support buttons stay hidden while this is empty.
+export const DONATE_URL = '';
+
+// Public contact address shown on the privacy page (privacy questions, account deletion).
+export const CONTACT_EMAIL = '';

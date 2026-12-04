@@ -19,5 +19,6 @@ import './translate.test.js';
 import './dictionary.test.js';
 import './offline.test.js';
 import './examples.test.js';
+import './privacy.test.js';
 
 export { runAll } from './harness.js';
