@@ -1,0 +1,87 @@
+{
+  "id": "a1-u02-l3",
+  "title": "Del 21 al 100",
+  "goals": [
+    "I can count from 21 to 100",
+    "I can understand and say simple prices",
+    "I can give my email address"
+  ],
+  "vocab": [
+    { "es": "treinta", "en": "thirty", "ex": "El mes tiene treinta días." },
+    { "es": "cuarenta", "en": "forty", "ex": "Son cuarenta pesos." },
+    { "es": "cincuenta", "en": "fifty", "ex": "Mi padre tiene cincuenta años." },
+    { "es": "cien", "en": "one hundred", "ex": "Tengo cien amigos en la red." },
+    { "es": "¿cuánto cuesta?", "en": "how much does it cost?", "ex": "Perdone, ¿cuánto cuesta este libro?" },
+    { "es": "cuesta", "en": "it costs", "ex": "El café cuesta dos euros." },
+    { "es": "el precio", "en": "price", "ex": "El precio es muy bueno." },
+    { "es": "el correo electrónico", "en": "email (address)", "ex": "¿Cuál es tu correo electrónico?" },
+    { "es": "arroba", "en": "at sign (@)", "ex": "ana arroba correo punto com" },
+    { "es": "punto", "en": "dot, full stop", "ex": "Es punto es, de España." }
+  ],
+  "grammar": {
+    "title": "Numbers 21–100",
+    "explanation": [
+      "21 to 29 are one word: veintiuno, veintidós, veintitrés… veintinueve.",
+      "From 31, use tens + y + units as separate words: treinta y uno, cuarenta y cinco, noventa y nueve. The tens are: treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa. 100 is cien."
+    ],
+    "table": {
+      "head": ["tens", "example"],
+      "rows": [
+        ["30 treinta", "32 treinta y dos"],
+        ["40 cuarenta", "47 cuarenta y siete"],
+        ["50 cincuenta", "55 cincuenta y cinco"],
+        ["60 sesenta", "61 sesenta y uno"],
+        ["70 setenta", "78 setenta y ocho"],
+        ["80 ochenta", "83 ochenta y tres"],
+        ["90 noventa", "99 noventa y nueve"]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Cuánto cuesta? —Treinta y cinco euros.", "en": "How much is it? — Thirty-five euros." },
+      { "es": "La camiseta cuesta veintidós dólares.", "en": "The T-shirt costs twenty-two dollars." },
+      { "es": "Mi correo es leo punto mar arroba mail punto com.", "en": "My email is leo.mar@mail.com." },
+      { "es": "Hay cien sillas en la sala.", "en": "There are a hundred chairs in the room." }
+    ],
+    "note": "Careful with sesenta (60) and setenta (70): sesenta has an s, setenta has a t."
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "En la tienda de deportes",
+    "lines": [
+      { "who": "Cliente", "es": "Perdone, ¿cuánto cuesta esta mochila?" },
+      { "who": "Dependiente", "es": "Cuesta cuarenta y nueve euros." },
+      { "who": "Cliente", "es": "¿Y las zapatillas?" },
+      { "who": "Dependiente", "es": "Ochenta y cinco. Hoy hay descuento: setenta y cinco." },
+      { "who": "Cliente", "es": "Vale, las zapatillas, por favor." },
+      { "who": "Dependiente", "es": "¿Me da su correo electrónico para el recibo?" },
+      { "who": "Cliente", "es": "Sí: pedro guion bajo ruiz arroba correo punto com." }
+    ],
+    "en": [
+      "Customer: Excuse me, how much is this backpack? — Shop assistant: It costs forty-nine euros. — Customer: And the trainers? — Assistant: Eighty-five. There's a discount today: seventy-five. — Customer: OK, the trainers, please. — Assistant: Can you give me your email for the receipt? — Customer: Yes: pedro_ruiz@correo.com."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "How much are the trainers today?", "options": ["75 €", "85 €", "49 €"], "answer": 0 },
+    { "type": "choice", "q": "66 =", "options": ["sesenta y seis", "setenta y seis", "seis y sesenta"], "answer": 0 },
+    { "type": "gap", "q": "21 = ___", "answer": "veintiuno" },
+    { "type": "gap", "q": "40 + 50 = ___", "answer": "noventa" },
+    { "type": "match", "pairs": [["treinta", "30"], ["setenta", "70"], ["sesenta", "60"], ["cien", "100"]] },
+    { "type": "order", "answer": "¿Cuánto cuesta la mochila?", "en": "How much is the backpack?" }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Look around you and pick four things. Invent a price for each (between 21 and 100) and say it: \"El libro cuesta treinta y dos euros.\" Then say your email address in Spanish.",
+    "checklist": [
+      "I used cuesta + a number for each price",
+      "I used y between tens and units from 31 up",
+      "I said arroba and punto in my email address"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "45 =", "options": ["cuarenta y cinco", "cincuenta y cuatro", "catorce"], "answer": 0 },
+    { "type": "gap", "q": "100 = ___", "answer": "cien" },
+    { "type": "gap", "q": "—¿Cuánto ___? —Doce euros.", "answer": "cuesta" },
+    { "type": "choice", "q": "@ is called…", "options": ["arroba", "punto", "guion"], "answer": 0 },
+    { "type": "order", "answer": "El café cuesta dos euros.", "en": "The coffee costs two euros." }
+  ]
+}

@@ -7,9 +7,16 @@ Everything you do is saved in your browser's `localStorage`.
 
 ## Features
 
+- **Course**: a structured A1 → C2 path based on the CEFR and the Instituto Cervantes curriculum plan (PCIC).
+  Each level has 10 units of 3 lessons. A lesson has seven steps: goals, vocabulary with audio, one grammar point,
+  a reading or dialogue (read aloud), practice (multiple choice, gaps, matching, word order), a speaking or writing task
+  with a self-check list, and a 5-question quiz (3 right completes it). Each unit ends with a 10-question review and each
+  level with a 20-question test; 70% on the level test unlocks the next level, and the DELE placement quiz can unlock
+  levels too. Finishing a lesson adds its words to a Course flashcard deck, and verb tenses unlock in the drills as the
+  course reaches them. A1 and A2 are complete (60 lessons); B1–C2 are listed as outlines. See CURRICULUM.md.
 - **Flashcards** with Leitner spaced repetition (5 boxes: 1, 2, 4, 8 and 16 days).
   Flip or type mode, ES→EN / EN→ES / mixed. Add, edit and delete your own cards.
-  Two decks: a General starter deck of 100 A2–B1 words, and a Call center deck of 62 terms. Review one deck or both.
+  Three decks: a General starter deck of 100 A2–B1 words, a Call center deck of 62 terms, and a Course deck filled by the lessons you finish.
   New cards are limited per day for each deck (20 by default; change it in Settings).
 - **Verb drills** in eleven tenses: present, preterite, imperfect, future, conditional, present subjunctive,
   plus the advanced present perfect, pluperfect, imperfect subjunctive, future perfect and conditional perfect,
@@ -43,7 +50,7 @@ Everything you do is saved in your browser's `localStorage`.
   - C1 and C2 use their combined formats: C1 tests reading with use of language and listening with use of language;
     C2 combines use of language, reading and listening in one test, then integrated writing and speaking from source texts and audio.
   - Exam figures marked ⚠ in the overview could not be confirmed against the official guides and should be checked on examenes.cervantes.es.
-- **Progress dashboard**: daily streak, cards reviewed per day, accuracy by tense, DELE scores by test (weakest test highlighted)
+- **Progress dashboard**: daily streak, course level and next lesson, cards reviewed per day, accuracy by tense, DELE scores by test (weakest test highlighted)
   with the latest mock by group, call center scores, and your Leitner boxes.
 
 Audio uses your device's built-in voices (Web Speech API). If no Spanish voice is installed, the Calls page explains how to add one.
@@ -117,7 +124,9 @@ js/lib/               pure logic: answer checking, Leitner, conjugation, stats, 
                       Spanish numbers, politeness, listening/spelling/speaking checks
 js/ui/                DOM helpers, accent bar, theme, speech (TTS + recognition)
 js/features/          one module per page; js/features/calls/ holds the Call Center tabs,
-                      js/features/dele/ the DELE overview, practice runners and mock exam
+                      js/features/dele/ the DELE overview, practice runners and mock exam,
+                      js/features/course.js the course pages
+content/              course: curriculum.json index and one JSON file per lesson (a1/, a2/)
 data/                 decks, verbs, themes, readings, call-center phrases and role-plays
 data/dele-config.js   official DELE structure per level (timings, tasks, points, pass marks) in one place
 data/dele/            DELE practice content per level (reading, listening, writing, speaking)

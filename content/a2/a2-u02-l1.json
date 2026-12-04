@@ -1,0 +1,86 @@
+{
+  "id": "a2-u02-l1",
+  "title": "¿Qué vas a hacer el sábado?",
+  "goals": [
+    "I can talk about plans with ir a + infinitive",
+    "I can use future time expressions",
+    "I can ask about other people's plans"
+  ],
+  "vocab": [
+    { "es": "ir a + infinitivo", "en": "to be going to", "ex": "Voy a estudiar esta tarde." },
+    { "es": "esta noche", "en": "tonight", "ex": "Esta noche vamos a cenar fuera." },
+    { "es": "mañana", "en": "tomorrow", "ex": "Mañana voy a madrugar." },
+    { "es": "pasado mañana", "en": "the day after tomorrow", "ex": "Pasado mañana es mi cumpleaños." },
+    { "es": "la semana que viene", "en": "next week", "ex": "La semana que viene empiezo un curso." },
+    { "es": "el próximo mes", "en": "next month", "ex": "El próximo mes me mudo." },
+    { "es": "el plan", "en": "plan", "ex": "¿Tienes planes para el sábado?" },
+    { "es": "descansar", "en": "to rest", "ex": "El domingo voy a descansar." },
+    { "es": "invitar", "en": "to invite", "ex": "Voy a invitar a mis primos." },
+    { "es": "celebrar", "en": "to celebrate", "ex": "Vamos a celebrar el aniversario." }
+  ],
+  "grammar": {
+    "title": "Ir a + infinitive",
+    "explanation": [
+      "To talk about plans and intentions, use the present of ir + a + infinitive: Voy a ver una película. It's the most common way to talk about the future in everyday speech.",
+      "Pronouns can go before ir or attach to the infinitive: Me voy a duchar = Voy a ducharme. With nosotros, vamos a + infinitive can also mean \"let's…\": ¡Vamos a bailar!"
+    ],
+    "table": {
+      "head": ["person", "ir", "a + infinitive"],
+      "rows": [
+        ["yo", "voy", "a trabajar"],
+        ["tú", "vas", "a salir"],
+        ["él / ella / usted", "va", "a viajar"],
+        ["nosotros", "vamos", "a comer"],
+        ["vosotros", "vais", "a venir"],
+        ["ellos / ustedes", "van", "a descansar"]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Qué vas a hacer el sábado? —Voy a ir a la playa.", "en": "What are you going to do on Saturday? — I'm going to go to the beach." },
+      { "es": "Esta noche no voy a salir: estoy cansado.", "en": "I'm not going out tonight: I'm tired." },
+      { "es": "Mis padres van a visitarnos el mes que viene.", "en": "My parents are going to visit us next month." },
+      { "es": "Creo que va a llover.", "en": "I think it's going to rain." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Planes para el puente",
+    "lines": [
+      { "who": "Irene", "es": "¿Qué vas a hacer en el puente? Son cuatro días libres." },
+      { "who": "Samuel", "es": "Voy a ir al pueblo de mis abuelos. Vamos a celebrar los noventa años de mi abuela." },
+      { "who": "Irene", "es": "¡Qué bonito! ¿Va a ir toda la familia?" },
+      { "who": "Samuel", "es": "Sí, van a venir mis tíos de Francia y mis primos. Vamos a ser más de treinta. ¿Y tú?" },
+      { "who": "Irene", "es": "Yo no voy a viajar. Voy a quedarme en casa, descansar y leer. El viernes voy a ir al cine con Paco." },
+      { "who": "Samuel", "es": "También es un buen plan." },
+      { "who": "Irene", "es": "Sí, y el lunes voy a limpiar el piso… eso no es tan bueno." }
+    ],
+    "en": [
+      "Irene: What are you going to do over the long weekend? It's four days off. — Samuel: I'm going to go to my grandparents' village. We're going to celebrate my grandmother's ninetieth birthday. — Irene: How lovely! Is the whole family going? — Samuel: Yes, my aunt and uncle are coming from France, and my cousins. There'll be more than thirty of us. What about you?",
+      "Irene: I'm not going to travel. I'm going to stay at home, rest and read. On Friday I'm going to go to the cinema with Paco. — Samuel: That's a good plan too. — Irene: Yes, and on Monday I'm going to clean the flat… that's not so good."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is Samuel's family going to celebrate?", "options": ["his grandmother's 90th birthday", "a wedding", "his cousin's graduation"], "answer": 0 },
+    { "type": "choice", "q": "Nosotros ___ a cenar fuera.", "options": ["vamos", "vais", "van"], "answer": 0 },
+    { "type": "gap", "q": "¿Qué ___ a hacer tú mañana?", "answer": "vas" },
+    { "type": "gap", "q": "Mis amigos van ___ venir a las ocho.", "answer": "a" },
+    { "type": "match", "pairs": [["esta noche", "tonight"], ["pasado mañana", "the day after tomorrow"], ["la semana que viene", "next week"], ["descansar", "to rest"]] },
+    { "type": "order", "answer": "El sábado voy a visitar a mis abuelos.", "en": "On Saturday I'm going to visit my grandparents." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write about your plans for next weekend and for your next holiday (60–80 words). Include who you're going to see and one thing you're NOT going to do.",
+    "checklist": [
+      "I used ir a + infinitive with at least two different persons",
+      "I used three future time expressions",
+      "I wrote one negative sentence (no voy a…)"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "Ellos ___ a viajar en julio.", "answer": "van" },
+    { "type": "choice", "q": "\"next month\" =", "options": ["el próximo mes", "el mes pasado", "este mes"], "answer": 0 },
+    { "type": "choice", "q": "Which is correct?", "options": ["Voy a ducharme.", "Voy ducharme.", "Me voy ducharme."], "answer": 0 },
+    { "type": "gap", "q": "Hay nubes negras. Va a ___. (rain)", "answer": "llover" },
+    { "type": "order", "answer": "Esta noche no voy a salir.", "en": "I'm not going out tonight." }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "a2-u04-l1",
+  "title": "Ayer trabajé hasta tarde",
+  "goals": [
+    "I can form the preterite of regular verbs",
+    "I can talk about finished actions at a specific time in the past",
+    "I can use past time expressions: ayer, anoche, la semana pasada"
+  ],
+  "vocab": [
+    { "es": "ayer", "en": "yesterday", "ex": "Ayer trabajé hasta las nueve." },
+    { "es": "anoche", "en": "last night", "ex": "Anoche cené con mis primos." },
+    { "es": "anteayer", "en": "the day before yesterday", "ex": "Anteayer llovió mucho." },
+    { "es": "la semana pasada", "en": "last week", "ex": "La semana pasada visité a mi abuela." },
+    { "es": "el año pasado", "en": "last year", "ex": "El año pasado viajé a Chile." },
+    { "es": "hace dos días", "en": "two days ago", "ex": "Llegué hace dos días." },
+    { "es": "en 2020", "en": "in 2020", "ex": "Terminé la carrera en 2020." },
+    { "es": "empezar", "en": "to start", "ex": "La película empezó tarde." },
+    { "es": "comprar", "en": "to buy", "ex": "Compré un móvil nuevo." },
+    { "es": "nacer", "en": "to be born", "ex": "Nací en Davao." }
+  ],
+  "grammar": {
+    "title": "The preterite: regular verbs",
+    "explanation": [
+      "The preterite (pretérito indefinido) is for finished actions at a specific time in the past: ayer, anoche, el lunes pasado, en 2019, hace tres años.",
+      "-er and -ir verbs share the same endings. Watch the accents: trabajé, trabajó. The nosotros form of -ar and -ir verbs is the same as the present (trabajamos, vivimos); the context tells you which. Spelling changes in yo: llegar → llegué, buscar → busqué, empezar → empecé. This tense now unlocks in the Verbs drills."
+    ],
+    "table": {
+      "head": ["person", "trabajar", "comer", "vivir"],
+      "rows": [
+        ["yo", "trabajé", "comí", "viví"],
+        ["tú", "trabajaste", "comiste", "viviste"],
+        ["él / ella / usted", "trabajó", "comió", "vivió"],
+        ["nosotros", "trabajamos", "comimos", "vivimos"],
+        ["vosotros", "trabajasteis", "comisteis", "vivisteis"],
+        ["ellos / ustedes", "trabajaron", "comieron", "vivieron"]
+      ]
+    },
+    "examples": [
+      { "es": "Ayer cené en casa de mis padres.", "en": "Yesterday I had dinner at my parents' house." },
+      { "es": "¿A qué hora llegaste anoche?", "en": "What time did you get home last night?" },
+      { "es": "Mi abuelo nació en 1945.", "en": "My grandfather was born in 1945." },
+      { "es": "Hace dos años vivimos en Japón.", "en": "Two years ago we lived in Japan." }
+    ],
+    "note": "Leer, creer and oír change i → y in the third person: leyó, leyeron; creyó; oyó."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Un lunes muy largo",
+    "body": [
+      "El lunes pasado fue un día muy largo para Teresa. Se levantó a las seis y llegó a la oficina a las siete y media.",
+      "Por la mañana preparó los documentos y practicó una presentación importante con su compañero Óscar. A las once presentó el proyecto a los clientes. Les gustó mucho y firmaron el contrato. Para celebrarlo, Teresa y Óscar comieron en un restaurante caro.",
+      "Por la tarde trabajó hasta las ocho. Cuando llegó a casa, cenó algo rápido, habló por teléfono con su madre y se acostó a las diez. Esa noche durmió nueve horas seguidas."
+    ],
+    "en": [
+      "Last Monday was a very long day for Teresa. She got up at six and arrived at the office at half past seven.",
+      "In the morning she prepared the documents and practised an important presentation with her colleague Óscar. At eleven she presented the project to the clients. They liked it a lot and signed the contract. To celebrate, Teresa and Óscar had lunch at an expensive restaurant.",
+      "In the afternoon she worked until eight. When she got home, she had a quick dinner, talked to her mother on the phone and went to bed at ten. That night she slept nine hours straight."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What did the clients do?", "options": ["they signed the contract", "they cancelled the meeting", "they had lunch with Teresa"], "answer": 0 },
+    { "type": "choice", "q": "Ayer yo ___ en un restaurante.", "options": ["comí", "comió", "comé"], "answer": 0 },
+    { "type": "gap", "q": "¿Tú ___ la película anoche? (mirar)", "answer": "miraste" },
+    { "type": "gap", "q": "Mis padres ___ en Cebú en 1980. (vivir)", "answer": "vivieron" },
+    { "type": "match", "pairs": [["anoche", "last night"], ["anteayer", "the day before yesterday"], ["la semana pasada", "last week"], ["hace dos días", "two days ago"]] },
+    { "type": "order", "answer": "Ayer llegué a casa muy tarde.", "en": "Yesterday I got home very late." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write about what you did yesterday from morning to night (70–100 words). Use only regular verbs for now.",
+    "checklist": [
+      "I used the preterite with yo, and with at least one other person",
+      "I wrote the accents (-é, -ó, -í, -ió)",
+      "I used at least three time expressions"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "Ella ___ con su madre ayer. (hablar)", "answer": "habló" },
+    { "type": "choice", "q": "llegar (yo, preterite) →", "options": ["llegué", "llegé", "llegó"], "answer": 0 },
+    { "type": "gap", "q": "Vosotros ___ mucho anoche. (beber)", "answer": "bebisteis" },
+    { "type": "choice", "q": "\"two years ago\" =", "options": ["hace dos años", "dos años antes", "en dos años"], "answer": 0 },
+    { "type": "order", "answer": "El año pasado viajamos a Chile.", "en": "Last year we travelled to Chile." }
+  ]
+}

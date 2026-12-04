@@ -1,0 +1,86 @@
+{
+  "id": "a2-u03-l2",
+  "title": "¿Alguna vez has…?",
+  "goals": [
+    "I can talk about life experiences",
+    "I can use irregular past participles",
+    "I can use alguna vez, nunca, una vez, varias veces"
+  ],
+  "vocab": [
+    { "es": "alguna vez", "en": "ever", "ex": "¿Has estado alguna vez en Cuba?" },
+    { "es": "nunca", "en": "never", "ex": "Nunca he comido sushi." },
+    { "es": "una vez", "en": "once", "ex": "He estado en México una vez." },
+    { "es": "varias veces", "en": "several times", "ex": "He visto esa película varias veces." },
+    { "es": "hecho", "en": "done, made (hacer)", "ex": "¿Has hecho puenting alguna vez?" },
+    { "es": "visto", "en": "seen (ver)", "ex": "Nunca he visto la nieve." },
+    { "es": "escrito", "en": "written (escribir)", "ex": "He escrito un libro." },
+    { "es": "dicho", "en": "said (decir)", "ex": "¿Qué has dicho?" },
+    { "es": "vuelto", "en": "returned (volver)", "ex": "Ya han vuelto de vacaciones." },
+    { "es": "roto", "en": "broken (romper)", "ex": "Me he roto el brazo dos veces." }
+  ],
+  "grammar": {
+    "title": "Experiences and irregular participles",
+    "explanation": [
+      "The present perfect is used for life experiences, without saying when: He estado en Japón. Ask with ¿Alguna vez has…? or ¿Has… alguna vez? Answer with nunca, una vez, dos veces, varias veces, muchas veces.",
+      "Some common verbs have irregular participles. Learn them as a list: they appear everywhere."
+    ],
+    "table": {
+      "head": ["infinitive", "participle", "infinitive", "participle"],
+      "rows": [
+        ["hacer", "hecho", "abrir", "abierto"],
+        ["decir", "dicho", "escribir", "escrito"],
+        ["ver", "visto", "romper", "roto"],
+        ["poner", "puesto", "volver", "vuelto"],
+        ["morir", "muerto", "descubrir", "descubierto"]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Alguna vez has montado a caballo? —Sí, una vez.", "en": "Have you ever ridden a horse? — Yes, once." },
+      { "es": "Nunca he visto un partido de béisbol en directo.", "en": "I've never seen a live baseball game." },
+      { "es": "Mi hermana ha vivido en tres países.", "en": "My sister has lived in three countries." },
+      { "es": "¿Has puesto la mesa?", "en": "Have you set the table?" }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Juego: ¿Verdad o mentira?",
+    "lines": [
+      { "who": "Lucas", "es": "Vale, te toca. ¿Alguna vez has hecho algo peligroso?" },
+      { "who": "Marina", "es": "Sí. He saltado en paracaídas una vez, en Nueva Zelanda." },
+      { "who": "Lucas", "es": "¿En serio? Yo nunca he subido a un avión pequeño. ¿Y has conocido a alguien famoso?" },
+      { "who": "Marina", "es": "Sí, he visto a Shakira en un aeropuerto, pero no le he dicho nada. ¡Qué vergüenza!" },
+      { "who": "Lucas", "es": "¿Y has escrito alguna vez un poema?" },
+      { "who": "Marina", "es": "Nunca. Pero he cantado en un grupo de rock muchas veces. Ahora tú: ¿te has roto algo alguna vez?" },
+      { "who": "Lucas", "es": "Me he roto la pierna dos veces, jugando al fútbol." },
+      { "who": "Marina", "es": "Eso es verdad, seguro. ¡Siempre te caes!" }
+    ],
+    "en": [
+      "Lucas: OK, your turn. Have you ever done anything dangerous? — Marina: Yes. I've done a parachute jump once, in New Zealand. — Lucas: Really? I've never been in a small plane. And have you met anyone famous? — Marina: Yes, I've seen Shakira at an airport, but I didn't say anything to her. So embarrassing!",
+      "Lucas: And have you ever written a poem? — Marina: Never. But I've sung in a rock band lots of times. Now you: have you ever broken anything? — Lucas: I've broken my leg twice, playing football. — Marina: That's true, for sure. You're always falling over!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "How many times has Lucas broken his leg?", "options": ["twice", "once", "never"], "answer": 0 },
+    { "type": "choice", "q": "ver → ___", "options": ["visto", "veído", "vido"], "answer": 0 },
+    { "type": "gap", "q": "¿Alguna vez has ___ paella? (hacer)", "answer": "hecho" },
+    { "type": "gap", "q": "Nunca he ___ una novela. (escribir)", "answer": "escrito" },
+    { "type": "match", "pairs": [["abrir", "abierto"], ["poner", "puesto"], ["volver", "vuelto"], ["decir", "dicho"]] },
+    { "type": "order", "answer": "¿Has estado alguna vez en Argentina?", "en": "Have you ever been to Argentina?" }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Play \"truth or lie\": say five experiences (three true, two invented) with the present perfect. Ask someone to guess which are lies. Then ask them three ¿Alguna vez has…? questions.",
+    "checklist": [
+      "I used at least three irregular participles",
+      "I used nunca, una vez or varias veces",
+      "My questions used ¿Alguna vez has…?"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "¿Quién ha ___ la ventana? (abrir)", "answer": "abierto" },
+    { "type": "choice", "q": "\"I've never been to Spain\" =", "options": ["Nunca he estado en España.", "Nunca estoy en España.", "No he nunca estado en España."], "answer": 0 },
+    { "type": "gap", "q": "Mis padres han ___ de su viaje. (volver)", "answer": "vuelto" },
+    { "type": "choice", "q": "romper → ___", "options": ["roto", "rompido", "rompto"], "answer": 0 },
+    { "type": "order", "answer": "He visto esa película varias veces.", "en": "I've seen that film several times." }
+  ]
+}

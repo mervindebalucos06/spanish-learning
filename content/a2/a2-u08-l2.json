@@ -1,0 +1,85 @@
+{
+  "id": "a2-u08-l2",
+  "title": "Le doy un regalo",
+  "goals": [
+    "I can use indirect object pronouns: me, te, le, nos, os, les",
+    "I can say who I give, send or tell something to",
+    "I can talk about gifts and favours"
+  ],
+  "vocab": [
+    { "es": "dar", "en": "to give", "ex": "Le doy un libro a mi padre." },
+    { "es": "regalar", "en": "to give (as a gift)", "ex": "¿Qué le regalas a tu madre?" },
+    { "es": "enviar", "en": "to send", "ex": "Te envío las fotos ahora." },
+    { "es": "prestar", "en": "to lend", "ex": "¿Me prestas tu bolígrafo?" },
+    { "es": "pedir", "en": "to ask for", "ex": "Le pido ayuda a mi vecino." },
+    { "es": "explicar", "en": "to explain", "ex": "El profesor nos explica la gramática." },
+    { "es": "contar", "en": "to tell (a story)", "ex": "Mi abuelo nos cuenta historias." },
+    { "es": "el cumpleaños", "en": "birthday", "ex": "Es el cumpleaños de mi hermana." },
+    { "es": "la tarjeta regalo", "en": "gift card", "ex": "Le regalamos una tarjeta regalo." },
+    { "es": "devolver", "en": "to give back", "ex": "Mañana te devuelvo el dinero." }
+  ],
+  "grammar": {
+    "title": "Indirect object pronouns",
+    "explanation": [
+      "The indirect object is the person who receives something or benefits: Le doy un regalo (a mi madre). Pronouns: me, te, le, nos, os, les. Le / les are the same for masculine and feminine.",
+      "Spanish often uses the pronoun and the person together: Le escribo a Juan. Les compro helados a los niños. Position is the same as direct objects: before a conjugated verb, or attached to an infinitive or gerund: Voy a enviarte un mensaje. You already know these pronouns from gustar (me gusta, le gusta)."
+    ],
+    "table": {
+      "head": ["person", "pronoun", "example"],
+      "rows": [
+        ["(a mí)", "me", "Mi hermano me presta su coche."],
+        ["(a ti)", "te", "¿Te envío la dirección?"],
+        ["(a él / ella / usted)", "le", "Le regalo flores a mi madre."],
+        ["(a nosotros)", "nos", "El guía nos explica la historia."],
+        ["(a vosotros)", "os", "Os cuento un secreto."],
+        ["(a ellos / ustedes)", "les", "Les doy las gracias a todos."]
+      ]
+    },
+    "examples": [
+      { "es": "¿Qué le regalas a tu novio por su cumpleaños?", "en": "What are you giving your boyfriend for his birthday?" },
+      { "es": "Te envío la información por correo.", "en": "I'll send you the information by email." },
+      { "es": "Mi jefa nos ha dado el viernes libre.", "en": "My boss has given us Friday off." },
+      { "es": "¿Me puedes prestar diez euros?", "en": "Can you lend me ten euros?" }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Los regalos de Navidad",
+    "body": [
+      "Este año he decidido comprar los regalos de Navidad con tiempo. Ya tengo una lista.",
+      "A mi madre le voy a regalar un curso de cerámica, porque siempre dice que quiere aprender. A mi padre le compro un libro de historia: le encantan. A mis sobrinos les voy a dar dinero, porque prefieren comprarse algo ellos mismos.",
+      "Mi hermana es más difícil. Nunca sé qué regalarle. El año pasado le di un perfume y no le gustó. Este año le voy a pedir ideas a su marido. A mis compañeros de trabajo les escribo una tarjeta y les llevo unos dulces.",
+      "¿Y a mí? Yo les he dicho a todos que no me regalen nada… pero no me hacen caso nunca."
+    ],
+    "en": [
+      "This year I've decided to buy the Christmas presents in good time. I already have a list.",
+      "I'm going to give my mother a ceramics course, because she always says she wants to learn. I'm buying my father a history book: he loves them. I'm going to give my nephews and nieces money, because they prefer to buy something themselves.",
+      "My sister is more difficult. I never know what to give her. Last year I gave her a perfume and she didn't like it. This year I'm going to ask her husband for ideas. I write my colleagues a card and take them some sweets.",
+      "And me? I've told everyone not to give me anything… but they never listen to me."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why is the writer giving the nephews money?", "options": ["they prefer to choose", "it's easier to send", "they asked for it"], "answer": 0 },
+    { "type": "choice", "q": "A mis padres ___ compro un viaje.", "options": ["les", "le", "los"], "answer": 0 },
+    { "type": "gap", "q": "¿___ prestas tu coche? (to me)", "answer": "me" },
+    { "type": "gap", "q": "A mi abuela ___ escribo cartas. (to her)", "answer": "le" },
+    { "type": "match", "pairs": [["prestar", "to lend"], ["regalar", "to give as a gift"], ["contar", "to tell"], ["pedir", "to ask for"]] },
+    { "type": "order", "answer": "Le voy a regalar un libro a mi padre.", "en": "I'm going to give my father a book." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write your own gift list for five people (70–100 words). Say what you're giving each person and why.",
+    "checklist": [
+      "I used le and les with a + person",
+      "I used at least three different verbs (regalar, dar, comprar, enviar…)",
+      "I attached one pronoun to an infinitive (voy a regalarle…)"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "El profesor ___ explica la lección. (to us)", "answer": "nos" },
+    { "type": "choice", "q": "A Marta ___ envío un mensaje.", "options": ["le", "la", "lo"], "answer": 0 },
+    { "type": "gap", "q": "Voy a ___ las fotos. (enviar + to you)", "answer": "enviarte" },
+    { "type": "choice", "q": "\"I tell them a story\" =", "options": ["Les cuento una historia.", "Los cuento una historia.", "Le cuentan una historia."], "answer": 0 },
+    { "type": "order", "answer": "Mañana te devuelvo el dinero.", "en": "I'll give you the money back tomorrow." }
+  ]
+}

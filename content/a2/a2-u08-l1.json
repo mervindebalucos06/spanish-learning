@@ -1,0 +1,87 @@
+{
+  "id": "a2-u08-l1",
+  "title": "Lo compro, la llamo",
+  "goals": [
+    "I can replace a direct object with lo, la, los, las",
+    "I can place the pronoun correctly",
+    "I can avoid repeating nouns when I shop or talk about plans"
+  ],
+  "vocab": [
+    { "es": "lo", "en": "it, him (masculine)", "ex": "¿El libro? Lo tengo yo." },
+    { "es": "la", "en": "it, her (feminine)", "ex": "¿La llave? La tiene Ana." },
+    { "es": "los", "en": "them (masculine)", "ex": "¿Los billetes? Los compro mañana." },
+    { "es": "las", "en": "them (feminine)", "ex": "¿Las fotos? Las veo ahora." },
+    { "es": "probarse", "en": "to try on", "ex": "¿Puedo probármelo?" },
+    { "es": "llevarse", "en": "to take (buy)", "ex": "Me lo llevo." },
+    { "es": "buscar", "en": "to look for", "ex": "Busco mis gafas, pero no las encuentro." },
+    { "es": "invitar", "en": "to invite", "ex": "¿A Luis? Sí, lo invito." },
+    { "es": "devolver", "en": "to return (something)", "ex": "Tengo que devolverlo a la tienda." },
+    { "es": "el regalo", "en": "present, gift", "ex": "El regalo lo envuelvo yo." }
+  ],
+  "grammar": {
+    "title": "Direct object pronouns",
+    "explanation": [
+      "Direct object pronouns replace the thing or person that receives the action: ¿Compras el pan? — Sí, lo compro. They agree with the noun: lo (m. sing.), la (f. sing.), los (m. pl.), las (f. pl.). Me, te, nos, os are also direct objects: ¿Me llamas?",
+      "Position: before a conjugated verb (Lo compro. No la veo), or attached to an infinitive or gerund (Voy a comprarlo = Lo voy a comprar; Estoy leyéndolo). In Spain, le is often used instead of lo for a man (Le vi ayer); lo is correct everywhere."
+    ],
+    "table": {
+      "head": ["question", "answer"],
+      "rows": [
+        ["¿Tienes el pasaporte?", "Sí, lo tengo."],
+        ["¿Conoces a María?", "Sí, la conozco."],
+        ["¿Has visto mis llaves?", "No, no las he visto."],
+        ["¿Vas a invitar a tus primos?", "Sí, voy a invitarlos."],
+        ["¿Me ayudas?", "Claro, te ayudo."]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Dónde está la mochila? —La tengo en el coche.", "en": "Where's the backpack? — I've got it in the car." },
+      { "es": "Estos zapatos me gustan. Me los llevo.", "en": "I like these shoes. I'll take them." },
+      { "es": "No encuentro el móvil. ¿Lo has visto?", "en": "I can't find my phone. Have you seen it?" },
+      { "es": "Te llamo esta noche.", "en": "I'll call you tonight." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Preparando la maleta",
+    "lines": [
+      { "who": "Ana", "es": "¿Has cogido el pasaporte?" },
+      { "who": "Pedro", "es": "Sí, lo tengo en la mochila." },
+      { "who": "Ana", "es": "¿Y los cargadores?" },
+      { "who": "Pedro", "es": "Los he puesto en la maleta pequeña. ¿Has visto mis gafas de sol? No las encuentro." },
+      { "who": "Ana", "es": "Las tienes en la cabeza." },
+      { "who": "Pedro", "es": "¡Ah, es verdad! ¿Y la crema solar? ¿La compramos allí?" },
+      { "who": "Ana", "es": "No, ya la he comprado. Oye, ¿vas a llamar a tu madre antes de salir?" },
+      { "who": "Pedro", "es": "Sí, la llamo ahora mismo. Y tú, ¿has impreso las reservas?" },
+      { "who": "Ana", "es": "Las tengo en el móvil. No hace falta imprimirlas." }
+    ],
+    "en": [
+      "Ana: Have you got the passport? — Pedro: Yes, I've got it in my backpack. — Ana: And the chargers? — Pedro: I've put them in the small suitcase. Have you seen my sunglasses? I can't find them. — Ana: They're on your head.",
+      "Pedro: Oh, that's true! And the sun cream? Shall we buy it there? — Ana: No, I've already bought it. Listen, are you going to call your mother before we leave? — Pedro: Yes, I'll call her right now. And you, have you printed the bookings? — Ana: I've got them on my phone. There's no need to print them."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Where are Pedro's sunglasses?", "options": ["on his head", "in the backpack", "in the suitcase"], "answer": 0 },
+    { "type": "choice", "q": "—¿Compras las entradas? —Sí, ___ compro.", "options": ["las", "los", "la"], "answer": 0 },
+    { "type": "gap", "q": "—¿Has visto a Juan? —No, no ___ he visto. (him)", "answer": ["lo", "le"] },
+    { "type": "gap", "q": "Voy a ___ mañana. (llamar + her)", "answer": "llamarla" },
+    { "type": "match", "pairs": [["el libro", "lo"], ["la carta", "la"], ["los zapatos", "los"], ["las llaves", "las"]] },
+    { "type": "order", "answer": "Me gustan estos zapatos. Me los llevo.", "en": "I like these shoes. I'll take them." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "You're packing for a trip with a friend. Ask about six things (passport, tickets, keys, phone…) and answer each question with a pronoun.",
+    "checklist": [
+      "I used lo, la, los and las at least once each",
+      "I put the pronoun before the verb or attached it to an infinitive",
+      "I used one negative answer (no lo tengo)"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "—¿Tienes el billete? —Sí, ___ tengo.", "options": ["lo", "la", "le"], "answer": 0 },
+    { "type": "gap", "q": "—¿Conoces a mis hermanas? —Sí, ___ conozco.", "answer": "las" },
+    { "type": "choice", "q": "Which is correct?", "options": ["Voy a comprarlo.", "Voy a lo comprar.", "Voy comprarlo a."], "answer": 0 },
+    { "type": "gap", "q": "¿___ ayudas con la maleta? (me)", "answer": "me" },
+    { "type": "order", "answer": "No encuentro las llaves. ¿Las has visto?", "en": "I can't find the keys. Have you seen them?" }
+  ]
+}

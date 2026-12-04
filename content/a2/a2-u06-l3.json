@@ -1,0 +1,85 @@
+{
+  "id": "a2-u06-l3",
+  "title": "¿Hoy o ayer?",
+  "goals": [
+    "I can choose between the present perfect and the preterite",
+    "I can link each tense to its time expressions",
+    "I can talk about today and yesterday in the same conversation"
+  ],
+  "vocab": [
+    { "es": "esta tarde", "en": "this afternoon", "ex": "Esta tarde he ido al banco." },
+    { "es": "ayer por la tarde", "en": "yesterday afternoon", "ex": "Ayer por la tarde fui al banco." },
+    { "es": "este fin de semana", "en": "this weekend", "ex": "Este fin de semana he descansado." },
+    { "es": "el fin de semana pasado", "en": "last weekend", "ex": "El fin de semana pasado trabajé." },
+    { "es": "hace un rato", "en": "a little while ago", "ex": "Ha llamado hace un rato." },
+    { "es": "en mi vida", "en": "in my life", "ex": "Nunca en mi vida he visto algo así." },
+    { "es": "la reunión", "en": "meeting", "ex": "La reunión ha durado tres horas." },
+    { "es": "el informe", "en": "report", "ex": "Ayer terminé el informe." },
+    { "es": "suspender", "en": "to fail (an exam); to cancel", "ex": "Suspendí el examen de conducir." },
+    { "es": "mudarse", "en": "to move (house)", "ex": "Nos mudamos en 2021." }
+  ],
+  "grammar": {
+    "title": "Present perfect or preterite?",
+    "explanation": [
+      "In Spain, the choice depends on the time expression. Use the present perfect when the time period includes now (hoy, esta mañana, este año, nunca, alguna vez, ya, todavía no). Use the preterite when the time is finished (ayer, anoche, el lunes, el año pasado, en 2015, hace tres días).",
+      "In much of Latin America people prefer the preterite in both cases (Hoy trabajé mucho). Both are correct; for the DELE in Spain, follow the time-expression rule."
+    ],
+    "table": {
+      "head": ["present perfect", "preterite"],
+      "rows": [
+        ["hoy, esta mañana, esta semana", "ayer, anoche, anteayer"],
+        ["este mes, este año", "el mes pasado, el año pasado"],
+        ["alguna vez, nunca, ya, todavía no", "en 2019, el 3 de mayo, hace dos años"],
+        ["Hoy he comido paella.", "Ayer comí paella."]
+      ]
+    },
+    "examples": [
+      { "es": "Esta mañana he tenido una reunión, pero ayer no tuve ninguna.", "en": "I had a meeting this morning, but I didn't have any yesterday." },
+      { "es": "Este año he viajado mucho. El año pasado no viajé nada.", "en": "This year I've travelled a lot. Last year I didn't travel at all." },
+      { "es": "¿Has visto a Pepe? Ha llamado hace un rato.", "en": "Have you seen Pepe? He called a little while ago." },
+      { "es": "Me mudé a Madrid en 2020.", "en": "I moved to Madrid in 2020." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "¡Qué semana!",
+    "lines": [
+      { "who": "Nuria", "es": "¡Hola, Álex! Te veo cansado. ¿Qué tal la semana?" },
+      { "who": "Álex", "es": "Agotadora. Esta semana he trabajado más de cincuenta horas. Ayer terminé el informe a las once de la noche." },
+      { "who": "Nuria", "es": "¡Madre mía! ¿Y hoy?" },
+      { "who": "Álex", "es": "Hoy he tenido tres reuniones y no he comido. ¿Y tú?" },
+      { "who": "Nuria", "es": "Yo mejor. El lunes empecé las vacaciones. El martes fui a la playa con mi hermana y anteayer vimos un concierto." },
+      { "who": "Álex", "es": "¡Qué envidia! ¿Y hoy qué has hecho?" },
+      { "who": "Nuria", "es": "Hoy me he levantado tarde, he leído en el parque y he venido a buscarte para tomar algo." },
+      { "who": "Álex", "es": "¡Gracias! Es lo mejor que me ha pasado esta semana." }
+    ],
+    "en": [
+      "Nuria: Hi, Álex! You look tired. How was your week? — Álex: Exhausting. This week I've worked more than fifty hours. Yesterday I finished the report at eleven at night. — Nuria: Goodness! And today? — Álex: Today I've had three meetings and I haven't eaten. And you?",
+      "Nuria: Better. On Monday I started my holidays. On Tuesday I went to the beach with my sister and the day before yesterday we saw a concert. — Álex: I'm so jealous! And what have you done today? — Nuria: Today I got up late, read in the park and came to pick you up for a drink. — Álex: Thanks! It's the best thing that's happened to me this week."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "When did Álex finish the report?", "options": ["yesterday at 11 p.m.", "today", "on Monday"], "answer": 0 },
+    { "type": "choice", "q": "Ayer ___ al médico.", "options": ["fui", "he ido", "iba"], "answer": 0 },
+    { "type": "gap", "q": "Hoy ___ comido muy bien. (haber, yo)", "answer": "he" },
+    { "type": "gap", "q": "El año pasado ___ a Perú. (viajar, nosotros)", "answer": "viajamos" },
+    { "type": "match", "pairs": [["esta mañana", "he desayunado"], ["anoche", "cené"], ["nunca", "he estado"], ["en 2019", "me casé"]] },
+    { "type": "order", "answer": "Este año he aprendido mucho español.", "en": "This year I've learnt a lot of Spanish." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write two short paragraphs: what you have done today / this week, and what you did yesterday / last week (50–70 words each).",
+    "checklist": [
+      "Paragraph 1 uses the present perfect with hoy / esta semana",
+      "Paragraph 2 uses the preterite with ayer / la semana pasada",
+      "I used at least three irregular forms"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Esta semana ___ mucho.", "options": ["he trabajado", "trabajé", "trabajaba"], "answer": 0 },
+    { "type": "gap", "q": "Anoche ___ una película muy buena. (ver, yo)", "answer": "vi" },
+    { "type": "choice", "q": "Nos ___ a esta casa en 2018.", "options": ["mudamos", "hemos mudado", "mudábamos"], "answer": 0 },
+    { "type": "gap", "q": "¿Alguna vez ___ estado en Cuba? (tú)", "answer": "has" },
+    { "type": "order", "answer": "Ayer terminé el informe muy tarde.", "en": "Yesterday I finished the report very late." }
+  ]
+}

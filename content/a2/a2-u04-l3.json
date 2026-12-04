@@ -1,0 +1,82 @@
+{
+  "id": "a2-u04-l3",
+  "title": "Un viaje inolvidable",
+  "goals": [
+    "I can tell the story of a trip in the past",
+    "I can link events with primero, después, luego, al final",
+    "I can say what I liked most and how it was"
+  ],
+  "vocab": [
+    { "es": "inolvidable", "en": "unforgettable", "ex": "Fue un viaje inolvidable." },
+    { "es": "el paisaje", "en": "landscape, scenery", "ex": "El paisaje es espectacular." },
+    { "es": "aterrizar", "en": "to land", "ex": "El avión aterrizó a las tres." },
+    { "es": "recorrer", "en": "to travel around, to tour", "ex": "Recorrimos el país en tren." },
+    { "es": "probar", "en": "to try, to taste", "ex": "Probé platos típicos." },
+    { "es": "el recuerdo", "en": "souvenir; memory", "ex": "Compré recuerdos para mi familia." },
+    { "es": "pasarlo bien", "en": "to have a good time", "ex": "Lo pasamos muy bien." },
+    { "es": "lo mejor", "en": "the best thing", "ex": "Lo mejor fue la comida." },
+    { "es": "lo peor", "en": "the worst thing", "ex": "Lo peor fue el calor." },
+    { "es": "de vuelta", "en": "back (home)", "ex": "Ya estamos de vuelta." }
+  ],
+  "grammar": {
+    "title": "Telling a story in the preterite",
+    "explanation": [
+      "To tell what happened, use the preterite for each event in order and link them: primero, luego, después, más tarde, al día siguiente, al final.",
+      "To give your opinion about the whole experience, also use the preterite: Fue increíble. Me gustó mucho. Lo pasamos genial. Lo mejor / lo peor fue + noun. Me encantaron + plural."
+    ],
+    "table": {
+      "head": ["linker", "example"],
+      "rows": [
+        ["primero", "Primero visitamos el centro."],
+        ["al día siguiente", "Al día siguiente fuimos a la playa."],
+        ["después de + inf.", "Después de comer, dimos un paseo."],
+        ["al final", "Al final volvimos muy cansados."],
+        ["lo mejor fue…", "Lo mejor fue la gente."]
+      ]
+    },
+    "examples": [
+      { "es": "Aterrizamos en Cancún a medianoche.", "en": "We landed in Cancún at midnight." },
+      { "es": "Al día siguiente alquilamos un coche.", "en": "The next day we hired a car." },
+      { "es": "Me encantaron los mercados.", "en": "I loved the markets." },
+      { "es": "Lo peor fue el viaje de vuelta: once horas.", "en": "The worst part was the journey back: eleven hours." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Diez días en Colombia",
+    "body": [
+      "El verano pasado mi novia y yo hicimos un viaje a Colombia. Aterrizamos en Bogotá un martes por la tarde. Primero visitamos el centro histórico y el Museo del Oro. Me encantaron las calles de La Candelaria.",
+      "Al día siguiente tomamos un avión a Medellín. Allí subimos en el metrocable y probamos la bandeja paisa, un plato enorme. Después fuimos en autobús a Guatapé y subimos los 740 escalones de una roca gigante. ¡Qué vistas!",
+      "La última parte del viaje fue en Cartagena. Recorrimos la ciudad amurallada, nadamos en el Caribe y compramos recuerdos. Lo mejor fue la gente: todo el mundo fue muy amable. Lo peor, el calor. Al final volvimos a casa cansados, pero felices."
+    ],
+    "en": [
+      "Last summer my girlfriend and I took a trip to Colombia. We landed in Bogotá on a Tuesday afternoon. First we visited the historic centre and the Gold Museum. I loved the streets of La Candelaria.",
+      "The next day we took a plane to Medellín. There we rode the cable car and tried bandeja paisa, an enormous dish. Then we went by bus to Guatapé and climbed the 740 steps of a giant rock. What views!",
+      "The last part of the trip was in Cartagena. We toured the walled city, swam in the Caribbean and bought souvenirs. The best thing was the people: everyone was very kind. The worst, the heat. In the end we came home tired, but happy."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What did they do in Guatapé?", "options": ["climbed 740 steps", "swam in the sea", "visited a museum"], "answer": 0 },
+    { "type": "choice", "q": "What was the worst thing?", "options": ["the heat", "the food", "the people"], "answer": 0 },
+    { "type": "gap", "q": "Lo ___ fue la comida. ¡Deliciosa! (best)", "answer": "mejor" },
+    { "type": "gap", "q": "Al día ___ fuimos a la playa. (following)", "answer": "siguiente" },
+    { "type": "match", "pairs": [["aterrizar", "to land"], ["probar", "to taste"], ["el recuerdo", "souvenir"], ["el paisaje", "scenery"]] },
+    { "type": "order", "answer": "Lo pasamos muy bien en Cartagena.", "en": "We had a great time in Cartagena." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write about a trip you'll never forget (100–130 words): where and when you went, who with, what you did in order, and the best and worst things.",
+    "checklist": [
+      "I used regular and irregular preterites",
+      "I used at least four linkers to order the events",
+      "I gave my opinion with fue, me gustó / me encantaron and lo mejor / lo peor"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"We had a great time\" =", "options": ["Lo pasamos genial.", "Pasamos lo genial.", "Lo pasábamos genial."], "answer": 0 },
+    { "type": "gap", "q": "Me ___ los museos. (encantar, preterite)", "answer": "encantaron" },
+    { "type": "gap", "q": "El avión ___ a las seis. (aterrizar)", "answer": "aterrizó" },
+    { "type": "choice", "q": "\"The worst thing was the heat\" =", "options": ["Lo peor fue el calor.", "El peor fue el calor.", "Lo peor era el calor fue."], "answer": 0 },
+    { "type": "order", "answer": "Primero visitamos el centro histórico.", "en": "First we visited the historic centre." }
+  ]
+}

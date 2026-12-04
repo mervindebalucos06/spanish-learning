@@ -1,0 +1,84 @@
+{
+  "id": "a2-u02-l3",
+  "title": "Tengo que estudiar",
+  "goals": [
+    "I can say what I have to do with tener que",
+    "I can talk about general rules with hay que",
+    "I can give simple advice with deber"
+  ],
+  "vocab": [
+    { "es": "tener que", "en": "to have to (personal)", "ex": "Tengo que llamar a mi madre." },
+    { "es": "hay que", "en": "one has to, you have to (general)", "ex": "Hay que llevar pasaporte." },
+    { "es": "deber", "en": "should, must", "ex": "Debes dormir más." },
+    { "es": "la tarea", "en": "task, chore; homework", "ex": "Tengo muchas tareas hoy." },
+    { "es": "entregar", "en": "to hand in, to deliver", "ex": "Tengo que entregar el informe el lunes." },
+    { "es": "pagar", "en": "to pay", "ex": "Hay que pagar en efectivo." },
+    { "es": "el examen", "en": "exam", "ex": "El examen es el jueves." },
+    { "es": "aprobar", "en": "to pass (an exam)", "ex": "Quiero aprobar el examen." },
+    { "es": "obligatorio", "en": "compulsory, mandatory", "ex": "El casco es obligatorio." },
+    { "es": "no hace falta", "en": "there's no need", "ex": "No hace falta reservar." }
+  ],
+  "grammar": {
+    "title": "Tener que, hay que, deber",
+    "explanation": [
+      "Tener que + infinitive = a personal obligation: Tengo que trabajar el sábado. Conjugate tener: tengo, tienes, tiene…",
+      "Hay que + infinitive = a general rule for everyone; it never changes: Hay que apagar el móvil en el cine. Deber + infinitive = should, often for advice: Debes descansar. To say something is not necessary, use no hace falta + infinitive or no tienes que."
+    ],
+    "table": {
+      "head": ["structure", "meaning", "example"],
+      "rows": [
+        ["tener que + inf.", "I / you / she… have to", "Tienes que estudiar más."],
+        ["hay que + inf.", "people in general have to", "Hay que hacer cola."],
+        ["deber + inf.", "should", "Debéis llegar a tiempo."],
+        ["no hace falta + inf.", "it isn't necessary", "No hace falta traer nada."]
+      ]
+    },
+    "examples": [
+      { "es": "Esta semana tengo que entregar dos trabajos.", "en": "This week I have to hand in two assignments." },
+      { "es": "Para entrar en el museo hay que comprar la entrada en línea.", "en": "To get into the museum you have to buy the ticket online." },
+      { "es": "Deberías ir al médico.", "en": "You should go to the doctor." },
+      { "es": "No hace falta llevar comida: hay restaurante.", "en": "There's no need to bring food: there's a restaurant." }
+    ],
+    "note": "No tener que = not have to (it's optional). It does not mean \"must not\": No tienes que venir = You don't have to come."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Normas de la residencia de estudiantes",
+    "body": [
+      "Bienvenidos a la Residencia Universitaria Sol. Para una buena convivencia, hay que respetar estas normas.",
+      "Hay que dejar las zonas comunes limpias después de usarlas. Las visitas pueden entrar hasta las once de la noche, y hay que registrarlas en la recepción. Desde las doce hasta las siete hay que hacer silencio en los pasillos.",
+      "Cada residente tiene que lavar sus platos y tiene que sacar su basura los martes y los viernes. No hace falta traer sábanas ni toallas: están incluidas en el precio. El pago es mensual: hay que pagar antes del día cinco de cada mes.",
+      "Si tienes algún problema, debes hablar con el personal de la residencia. ¡Bienvenido a tu nueva casa!"
+    ],
+    "en": [
+      "Welcome to Residencia Universitaria Sol. For good living together, these rules must be respected.",
+      "Common areas must be left clean after use. Visitors can come in until eleven at night, and they must be registered at reception. From twelve to seven there must be silence in the corridors.",
+      "Each resident has to wash their own dishes and has to take out their rubbish on Tuesdays and Fridays. There's no need to bring sheets or towels: they're included in the price. Payment is monthly: you must pay before the fifth of each month.",
+      "If you have a problem, you should talk to the residence staff. Welcome to your new home!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What don't residents need to bring?", "options": ["sheets and towels", "plates", "their passport"], "answer": 0 },
+    { "type": "choice", "q": "Until what time can visitors come in?", "options": ["11 p.m.", "12 a.m.", "7 a.m."], "answer": 0 },
+    { "type": "gap", "q": "Mañana (yo) ___ que trabajar temprano.", "answer": "tengo" },
+    { "type": "gap", "q": "En la biblioteca ___ que hablar en voz baja. (general rule)", "answer": "hay" },
+    { "type": "match", "pairs": [["aprobar", "to pass an exam"], ["entregar", "to hand in"], ["obligatorio", "compulsory"], ["no hace falta", "there's no need"]] },
+    { "type": "order", "answer": "Tenemos que pagar antes del lunes.", "en": "We have to pay before Monday." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write five rules for your home, office or class (hay que…), three things you personally have to do this week (tengo que…) and one piece of advice for a friend (debes…).",
+    "checklist": [
+      "I used hay que for general rules",
+      "I used tener que with the right form of tener",
+      "I used no hace falta or no tener que once"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"You don't have to come\" =", "options": ["No tienes que venir.", "No hay venir.", "Tienes que no venir."], "answer": 0 },
+    { "type": "gap", "q": "Mis hermanos ___ que estudiar mucho. (tener)", "answer": "tienen" },
+    { "type": "choice", "q": "A general rule:", "options": ["Hay que llevar casco.", "Tengo que llevar casco.", "Debo llevar casco."], "answer": 0 },
+    { "type": "gap", "q": "Estás muy cansado. ___ dormir más. (you should)", "answer": ["debes", "deberías"] },
+    { "type": "order", "answer": "No hace falta reservar mesa.", "en": "There's no need to book a table." }
+  ]
+}

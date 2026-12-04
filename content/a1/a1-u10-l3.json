@@ -1,0 +1,83 @@
+{
+  "id": "a1-u10-l3",
+  "title": "Así soy yo",
+  "goals": [
+    "I can write a short personal profile",
+    "I can link ideas with y, pero, también and porque",
+    "I can use everything from A1 in one text"
+  ],
+  "vocab": [
+    { "es": "el perfil", "en": "profile", "ex": "Escribo mi perfil para la web." },
+    { "es": "presentarse", "en": "to introduce yourself", "ex": "Hoy me presento a la clase." },
+    { "es": "la profesión", "en": "profession, job", "ex": "¿Cuál es tu profesión?" },
+    { "es": "el carácter", "en": "personality, character", "ex": "Tengo buen carácter." },
+    { "es": "pero", "en": "but", "ex": "Es pequeño, pero bonito." },
+    { "es": "además", "en": "also, in addition", "ex": "Además, me gusta cocinar." },
+    { "es": "sobre todo", "en": "above all, especially", "ex": "Me gusta el deporte, sobre todo el tenis." },
+    { "es": "buscar", "en": "to look for", "ex": "Busco un compañero de idiomas." },
+    { "es": "conocer gente", "en": "to meet people", "ex": "Quiero conocer gente nueva." },
+    { "es": "aprender", "en": "to learn", "ex": "Aprendo español desde enero." }
+  ],
+  "grammar": {
+    "title": "Linking ideas",
+    "explanation": [
+      "Short sentences become a text when you link them. Y (and) adds; pero (but) contrasts; también and además add more; porque gives a reason; sobre todo highlights.",
+      "Y becomes e before a word starting with i- or hi-: español e inglés, padres e hijos. Put también before the verb (también hablo) and además at the start of the sentence with a comma."
+    ],
+    "table": {
+      "head": ["connector", "use", "example"],
+      "rows": [
+        ["y / e", "add", "Hablo español e inglés."],
+        ["pero", "contrast", "Soy tímido, pero simpático."],
+        ["también", "add", "También toco la guitarra."],
+        ["además", "add (new idea)", "Además, me encanta viajar."],
+        ["porque", "reason", "Estudio español porque me gusta."]
+      ]
+    },
+    "examples": [
+      { "es": "Me llamo Ali y soy de Dubái.", "en": "My name is Ali and I'm from Dubai." },
+      { "es": "Vivo en una ciudad grande, pero mi barrio es tranquilo.", "en": "I live in a big city, but my neighbourhood is quiet." },
+      { "es": "Me gusta el deporte, sobre todo nadar.", "en": "I like sport, especially swimming." },
+      { "es": "Además, busco amigos para practicar.", "en": "Also, I'm looking for friends to practise with." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Intercambio de idiomas: el perfil de Joaquín",
+    "body": [
+      "¡Hola! Me llamo Joaquín, tengo veintiocho años y soy de Rosario, Argentina. Ahora vivo en Toronto porque trabajo en una empresa de software. Soy programador.",
+      "Soy alto, moreno y bastante tranquilo, pero muy hablador con mis amigos. En mi tiempo libre juego al básquet, toco el piano y cocino, sobre todo pasta. Además, me encanta el cine.",
+      "Hablo español e inglés, y ahora aprendo francés. Busco un compañero de intercambio para practicar los fines de semana. ¿Te interesa? ¡Escríbeme!"
+    ],
+    "en": [
+      "Hi! My name is Joaquín, I'm twenty-eight and I'm from Rosario, Argentina. Now I live in Toronto because I work for a software company. I'm a programmer.",
+      "I'm tall, dark-haired and quite calm, but very chatty with my friends. In my free time I play basketball, play the piano and cook, especially pasta. Also, I love films.",
+      "I speak Spanish and English, and now I'm learning French. I'm looking for an exchange partner to practise with at weekends. Interested? Write to me!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why does Joaquín live in Toronto?", "options": ["for work", "to learn English", "for his family"], "answer": 0 },
+    { "type": "choice", "q": "Hablo francés ___ italiano.", "options": ["e", "y", "o"], "answer": 0 },
+    { "type": "gap", "q": "Mi casa es pequeña, ___ muy bonita. (but)", "answer": "pero" },
+    { "type": "gap", "q": "Estudio español ___ quiero vivir en México. (because)", "answer": "porque" },
+    { "type": "match", "pairs": [["además", "in addition"], ["sobre todo", "especially"], ["buscar", "to look for"], ["aprender", "to learn"]] },
+    { "type": "order", "answer": "Busco un compañero para practicar español.", "en": "I'm looking for a partner to practise Spanish." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write your own profile for a language exchange website (60–90 words): name, age, origin, where you live and work, appearance and personality, hobbies, languages, and what you're looking for.",
+    "checklist": [
+      "I used ser, estar, tener and at least three other verbs",
+      "I used at least four connectors (y, pero, también, además, porque)",
+      "I asked the reader a question at the end"
+    ],
+    "model": "¡Hola! Me llamo Bea y tengo treinta años. Soy filipina, de Iloilo, pero vivo en Dubái porque trabajo en un hotel. Soy baja, morena y muy alegre. Me gusta mucho bailar y también cocino muy bien, sobre todo platos filipinos. Hablo tagalo, inglés y un poco de español. Busco gente para practicar los domingos. ¿Quedamos?"
+  },
+  "quiz": [
+    { "type": "choice", "q": "padres ___ hijos", "options": ["e", "y", "o"], "answer": 0 },
+    { "type": "gap", "q": "Me gusta la música, sobre ___ el jazz.", "answer": "todo" },
+    { "type": "choice", "q": "Which sentence has a reason?", "options": ["Aprendo español porque quiero viajar.", "Aprendo español y francés.", "Aprendo español, pero es difícil."], "answer": 0 },
+    { "type": "gap", "q": "Toco la guitarra. ___ toco el piano. (also)", "answer": ["también", "además"] },
+    { "type": "order", "answer": "Soy tímido, pero muy simpático.", "en": "I'm shy, but very nice." }
+  ]
+}

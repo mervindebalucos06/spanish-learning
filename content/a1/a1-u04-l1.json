@@ -1,0 +1,80 @@
+{
+  "id": "a1-u04-l1",
+  "title": "Mi casa",
+  "goals": [
+    "I can name the rooms of a house and common furniture",
+    "I can say where things are with estar",
+    "I can describe my home in a few sentences"
+  ],
+  "vocab": [
+    { "es": "la casa", "en": "house, home", "ex": "Mi casa es pequeña." },
+    { "es": "el piso", "en": "flat, apartment (Spain); floor", "ex": "Vivo en un piso en el centro." },
+    { "es": "la cocina", "en": "kitchen", "ex": "La cocina es moderna." },
+    { "es": "el salón", "en": "living room", "ex": "El sofá está en el salón." },
+    { "es": "el dormitorio", "en": "bedroom", "ex": "Hay dos dormitorios." },
+    { "es": "el baño", "en": "bathroom", "ex": "El baño está al final del pasillo." },
+    { "es": "la cama", "en": "bed", "ex": "La cama es muy grande." },
+    { "es": "el sofá", "en": "sofa", "ex": "El gato está en el sofá." },
+    { "es": "el armario", "en": "wardrobe, cupboard", "ex": "La ropa está en el armario." },
+    { "es": "la nevera", "en": "fridge", "ex": "La leche está en la nevera." }
+  ],
+  "grammar": {
+    "title": "Estar for location",
+    "explanation": [
+      "Use estar (to be) to say where something or someone is: El sofá está en el salón.",
+      "Estar is irregular. For now, learn the singular forms and está / están for things. Use hay to say something exists, and estar to say where a specific thing is: Hay un sofá. El sofá está en el salón."
+    ],
+    "table": {
+      "head": ["person", "estar"],
+      "rows": [
+        ["yo", "estoy"],
+        ["tú", "estás"],
+        ["él / ella / usted", "está"],
+        ["ellos / ellas / ustedes", "están"]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Dónde estás? —Estoy en la cocina.", "en": "Where are you? — I'm in the kitchen." },
+      { "es": "La cama está en el dormitorio.", "en": "The bed is in the bedroom." },
+      { "es": "Los platos están en el armario.", "en": "The plates are in the cupboard." },
+      { "es": "Mi casa está en el centro.", "en": "My house is in the centre." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Un piso para estudiantes",
+    "body": [
+      "Se alquila piso para estudiantes en el centro de Salamanca. El piso está en la tercera planta y tiene tres dormitorios, un salón, una cocina y un baño.",
+      "En cada dormitorio hay una cama, una mesa y un armario. El salón es grande y luminoso: hay un sofá, una televisión y una mesa para comer. La cocina tiene nevera, horno y lavadora. La universidad está a cinco minutos a pie. Precio: 300 euros al mes por habitación."
+    ],
+    "en": [
+      "Flat to rent for students in the centre of Salamanca. The flat is on the third floor and has three bedrooms, a living room, a kitchen and a bathroom.",
+      "In each bedroom there's a bed, a desk and a wardrobe. The living room is big and bright: there's a sofa, a television and a dining table. The kitchen has a fridge, an oven and a washing machine. The university is five minutes away on foot. Price: 300 euros a month per room."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "How many bedrooms does the flat have?", "options": ["tres", "dos", "uno"], "answer": 0 },
+    { "type": "choice", "q": "Where is the washing machine?", "options": ["en la cocina", "en el baño", "en el salón"], "answer": 0 },
+    { "type": "gap", "q": "El sofá ___ en el salón.", "answer": "está" },
+    { "type": "gap", "q": "Los libros ___ en la mesa.", "answer": "están" },
+    { "type": "match", "pairs": [["la cocina", "kitchen"], ["el dormitorio", "bedroom"], ["el baño", "bathroom"], ["la nevera", "fridge"]] },
+    { "type": "order", "answer": "Mi casa está en el centro.", "en": "My house is in the centre." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Describe your home in 5–6 sentences: what rooms there are, and where two or three important things are.",
+    "checklist": [
+      "I used hay for the rooms",
+      "I used está / están for where things are",
+      "I used at least five words from this lesson"
+    ],
+    "model": "Vivo en un piso pequeño. Hay dos dormitorios, un salón, una cocina y un baño. Mi cama está en el dormitorio grande. La televisión está en el salón. La nevera está en la cocina, claro."
+  },
+  "quiz": [
+    { "type": "gap", "q": "—¿Dónde ___ tú? —En el baño.", "answer": "estás" },
+    { "type": "choice", "q": "\"The keys are in the kitchen\" =", "options": ["Las llaves están en la cocina.", "Las llaves son en la cocina.", "Las llaves hay en la cocina."], "answer": 0 },
+    { "type": "choice", "q": "Where do you usually sleep?", "options": ["en el dormitorio", "en la cocina", "en el baño"], "answer": 0 },
+    { "type": "gap", "q": "Yo ___ en el salón.", "answer": "estoy" },
+    { "type": "order", "answer": "La leche está en la nevera.", "en": "The milk is in the fridge." }
+  ]
+}

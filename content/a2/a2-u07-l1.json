@@ -1,0 +1,82 @@
+{
+  "id": "a2-u07-l1",
+  "title": "Más grande que…",
+  "goals": [
+    "I can compare two things with más… que and menos… que",
+    "I can use the irregular comparatives mejor, peor, mayor, menor",
+    "I can compare places, products and people"
+  ],
+  "vocab": [
+    { "es": "más… que", "en": "more… than", "ex": "Madrid es más grande que Sevilla." },
+    { "es": "menos… que", "en": "less… than", "ex": "El tren es menos rápido que el avión." },
+    { "es": "mejor", "en": "better", "ex": "Este móvil es mejor que el mío." },
+    { "es": "peor", "en": "worse", "ex": "El tiempo hoy es peor que ayer." },
+    { "es": "mayor", "en": "older", "ex": "Mi hermana es mayor que yo." },
+    { "es": "menor", "en": "younger", "ex": "Soy dos años menor que mi primo." },
+    { "es": "rápido", "en": "fast, quick", "ex": "El metro es más rápido que el autobús." },
+    { "es": "cómodo", "en": "comfortable", "ex": "Este sofá es más cómodo." },
+    { "es": "moderno", "en": "modern", "ex": "Mi piso nuevo es más moderno." },
+    { "es": "antiguo", "en": "old, ancient", "ex": "Esta iglesia es más antigua que la catedral." }
+  ],
+  "grammar": {
+    "title": "Comparatives of superiority and inferiority",
+    "explanation": [
+      "más + adjective / noun / adverb + que: Lima es más grande que Cuzco. Tengo más tiempo que tú. menos + … + que: Este coche gasta menos gasolina que el otro. After a verb: Trabajo más que tú.",
+      "Four irregular forms: bueno → mejor, malo → peor, viejo (people) → mayor, joven → menor. Don't say más bueno or más malo. Before a number, use más de / menos de: Cuesta más de cien euros."
+    ],
+    "table": {
+      "head": ["adjective", "comparative", "example"],
+      "rows": [
+        ["bueno / bien", "mejor", "Este restaurante es mejor que aquel."],
+        ["malo / mal", "peor", "Canto peor que mi hermana."],
+        ["viejo (age)", "mayor", "Mi padre es mayor que mi madre."],
+        ["joven", "menor", "Soy menor que tú."],
+        ["+ number", "más de / menos de", "Hay más de veinte personas."]
+      ]
+    },
+    "examples": [
+      { "es": "El avión es más rápido que el tren, pero es menos cómodo.", "en": "The plane is faster than the train, but it's less comfortable." },
+      { "es": "Mi barrio es más tranquilo que el centro.", "en": "My neighbourhood is quieter than the centre." },
+      { "es": "Hoy me siento mejor que ayer.", "en": "Today I feel better than yesterday." },
+      { "es": "El billete cuesta menos de treinta euros.", "en": "The ticket costs less than thirty euros." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "¿Tren o avión?",
+    "body": [
+      "Este mes tengo que ir de Madrid a Barcelona para una reunión y no sé si ir en tren o en avión. He comparado las dos opciones.",
+      "El avión es más rápido: el vuelo dura una hora y diez minutos, y el tren de alta velocidad tarda dos horas y media. Pero con el avión hay que llegar al aeropuerto antes y los aeropuertos están más lejos del centro que las estaciones. Al final, el viaje en avión es casi igual de largo.",
+      "El billete de tren es un poco más caro: cuesta unos ochenta euros, y el vuelo, menos de setenta. Sin embargo, el tren es mucho más cómodo: los asientos son más grandes, puedo trabajar con el ordenador y contamina menos. Creo que voy a ir en tren."
+    ],
+    "en": [
+      "This month I have to go from Madrid to Barcelona for a meeting and I don't know whether to go by train or by plane. I've compared the two options.",
+      "The plane is faster: the flight takes an hour and ten minutes, and the high-speed train takes two and a half hours. But with the plane you have to get to the airport earlier and airports are further from the centre than stations. In the end, the plane journey is almost as long.",
+      "The train ticket is a bit more expensive: it costs about eighty euros, and the flight, less than seventy. However, the train is much more comfortable: the seats are bigger, I can work on my computer and it pollutes less. I think I'm going to go by train."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Which is cheaper?", "options": ["the plane", "the train", "they cost the same"], "answer": 0 },
+    { "type": "choice", "q": "Este libro es ___ que el otro. (better)", "options": ["mejor", "más bueno", "más mejor"], "answer": 0 },
+    { "type": "gap", "q": "Mi hermano tiene 30 años y yo 25. Él es ___ que yo.", "answer": "mayor" },
+    { "type": "gap", "q": "El concierto cuesta más ___ cincuenta euros.", "answer": "de" },
+    { "type": "match", "pairs": [["mejor", "better"], ["peor", "worse"], ["menor", "younger"], ["antiguo", "old"]] },
+    { "type": "order", "answer": "El tren es más cómodo que el avión.", "en": "The train is more comfortable than the plane." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Compare two cities, two phones or two jobs (80–100 words). Say which you prefer and why.",
+    "checklist": [
+      "I used más… que and menos… que",
+      "I used at least one irregular comparative (mejor, peor, mayor, menor)",
+      "I gave a conclusion with prefiero… porque…"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "El metro es ___ rápido que el autobús. (more)", "answer": "más" },
+    { "type": "choice", "q": "Esta película es ___ que la primera. (worse)", "options": ["peor", "más mala", "menos"], "answer": 0 },
+    { "type": "gap", "q": "Mi casa es más pequeña ___ la tuya.", "answer": "que" },
+    { "type": "choice", "q": "\"I work less than you\" =", "options": ["Trabajo menos que tú.", "Trabajo menos de tú.", "Trabajo más poco que tú."], "answer": 0 },
+    { "type": "order", "answer": "Mi hermana es dos años menor que yo.", "en": "My sister is two years younger than me." }
+  ]
+}

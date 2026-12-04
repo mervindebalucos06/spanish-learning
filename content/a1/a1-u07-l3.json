@@ -1,0 +1,81 @@
+{
+  "id": "a1-u07-l3",
+  "title": "¿Cómo vas al trabajo?",
+  "goals": [
+    "I can say how I travel: en bus, en metro, a pie",
+    "I can say how long a journey takes",
+    "I can ask about transport"
+  ],
+  "vocab": [
+    { "es": "el autobús", "en": "bus", "ex": "Voy al trabajo en autobús." },
+    { "es": "el metro", "en": "underground, subway", "ex": "El metro es rápido." },
+    { "es": "el tren", "en": "train", "ex": "El tren sale a las ocho." },
+    { "es": "el coche", "en": "car", "ex": "Mi padre va en coche." },
+    { "es": "la bicicleta", "en": "bicycle", "ex": "Voy a clase en bicicleta." },
+    { "es": "a pie", "en": "on foot", "ex": "Voy a la universidad a pie." },
+    { "es": "el taxi", "en": "taxi", "ex": "Por la noche tomo un taxi." },
+    { "es": "tardar", "en": "to take (time)", "ex": "Tardo veinte minutos." },
+    { "es": "tomar", "en": "to take (transport)", "ex": "Tomo el metro en la línea dos." },
+    { "es": "el billete", "en": "ticket", "ex": "Un billete de ida, por favor." }
+  ],
+  "grammar": {
+    "title": "Ir en + transport, a pie, tardar",
+    "explanation": [
+      "To say how you travel, use ir en + vehicle with no article: voy en tren, vamos en coche. The exception is a pie (on foot): voy a pie.",
+      "To say where you go, use ir a + place (a + el = al): voy al centro, voy a la oficina. To say how long a journey takes, use tardar: Tardo media hora. ¿Cuánto tardas?"
+    ],
+    "table": {
+      "head": ["question", "answer"],
+      "rows": [
+        ["¿Cómo vas al trabajo?", "Voy en metro."],
+        ["¿Adónde vas?", "Voy al centro."],
+        ["¿Cuánto tardas?", "Tardo veinte minutos."],
+        ["¿Qué autobús tomas?", "Tomo el 27."]
+      ]
+    },
+    "examples": [
+      { "es": "Voy a la universidad en bicicleta.", "en": "I go to university by bike." },
+      { "es": "Mi hermana va al colegio a pie.", "en": "My sister walks to school." },
+      { "es": "—¿Cuánto tardas en llegar? —Unos cuarenta minutos.", "en": "How long does it take you to get there? — About forty minutes." },
+      { "es": "Tomamos el tren de las siete.", "en": "We take the seven o'clock train." }
+    ],
+    "note": "In parts of Latin America, the bus is el camión (Mexico), la guagua (Caribbean) or el colectivo (Argentina). In Spain people also say coger el autobús; in Latin America, use tomar."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "¿Cómo vamos a clase?",
+    "body": [
+      "En la clase de español hacemos una encuesta. Ocho estudiantes van a la escuela en metro: es rápido y barato. Tardan unos veinte minutos.",
+      "Cinco estudiantes van en autobús, pero tardan más porque hay mucho tráfico. Tres van a pie porque viven cerca, y dos van en bicicleta. Solo la profesora va en coche: vive fuera de la ciudad y tarda casi una hora. ¡Pobre!"
+    ],
+    "en": [
+      "In Spanish class we are doing a survey. Eight students go to school by metro: it's fast and cheap. It takes them about twenty minutes.",
+      "Five students go by bus, but it takes them longer because there's a lot of traffic. Three walk because they live nearby, and two go by bike. Only the teacher goes by car: she lives outside the city and it takes her almost an hour. Poor her!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why do some students walk?", "options": ["they live nearby", "it's cheap", "there's traffic"], "answer": 0 },
+    { "type": "choice", "q": "\"I walk to work\" =", "options": ["Voy al trabajo a pie.", "Voy al trabajo en pie.", "Voy al trabajo en el pie."], "answer": 0 },
+    { "type": "gap", "q": "Mis padres van ___ coche.", "answer": "en" },
+    { "type": "gap", "q": "¿Cuánto ___ (tú) en llegar? (tardar)", "answer": "tardas" },
+    { "type": "match", "pairs": [["el billete", "ticket"], ["el coche", "car"], ["el tren", "train"], ["a pie", "on foot"]] },
+    { "type": "order", "answer": "Tardo media hora en metro.", "en": "It takes me half an hour by metro." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Explain how you get to work, school or the shops: the transport, how long it takes, and why you choose it.",
+    "checklist": [
+      "I used voy en… or voy a pie",
+      "I said how long it takes with tardo",
+      "I gave a reason with porque"
+    ],
+    "model": "Voy al trabajo en jeepney y después en metro. Tardo una hora, más o menos. No voy en coche porque hay mucho tráfico."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Voy al centro ___ autobús.", "options": ["en", "a", "por"], "answer": 0 },
+    { "type": "gap", "q": "Nosotros vamos ___ trabajo en tren. (to the)", "answer": "al" },
+    { "type": "choice", "q": "\"How do you get to school?\" =", "options": ["¿Cómo vas al colegio?", "¿Qué vas al colegio?", "¿Dónde vas en colegio?"], "answer": 0 },
+    { "type": "gap", "q": "Mi casa está cerca. Voy a ___.", "answer": "pie" },
+    { "type": "order", "answer": "Tomo el autobús a las ocho.", "en": "I take the bus at eight." }
+  ]
+}

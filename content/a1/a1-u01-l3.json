@@ -1,0 +1,79 @@
+{
+  "id": "a1-u01-l3",
+  "title": "¿De dónde eres?",
+  "goals": [
+    "I can say where I'm from and my nationality",
+    "I can ask where someone is from",
+    "I can use the verb ser with yo, tú and él / ella"
+  ],
+  "vocab": [
+    { "es": "¿de dónde eres?", "en": "where are you from?", "ex": "Hola, Ana. ¿De dónde eres?" },
+    { "es": "soy de", "en": "I'm from", "ex": "Soy de Manila." },
+    { "es": "el país", "en": "country", "ex": "México es un país muy grande." },
+    { "es": "la ciudad", "en": "city", "ex": "Vivo en una ciudad pequeña." },
+    { "es": "español", "en": "Spanish (man)", "ex": "Carlos es español, de Valencia." },
+    { "es": "mexicana", "en": "Mexican (woman)", "ex": "Frida es mexicana." },
+    { "es": "filipino", "en": "Filipino (man)", "ex": "Mi amigo Mark es filipino." },
+    { "es": "inglesa", "en": "English (woman)", "ex": "Kate es inglesa, de Londres." },
+    { "es": "estadounidense", "en": "American (from the USA)", "ex": "John es estadounidense." },
+    { "es": "también", "en": "also, too", "ex": "Yo también soy de Colombia." }
+  ],
+  "grammar": {
+    "title": "Ser for origin and nationality",
+    "explanation": [
+      "Use the verb ser (to be) to say where someone is from (ser + de + place) and their nationality.",
+      "Nationalities agree with the person: add -a for a woman (español → española, mexicano → mexicana). Words ending in -e or -ense stay the same (estadounidense, canadiense). Nationalities are written with a small letter."
+    ],
+    "table": {
+      "head": ["person", "ser", "example"],
+      "rows": [
+        ["yo", "soy", "Soy de Cebú."],
+        ["tú", "eres", "¿Eres de Perú?"],
+        ["él / ella / usted", "es", "Ella es argentina."]
+      ]
+    },
+    "examples": [
+      { "es": "—¿De dónde eres? —Soy de Lima. Soy peruano.", "en": "Where are you from? — I'm from Lima. I'm Peruvian." },
+      { "es": "Ana es española y su marido es italiano.", "en": "Ana is Spanish and her husband is Italian." },
+      { "es": "—¿Usted es de aquí? —No, soy de Chile.", "en": "Are you from here? — No, I'm from Chile." },
+      { "es": "Yo también soy filipina.", "en": "I'm Filipina too." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Un grupo internacional",
+    "body": [
+      "En mi clase de español somos seis estudiantes. Yo me llamo Rina y soy filipina, de Davao. Mi compañero Lucas es brasileño, de São Paulo. Emma es inglesa, de Manchester, y Tom es estadounidense, de Chicago.",
+      "También hay dos chicas de Asia: Yuki es japonesa y Min-ji es coreana. La profesora se llama Carmen. Es española, de Sevilla. ¡Es un grupo muy internacional!"
+    ],
+    "en": [
+      "In my Spanish class there are six of us. My name is Rina and I'm Filipina, from Davao. My classmate Lucas is Brazilian, from São Paulo. Emma is English, from Manchester, and Tom is American, from Chicago.",
+      "There are also two girls from Asia: Yuki is Japanese and Min-ji is Korean. The teacher's name is Carmen. She's Spanish, from Seville. It's a very international group!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Yuki is from Japan. She is…", "options": ["japonesa", "japonés", "Japón"], "answer": 0 },
+    { "type": "choice", "q": "Where is the teacher from?", "options": ["Sevilla", "Manchester", "Davao"], "answer": 0 },
+    { "type": "gap", "q": "—¿De dónde ___ tú? —Soy de Quito.", "answer": "eres" },
+    { "type": "gap", "q": "Lucas ___ brasileño.", "answer": "es" },
+    { "type": "match", "pairs": [["el país", "country"], ["la ciudad", "city"], ["también", "also"], ["soy de", "I'm from"]] },
+    { "type": "order", "answer": "Mi profesora es de Sevilla.", "en": "My teacher is from Seville." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write 3–4 sentences about you and two people you know: their names, where they're from and their nationalities.",
+    "checklist": [
+      "I used soy, es and ser + de",
+      "Each nationality matches the person (man or woman)",
+      "Nationalities start with a small letter"
+    ],
+    "model": "Me llamo Paolo y soy filipino, de Iloilo. Mi amiga Hana es japonesa, de Osaka. Mi jefe se llama Mark. Es estadounidense, de Texas."
+  },
+  "quiz": [
+    { "type": "gap", "q": "Yo ___ de Manila.", "answer": "soy" },
+    { "type": "choice", "q": "Mi madre es…", "options": ["mexicana", "mexicano", "México"], "answer": 0 },
+    { "type": "choice", "q": "How do you ask \"Where are you from?\" (informal)?", "options": ["¿De dónde eres?", "¿Cómo te llamas?", "¿Qué tal?"], "answer": 0 },
+    { "type": "gap", "q": "Emma es ___ (English, woman).", "answer": "inglesa" },
+    { "type": "order", "answer": "Yo también soy de Colombia.", "en": "I'm from Colombia too." }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "a1-u02-l1",
+  "title": "Del 0 al 20",
+  "goals": [
+    "I can count from 0 to 20",
+    "I can say and understand a phone number",
+    "I can ask for someone's phone number"
+  ],
+  "vocab": [
+    { "es": "cero", "en": "zero", "ex": "Mi número empieza por cero." },
+    { "es": "cinco", "en": "five", "ex": "Tengo cinco primos." },
+    { "es": "diez", "en": "ten", "ex": "Son diez euros." },
+    { "es": "doce", "en": "twelve", "ex": "Hay doce meses en un año." },
+    { "es": "quince", "en": "fifteen", "ex": "Mi hermana tiene quince años." },
+    { "es": "veinte", "en": "twenty", "ex": "En mi clase hay veinte estudiantes." },
+    { "es": "el número", "en": "number", "ex": "¿Cuál es tu número?" },
+    { "es": "el teléfono", "en": "telephone, phone", "ex": "Mi teléfono es nuevo." },
+    { "es": "el móvil", "en": "mobile phone, cell phone", "ex": "¿Tienes el móvil aquí?" },
+    { "es": "¿cuál es tu número?", "en": "what's your number?", "ex": "Oye, ¿cuál es tu número de teléfono?" }
+  ],
+  "grammar": {
+    "title": "Numbers 0–20",
+    "explanation": [
+      "Learn 0–15 by heart. From 16 to 19, Spanish joins diez + y + number into one word: dieciséis, diecisiete, dieciocho, diecinueve.",
+      "Phone numbers are usually read in pairs or one digit at a time: 6-12-45-07-89 → seis, doce, cuarenta y cinco, cero siete, ochenta y nueve. For now, you can always read them one digit at a time."
+    ],
+    "table": {
+      "head": ["0–6", "7–13", "14–20"],
+      "rows": [
+        ["0 cero", "7 siete", "14 catorce"],
+        ["1 uno", "8 ocho", "15 quince"],
+        ["2 dos", "9 nueve", "16 dieciséis"],
+        ["3 tres", "10 diez", "17 diecisiete"],
+        ["4 cuatro", "11 once", "18 dieciocho"],
+        ["5 cinco", "12 doce", "19 diecinueve"],
+        ["6 seis", "13 trece", "20 veinte"]
+      ]
+    },
+    "examples": [
+      { "es": "Mi número es el seis, uno, dos, cero, nueve, ocho, siete.", "en": "My number is 6-1-2-0-9-8-7." },
+      { "es": "—¿Cuál es tu número? —Es el nueve, tres, cinco…", "en": "What's your number? — It's 9-3-5…" },
+      { "es": "Hay dieciséis personas en el autobús.", "en": "There are sixteen people on the bus." },
+      { "es": "Tengo once mensajes nuevos.", "en": "I have eleven new messages." }
+    ],
+    "note": "Uno becomes un before a masculine noun (un libro) and una before a feminine one (una casa)."
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Un número nuevo",
+    "lines": [
+      { "who": "Marta", "es": "Óscar, tengo un móvil nuevo." },
+      { "who": "Óscar", "es": "¡Qué bien! ¿Cuál es tu número?" },
+      { "who": "Marta", "es": "Es el seis, cuatro, ocho, dos, cero, once, diecinueve." },
+      { "who": "Óscar", "es": "Perdona, más despacio, por favor. Seis, cuatro, ocho…" },
+      { "who": "Marta", "es": "Dos, cero, uno, uno, uno, nueve." },
+      { "who": "Óscar", "es": "Perfecto. Ahora te llamo." }
+    ],
+    "en": [
+      "Marta: Óscar, I've got a new mobile. — Óscar: Great! What's your number? — Marta: It's 6-4-8-2-0-11-19. — Óscar: Sorry, slower please. 6, 4, 8… — Marta: 2, 0, 1, 1, 1, 9. — Óscar: Perfect. I'll call you now."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "17 =", "options": ["diecisiete", "setenta", "siete"], "answer": 0 },
+    { "type": "choice", "q": "trece =", "options": ["13", "3", "30"], "answer": 0 },
+    { "type": "gap", "q": "8 + 2 = ___", "answer": "diez" },
+    { "type": "gap", "q": "10 + 10 = ___", "answer": "veinte" },
+    { "type": "match", "pairs": [["once", "11"], ["doce", "12"], ["catorce", "14"], ["dieciocho", "18"]] },
+    { "type": "order", "answer": "¿Cuál es tu número de teléfono?", "en": "What's your phone number?" }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Say your phone number (or an invented one) out loud in Spanish, digit by digit. Then count backwards from 20 to 0.",
+    "checklist": [
+      "I said every digit of the number in Spanish",
+      "I counted from 20 down to 0 without stopping",
+      "I pronounced the z in diez and doce correctly for my accent (s or th)"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "15 =", "options": ["quince", "cinco", "cincuenta"], "answer": 0 },
+    { "type": "gap", "q": "3 + 4 = ___", "answer": "siete" },
+    { "type": "choice", "q": "What comes after dieciocho?", "options": ["diecinueve", "dieciséis", "veinte"], "answer": 0 },
+    { "type": "gap", "q": "6 + 6 = ___", "answer": "doce" },
+    { "type": "order", "answer": "Mi número es el seis, cero, dos.", "en": "My number is 6-0-2." }
+  ]
+}

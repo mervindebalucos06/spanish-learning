@@ -1,0 +1,82 @@
+{
+  "id": "a2-u07-l2",
+  "title": "Tan… como, el mejor",
+  "goals": [
+    "I can say two things are equal with tan… como and tanto… como",
+    "I can use superlatives: el más…, el mejor…",
+    "I can use -ísimo for emphasis"
+  ],
+  "vocab": [
+    { "es": "tan… como", "en": "as… as", "ex": "Soy tan alto como mi padre." },
+    { "es": "tanto como", "en": "as much as", "ex": "No trabajo tanto como tú." },
+    { "es": "igual de", "en": "just as", "ex": "Los dos son igual de caros." },
+    { "es": "el más", "en": "the most", "ex": "Es el edificio más alto de la ciudad." },
+    { "es": "el mejor", "en": "the best", "ex": "Es el mejor restaurante del barrio." },
+    { "es": "el peor", "en": "the worst", "ex": "Fue el peor día de mi vida." },
+    { "es": "buenísimo", "en": "really good, excellent", "ex": "La paella está buenísima." },
+    { "es": "carísimo", "en": "really expensive", "ex": "Ese hotel es carísimo." },
+    { "es": "famoso", "en": "famous", "ex": "Es el museo más famoso del país." },
+    { "es": "el mundo", "en": "world", "ex": "Es el río más largo del mundo." }
+  ],
+  "grammar": {
+    "title": "Equality and superlatives",
+    "explanation": [
+      "Equality: tan + adjective / adverb + como (Ana es tan alta como Eva); tanto / tanta / tantos / tantas + noun + como (Tengo tantos libros como tú); verb + tanto como (Duermo tanto como tú).",
+      "Superlative: el / la / los / las + (noun) + más / menos + adjective + de: Es la ciudad más bonita de Perú. Irregular: el mejor, el peor, el mayor, el menor. For a strong adjective without comparing, add -ísimo: grande → grandísimo, caro → carísimo, rico → riquísimo."
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["tan + adj. + como", "Este piso es tan caro como el otro."],
+        ["tanto/a/os/as + noun + como", "No tengo tanta paciencia como tú."],
+        ["el / la más + adj. + de", "Es el lago más grande de África."],
+        ["el / la mejor + noun + de", "Es la mejor playa de la isla."],
+        ["adj. + -ísimo", "La comida estaba riquísima."]
+      ]
+    },
+    "examples": [
+      { "es": "Mi hijo ya es tan alto como yo.", "en": "My son is already as tall as me." },
+      { "es": "No hay tantos turistas como en verano.", "en": "There aren't as many tourists as in summer." },
+      { "es": "El Aconcagua es la montaña más alta de América.", "en": "Aconcagua is the highest mountain in the Americas." },
+      { "es": "Es el peor café que he probado.", "en": "It's the worst coffee I've ever tried." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Récords de Latinoamérica",
+    "body": [
+      "Latinoamérica es una región de récords. El Salto Ángel, en Venezuela, es la cascada más alta del mundo: mide casi mil metros. El Amazonas es el río con más agua del planeta, y muchos expertos dicen que también es el más largo, aunque el Nilo es casi tan largo como él.",
+      "El desierto de Atacama, en Chile, es el desierto no polar más seco de la Tierra: en algunas zonas casi nunca llueve. Por eso es uno de los mejores lugares para observar las estrellas.",
+      "Y si hablamos de ciudades, Ciudad de México es una de las más grandes del mundo, con más de veinte millones de habitantes en su área metropolitana. ¡Es grandísima!"
+    ],
+    "en": [
+      "Latin America is a region of records. Angel Falls, in Venezuela, is the highest waterfall in the world: it's almost a thousand metres tall. The Amazon is the river with the most water on the planet, and many experts say it's also the longest, although the Nile is almost as long.",
+      "The Atacama Desert, in Chile, is the driest non-polar desert on Earth: in some areas it almost never rains. That's why it's one of the best places for stargazing.",
+      "And if we talk about cities, Mexico City is one of the biggest in the world, with more than twenty million inhabitants in its metropolitan area. It's enormous!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is special about Atacama?", "options": ["it's the driest non-polar desert", "it's the highest waterfall", "it's the biggest city"], "answer": 0 },
+    { "type": "choice", "q": "Mi casa es ___ grande como la tuya.", "options": ["tan", "tanto", "más"], "answer": 0 },
+    { "type": "gap", "q": "Es el río más largo ___ mundo. (of the)", "answer": "del" },
+    { "type": "gap", "q": "No tengo ___ dinero como tú. (as much)", "answer": "tanto" },
+    { "type": "match", "pairs": [["caro", "carísimo"], ["rico", "riquísimo"], ["bueno", "buenísimo"], ["grande", "grandísimo"]] },
+    { "type": "order", "answer": "Es la mejor playa de la isla.", "en": "It's the best beach on the island." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Talk about your country or city: the best restaurant, the most beautiful place, the most famous person, and two things that are as good as something else.",
+    "checklist": [
+      "I used three superlatives with de",
+      "I used tan… como or tanto… como",
+      "I used one -ísimo adjective"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"the tallest building in the city\" =", "options": ["el edificio más alto de la ciudad", "el edificio más alto que la ciudad", "el más edificio alto de la ciudad"], "answer": 0 },
+    { "type": "gap", "q": "Tengo ___ hermanas como tú. (as many)", "answer": "tantas" },
+    { "type": "gap", "q": "El pastel está ___. (rico, very)", "answer": "riquísimo" },
+    { "type": "choice", "q": "Fue el ___ día de mi vida. (worst)", "options": ["peor", "más malo", "malísimo"], "answer": 0 },
+    { "type": "order", "answer": "Mi hijo es tan alto como yo.", "en": "My son is as tall as me." }
+  ]
+}

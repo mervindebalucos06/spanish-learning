@@ -1,0 +1,84 @@
+{
+  "id": "a2-u03-l1",
+  "title": "Hoy he trabajado mucho",
+  "goals": [
+    "I can form the present perfect with regular verbs",
+    "I can talk about what I have done today or this week",
+    "I can use time expressions that go with the present perfect"
+  ],
+  "vocab": [
+    { "es": "hoy", "en": "today", "ex": "Hoy he trabajado mucho." },
+    { "es": "esta mañana", "en": "this morning", "ex": "Esta mañana he ido al banco." },
+    { "es": "esta semana", "en": "this week", "ex": "Esta semana hemos tenido tres exámenes." },
+    { "es": "este año", "en": "this year", "ex": "Este año he viajado poco." },
+    { "es": "últimamente", "en": "lately, recently", "ex": "Últimamente duermo mal." },
+    { "es": "terminar", "en": "to finish", "ex": "He terminado el informe." },
+    { "es": "llamar", "en": "to call, to phone", "ex": "¿Has llamado a tu madre?" },
+    { "es": "olvidar", "en": "to forget", "ex": "He olvidado las llaves." },
+    { "es": "perder", "en": "to lose; to miss", "ex": "Hemos perdido el tren." },
+    { "es": "conocer", "en": "to meet (for the first time), to know", "ex": "He conocido a gente muy simpática." }
+  ],
+  "grammar": {
+    "title": "The present perfect (pretérito perfecto)",
+    "explanation": [
+      "Form it with the present of haber + past participle: he trabajado, has comido, ha vivido. Regular participles: -ar → -ado (hablado), -er / -ir → -ido (comido, vivido). The participle never changes.",
+      "In Spain it is used for actions in a time period that isn't finished yet: hoy, esta mañana, esta semana, este año. In most of Latin America people often use the preterite here instead; both are understood everywhere. This tense now unlocks in the Verbs drills."
+    ],
+    "table": {
+      "head": ["person", "haber", "+ participle"],
+      "rows": [
+        ["yo", "he", "trabajado"],
+        ["tú", "has", "comido"],
+        ["él / ella / usted", "ha", "salido"],
+        ["nosotros", "hemos", "terminado"],
+        ["vosotros", "habéis", "bebido"],
+        ["ellos / ustedes", "han", "vivido"]
+      ]
+    },
+    "examples": [
+      { "es": "Esta mañana he desayunado con mi hermano.", "en": "This morning I had breakfast with my brother." },
+      { "es": "¿Has terminado los deberes?", "en": "Have you finished your homework?" },
+      { "es": "Hoy hemos comido en un restaurante japonés.", "en": "Today we ate at a Japanese restaurant." },
+      { "es": "Mis padres han llamado dos veces.", "en": "My parents have called twice." }
+    ],
+    "note": "Nothing goes between haber and the participle: Ya he comido, No lo he visto (not he no visto)."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "¡Qué día!",
+    "body": [
+      "Querido diario: hoy ha sido un día horrible. Esta mañana no ha sonado el despertador y me he levantado tarde. He salido de casa sin desayunar y, claro, he perdido el autobús.",
+      "En la oficina, mi jefe me ha pedido un informe urgente. He trabajado sin parar hasta las tres y no he comido nada. Por la tarde he tenido dos reuniones larguísimas.",
+      "Al volver a casa, he descubierto que he olvidado las llaves en la oficina. He llamado a mi compañera de piso y, por suerte, ha llegado a los diez minutos. Ahora estoy en el sofá con una pizza. ¡Mañana va a ser mejor!"
+    ],
+    "en": [
+      "Dear diary: today has been a horrible day. This morning the alarm clock didn't go off and I got up late. I left home without breakfast and, of course, I missed the bus.",
+      "At the office, my boss asked me for an urgent report. I worked non-stop until three and didn't eat anything. In the afternoon I had two very long meetings.",
+      "When I got home, I discovered that I'd left my keys at the office. I called my flatmate and, luckily, she arrived ten minutes later. Now I'm on the sofa with a pizza. Tomorrow is going to be better!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why did the writer miss the bus?", "options": ["the alarm didn't go off", "he stopped for breakfast", "the bus was early"], "answer": 0 },
+    { "type": "choice", "q": "Nosotros ___ cenado en casa.", "options": ["hemos", "han", "habéis"], "answer": 0 },
+    { "type": "gap", "q": "Hoy ___ trabajado mucho. (yo)", "answer": "he" },
+    { "type": "gap", "q": "¿Has ___ a tu abuela? (llamar)", "answer": "llamado" },
+    { "type": "match", "pairs": [["comer", "comido"], ["hablar", "hablado"], ["salir", "salido"], ["vivir", "vivido"]] },
+    { "type": "order", "answer": "Esta semana hemos tenido mucho trabajo.", "en": "This week we've had a lot of work." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a diary entry about your day so far (60–90 words). What have you done? What haven't you done yet?",
+    "checklist": [
+      "I used the present perfect at least six times",
+      "I used hoy / esta mañana / esta tarde",
+      "I wrote at least one negative (no he…)"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "Mis amigos ___ llegado tarde.", "answer": "han" },
+    { "type": "choice", "q": "beber → ___", "options": ["bebido", "bebado", "bebió"], "answer": 0 },
+    { "type": "choice", "q": "Which is correct?", "options": ["No he comido.", "He no comido.", "No he comida."], "answer": 0 },
+    { "type": "gap", "q": "¿Vosotros ___ terminado? (haber)", "answer": "habéis" },
+    { "type": "order", "answer": "Esta mañana he perdido el autobús.", "en": "This morning I missed the bus." }
+  ]
+}

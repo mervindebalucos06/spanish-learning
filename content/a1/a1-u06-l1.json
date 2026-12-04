@@ -1,0 +1,83 @@
+{
+  "id": "a1-u06-l1",
+  "title": "¿Qué hora es?",
+  "goals": [
+    "I can ask and tell the time",
+    "I can say at what time something happens",
+    "I can use y, menos, cuarto and media"
+  ],
+  "vocab": [
+    { "es": "la hora", "en": "time, hour", "ex": "¿Qué hora es?" },
+    { "es": "el minuto", "en": "minute", "ex": "El autobús llega en cinco minutos." },
+    { "es": "en punto", "en": "o'clock, on the dot", "ex": "Son las tres en punto." },
+    { "es": "y cuarto", "en": "quarter past", "ex": "Son las dos y cuarto." },
+    { "es": "y media", "en": "half past", "ex": "Es la una y media." },
+    { "es": "menos cuarto", "en": "quarter to", "ex": "Son las ocho menos cuarto." },
+    { "es": "de la mañana", "en": "in the morning, a.m.", "ex": "Me levanto a las siete de la mañana." },
+    { "es": "de la tarde", "en": "in the afternoon / evening", "ex": "La clase es a las cinco de la tarde." },
+    { "es": "de la noche", "en": "at night, p.m.", "ex": "Ceno a las nueve de la noche." },
+    { "es": "el mediodía", "en": "midday, noon", "ex": "Comemos al mediodía." }
+  ],
+  "grammar": {
+    "title": "Telling the time",
+    "explanation": [
+      "Ask ¿Qué hora es? Answer with es la una (1 o'clock) or son las + number for every other hour: son las dos, son las diez.",
+      "Add minutes with y (past) and menos (to): son las cuatro y diez, son las cinco menos veinte. To say when something happens, use a la / a las: La película es a las nueve."
+    ],
+    "table": {
+      "head": ["time", "Spanish"],
+      "rows": [
+        ["1:00", "Es la una."],
+        ["3:00", "Son las tres en punto."],
+        ["3:15", "Son las tres y cuarto."],
+        ["3:30", "Son las tres y media."],
+        ["3:45", "Son las cuatro menos cuarto."],
+        ["3:50", "Son las cuatro menos diez."]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Qué hora es? —Son las once y veinte.", "en": "What time is it? — It's twenty past eleven." },
+      { "es": "—¿A qué hora es la clase? —A las seis.", "en": "What time is the class? — At six." },
+      { "es": "El tren sale a la una y media.", "en": "The train leaves at half past one." },
+      { "es": "Trabajo de nueve de la mañana a cinco de la tarde.", "en": "I work from nine a.m. to five p.m." }
+    ],
+    "note": "Timetables often use the 24-hour clock: a las 18:30 (las dieciocho treinta)."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Horarios de la escuela de idiomas",
+    "body": [
+      "Escuela Sol: horarios de otoño. La escuela abre de lunes a viernes a las ocho y media de la mañana y cierra a las nueve de la noche.",
+      "Las clases de español para principiantes son a las diez de la mañana o a las siete de la tarde. La clase de conversación es a las cinco y cuarto. La biblioteca está abierta de doce a dos. ¡Atención! El viernes la escuela cierra a las tres."
+    ],
+    "en": [
+      "Sol School: autumn timetable. The school opens Monday to Friday at half past eight in the morning and closes at nine at night.",
+      "Spanish classes for beginners are at ten in the morning or at seven in the evening. The conversation class is at quarter past five. The library is open from twelve to two. Attention! On Friday the school closes at three."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "When does the conversation class start?", "options": ["5:15", "5:45", "7:00"], "answer": 0 },
+    { "type": "choice", "q": "1:30 =", "options": ["Es la una y media.", "Son las una y media.", "Es la uno y media."], "answer": 0 },
+    { "type": "gap", "q": "7:45 = Son las ocho ___ cuarto.", "answer": "menos" },
+    { "type": "gap", "q": "La reunión es ___ las diez. (at)", "answer": "a" },
+    { "type": "match", "pairs": [["2:15", "las dos y cuarto"], ["2:30", "las dos y media"], ["1:45", "las dos menos cuarto"], ["2:00", "las dos en punto"]] },
+    { "type": "order", "answer": "¿A qué hora es la película?", "en": "What time is the film?" }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Say what time it is now. Then say at what time you do four things on a normal day (work, eat, class, sleep…). Use \"a las…\".",
+    "checklist": [
+      "I said es la una or son las… correctly",
+      "I used a las for when things happen",
+      "I used y / menos and cuarto / media at least once"
+    ],
+    "model": "Ahora son las cuatro y diez. Trabajo a las nueve. Como a la una y media. La clase de español es a las siete menos cuarto. Duermo a las once."
+  },
+  "quiz": [
+    { "type": "choice", "q": "6:30 =", "options": ["Son las seis y media.", "Son las seis y cuarto.", "Son las siete menos media."], "answer": 0 },
+    { "type": "gap", "q": "1:00 = ___ la una.", "answer": "es" },
+    { "type": "gap", "q": "9:15 = Son las nueve y ___.", "answer": "cuarto" },
+    { "type": "choice", "q": "10:50 =", "options": ["Son las once menos diez.", "Son las diez menos diez.", "Son las diez y cincuenta y uno."], "answer": 0 },
+    { "type": "order", "answer": "La clase es a las seis de la tarde.", "en": "The class is at six in the evening." }
+  ]
+}

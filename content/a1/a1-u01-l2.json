@@ -1,0 +1,87 @@
+{
+  "id": "a1-u01-l2",
+  "title": "Me llamo…",
+  "goals": [
+    "I can say my name and ask someone's name",
+    "I can spell my name with the Spanish alphabet",
+    "I can say \"nice to meet you\""
+  ],
+  "vocab": [
+    { "es": "me llamo", "en": "my name is", "ex": "Me llamo Sofía." },
+    { "es": "¿cómo te llamas?", "en": "what's your name?", "ex": "Hola, ¿cómo te llamas?" },
+    { "es": "el nombre", "en": "first name, name", "ex": "Mi nombre es Javier." },
+    { "es": "el apellido", "en": "surname, last name", "ex": "Mi apellido es Torres." },
+    { "es": "encantado", "en": "nice to meet you (said by a man)", "ex": "Encantado, Laura." },
+    { "es": "encantada", "en": "nice to meet you (said by a woman)", "ex": "Encantada, Miguel." },
+    { "es": "mucho gusto", "en": "nice to meet you, pleased to meet you", "ex": "Mucho gusto, señor Díaz." },
+    { "es": "¿cómo se escribe?", "en": "how do you spell it?", "ex": "¿Tu apellido? ¿Cómo se escribe?" },
+    { "es": "la letra", "en": "letter (of the alphabet)", "ex": "La letra ñ es muy española." },
+    { "es": "yo", "en": "I", "ex": "Yo me llamo Pablo, ¿y tú?" }
+  ],
+  "grammar": {
+    "title": "Llamarse: me llamo, te llamas, se llama",
+    "explanation": [
+      "To give your name, Spanish says \"I call myself\": me llamo. The small word before the verb (me, te, se) changes with the person.",
+      "Spanish spells by letter names: a, be, ce, de, e, efe, ge, hache, i, jota, ka, ele, eme, ene, eñe, o, pe, cu, erre, ese, te, u, uve, uve doble, equis, ye, zeta."
+    ],
+    "table": {
+      "head": ["person", "llamarse"],
+      "rows": [
+        ["yo", "me llamo"],
+        ["tú", "te llamas"],
+        ["él / ella / usted", "se llama"]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Cómo te llamas? —Me llamo Andrés.", "en": "What's your name? — My name is Andrés." },
+      { "es": "Ella se llama Carmen.", "en": "Her name is Carmen." },
+      { "es": "—¿Cómo se llama usted? —Me llamo Elena Gil.", "en": "What's your name? (formal) — My name is Elena Gil." },
+      { "es": "Gil se escribe: ge, i, ele.", "en": "Gil is spelt G, I, L." }
+    ],
+    "note": "Many Spanish speakers have two surnames: the father's first and then the mother's, as in Elena Gil Romero."
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "En la clase de yoga",
+    "lines": [
+      { "who": "Profesora", "es": "Hola, bienvenidos. Yo me llamo Inés. ¿Cómo te llamas?" },
+      { "who": "Tomás", "es": "Me llamo Tomás. Mucho gusto." },
+      { "who": "Profesora", "es": "Encantada, Tomás. ¿Y tu apellido?" },
+      { "who": "Tomás", "es": "Ybarra." },
+      { "who": "Profesora", "es": "¿Cómo se escribe?" },
+      { "who": "Tomás", "es": "Ye, be, a, erre, erre, a." },
+      { "who": "Profesora", "es": "Perfecto, gracias. ¿Y ella cómo se llama?" },
+      { "who": "Tomás", "es": "Se llama Nuria. Es mi hermana." }
+    ],
+    "en": [
+      "Teacher: Hello, welcome. My name is Inés. What's your name? — Tomás: My name is Tomás. Nice to meet you. — Teacher: Nice to meet you, Tomás. And your surname? — Tomás: Ybarra. — Teacher: How do you spell it? — Tomás: Y, B, A, R, R, A.",
+      "Teacher: Perfect, thanks. And what's her name? — Tomás: Her name is Nuria. She's my sister."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "A woman says \"nice to meet you\". She says…", "options": ["Encantada", "Encantado", "Me llamo"], "answer": 0 },
+    { "type": "choice", "q": "\"What's your name?\" (informal)", "options": ["¿Cómo te llamas?", "¿Cómo se escribe?", "¿Cómo estás?"], "answer": 0 },
+    { "type": "gap", "q": "—¿Cómo te llamas? —___ llamo Rosa.", "answer": "me" },
+    { "type": "gap", "q": "Mi amiga ___ llama Daniela.", "answer": "se" },
+    { "type": "match", "pairs": [["el nombre", "first name"], ["el apellido", "surname"], ["la letra", "letter"], ["mucho gusto", "pleased to meet you"]] },
+    { "type": "order", "answer": "¿Cómo se escribe tu apellido?", "en": "How do you spell your surname?" }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Introduce yourself to a new classmate: say hello, give your first name and surname, spell your surname letter by letter, ask their name and say \"nice to meet you\".",
+    "checklist": [
+      "I said me llamo + my name",
+      "I spelt my surname using Spanish letter names",
+      "I asked ¿Cómo te llamas?",
+      "I used encantado / encantada or mucho gusto"
+    ],
+    "model": "Hola, me llamo Ken Ito. Ito se escribe: i, te, o. ¿Y tú, cómo te llamas? … Encantado."
+  },
+  "quiz": [
+    { "type": "gap", "q": "Yo ___ llamo Marcos.", "answer": "me" },
+    { "type": "gap", "q": "¿Cómo te ___? (what's your name?)", "answer": "llamas" },
+    { "type": "choice", "q": "How do you say the letter J?", "options": ["jota", "ge", "hache"], "answer": 0 },
+    { "type": "choice", "q": "Juan meets Ana. Juan says…", "options": ["Encantado", "Encantada", "Se llama"], "answer": 0 },
+    { "type": "order", "answer": "Mi apellido es López.", "en": "My surname is López." }
+  ]
+}

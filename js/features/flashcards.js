@@ -2,7 +2,7 @@ import { h, segmented, feedback, answerInput, shuffle, emptyState } from '../ui/
 import * as store from '../store.js';
 import { buildDeckSession, reviewCard, boxCounts, nextDueDate, isNew, createCard, deckOf, INTERVALS } from '../lib/leitner.js';
 
-const DECK_NAMES = { all: 'All decks', general: 'General', callcenter: 'Call center' };
+const DECK_NAMES = { all: 'All decks', general: 'General', callcenter: 'Call center', course: 'Course' };
 const inDeck = (cards, deck) => (deck === 'all' ? cards : cards.filter(c => deckOf(c) === deck));
 import { checkAnswer, CORRECT, WRONG } from '../lib/answer-check.js';
 import { today, daysBetween } from '../lib/dates.js';
@@ -248,9 +248,9 @@ function renderManage(body) {
     en: h('input', { type: 'text', required: true, lang: 'en', placeholder: 'the word (commas for alternatives)', autocomplete: 'off' }),
     example: h('input', { type: 'text', lang: 'es', placeholder: 'Una frase de ejemplo.', autocomplete: 'off' }),
     tag: h('input', { type: 'text', placeholder: 'e.g. verb, food', autocomplete: 'off', list: 'tag-list' }),
-    deck: h('select', {}, h('option', { value: 'general' }, DECK_NAMES.general), h('option', { value: 'callcenter' }, DECK_NAMES.callcenter)),
+    deck: h('select', {}, ['general', 'callcenter', 'course'].map(k => h('option', { value: k }, DECK_NAMES[k]))),
   };
-  const defaultDeck = () => (store.getSettings().fcDeck === 'callcenter' ? 'callcenter' : 'general');
+  const defaultDeck = () => (['callcenter', 'course'].includes(store.getSettings().fcDeck) ? store.getSettings().fcDeck : 'general');
   const tagList = h('datalist', { id: 'tag-list' });
   const formTitle = h('h2', {}, 'Add a card');
   const submitBtn = h('button', { class: 'btn primary', type: 'submit' }, 'Add card');

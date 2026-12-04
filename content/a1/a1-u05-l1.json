@@ -1,0 +1,84 @@
+{
+  "id": "a1-u05-l1",
+  "title": "Esta es mi familia",
+  "goals": [
+    "I can name family members",
+    "I can use possessives: mi, tu, su, nuestro",
+    "I can introduce my family"
+  ],
+  "vocab": [
+    { "es": "la familia", "en": "family", "ex": "Mi familia es grande." },
+    { "es": "el padre", "en": "father", "ex": "Mi padre se llama Luis." },
+    { "es": "la madre", "en": "mother", "ex": "Mi madre es profesora." },
+    { "es": "los padres", "en": "parents", "ex": "Mis padres viven en Cebú." },
+    { "es": "el hermano", "en": "brother", "ex": "Tengo un hermano mayor." },
+    { "es": "la hermana", "en": "sister", "ex": "Mi hermana tiene diez años." },
+    { "es": "el abuelo", "en": "grandfather", "ex": "Mi abuelo tiene ochenta años." },
+    { "es": "la abuela", "en": "grandmother", "ex": "Mi abuela cocina muy bien." },
+    { "es": "el hijo", "en": "son", "ex": "Su hijo estudia en Madrid." },
+    { "es": "la hija", "en": "daughter", "ex": "Tienen una hija pequeña." },
+    { "es": "el tío", "en": "uncle", "ex": "Mi tío vive en Canadá." },
+    { "es": "la prima", "en": "cousin (female)", "ex": "Mi prima Ana es muy simpática." }
+  ],
+  "grammar": {
+    "title": "Possessives: mi, tu, su, nuestro",
+    "explanation": [
+      "Possessives go before the noun. They agree with the thing owned, not the owner: mi hermano, mis hermanos.",
+      "Su can mean his, her, its, your (usted) or their. Nuestro and vuestro also change for feminine: nuestra casa, nuestras casas."
+    ],
+    "table": {
+      "head": ["owner", "singular", "plural"],
+      "rows": [
+        ["yo", "mi padre", "mis padres"],
+        ["tú", "tu hermana", "tus hermanas"],
+        ["él / ella / usted", "su hijo", "sus hijos"],
+        ["nosotros", "nuestro tío / nuestra tía", "nuestros tíos / nuestras tías"],
+        ["ellos / ellas / ustedes", "su abuela", "sus abuelas"]
+      ]
+    },
+    "examples": [
+      { "es": "Esta es mi madre y este es mi padre.", "en": "This is my mother and this is my father." },
+      { "es": "¿Cómo se llaman tus hermanos?", "en": "What are your brothers' names?" },
+      { "es": "Carmen y su marido viven en Quito.", "en": "Carmen and her husband live in Quito." },
+      { "es": "Nuestra familia es muy grande.", "en": "Our family is very big." }
+    ],
+    "note": "Los padres means parents, and los hermanos can mean brothers or brothers and sisters."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "La familia de Diego",
+    "body": [
+      "Hola, me llamo Diego y tengo veinticuatro años. Esta es mi familia. Mis padres se llaman Roberto y Ana. Mi padre es mecánico y mi madre es enfermera.",
+      "Tengo dos hermanas: Lucía tiene veinte años y Paula tiene dieciséis. Mis abuelos viven con nosotros. Mi abuelo se llama Manuel y mi abuela, Rosa. También tengo un tío en Estados Unidos. Sus hijos, mis primos, hablan inglés y español."
+    ],
+    "en": [
+      "Hi, my name is Diego and I'm twenty-four. This is my family. My parents are called Roberto and Ana. My father is a mechanic and my mother is a nurse.",
+      "I have two sisters: Lucía is twenty and Paula is sixteen. My grandparents live with us. My grandfather is called Manuel and my grandmother, Rosa. I also have an uncle in the United States. His children, my cousins, speak English and Spanish."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Who is Rosa?", "options": ["Diego's grandmother", "Diego's mother", "Diego's sister"], "answer": 0 },
+    { "type": "choice", "q": "___ hermanas se llaman Lucía y Paula. (my)", "options": ["Mis", "Mi", "Su"], "answer": 0 },
+    { "type": "gap", "q": "¿Cómo se llama ___ madre? (your, informal)", "answer": "tu" },
+    { "type": "gap", "q": "Ana y ___ hijos viven en Lima. (her)", "answer": "sus" },
+    { "type": "match", "pairs": [["el abuelo", "grandfather"], ["la hija", "daughter"], ["el tío", "uncle"], ["los padres", "parents"]] },
+    { "type": "order", "answer": "Esta es mi familia.", "en": "This is my family." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Present your family (real or invented) in 5–6 sentences: names, ages and one detail for each person.",
+    "checklist": [
+      "I used mi / mis correctly with singular and plural",
+      "I used tener for ages",
+      "I used at least six family words"
+    ],
+    "model": "Esta es mi familia. Mi madre se llama Liza y es contable. Mi padre se llama Ramón. Tengo un hermano: se llama Jun y tiene doce años. Mis abuelos viven en Bohol."
+  },
+  "quiz": [
+    { "type": "choice", "q": "the mother of your father =", "options": ["tu abuela", "tu tía", "tu prima"], "answer": 0 },
+    { "type": "gap", "q": "Tengo dos hermanos. ___ hermanos son altos. (my)", "answer": "mis" },
+    { "type": "choice", "q": "\"our house\" =", "options": ["nuestra casa", "nuestro casa", "nuestras casa"], "answer": 0 },
+    { "type": "gap", "q": "El padre de mi madre es mi ___.", "answer": "abuelo" },
+    { "type": "order", "answer": "Mis padres viven en Manila.", "en": "My parents live in Manila." }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "a2-u01-l1",
+  "title": "Me levanto a las siete",
+  "goals": [
+    "I can use reflexive verbs in the present",
+    "I can describe my morning routine",
+    "I can ask about someone else's routine"
+  ],
+  "vocab": [
+    { "es": "despertarse", "en": "to wake up", "ex": "Me despierto a las seis y media." },
+    { "es": "levantarse", "en": "to get up", "ex": "Me levanto a las siete." },
+    { "es": "ducharse", "en": "to have a shower", "ex": "Me ducho por la mañana." },
+    { "es": "lavarse los dientes", "en": "to brush your teeth", "ex": "Me lavo los dientes después de desayunar." },
+    { "es": "vestirse", "en": "to get dressed", "ex": "Me visto en cinco minutos." },
+    { "es": "peinarse", "en": "to comb / brush your hair", "ex": "Mi hija se peina sola." },
+    { "es": "afeitarse", "en": "to shave", "ex": "Mi padre se afeita cada mañana." },
+    { "es": "maquillarse", "en": "to put on make-up", "ex": "Se maquilla en el autobús." },
+    { "es": "acostarse", "en": "to go to bed", "ex": "Me acuesto a las once." },
+    { "es": "desayunar", "en": "to have breakfast", "ex": "Desayuno café y tostadas." }
+  ],
+  "grammar": {
+    "title": "Reflexive verbs",
+    "explanation": [
+      "Reflexive verbs describe actions you do to yourself. In the dictionary they end in -se (levantarse). When you conjugate them, the pronoun goes before the verb and matches the person: me levanto, te levantas, se levanta.",
+      "Many reflexive verbs also change their stem: despertarse (e → ie): me despierto; acostarse (o → ue): me acuesto; vestirse (e → i): me visto. With an infinitive, the pronoun can attach to the end: Quiero ducharme."
+    ],
+    "table": {
+      "head": ["person", "pronoun", "levantarse", "acostarse (ue)"],
+      "rows": [
+        ["yo", "me", "me levanto", "me acuesto"],
+        ["tú", "te", "te levantas", "te acuestas"],
+        ["él / ella / usted", "se", "se levanta", "se acuesta"],
+        ["nosotros", "nos", "nos levantamos", "nos acostamos"],
+        ["vosotros", "os", "os levantáis", "os acostáis"],
+        ["ellos / ustedes", "se", "se levantan", "se acuestan"]
+      ]
+    },
+    "examples": [
+      { "es": "—¿A qué hora te levantas? —Me levanto a las siete.", "en": "What time do you get up? — I get up at seven." },
+      { "es": "Mis hijos se acuestan a las nueve.", "en": "My children go to bed at nine." },
+      { "es": "Nos duchamos por la noche.", "en": "We shower in the evening." },
+      { "es": "Tengo que vestirme rápido.", "en": "I have to get dressed quickly." }
+    ],
+    "note": "Body parts and clothes take el / la, not mi / tu: Me lavo el pelo (not mi pelo)."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Las mañanas de Rocío",
+    "body": [
+      "Rocío es enfermera y trabaja en el turno de mañana. Se despierta a las cinco y cuarto, pero no se levanta enseguida: primero mira el móvil unos minutos. Después se ducha con agua caliente y se viste con el uniforme.",
+      "Desayuna rápido, un café con leche y una tostada, y se lava los dientes. No se maquilla porque no tiene tiempo. A las seis menos cuarto sale de casa y toma el primer autobús.",
+      "Por la noche está muy cansada. Cena a las ocho y media, ve un poco la tele con su pareja y se acuesta a las diez. ¡Mañana hay que levantarse temprano otra vez!"
+    ],
+    "en": [
+      "Rocío is a nurse and works the morning shift. She wakes up at quarter past five, but she doesn't get up straight away: first she looks at her phone for a few minutes. Then she has a hot shower and puts on her uniform.",
+      "She has a quick breakfast, a white coffee and a piece of toast, and brushes her teeth. She doesn't put on make-up because she has no time. At quarter to six she leaves home and takes the first bus.",
+      "In the evening she's very tired. She has dinner at half past eight, watches a bit of TV with her partner and goes to bed at ten. Tomorrow she has to get up early again!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why doesn't Rocío put on make-up?", "options": ["she has no time", "she doesn't like it", "she does it at work"], "answer": 0 },
+    { "type": "choice", "q": "Nosotros ___ a las once.", "options": ["nos acostamos", "nos acuestamos", "se acuestan"], "answer": 0 },
+    { "type": "gap", "q": "¿A qué hora ___ levantas?", "answer": "te" },
+    { "type": "gap", "q": "Yo me ___ a las seis. (despertarse)", "answer": "despierto" },
+    { "type": "match", "pairs": [["ducharse", "to have a shower"], ["vestirse", "to get dressed"], ["acostarse", "to go to bed"], ["afeitarse", "to shave"]] },
+    { "type": "order", "answer": "Me lavo los dientes después de desayunar.", "en": "I brush my teeth after breakfast." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Describe your morning and evening routine on a weekday (60–90 words). Include times.",
+    "checklist": [
+      "I used at least five reflexive verbs with the right pronoun",
+      "I spelt stem changes correctly (me despierto, me acuesto, me visto)",
+      "I used el / la with body parts (me lavo el pelo)"
+    ],
+    "model": "Me despierto a las seis, pero me levanto a las seis y cuarto. Me ducho, me visto y desayuno con mi hermana. Salgo de casa a las siete. Por la noche ceno a las ocho, me lavo los dientes y leo un poco. Me acuesto a las once."
+  },
+  "quiz": [
+    { "type": "gap", "q": "Mi padre se ___ todos los días. (afeitarse)", "answer": "afeita" },
+    { "type": "choice", "q": "Ellos ___ por la mañana.", "options": ["se duchan", "se ducha", "nos duchamos"], "answer": 0 },
+    { "type": "gap", "q": "Yo me ___ muy rápido. (vestirse)", "answer": "visto" },
+    { "type": "choice", "q": "\"I wash my hair\" =", "options": ["Me lavo el pelo.", "Me lavo mi pelo.", "Lavo me el pelo."], "answer": 0 },
+    { "type": "order", "answer": "Los niños se acuestan a las nueve.", "en": "The children go to bed at nine." }
+  ]
+}

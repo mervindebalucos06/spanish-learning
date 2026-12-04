@@ -1,0 +1,87 @@
+{
+  "id": "a2-u01-l3",
+  "title": "Estoy cocinando",
+  "goals": [
+    "I can say what is happening right now with estar + gerund",
+    "I can form regular and irregular gerunds",
+    "I can describe what people are doing in a picture or a call"
+  ],
+  "vocab": [
+    { "es": "ahora mismo", "en": "right now", "ex": "Ahora mismo estoy en una reunión." },
+    { "es": "en este momento", "en": "at the moment", "ex": "En este momento no puedo hablar." },
+    { "es": "cocinando", "en": "cooking", "ex": "Estoy cocinando arroz." },
+    { "es": "durmiendo", "en": "sleeping", "ex": "El bebé está durmiendo." },
+    { "es": "leyendo", "en": "reading", "ex": "Estoy leyendo un libro buenísimo." },
+    { "es": "haciendo", "en": "doing, making", "ex": "¿Qué estás haciendo?" },
+    { "es": "esperar", "en": "to wait (for)", "ex": "Estoy esperando el autobús." },
+    { "es": "llover", "en": "to rain", "ex": "Está lloviendo mucho." },
+    { "es": "limpiar", "en": "to clean", "ex": "Estamos limpiando la casa." },
+    { "es": "la videollamada", "en": "video call", "ex": "Estoy en una videollamada con mi jefa." }
+  ],
+  "grammar": {
+    "title": "Estar + gerund (present continuous)",
+    "explanation": [
+      "Use estar + gerund for actions happening right now: Estoy comiendo. Form the gerund: -ar → -ando (hablando), -er / -ir → -iendo (comiendo, viviendo).",
+      "Some gerunds are irregular: -er / -ir verbs with a vowel before the ending use -yendo (leer → leyendo, oír → oyendo); e → i and o → u verbs change (decir → diciendo, dormir → durmiendo, pedir → pidiendo). Pronouns can go before estar or attach to the gerund: Me estoy duchando = Estoy duchándome."
+    ],
+    "table": {
+      "head": ["infinitive", "gerund", "example"],
+      "rows": [
+        ["trabajar", "trabajando", "Está trabajando."],
+        ["comer", "comiendo", "Estamos comiendo."],
+        ["escribir", "escribiendo", "Estoy escribiendo un correo."],
+        ["leer", "leyendo", "¿Qué estás leyendo?"],
+        ["dormir", "durmiendo", "Los niños están durmiendo."],
+        ["decir", "diciendo", "¿Qué estás diciendo?"]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Qué estás haciendo? —Estoy preparando la cena.", "en": "What are you doing? — I'm making dinner." },
+      { "es": "No puedo salir: está lloviendo.", "en": "I can't go out: it's raining." },
+      { "es": "Mi hermano se está duchando.", "en": "My brother is having a shower." },
+      { "es": "Estamos esperando a Laura.", "en": "We're waiting for Laura." }
+    ],
+    "note": "Spanish uses the simple present more than English: Mañana voy a Lima = I'm going to Lima tomorrow. Estar + gerund is mostly for right now."
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Una llamada a casa",
+    "lines": [
+      { "who": "Mamá", "es": "¡Hola, cariño! ¿Qué tal? ¿Qué estás haciendo?" },
+      { "who": "Nora", "es": "Hola, mamá. Estoy cocinando. Hoy hago tortilla." },
+      { "who": "Mamá", "es": "¡Qué bien! ¿Y tus compañeras de piso?" },
+      { "who": "Nora", "es": "Clara está estudiando en su habitación porque mañana tiene un examen. Y Mónica está durmiendo: trabaja de noche." },
+      { "who": "Mamá", "es": "Aquí está lloviendo muchísimo. Tu padre está viendo el fútbol y tu hermano está jugando con el ordenador, como siempre." },
+      { "who": "Nora", "es": "¡Típico! Oye, mamá, te dejo, que se está quemando la cebolla." },
+      { "who": "Mamá", "es": "¡Corre! Un beso, hija." }
+    ],
+    "en": [
+      "Mum: Hi, love! How are you? What are you doing? — Nora: Hi, Mum. I'm cooking. Today I'm making tortilla. — Mum: Great! And your flatmates? — Nora: Clara is studying in her room because she has an exam tomorrow. And Mónica is sleeping: she works nights.",
+      "Mum: It's raining a lot here. Your father is watching the football and your brother is playing on the computer, as always. — Nora: Typical! Listen, Mum, I have to go, the onion is burning. — Mum: Quick! A kiss, darling."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why is Mónica sleeping?", "options": ["she works at night", "she is ill", "she has an exam"], "answer": 0 },
+    { "type": "choice", "q": "leer → ___", "options": ["leyendo", "leiendo", "leendo"], "answer": 0 },
+    { "type": "gap", "q": "Los niños están ___. (dormir)", "answer": "durmiendo" },
+    { "type": "gap", "q": "¿Qué ___ haciendo tú?", "answer": "estás" },
+    { "type": "match", "pairs": [["hablar", "hablando"], ["pedir", "pidiendo"], ["oír", "oyendo"], ["vivir", "viviendo"]] },
+    { "type": "order", "answer": "Estamos esperando el autobús.", "en": "We're waiting for the bus." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "It's Sunday at 11 a.m. Imagine you can see your family, neighbours or friends. Write 6 sentences about what each person is doing right now.",
+    "checklist": [
+      "I used estar + gerund in each sentence",
+      "I used at least two irregular gerunds",
+      "I used one reflexive verb (se está duchando / está duchándose)"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "Ahora mismo ___ trabajando. (estar, yo)", "answer": "estoy" },
+    { "type": "choice", "q": "decir → ___", "options": ["diciendo", "deciendo", "dicando"], "answer": 0 },
+    { "type": "gap", "q": "Está ___ mucho. Coge el paraguas. (llover)", "answer": "lloviendo" },
+    { "type": "choice", "q": "Which is correct?", "options": ["Me estoy duchando.", "Estoy me duchando.", "Estoy duchando me."], "answer": 0 },
+    { "type": "order", "answer": "¿Qué estás leyendo ahora?", "en": "What are you reading now?" }
+  ]
+}

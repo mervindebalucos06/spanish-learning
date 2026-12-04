@@ -1,0 +1,81 @@
+{
+  "id": "a2-u05-l2",
+  "title": "Antes y ahora",
+  "goals": [
+    "I can compare habits in the past and present",
+    "I can use antes… ahora… and ya no",
+    "I can talk about how a place or a person has changed"
+  ],
+  "vocab": [
+    { "es": "antes", "en": "before, in the past", "ex": "Antes fumaba, ahora no." },
+    { "es": "ahora", "en": "now", "ex": "Ahora hago deporte." },
+    { "es": "ya no", "en": "no longer, not anymore", "ex": "Ya no vivo con mis padres." },
+    { "es": "seguir", "en": "to still be (doing), to continue", "ex": "Sigo viviendo en el mismo barrio." },
+    { "es": "soler", "en": "to usually do", "ex": "Antes solía levantarme tarde." },
+    { "es": "cambiar", "en": "to change", "ex": "La ciudad ha cambiado mucho." },
+    { "es": "el centro comercial", "en": "shopping centre, mall", "ex": "Antes no había centro comercial." },
+    { "es": "la tienda de barrio", "en": "corner shop", "ex": "Comprábamos en la tienda de barrio." },
+    { "es": "tranquilo", "en": "quiet, calm", "ex": "Antes el barrio era más tranquilo." },
+    { "es": "ruidoso", "en": "noisy", "ex": "Ahora es muy ruidoso." }
+  ],
+  "grammar": {
+    "title": "Antes / ahora, ya no, soler",
+    "explanation": [
+      "Contrast past habits (imperfect) with the present: Antes trabajaba en un banco; ahora soy profesora. Ya no + present = not anymore: Ya no fumo. Seguir + gerund = still: Sigo jugando al tenis.",
+      "Soler + infinitive = to usually do. In the imperfect it means \"used to\": Solía ir al gimnasio. There was / there were = había (imperfect of hay): Antes había un cine aquí."
+    ],
+    "table": {
+      "head": ["past (imperfect)", "now (present)"],
+      "rows": [
+        ["Antes vivía en el centro.", "Ahora vivo en las afueras."],
+        ["Antes había muchas tiendas.", "Ahora hay un centro comercial."],
+        ["Solía salir todos los fines de semana.", "Ya no salgo tanto."],
+        ["Jugaba al tenis.", "Sigo jugando al tenis."]
+      ]
+    },
+    "examples": [
+      { "es": "Antes iba a todas partes en bici; ahora voy en coche.", "en": "I used to go everywhere by bike; now I go by car." },
+      { "es": "Ya no trabajo los sábados.", "en": "I don't work on Saturdays anymore." },
+      { "es": "Antes había un mercado en esta plaza.", "en": "There used to be a market in this square." },
+      { "es": "Mi padre sigue trabajando a los setenta años.", "en": "My father is still working at seventy." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Mi barrio ha cambiado",
+    "body": [
+      "Vivo en el mismo barrio desde hace treinta años, pero ha cambiado muchísimo. Antes era un barrio tranquilo, con casas bajas y muchos árboles. Había una tienda de barrio en cada esquina y todo el mundo se conocía. Los niños jugaban en la calle hasta la noche.",
+      "Ahora hay edificios altos, un centro comercial enorme y mucho tráfico. Es más ruidoso y la gente ya no se saluda por la calle. Las tiendas pequeñas ya no existen: casi todas cerraron.",
+      "Pero no todo es peor. Antes no había metro y tardábamos una hora en llegar al centro; ahora tardamos quince minutos. También hay una biblioteca nueva y un parque. Yo sigo comprando el pan en la única panadería antigua que queda."
+    ],
+    "en": [
+      "I've lived in the same neighbourhood for thirty years, but it has changed a lot. It used to be a quiet neighbourhood, with low houses and lots of trees. There was a corner shop on every corner and everybody knew each other. Children played in the street until night.",
+      "Now there are tall buildings, an enormous shopping centre and lots of traffic. It's noisier and people don't say hello in the street anymore. The small shops no longer exist: almost all of them closed.",
+      "But not everything is worse. There used to be no metro and it took us an hour to get to the centre; now it takes fifteen minutes. There's also a new library and a park. I still buy my bread at the only old bakery left."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is better now?", "options": ["transport to the centre", "the noise", "the small shops"], "answer": 0 },
+    { "type": "choice", "q": "\"There used to be a cinema here\" =", "options": ["Antes había un cine aquí.", "Antes hubo un cine aquí.", "Antes era un cine aquí."], "answer": 0 },
+    { "type": "gap", "q": "Antes fumaba, pero ___ no fumo. (not anymore)", "answer": "ya" },
+    { "type": "gap", "q": "Sigo ___ en el mismo barrio. (vivir)", "answer": "viviendo" },
+    { "type": "match", "pairs": [["antes", "before"], ["ya no", "not anymore"], ["soler", "to usually do"], ["ruidoso", "noisy"]] },
+    { "type": "order", "answer": "Antes trabajaba en un banco.", "en": "I used to work in a bank." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Compare your life now with your life ten years ago: where you lived, what you did, your habits and your appearance. Speak for about a minute.",
+    "checklist": [
+      "I used antes + imperfect and ahora + present",
+      "I used ya no at least twice",
+      "I used había or sigo + gerund"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "Antes ___ muchos árboles en mi calle. (haber)", "answer": "había" },
+    { "type": "choice", "q": "\"I don't live there anymore\" =", "options": ["Ya no vivo allí.", "Todavía no vivo allí.", "No vivo ya allí nunca."], "answer": 0 },
+    { "type": "gap", "q": "Antes (yo) ___ levantarme a las seis. (soler)", "answer": "solía" },
+    { "type": "choice", "q": "Antes mi barrio ___ muy tranquilo.", "options": ["era", "fue", "es"], "answer": 0 },
+    { "type": "order", "answer": "Mi padre sigue trabajando en la fábrica.", "en": "My father still works at the factory." }
+  ]
+}

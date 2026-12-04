@@ -100,7 +100,7 @@ export function ccSummary(activity) {
 
 export function isActiveDay(d) {
   if (!d) return false;
-  if (d.reviews > 0 || d.quizzes > 0 || d.readings > 0 || d.dele > 0) return true;
+  if (d.reviews > 0 || d.quizzes > 0 || d.readings > 0 || d.dele > 0 || d.lessons > 0) return true;
   if (ccActive(d.cc)) return true;
   return Object.values(d.verbs || {}).some(t => t.c + t.a + t.w > 0);
 }

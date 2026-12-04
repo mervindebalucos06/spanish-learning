@@ -1,0 +1,87 @@
+{
+  "id": "a1-u08-l1",
+  "title": "Me gusta, me gustan",
+  "goals": [
+    "I can say what I like and don't like",
+    "I can use gusta with one thing and gustan with several",
+    "I can agree and disagree with también and tampoco"
+  ],
+  "vocab": [
+    { "es": "me gusta", "en": "I like (one thing / an activity)", "ex": "Me gusta el chocolate." },
+    { "es": "me gustan", "en": "I like (several things)", "ex": "Me gustan los perros." },
+    { "es": "me encanta", "en": "I love (it)", "ex": "Me encanta bailar." },
+    { "es": "no me gusta nada", "en": "I don't like it at all", "ex": "No me gusta nada el frío." },
+    { "es": "también", "en": "also, too, me too", "ex": "—Me gusta el café. —A mí también." },
+    { "es": "tampoco", "en": "neither, not either, me neither", "ex": "—No me gusta el té. —A mí tampoco." },
+    { "es": "la música", "en": "music", "ex": "Me gusta mucho la música latina." },
+    { "es": "el fútbol", "en": "football, soccer", "ex": "A mi padre le encanta el fútbol." },
+    { "es": "las películas de miedo", "en": "horror films", "ex": "No me gustan las películas de miedo." },
+    { "es": "bailar", "en": "to dance", "ex": "¿Te gusta bailar salsa?" }
+  ],
+  "grammar": {
+    "title": "Gustar",
+    "explanation": [
+      "Gustar works \"backwards\": the thing you like is the subject. Use gusta with one thing or a verb (Me gusta el café. Me gusta nadar) and gustan with plural things (Me gustan los gatos).",
+      "The pronoun shows who likes it: me, te, le, nos, os, les. Add a mí, a ti, a él… for emphasis or contrast. Agree with también (after a positive) and tampoco (after a negative); disagree with A mí sí / A mí no."
+    ],
+    "table": {
+      "head": ["who", "one thing / verb", "plural things"],
+      "rows": [
+        ["(a mí)", "me gusta", "me gustan"],
+        ["(a ti)", "te gusta", "te gustan"],
+        ["(a él / ella / usted)", "le gusta", "le gustan"],
+        ["(a nosotros)", "nos gusta", "nos gustan"],
+        ["(a vosotros)", "os gusta", "os gustan"],
+        ["(a ellos / ustedes)", "les gusta", "les gustan"]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Te gusta el fútbol? —Sí, me encanta.", "en": "Do you like football? — Yes, I love it." },
+      { "es": "A mi hermana le gustan los gatos.", "en": "My sister likes cats." },
+      { "es": "No nos gusta madrugar.", "en": "We don't like getting up early." },
+      { "es": "—No me gustan las verduras. —A mí sí.", "en": "I don't like vegetables. — I do." }
+    ],
+    "note": "Me encanta is stronger than me gusta, so don't say me encanta mucho."
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Gustos diferentes",
+    "lines": [
+      { "who": "Iris", "es": "¿Te gusta la música latina, Tom?" },
+      { "who": "Tom", "es": "¡Me encanta! Me gusta mucho bailar salsa." },
+      { "who": "Iris", "es": "A mí también. ¿Y te gustan las películas de miedo?" },
+      { "who": "Tom", "es": "No, no me gustan nada." },
+      { "who": "Iris", "es": "A mí tampoco. Prefiero las comedias." },
+      { "who": "Tom", "es": "¿Y el deporte? A mí me gusta el fútbol." },
+      { "who": "Iris", "es": "A mí no. Me gusta más el voleibol. Y a mi novio le encanta el baloncesto." }
+    ],
+    "en": [
+      "Iris: Do you like Latin music, Tom? — Tom: I love it! I really like dancing salsa. — Iris: Me too. And do you like horror films? — Tom: No, I don't like them at all. — Iris: Me neither. I prefer comedies. — Tom: And sport? I like football. — Iris: I don't. I prefer volleyball. And my boyfriend loves basketball."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does Iris's boyfriend love?", "options": ["basketball", "football", "salsa"], "answer": 0 },
+    { "type": "choice", "q": "Me ___ los perros.", "options": ["gustan", "gusta", "gusto"], "answer": 0 },
+    { "type": "gap", "q": "A mi madre ___ gusta cocinar.", "answer": "le" },
+    { "type": "gap", "q": "—No me gusta el café. —A mí ___.", "answer": "tampoco" },
+    { "type": "match", "pairs": [["me encanta", "I love it"], ["también", "too"], ["tampoco", "neither"], ["bailar", "to dance"]] },
+    { "type": "order", "answer": "A mis padres les gusta viajar.", "en": "My parents like travelling." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write 6 sentences about your likes and dislikes: food, music, sport and activities. Include one person from your family.",
+    "checklist": [
+      "I used gusta with singular nouns and verbs, gustan with plurals",
+      "I used me encanta and no me gusta nada",
+      "I used le gusta / le gustan for another person"
+    ],
+    "model": "Me encanta la comida tailandesa. Me gustan mucho los perros. No me gusta nada el frío. Me gusta escuchar música por la noche. A mi hermano le gusta el baloncesto, pero a mí no."
+  },
+  "quiz": [
+    { "type": "gap", "q": "¿Te ___ las fresas?", "answer": "gustan" },
+    { "type": "choice", "q": "\"We like dancing\" =", "options": ["Nos gusta bailar.", "Nos gustan bailar.", "Nosotros gustamos bailar."], "answer": 0 },
+    { "type": "gap", "q": "A ellos ___ gusta el cine.", "answer": "les" },
+    { "type": "choice", "q": "—Me gusta el mar. —A mí ___.", "options": ["también", "tampoco", "nunca"], "answer": 0 },
+    { "type": "order", "answer": "No me gustan nada las películas de miedo.", "en": "I don't like horror films at all." }
+  ]
+}

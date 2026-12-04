@@ -1,0 +1,86 @@
+{
+  "id": "a2-u09-l1",
+  "title": "Gire a la derecha",
+  "goals": [
+    "I can ask for directions politely",
+    "I can understand and give directions with usted commands",
+    "I can use ordinal numbers for streets: la primera, la segunda"
+  ],
+  "vocab": [
+    { "es": "girar", "en": "to turn", "ex": "Gire a la izquierda en el semáforo." },
+    { "es": "a la derecha", "en": "to the right, on the right", "ex": "El banco está a la derecha." },
+    { "es": "a la izquierda", "en": "to the left, on the left", "ex": "Gire a la izquierda." },
+    { "es": "todo recto", "en": "straight on", "ex": "Siga todo recto." },
+    { "es": "seguir", "en": "to carry on, to follow", "ex": "Siga por esta calle." },
+    { "es": "cruzar", "en": "to cross", "ex": "Cruce la plaza." },
+    { "es": "el semáforo", "en": "traffic lights", "ex": "En el semáforo, gire a la derecha." },
+    { "es": "la esquina", "en": "corner", "ex": "La farmacia está en la esquina." },
+    { "es": "la primera calle", "en": "the first street", "ex": "Tome la primera calle a la derecha." },
+    { "es": "la manzana", "en": "block (of houses); apple", "ex": "Está a dos manzanas de aquí." }
+  ],
+  "grammar": {
+    "title": "Usted commands for directions",
+    "explanation": [
+      "To give directions to a stranger, use usted commands. Take the yo form of the present, remove -o and add the \"opposite\" vowel: -ar → -e (girar → gire, cruzar → cruce), -er / -ir → -a (seguir → siga, coger → coja). For ustedes, add -n: giren, sigan.",
+      "Irregular: ir → vaya, ser → sea. Spelling changes keep the sound: cruzar → cruce, llegar → llegue, coger → coja. To ask, use: Perdone, ¿para ir a…? ¿Sabe dónde está…? ¿Está lejos?"
+    ],
+    "table": {
+      "head": ["infinitive", "yo (present)", "usted", "ustedes"],
+      "rows": [
+        ["girar", "giro", "gire", "giren"],
+        ["cruzar", "cruzo", "cruce", "crucen"],
+        ["seguir", "sigo", "siga", "sigan"],
+        ["tomar", "tomo", "tome", "tomen"],
+        ["ir", "voy", "vaya", "vayan"]
+      ]
+    },
+    "examples": [
+      { "es": "Siga todo recto y tome la segunda calle a la izquierda.", "en": "Go straight on and take the second street on the left." },
+      { "es": "Cruce la plaza y gire a la derecha.", "en": "Cross the square and turn right." },
+      { "es": "Perdone, ¿para ir a la estación?", "en": "Excuse me, how do I get to the station?" },
+      { "es": "Está a cinco minutos a pie, a dos manzanas.", "en": "It's five minutes on foot, two blocks away." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Perdone, ¿para ir al museo?",
+    "lines": [
+      { "who": "Turista", "es": "Perdone, ¿sabe dónde está el Museo de Arte Moderno?" },
+      { "who": "Señor", "es": "Sí, claro. No está lejos, a unos diez minutos a pie." },
+      { "who": "Turista", "es": "¿Cómo llego?" },
+      { "who": "Señor", "es": "Mire, siga todo recto por esta calle hasta el semáforo. Allí, gire a la izquierda." },
+      { "who": "Turista", "es": "Hasta el semáforo y a la izquierda…" },
+      { "who": "Señor", "es": "Eso es. Luego cruce el puente y tome la primera calle a la derecha. El museo está al final de la calle, enfrente de una iglesia." },
+      { "who": "Turista", "es": "Muchas gracias. ¿Hay alguna parada de autobús cerca del museo?" },
+      { "who": "Señor", "es": "Sí, justo en la esquina. Vaya tranquilo, es muy fácil." }
+    ],
+    "en": [
+      "Tourist: Excuse me, do you know where the Museum of Modern Art is? — Man: Yes, of course. It's not far, about ten minutes on foot. — Tourist: How do I get there? — Man: Look, go straight on along this street as far as the traffic lights. There, turn left. — Tourist: As far as the lights and left…",
+      "Man: That's it. Then cross the bridge and take the first street on the right. The museum is at the end of the street, opposite a church. — Tourist: Thank you very much. Is there a bus stop near the museum? — Man: Yes, right on the corner. Off you go, it's very easy."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is opposite the museum?", "options": ["a church", "a bridge", "a bus stop"], "answer": 0 },
+    { "type": "choice", "q": "seguir → usted command", "options": ["siga", "sigue", "sega"], "answer": 0 },
+    { "type": "gap", "q": "___ la calle con cuidado. (cruzar, usted)", "answer": "cruce" },
+    { "type": "gap", "q": "En el semáforo, ___ a la derecha. (girar, usted)", "answer": "gire" },
+    { "type": "match", "pairs": [["todo recto", "straight on"], ["la esquina", "corner"], ["el semáforo", "traffic lights"], ["cruzar", "to cross"]] },
+    { "type": "order", "answer": "Tome la segunda calle a la izquierda.", "en": "Take the second street on the left." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Give directions from your home (or your office) to the nearest supermarket, pharmacy or station, as if to a stranger.",
+    "checklist": [
+      "I used at least four usted commands",
+      "I used a la derecha / a la izquierda and todo recto",
+      "I mentioned landmarks (semáforo, esquina, plaza…)"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "___ por esta calle hasta el final. (seguir, usted)", "answer": "siga" },
+    { "type": "choice", "q": "ir → usted command", "options": ["vaya", "va", "ve"], "answer": 0 },
+    { "type": "choice", "q": "\"two blocks away\" =", "options": ["a dos manzanas", "en dos manzanas", "dos esquinas"], "answer": 0 },
+    { "type": "gap", "q": "___ el autobús número 5. (tomar, ustedes)", "answer": "tomen" },
+    { "type": "order", "answer": "Perdone, ¿para ir a la estación?", "en": "Excuse me, how do I get to the station?" }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "a1-u10-l2",
+  "title": "¿Quedamos?",
+  "goals": [
+    "I can invite someone to do something",
+    "I can accept or say no politely, with a reason",
+    "I can agree on a time and place to meet"
+  ],
+  "vocab": [
+    { "es": "quedar", "en": "to meet up, to arrange to meet", "ex": "¿Quedamos el sábado?" },
+    { "es": "¿te apetece…?", "en": "do you fancy…?", "ex": "¿Te apetece ir al cine?" },
+    { "es": "¿quieres…?", "en": "do you want to…?", "ex": "¿Quieres tomar un café?" },
+    { "es": "¡vale!", "en": "OK!, sure!", "ex": "¡Vale! Hasta mañana." },
+    { "es": "¡claro!", "en": "of course!", "ex": "—¿Vienes? —¡Claro!" },
+    { "es": "¡qué pena!", "en": "what a shame!", "ex": "¡Qué pena! No puedo." },
+    { "es": "lo siento", "en": "I'm sorry", "ex": "Lo siento, tengo que trabajar." },
+    { "es": "otro día", "en": "another day", "ex": "¿Lo dejamos para otro día?" },
+    { "es": "tengo que", "en": "I have to", "ex": "Tengo que estudiar." },
+    { "es": "¿dónde quedamos?", "en": "where shall we meet?", "ex": "Vale, ¿y dónde quedamos?" }
+  ],
+  "grammar": {
+    "title": "Inviting, accepting and refusing",
+    "explanation": [
+      "Invite with ¿Quieres + infinitive?, ¿Te apetece + infinitive? or ¿Por qué no + nosotros form? (¿Por qué no vamos a la playa?).",
+      "Accept: ¡Vale! ¡Claro! ¡Me encanta la idea! Refuse politely with an apology and a reason, often tener que + infinitive: Lo siento, no puedo. Tengo que trabajar. ¿Otro día?"
+    ],
+    "table": {
+      "head": ["invite", "accept", "refuse"],
+      "rows": [
+        ["¿Quieres cenar conmigo?", "¡Sí, claro!", "Lo siento, no puedo."],
+        ["¿Te apetece ir al cine?", "¡Vale! ¿A qué hora?", "¡Qué pena! Tengo que estudiar."],
+        ["¿Por qué no vamos a la playa?", "¡Buena idea!", "Hoy no, ¿mejor el domingo?"]
+      ]
+    },
+    "examples": [
+      { "es": "¿Te apetece tomar algo después de clase?", "en": "Do you fancy a drink after class?" },
+      { "es": "Lo siento, el viernes no puedo. Tengo que trabajar.", "en": "Sorry, I can't on Friday. I have to work." },
+      { "es": "—¿Dónde quedamos? —En la puerta del museo.", "en": "Where shall we meet? — At the museum entrance." },
+      { "es": "¿Quedamos a las ocho?", "en": "Shall we meet at eight?" }
+    ],
+    "note": "Vale and apetecer are very common in Spain. In Latin America you'll also hear ¿Te gustaría…? and ¡Dale! / ¡Órale!"
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Mensajes",
+    "lines": [
+      { "who": "Pablo", "es": "Hola, Sofi. ¿Te apetece ir al concierto del sábado?" },
+      { "who": "Sofía", "es": "¡Qué pena! El sábado no puedo, tengo que trabajar. ¿Y el domingo?" },
+      { "who": "Pablo", "es": "El domingo hay una feria de comida en el puerto. ¿Quieres ir?" },
+      { "who": "Sofía", "es": "¡Claro! Me encanta la idea. ¿A qué hora quedamos?" },
+      { "who": "Pablo", "es": "¿A la una? Así comemos allí." },
+      { "who": "Sofía", "es": "Vale. ¿Dónde quedamos?" },
+      { "who": "Pablo", "es": "En la parada de metro del puerto." },
+      { "who": "Sofía", "es": "Perfecto. ¡Hasta el domingo!" }
+    ],
+    "en": [
+      "Pablo: Hi, Sofi. Do you fancy going to the concert on Saturday? — Sofía: What a shame! I can't on Saturday, I have to work. What about Sunday? — Pablo: On Sunday there's a food fair at the harbour. Do you want to go? — Sofía: Of course! I love the idea. What time shall we meet? — Pablo: At one? That way we can have lunch there. — Sofía: OK. Where shall we meet? — Pablo: At the harbour metro stop. — Sofía: Perfect. See you on Sunday!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why can't Sofía go on Saturday?", "options": ["she has to work", "she's ill", "she doesn't like concerts"], "answer": 0 },
+    { "type": "choice", "q": "Which is a polite refusal?", "options": ["Lo siento, no puedo.", "¡Vale!", "¡Claro que sí!"], "answer": 0 },
+    { "type": "gap", "q": "¿Te ___ ir a la playa? (do you fancy)", "answer": "apetece" },
+    { "type": "gap", "q": "No puedo. Tengo ___ estudiar.", "answer": "que" },
+    { "type": "match", "pairs": [["¡vale!", "OK!"], ["¡qué pena!", "what a shame!"], ["lo siento", "I'm sorry"], ["otro día", "another day"]] },
+    { "type": "order", "answer": "¿A qué hora quedamos?", "en": "What time shall we meet?" }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a message exchange: invite a friend to something, they say no with a reason and suggest another day, then you agree on a time and place.",
+    "checklist": [
+      "I used ¿Quieres…? or ¿Te apetece…?",
+      "The refusal has lo siento / qué pena and a reason with tengo que",
+      "We agreed on a time (a las…) and a place (quedamos en…)"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"Shall we meet on Saturday?\" =", "options": ["¿Quedamos el sábado?", "¿Quedas el sábado?", "¿Quedar el sábado?"], "answer": 0 },
+    { "type": "gap", "q": "¿Por qué no ___ al cine? (ir, nosotros)", "answer": "vamos" },
+    { "type": "choice", "q": "You accept an invitation:", "options": ["¡Claro! ¿A qué hora?", "Lo siento, no puedo.", "¡Qué pena!"], "answer": 0 },
+    { "type": "gap", "q": "Lo ___, el viernes trabajo.", "answer": "siento" },
+    { "type": "order", "answer": "¿Quieres tomar un café conmigo?", "en": "Do you want to have a coffee with me?" }
+  ]
+}

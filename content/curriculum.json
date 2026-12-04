@@ -1,0 +1,298 @@
+{
+  "tenses": {
+    "perfect": "a2-u03-l1",
+    "preterite": "a2-u04-l1",
+    "imperfect": "a2-u05-l1",
+    "future": "b1-u01-l1",
+    "conditional": "b1-u02-l1",
+    "subjunctive": "b1-u03-l1",
+    "pluperfect": "b2-u01-l1",
+    "imperfectSubjunctive": "b2-u02-l1",
+    "futurePerfect": "b2-u03-l2",
+    "conditionalPerfect": "c1-u01-l2"
+  },
+  "levels": [
+    {
+      "id": "A1", "name": "Acceso", "status": "full",
+      "summary": "First steps: introduce yourself, talk about family, home, food, daily life and free time.",
+      "grammar": "ser and estar basics, gender and articles, hay, numbers, the time, question words, present tense (regular and common irregular), gustar",
+      "units": [
+        { "id": "a1-u01", "title": "Hola, ¿qué tal?", "summary": "Greetings, introductions and nationalities. Subject pronouns, ser, llamarse.", "lessons": [
+          { "id": "a1-u01-l1", "title": "¡Hola! Saludos y despedidas", "en": "Hello, goodbye, tú and usted" },
+          { "id": "a1-u01-l2", "title": "Me llamo…", "en": "Names, the alphabet, spelling your name" },
+          { "id": "a1-u01-l3", "title": "¿De dónde eres?", "en": "Countries, nationalities, ser + de" } ] },
+        { "id": "a1-u02", "title": "Mi mundo en números", "summary": "Numbers 0–100, age, contact details. Tener.", "lessons": [
+          { "id": "a1-u02-l1", "title": "Del 0 al 20", "en": "Counting and phone numbers" },
+          { "id": "a1-u02-l2", "title": "¿Cuántos años tienes?", "en": "Tener for age" },
+          { "id": "a1-u02-l3", "title": "Del 21 al 100", "en": "Prices, email and phone" } ] },
+        { "id": "a1-u03", "title": "Cosas y lugares", "summary": "Everyday objects and places in town. Gender, plurals, articles, hay.", "lessons": [
+          { "id": "a1-u03-l1", "title": "El, la, los, las", "en": "Noun gender and the definite article" },
+          { "id": "a1-u03-l2", "title": "Un, una, unos, unas", "en": "Indefinite articles and plurals" },
+          { "id": "a1-u03-l3", "title": "¿Qué hay en tu barrio?", "en": "Hay + places in town" } ] },
+        { "id": "a1-u04", "title": "¿Dónde está?", "summary": "Home and location. Estar for location, prepositions of place.", "lessons": [
+          { "id": "a1-u04-l1", "title": "Mi casa", "en": "Rooms and furniture, estar + location" },
+          { "id": "a1-u04-l2", "title": "Cerca, lejos, al lado", "en": "Prepositions of place" },
+          { "id": "a1-u04-l3", "title": "¿Ser o estar?", "en": "What something is vs where it is" } ] },
+        { "id": "a1-u05", "title": "Mi familia", "summary": "Family and describing people. Possessives, adjective agreement, estar + feelings.", "lessons": [
+          { "id": "a1-u05-l1", "title": "Esta es mi familia", "en": "Family members and possessives" },
+          { "id": "a1-u05-l2", "title": "¿Cómo es?", "en": "Describing people, adjective agreement" },
+          { "id": "a1-u05-l3", "title": "¿Cómo estás?", "en": "Moods and states with estar" } ] },
+        { "id": "a1-u06", "title": "Un día normal", "summary": "Times and daily activities. Regular present tense.", "lessons": [
+          { "id": "a1-u06-l1", "title": "¿Qué hora es?", "en": "Telling the time" },
+          { "id": "a1-u06-l2", "title": "Trabajo, como, vivo", "en": "Regular -ar, -er and -ir verbs" },
+          { "id": "a1-u06-l3", "title": "Los lunes y los martes", "en": "Days of the week and frequency" } ] },
+        { "id": "a1-u07", "title": "Voy, hago, quiero", "summary": "Getting around and talking about wants. Common irregular verbs in the present.", "lessons": [
+          { "id": "a1-u07-l1", "title": "Voy, hago, salgo", "en": "ir, hacer, salir, tener and venir" },
+          { "id": "a1-u07-l2", "title": "Quiero, puedo, prefiero", "en": "e→ie and o→ue verbs" },
+          { "id": "a1-u07-l3", "title": "¿Cómo vas al trabajo?", "en": "Transport, ir a + place" } ] },
+        { "id": "a1-u08", "title": "Me gusta", "summary": "Food and preferences. Gustar, quantities and prices.", "lessons": [
+          { "id": "a1-u08-l1", "title": "Me gusta, me gustan", "en": "Likes and dislikes, también and tampoco" },
+          { "id": "a1-u08-l2", "title": "En el mercado", "en": "Food, quantities, ¿cuánto cuesta?" },
+          { "id": "a1-u08-l3", "title": "En el restaurante", "en": "Ordering food" } ] },
+        { "id": "a1-u09", "title": "Preguntas y respuestas", "summary": "Shopping, clothes, weather. Question words, demonstratives.", "lessons": [
+          { "id": "a1-u09-l1", "title": "¿Qué, quién, cuál, dónde?", "en": "Forming questions" },
+          { "id": "a1-u09-l2", "title": "¿Cuánto cuesta esta camisa?", "en": "Clothes, colours, este and ese" },
+          { "id": "a1-u09-l3", "title": "Hace calor", "en": "Weather, months and seasons" } ] },
+        { "id": "a1-u10", "title": "Mi tiempo libre", "summary": "Hobbies and making plans. Brings together all of A1.", "lessons": [
+          { "id": "a1-u10-l1", "title": "¿Qué haces los fines de semana?", "en": "Hobbies and sports" },
+          { "id": "a1-u10-l2", "title": "¿Quedamos?", "en": "Inviting, accepting, saying no politely" },
+          { "id": "a1-u10-l3", "title": "Así soy yo", "en": "Writing a short personal profile" } ] }
+      ]
+    },
+    {
+      "id": "A2", "name": "Plataforma", "status": "full",
+      "summary": "Talk about the past, make plans, compare, give instructions and handle everyday services.",
+      "grammar": "reflexive verbs, ir a + infinitive, present perfect, preterite, imperfect, object pronouns, comparatives, affirmative commands",
+      "units": [
+        { "id": "a2-u01", "title": "Mi día a día", "summary": "Daily routine. Reflexive verbs, estar + gerund.", "lessons": [
+          { "id": "a2-u01-l1", "title": "Me levanto a las siete", "en": "Reflexive verbs" },
+          { "id": "a2-u01-l2", "title": "Primero, luego, después", "en": "Putting a routine in order" },
+          { "id": "a2-u01-l3", "title": "Estoy cocinando", "en": "What's happening right now" } ] },
+        { "id": "a2-u02", "title": "Planes", "summary": "Plans and obligations. Ir a + infinitive, tener que and hay que.", "lessons": [
+          { "id": "a2-u02-l1", "title": "¿Qué vas a hacer el sábado?", "en": "Ir a + infinitive" },
+          { "id": "a2-u02-l2", "title": "Voy a viajar a…", "en": "Travel plans and time expressions" },
+          { "id": "a2-u02-l3", "title": "Tengo que estudiar", "en": "Obligation with tener que and hay que" } ] },
+        { "id": "a2-u03", "title": "¿Qué has hecho hoy?", "summary": "Recent events and experiences. Present perfect.", "lessons": [
+          { "id": "a2-u03-l1", "title": "Hoy he trabajado mucho", "en": "Present perfect, regular participles" },
+          { "id": "a2-u03-l2", "title": "¿Alguna vez has…?", "en": "Experiences, irregular participles" },
+          { "id": "a2-u03-l3", "title": "Ya, todavía no", "en": "What's done and what's still pending" } ] },
+        { "id": "a2-u04", "title": "¿Qué hiciste ayer?", "summary": "Past events. Preterite.", "lessons": [
+          { "id": "a2-u04-l1", "title": "Ayer trabajé hasta tarde", "en": "Regular preterite" },
+          { "id": "a2-u04-l2", "title": "Fui, tuve, hice", "en": "Irregular preterite" },
+          { "id": "a2-u04-l3", "title": "Un viaje inolvidable", "en": "Telling the story of a trip" } ] },
+        { "id": "a2-u05", "title": "Cuando era pequeño", "summary": "Childhood and the past. Imperfect.", "lessons": [
+          { "id": "a2-u05-l1", "title": "Cuando era pequeña…", "en": "Imperfect forms" },
+          { "id": "a2-u05-l2", "title": "Antes y ahora", "en": "Habits then and now" },
+          { "id": "a2-u05-l3", "title": "¿Cómo era?", "en": "Describing people and places in the past" } ] },
+        { "id": "a2-u06", "title": "Contar historias", "summary": "Anecdotes. Preterite vs imperfect, and perfect vs preterite.", "lessons": [
+          { "id": "a2-u06-l1", "title": "Estaba en casa cuando…", "en": "Background and events" },
+          { "id": "a2-u06-l2", "title": "Una anécdota", "en": "Telling a story from beginning to end" },
+          { "id": "a2-u06-l3", "title": "¿Hoy o ayer?", "en": "Present perfect or preterite" } ] },
+        { "id": "a2-u07", "title": "Comparar", "summary": "Cities, products, opinions. Comparatives and superlatives.", "lessons": [
+          { "id": "a2-u07-l1", "title": "Más grande que…", "en": "más / menos… que" },
+          { "id": "a2-u07-l2", "title": "Tan… como, el mejor", "en": "Equality and superlatives" },
+          { "id": "a2-u07-l3", "title": "¿Ciudad o pueblo?", "en": "Giving an opinion" } ] },
+        { "id": "a2-u08", "title": "¿Lo tienes?", "summary": "Gifts and favours. Direct and indirect object pronouns.", "lessons": [
+          { "id": "a2-u08-l1", "title": "Lo compro, la llamo", "en": "Direct object pronouns" },
+          { "id": "a2-u08-l2", "title": "Le doy un regalo", "en": "Indirect object pronouns" },
+          { "id": "a2-u08-l3", "title": "Se lo doy", "en": "Two pronouns together" } ] },
+        { "id": "a2-u09", "title": "¡Gira a la derecha!", "summary": "Directions, instructions, recipes. Affirmative commands.", "lessons": [
+          { "id": "a2-u09-l1", "title": "Gire a la derecha", "en": "Asking for and giving directions" },
+          { "id": "a2-u09-l2", "title": "Abre la ventana, por favor", "en": "Tú commands for requests" },
+          { "id": "a2-u09-l3", "title": "Corte las patatas", "en": "Usted commands in recipes and instructions" } ] },
+        { "id": "a2-u10", "title": "Salud y servicios", "summary": "The doctor, the pharmacy, the hotel. Brings together all of A2.", "lessons": [
+          { "id": "a2-u10-l1", "title": "Me duele la cabeza", "en": "The body and doler" },
+          { "id": "a2-u10-l2", "title": "En la farmacia", "en": "Symptoms and advice" },
+          { "id": "a2-u10-l3", "title": "Hay un problema con la habitación", "en": "Complaining and finding solutions" } ] }
+      ]
+    },
+    {
+      "id": "B1", "name": "Umbral", "status": "outline",
+      "summary": "Talk about the future, give advice, express wishes, feelings and doubts, and handle work situations.",
+      "grammar": "future, conditional, present subjunctive (wishes, emotions, doubt), por vs para, relative pronouns, negative commands",
+      "units": [
+        { "id": "b1-u01", "title": "¿Cómo será el futuro?", "summary": "Future tense.", "lessons": [
+          { "id": "b1-u01-l1", "title": "Predicciones", "en": "Predictions with the future tense" },
+          { "id": "b1-u01-l2", "title": "Promesas y planes", "en": "Promises and plans" },
+          { "id": "b1-u01-l3", "title": "Si tengo tiempo, iré", "en": "Real conditions" } ] },
+        { "id": "b1-u02", "title": "Me gustaría…", "summary": "Conditional.", "lessons": [
+          { "id": "b1-u02-l1", "title": "Deseos con condicional", "en": "Wishes with the conditional" },
+          { "id": "b1-u02-l2", "title": "Yo en tu lugar…", "en": "Giving advice" },
+          { "id": "b1-u02-l3", "title": "¿Podrías ayudarme?", "en": "Polite requests" } ] },
+        { "id": "b1-u03", "title": "Quiero que vengas", "summary": "Present subjunctive for wishes.", "lessons": [
+          { "id": "b1-u03-l1", "title": "Formas del subjuntivo", "en": "Present subjunctive forms" },
+          { "id": "b1-u03-l2", "title": "Querer que, pedir que", "en": "Wanting and asking others to do things" },
+          { "id": "b1-u03-l3", "title": "Ojalá", "en": "Hopes and good wishes" } ] },
+        { "id": "b1-u04", "title": "Me alegra que…", "summary": "Subjunctive for emotions and value judgements.", "lessons": [
+          { "id": "b1-u04-l1", "title": "Emociones", "en": "Reacting with emotion" },
+          { "id": "b1-u04-l2", "title": "Me molesta que…", "en": "Complaints" },
+          { "id": "b1-u04-l3", "title": "Es importante que…", "en": "Value judgements" } ] },
+        { "id": "b1-u05", "title": "No creo que…", "summary": "Subjunctive for doubt; agreeing and disagreeing.", "lessons": [
+          { "id": "b1-u05-l1", "title": "Creer y no creer", "en": "Opinion and doubt" },
+          { "id": "b1-u05-l2", "title": "Quizás y tal vez", "en": "Possibility" },
+          { "id": "b1-u05-l3", "title": "Expresar acuerdo y desacuerdo", "en": "Agreeing and disagreeing" } ] },
+        { "id": "b1-u06", "title": "¿Por o para?", "summary": "Por vs para.", "lessons": [
+          { "id": "b1-u06-l1", "title": "Para: finalidad y destino", "en": "Purpose and destination" },
+          { "id": "b1-u06-l2", "title": "Por: causa, medio, lugar", "en": "Cause, means and place" },
+          { "id": "b1-u06-l3", "title": "Viajes y plazos", "en": "Travel and deadlines" } ] },
+        { "id": "b1-u07", "title": "La persona que…", "summary": "Relative pronouns.", "lessons": [
+          { "id": "b1-u07-l1", "title": "Que, quien, donde", "en": "Relative pronouns" },
+          { "id": "b1-u07-l2", "title": "Lo que", "en": "What, the thing that" },
+          { "id": "b1-u07-l3", "title": "Busco un piso que tenga…", "en": "Relative clauses with the subjunctive" } ] },
+        { "id": "b1-u08", "title": "¡No lo hagas!", "summary": "Negative commands.", "lessons": [
+          { "id": "b1-u08-l1", "title": "Mandatos negativos", "en": "Negative commands" },
+          { "id": "b1-u08-l2", "title": "Normas y prohibiciones", "en": "Rules and prohibitions" },
+          { "id": "b1-u08-l3", "title": "Consejos con pronombres", "en": "Advice with pronouns" } ] },
+        { "id": "b1-u09", "title": "El mundo laboral", "summary": "Work and formal writing.", "lessons": [
+          { "id": "b1-u09-l1", "title": "El currículum", "en": "The CV" },
+          { "id": "b1-u09-l2", "title": "La entrevista de trabajo", "en": "The job interview" },
+          { "id": "b1-u09-l3", "title": "Un correo formal", "en": "A formal email" } ] },
+        { "id": "b1-u10", "title": "Noticias y opiniones", "summary": "News and opinions. Brings together all of B1.", "lessons": [
+          { "id": "b1-u10-l1", "title": "Leer una noticia", "en": "Reading a news item" },
+          { "id": "b1-u10-l2", "title": "Contar lo que ha pasado", "en": "Reporting what happened" },
+          { "id": "b1-u10-l3", "title": "Mi opinión sobre…", "en": "Giving your opinion" } ] }
+      ]
+    },
+    {
+      "id": "B2", "name": "Avanzado", "status": "outline",
+      "summary": "Argue a point of view, talk about hypothetical situations, report what others said and follow the news.",
+      "grammar": "pluperfect, imperfect subjunctive, si clauses (types 1–2), passive voice, reported speech, connectors for arguing an opinion",
+      "units": [
+        { "id": "b2-u01", "title": "Ya había pasado", "summary": "Pluperfect.", "lessons": [
+          { "id": "b2-u01-l1", "title": "El pluscuamperfecto", "en": "The pluperfect" },
+          { "id": "b2-u01-l2", "title": "Antes de aquel día", "en": "Events before other events" },
+          { "id": "b2-u01-l3", "title": "Contar un recuerdo", "en": "Telling a memory" } ] },
+        { "id": "b2-u02", "title": "Me pidió que…", "summary": "Imperfect subjunctive.", "lessons": [
+          { "id": "b2-u02-l1", "title": "Formas del imperfecto de subjuntivo", "en": "Imperfect subjunctive forms" },
+          { "id": "b2-u02-l2", "title": "Quería que, era necesario que", "en": "Wishes and needs in the past" },
+          { "id": "b2-u02-l3", "title": "Consejos en pasado", "en": "Past advice" } ] },
+        { "id": "b2-u03", "title": "Si pudiera…", "summary": "Hypothetical si clauses; conjecture.", "lessons": [
+          { "id": "b2-u03-l1", "title": "Si tuviera dinero…", "en": "Unreal present conditions" },
+          { "id": "b2-u03-l2", "title": "Situaciones hipotéticas", "en": "Hypotheses and conjecture" },
+          { "id": "b2-u03-l3", "title": "Como si…", "en": "As if" } ] },
+        { "id": "b2-u04", "title": "Dijo que…", "summary": "Reported speech.", "lessons": [
+          { "id": "b2-u04-l1", "title": "Dice que / dijo que", "en": "Reporting statements" },
+          { "id": "b2-u04-l2", "title": "Me preguntó si…", "en": "Reporting questions" },
+          { "id": "b2-u04-l3", "title": "Transmitir un mensaje", "en": "Passing on a message" } ] },
+        { "id": "b2-u05", "title": "Fue construido en…", "summary": "Passive voice.", "lessons": [
+          { "id": "b2-u05-l1", "title": "La pasiva con ser", "en": "The passive with ser" },
+          { "id": "b2-u05-l2", "title": "Se venden pisos", "en": "The passive with se" },
+          { "id": "b2-u05-l3", "title": "El lenguaje de las noticias", "en": "The language of the news" } ] },
+        { "id": "b2-u06", "title": "Argumentar", "summary": "Connectors for arguing an opinion.", "lessons": [
+          { "id": "b2-u06-l1", "title": "Ordenar ideas", "en": "En primer lugar, además" },
+          { "id": "b2-u06-l2", "title": "Contrastar", "en": "Sin embargo, aunque" },
+          { "id": "b2-u06-l3", "title": "Concluir", "en": "Por lo tanto, en definitiva" } ] },
+        { "id": "b2-u07", "title": "El medio ambiente", "summary": "Environmental problems and proposals.", "lessons": [
+          { "id": "b2-u07-l1", "title": "Problemas", "en": "Problems" },
+          { "id": "b2-u07-l2", "title": "Propuestas", "en": "Proposals" },
+          { "id": "b2-u07-l3", "title": "Un debate", "en": "A debate" } ] },
+        { "id": "b2-u08", "title": "Tecnología y vida", "summary": "Technology and society.", "lessons": [
+          { "id": "b2-u08-l1", "title": "Redes sociales", "en": "Social media" },
+          { "id": "b2-u08-l2", "title": "Ventajas e inconvenientes", "en": "Pros and cons" },
+          { "id": "b2-u08-l3", "title": "El futuro del trabajo", "en": "The future of work" } ] },
+        { "id": "b2-u09", "title": "Estudios y carrera", "summary": "Education and careers.", "lessons": [
+          { "id": "b2-u09-l1", "title": "Sistemas educativos", "en": "Education systems" },
+          { "id": "b2-u09-l2", "title": "Una carta de motivación", "en": "A cover letter" },
+          { "id": "b2-u09-l3", "title": "Hablar en público", "en": "Public speaking" } ] },
+        { "id": "b2-u10", "title": "Cultura y ocio", "summary": "Culture and leisure. Brings together all of B2.", "lessons": [
+          { "id": "b2-u10-l1", "title": "Escribir una reseña", "en": "Writing a review" },
+          { "id": "b2-u10-l2", "title": "Cine y series", "en": "Film and TV" },
+          { "id": "b2-u10-l3", "title": "Tradiciones", "en": "Traditions" } ] }
+      ]
+    },
+    {
+      "id": "C1", "name": "Dominio operativo eficaz", "status": "outline",
+      "summary": "Express yourself fluently and precisely in social, academic and professional settings.",
+      "grammar": "pluperfect subjunctive and si clauses (type 3), advanced subjunctive (concessive, time, purpose, condition), formal vs informal register, idioms, academic and professional writing",
+      "units": [
+        { "id": "c1-u01", "title": "Si lo hubiera sabido", "summary": "Pluperfect subjunctive and unreal past conditions.", "lessons": [
+          { "id": "c1-u01-l1", "title": "El pluscuamperfecto de subjuntivo", "en": "Pluperfect subjunctive" },
+          { "id": "c1-u01-l2", "title": "Condicionales irreales del pasado", "en": "Unreal past conditions" },
+          { "id": "c1-u01-l3", "title": "Ojalá hubiera…", "en": "Regrets" } ] },
+        { "id": "c1-u02", "title": "Subjuntivo avanzado", "summary": "Concessive, time, purpose and condition clauses.", "lessons": [
+          { "id": "c1-u02-l1", "title": "Aunque + indicativo o subjuntivo", "en": "Concession" },
+          { "id": "c1-u02-l2", "title": "En cuanto, a fin de que", "en": "Time and purpose" },
+          { "id": "c1-u02-l3", "title": "A menos que, con tal de que", "en": "Conditions" } ] },
+        { "id": "c1-u03", "title": "Registro", "summary": "Formal and informal register.", "lessons": [
+          { "id": "c1-u03-l1", "title": "Tú, usted y vos", "en": "Forms of address" },
+          { "id": "c1-u03-l2", "title": "Cartas formales e informales", "en": "Formal and informal letters" },
+          { "id": "c1-u03-l3", "title": "Suavizar y matizar", "en": "Softening and nuancing" } ] },
+        { "id": "c1-u04", "title": "Expresiones idiomáticas", "summary": "Idioms.", "lessons": [
+          { "id": "c1-u04-l1", "title": "El cuerpo", "en": "Body idioms" },
+          { "id": "c1-u04-l2", "title": "Los animales", "en": "Animal idioms" },
+          { "id": "c1-u04-l3", "title": "La comida", "en": "Food idioms" } ] },
+        { "id": "c1-u05", "title": "Escritura académica", "summary": "Academic writing.", "lessons": [
+          { "id": "c1-u05-l1", "title": "Estructura del ensayo", "en": "Essay structure" },
+          { "id": "c1-u05-l2", "title": "Citar y parafrasear", "en": "Quoting and paraphrasing" },
+          { "id": "c1-u05-l3", "title": "Conclusiones sólidas", "en": "Strong conclusions" } ] },
+        { "id": "c1-u06", "title": "El mundo profesional", "summary": "Professional communication.", "lessons": [
+          { "id": "c1-u06-l1", "title": "El informe", "en": "Reports" },
+          { "id": "c1-u06-l2", "title": "Reuniones y negociación", "en": "Meetings and negotiation" },
+          { "id": "c1-u06-l3", "title": "Presentaciones", "en": "Presentations" } ] },
+        { "id": "c1-u07", "title": "Debatir", "summary": "Debating.", "lessons": [
+          { "id": "c1-u07-l1", "title": "Conceder y refutar", "en": "Conceding and refuting" },
+          { "id": "c1-u07-l2", "title": "Opiniones matizadas", "en": "Nuanced opinions" },
+          { "id": "c1-u07-l3", "title": "Moderar un debate", "en": "Chairing a debate" } ] },
+        { "id": "c1-u08", "title": "Ciencia y salud", "summary": "Science and health.", "lessons": [
+          { "id": "c1-u08-l1", "title": "Divulgación científica", "en": "Popular science" },
+          { "id": "c1-u08-l2", "title": "Hábitos y bienestar", "en": "Habits and wellbeing" },
+          { "id": "c1-u08-l3", "title": "Ética e innovación", "en": "Ethics and innovation" } ] },
+        { "id": "c1-u09", "title": "Economía y sociedad", "summary": "Economy and society.", "lessons": [
+          { "id": "c1-u09-l1", "title": "Consumo", "en": "Consumption" },
+          { "id": "c1-u09-l2", "title": "Desigualdad", "en": "Inequality" },
+          { "id": "c1-u09-l3", "title": "Políticas públicas", "en": "Public policy" } ] },
+        { "id": "c1-u10", "title": "Arte y literatura", "summary": "Art and literature. Brings together all of C1.", "lessons": [
+          { "id": "c1-u10-l1", "title": "La crítica", "en": "Criticism" },
+          { "id": "c1-u10-l2", "title": "Movimientos artísticos", "en": "Art movements" },
+          { "id": "c1-u10-l3", "title": "Comentar un texto", "en": "Commenting on a text" } ] }
+      ]
+    },
+    {
+      "id": "C2", "name": "Maestría", "status": "outline",
+      "summary": "Master style, nuance and the varieties of Spanish, from literary to colloquial.",
+      "grammar": "style and nuance, regional varieties, literary and colloquial Spanish, precise expression",
+      "units": [
+        { "id": "c2-u01", "title": "Estilo", "summary": "Style.", "lessons": [
+          { "id": "c2-u01-l1", "title": "Precisión léxica", "en": "Lexical precision" },
+          { "id": "c2-u01-l2", "title": "Nominalización", "en": "Nominalisation" },
+          { "id": "c2-u01-l3", "title": "Orden y ritmo de la frase", "en": "Word order and rhythm" } ] },
+        { "id": "c2-u02", "title": "Matices del subjuntivo", "summary": "Nuances of the subjunctive.", "lessons": [
+          { "id": "c2-u02-l1", "title": "Indicativo o subjuntivo: cambios de sentido", "en": "Mood and meaning" },
+          { "id": "c2-u02-l2", "title": "El hecho de que…", "en": "The fact that…" },
+          { "id": "c2-u02-l3", "title": "El futuro de subjuntivo en textos legales", "en": "The future subjunctive in legal texts" } ] },
+        { "id": "c2-u03", "title": "Variedades del español", "summary": "Regional varieties.", "lessons": [
+          { "id": "c2-u03-l1", "title": "España y América", "en": "Spain and Latin America" },
+          { "id": "c2-u03-l2", "title": "El voseo", "en": "Voseo" },
+          { "id": "c2-u03-l3", "title": "Caribe, Andes y Río de la Plata", "en": "Regional features" } ] },
+        { "id": "c2-u04", "title": "Lengua coloquial", "summary": "Colloquial Spanish.", "lessons": [
+          { "id": "c2-u04-l1", "title": "Muletillas y marcadores", "en": "Fillers and markers" },
+          { "id": "c2-u04-l2", "title": "Jerga juvenil", "en": "Youth slang" },
+          { "id": "c2-u04-l3", "title": "Ironía y atenuación", "en": "Irony and hedging" } ] },
+        { "id": "c2-u05", "title": "Lengua literaria", "summary": "Literary Spanish.", "lessons": [
+          { "id": "c2-u05-l1", "title": "Figuras retóricas", "en": "Rhetorical figures" },
+          { "id": "c2-u05-l2", "title": "Narrativa", "en": "Narrative" },
+          { "id": "c2-u05-l3", "title": "Poesía", "en": "Poetry" } ] },
+        { "id": "c2-u06", "title": "Humor y doble sentido", "summary": "Humour and double meanings.", "lessons": [
+          { "id": "c2-u06-l1", "title": "Juegos de palabras", "en": "Wordplay" },
+          { "id": "c2-u06-l2", "title": "Refranes", "en": "Proverbs" },
+          { "id": "c2-u06-l3", "title": "El humor según el país", "en": "Humour across countries" } ] },
+        { "id": "c2-u07", "title": "Expresión precisa", "summary": "Precise expression.", "lessons": [
+          { "id": "c2-u07-l1", "title": "Marcadores discursivos", "en": "Discourse markers" },
+          { "id": "c2-u07-l2", "title": "Conectores formales", "en": "Formal connectors" },
+          { "id": "c2-u07-l3", "title": "Matizar sin ambigüedad", "en": "Nuance without ambiguity" } ] },
+        { "id": "c2-u08", "title": "Textos jurídicos y administrativos", "summary": "Legal and administrative texts.", "lessons": [
+          { "id": "c2-u08-l1", "title": "Contratos", "en": "Contracts" },
+          { "id": "c2-u08-l2", "title": "Reclamaciones", "en": "Formal complaints" },
+          { "id": "c2-u08-l3", "title": "Lenguaje claro", "en": "Plain language" } ] },
+        { "id": "c2-u09", "title": "Periodismo y opinión", "summary": "Journalism and opinion.", "lessons": [
+          { "id": "c2-u09-l1", "title": "La columna", "en": "The column" },
+          { "id": "c2-u09-l2", "title": "El editorial", "en": "The editorial" },
+          { "id": "c2-u09-l3", "title": "Réplica y contrarréplica", "en": "Reply and rejoinder" } ] },
+        { "id": "c2-u10", "title": "Mediación", "summary": "Mediation. Brings together all of C2.", "lessons": [
+          { "id": "c2-u10-l1", "title": "Resumir", "en": "Summarising" },
+          { "id": "c2-u10-l2", "title": "Reformular para otro público", "en": "Rewording for another audience" },
+          { "id": "c2-u10-l3", "title": "Traducir con matices", "en": "Translating with nuance" } ] }
+      ]
+    }
+  ]
+}

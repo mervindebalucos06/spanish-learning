@@ -150,6 +150,7 @@ a { color: var(--primary); }
 /* Each section has its own colour, shown on its icon tile */
 .nav a { --tint: var(--primary); }
 .nav a[data-route=""]           { --tint: #7c4dff; }
+.nav a[data-route="course"]     { --tint: #c026d3; }
 .nav a[data-route="flashcards"] { --tint: #f2711c; }
 .nav a[data-route="verbs"]      { --tint: #16a34a; }
 .nav a[data-route="vocab"]      { --tint: #2f7cf6; }
