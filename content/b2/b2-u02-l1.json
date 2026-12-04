@@ -1,0 +1,89 @@
+{
+  "id": "b2-u02-l1",
+  "title": "Formas del imperfecto de subjuntivo",
+  "goals": [
+    "I can form the imperfect subjunctive from the preterite",
+    "I can recognise both endings: -ra and -se",
+    "I can use it after a past verb that requires the subjunctive"
+  ],
+  "vocab": [
+    { "es": "fuera", "en": "were, went (ser / ir)", "ex": "Quería que fuera a la fiesta." },
+    { "es": "tuviera", "en": "had (tener)", "ex": "Ojalá tuviera más tiempo." },
+    { "es": "hiciera", "en": "did, made (hacer)", "ex": "Me pidió que hiciera la cena." },
+    { "es": "pudiera", "en": "could (poder)", "ex": "Esperaba que pudiera venir." },
+    { "es": "dijera", "en": "said, told (decir)", "ex": "Le pedí que me dijera la verdad." },
+    { "es": "estuviera", "en": "were (estar)", "ex": "No creía que estuviera tan lejos." },
+    { "es": "supiera", "en": "knew (saber)", "ex": "No quería que nadie lo supiera." },
+    { "es": "hubiera", "en": "there were (haber)", "ex": "Me sorprendió que hubiera tanta gente." },
+    { "es": "viniera", "en": "came (venir)", "ex": "Le dije que viniera pronto." },
+    { "es": "diera", "en": "gave (dar)", "ex": "Le pedí que me diera su número." }
+  ],
+  "grammar": {
+    "title": "The imperfect subjunctive: forms",
+    "explanation": [
+      "Take the ellos form of the preterite, remove -ron and add -ra, -ras, -ra, -ramos, -rais, -ran. hablaron → hablara; comieron → comiera; tuvieron → tuviera; fueron → fuera; dijeron → dijera. The nosotros form has an accent: habláramos, tuviéramos.",
+      "Every irregularity in the preterite carries over: pidieron → pidiera, durmieron → durmiera, leyeron → leyera, estuvieron → estuviera, hubo / hubieron → hubiera.",
+      "There's a second form with -se (hablase, tuviese, fuese). It means exactly the same and is common in Spain, especially in writing. You only need to recognise it. This tense now unlocks in the Verbs drills."
+    ],
+    "table": {
+      "head": ["person", "hablar", "comer", "tener", "ser / ir"],
+      "rows": [
+        ["yo", "hablara", "comiera", "tuviera", "fuera"],
+        ["tú", "hablaras", "comieras", "tuvieras", "fueras"],
+        ["él / ella / usted", "hablara", "comiera", "tuviera", "fuera"],
+        ["nosotros", "habláramos", "comiéramos", "tuviéramos", "fuéramos"],
+        ["vosotros", "hablarais", "comierais", "tuvierais", "fuerais"],
+        ["ellos / ustedes", "hablaran", "comieran", "tuvieran", "fueran"]
+      ]
+    },
+    "examples": [
+      { "es": "Mis padres querían que estudiara Derecho.", "en": "My parents wanted me to study Law." },
+      { "es": "El profesor nos pidió que leyéramos el capítulo.", "en": "The teacher asked us to read the chapter." },
+      { "es": "Me sorprendió que no hubiera nadie en la calle.", "en": "I was surprised there was nobody in the street." },
+      { "es": "Era importante que todos supieran la verdad.", "en": "It was important that everyone knew the truth." }
+    ],
+    "note": "Rule of thumb: if the main verb is in the present, use the present subjunctive (Quiero que vengas). If it's in the past or conditional, use the imperfect subjunctive (Quería que vinieras)."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Lo que esperaban de mí",
+    "body": [
+      "Cuando era adolescente, todo el mundo tenía planes para mí. Mi padre, que era médico, quería que yo también estudiara Medicina. Mi madre prefería que fuera abogada, porque decía que era una profesión más tranquila. Mi abuela solo quería que me casara pronto y que tuviera muchos hijos.",
+      "Los profesores también opinaban. Mi tutora me aconsejó que hiciera Ciencias porque sacaba buenas notas en Matemáticas. El profesor de Música, en cambio, me pidió que no dejara el piano.",
+      "Nadie me preguntaba qué quería yo. Y yo tampoco lo sabía. Lo único que sabía era que me gustaba dibujar y que podía pasar horas haciéndolo.",
+      "A los dieciocho, les dije a mis padres que quería estudiar Bellas Artes. No les gustó que eligiera una carrera «sin futuro», y mi padre me pidió que lo pensara mejor. Pero lo tenía claro.",
+      "Hoy soy ilustradora y vivo de mi trabajo. Mis padres tienen mis libros en el salón y se los enseñan a todas las visitas. Me habría gustado que alguien me dijera entonces que todo iba a salir bien."
+    ],
+    "en": [
+      "When I was a teenager, everyone had plans for me. My father, who was a doctor, wanted me to study Medicine too. My mother preferred me to be a lawyer, because she said it was a calmer profession. My grandmother just wanted me to get married early and have lots of children.",
+      "Teachers had their opinions too. My form tutor advised me to do Sciences because I got good marks in Maths. The Music teacher, on the other hand, asked me not to give up the piano.",
+      "Nobody asked me what I wanted. And I didn't know either. The only thing I knew was that I liked drawing and could spend hours doing it.",
+      "At eighteen, I told my parents I wanted to study Fine Arts. They didn't like me choosing a degree \"with no future\", and my father asked me to think it over. But I was sure.",
+      "Today I'm an illustrator and I make a living from my work. My parents have my books in the living room and show them to every visitor. I'd have liked someone to tell me back then that everything was going to turn out fine."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What did the writer's grandmother want?", "options": ["for her to marry young and have children", "for her to study Medicine", "for her to keep playing the piano"], "answer": 0 },
+    { "type": "choice", "q": "tener → yo, imperfect subjunctive", "options": ["tuviera", "teniera", "tenga"], "answer": 0 },
+    { "type": "gap", "q": "Mi madre quería que (yo) ___ abogada. (ser)", "answer": ["fuera", "fuese"] },
+    { "type": "gap", "q": "Nos pidió que ___ el capítulo. (leer, nosotros)", "answer": ["leyéramos", "leyésemos"] },
+    { "type": "match", "pairs": [["decir", "dijera"], ["poder", "pudiera"], ["pedir", "pidiera"], ["dormir", "durmiera"]] },
+    { "type": "order", "answer": "Mis padres querían que estudiara Medicina.", "en": "My parents wanted me to study Medicine." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write about what other people expected of you when you were younger (150–180 words): family, teachers, friends. Did you do what they wanted?",
+    "checklist": [
+      "I used querer que, pedir que, aconsejar que and preferir que in the past + imperfect subjunctive",
+      "I used at least five irregular forms (fuera, tuviera, hiciera…)",
+      "I compared the past with the present"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "hacer → ellos, imperfect subjunctive", "options": ["hicieran", "hacieran", "hagan"], "answer": 0 },
+    { "type": "gap", "q": "Me sorprendió que no ___ nadie. (haber)", "answer": ["hubiera", "hubiese"] },
+    { "type": "choice", "q": "Quiero que vengas. → (past) Quería que ___.", "options": ["vinieras", "vengas", "venías"], "answer": 0 },
+    { "type": "gap", "q": "Le pedí que me ___ la verdad. (decir, él)", "answer": ["dijera", "dijese"] },
+    { "type": "order", "answer": "Era importante que todos lo supieran.", "en": "It was important that everyone knew." }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "b2-u02-l2",
+  "title": "Quería que, era necesario que",
+  "goals": [
+    "I can express wishes, feelings and judgements about the past",
+    "I can apply the sequence of tenses: past main verb → imperfect subjunctive",
+    "I can talk about rules and expectations at work or school in the past"
+  ],
+  "vocab": [
+    { "es": "era necesario que", "en": "it was necessary that", "ex": "Era necesario que llegáramos a las ocho." },
+    { "es": "no me parecía bien que", "en": "I didn't think it was right that", "ex": "No me parecía bien que trabajaran gratis." },
+    { "es": "me molestaba que", "en": "it bothered me that", "ex": "Me molestaba que me llamaran de noche." },
+    { "es": "exigir", "en": "to demand, to require", "ex": "El jefe exigía que fuéramos puntuales." },
+    { "es": "estricto", "en": "strict", "ex": "El colegio era muy estricto." },
+    { "es": "el uniforme", "en": "uniform", "ex": "Era obligatorio que lleváramos uniforme." },
+    { "es": "dejar", "en": "to let, to allow", "ex": "Mis padres no me dejaban que saliera." },
+    { "es": "la disciplina", "en": "discipline", "ex": "Había mucha disciplina." },
+    { "es": "las prácticas en empresa", "en": "work placement", "ex": "Hice las prácticas en una empresa de software." },
+    { "es": "el becario", "en": "intern", "ex": "Los becarios no cobraban nada." }
+  ],
+  "grammar": {
+    "title": "Sequence of tenses",
+    "explanation": [
+      "Any structure that needs the subjunctive in the present needs the imperfect subjunctive when the main verb is in the past (preterite, imperfect, pluperfect) or the conditional: Es necesario que vengas → Era necesario que vinieras. Me molesta que llegues tarde → Me molestaba que llegaras tarde.",
+      "This includes wishes (quería que), requests (me pidió que), emotions (me alegró que), judgements (era importante que), doubt (no creía que), purpose (para que) and permission (no me dejaban que…, also no me dejaban salir).",
+      "If the main verb is in the present perfect, both are possible depending on the time of the second action: Me ha pedido que venga mañana / Me ha pedido que viniera ayer."
+    ],
+    "table": {
+      "head": ["present", "past"],
+      "rows": [
+        ["Quiero que estudies.", "Quería que estudiaras."],
+        ["Es necesario que lleguemos pronto.", "Era necesario que llegáramos pronto."],
+        ["Me alegra que estés aquí.", "Me alegró que estuvieras allí."],
+        ["No creo que sea verdad.", "No creía que fuera verdad."],
+        ["Te lo explico para que lo entiendas.", "Te lo expliqué para que lo entendieras."]
+      ]
+    },
+    "examples": [
+      { "es": "En mi primer trabajo exigían que lleváramos traje.", "en": "In my first job they required us to wear a suit." },
+      { "es": "Me molestaba que los becarios no cobraran nada.", "en": "It bothered me that the interns weren't paid anything." },
+      { "es": "Mis padres no me dejaban que volviera después de las once.", "en": "My parents didn't let me come back after eleven." },
+      { "es": "Te lo dije para que no te preocuparas.", "en": "I told you so that you wouldn't worry." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Mi primer trabajo",
+    "lines": [
+      { "who": "Rosa", "es": "¿Te acuerdas de tu primer trabajo?" },
+      { "who": "Javier", "es": "¡Cómo olvidarlo! Fue en un banco, en los noventa. Era obligatorio que los hombres lleváramos traje y corbata, incluso en agosto." },
+      { "who": "Rosa", "es": "¿Con el calor de Sevilla?" },
+      { "who": "Javier", "es": "Sí. Y el director exigía que estuviéramos en la oficina a las ocho en punto. Si llegabas un minuto tarde, te miraba muy serio, como a un criminal." },
+      { "who": "Rosa", "es": "Pues yo empecé como becaria en una agencia de publicidad. Lo que más me molestaba era que no nos pagaran nada." },
+      { "who": "Javier", "es": "¿Nada de nada?" },
+      { "who": "Rosa", "es": "Nada. Nos decían que era necesario que aprendiéramos y que el dinero vendría después. Y me parecía increíble que trabajáramos hasta las nueve de la noche." },
+      { "who": "Javier", "es": "¿Y por qué te quedaste?" },
+      { "who": "Rosa", "es": "Porque mi jefa era fantástica. Me pedía que presentara mis ideas a los clientes, aunque era la más joven. Me alegró mucho que al final me ofrecieran un contrato." },
+      { "who": "Javier", "es": "Bueno, por lo menos hoy los becarios cobran algo." }
+    ],
+    "en": [
+      "Rosa: Do you remember your first job? — Javier: How could I forget! It was in a bank, in the nineties. Men had to wear a suit and tie, even in August. — Rosa: In the Seville heat? — Javier: Yes. And the manager demanded that we were in the office at eight on the dot. If you arrived a minute late, he gave you a very stern look, as if you were a criminal. — Rosa: Well, I started as an intern at an advertising agency. What bothered me most was that they didn't pay us anything.",
+      "Javier: Nothing at all? — Rosa: Nothing. They told us it was necessary for us to learn and that the money would come later. And I found it incredible that we worked until nine at night. — Javier: So why did you stay? — Rosa: Because my boss was fantastic. She asked me to present my ideas to clients, even though I was the youngest. I was really pleased when they finally offered me a contract. — Javier: Well, at least interns get paid something nowadays."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why did Rosa stay at the agency?", "options": ["her boss was fantastic", "the pay was good", "the hours were short"], "answer": 0 },
+    { "type": "choice", "q": "Me molestaba que mis vecinos ___ ruido.", "options": ["hicieran", "hagan", "hacían"], "answer": 0 },
+    { "type": "gap", "q": "Era necesario que (nosotros) ___ pronto. (llegar)", "answer": ["llegáramos", "llegásemos"] },
+    { "type": "gap", "q": "Te lo expliqué para que lo ___. (entender, tú)", "answer": ["entendieras", "entendieses"] },
+    { "type": "match", "pairs": [["Quiero que vengas.", "Quería que vinieras."], ["Es importante que lo sepas.", "Era importante que lo supieras."], ["No creo que sea así.", "No creía que fuera así."], ["Me pide que espere.", "Me pidió que esperara."]] },
+    { "type": "order", "answer": "Mis padres no me dejaban salir por la noche.", "en": "My parents didn't let me go out at night." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Describe the rules and expectations at your old school or first job: what was compulsory, what bothered you, what you liked.",
+    "checklist": [
+      "I used at least three impersonal expressions in the past (era obligatorio / necesario / importante que…)",
+      "I used me molestaba que or me parecía increíble que",
+      "Every subjunctive after a past verb was in the imperfect subjunctive"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "No creía que el examen ___ tan difícil.", "options": ["fuera", "sea", "era"], "answer": 0 },
+    { "type": "gap", "q": "El jefe exigía que ___ puntuales. (ser, nosotros)", "answer": ["fuéramos", "fuésemos"] },
+    { "type": "gap", "q": "Me alegró que me ___ un contrato. (ofrecer, ellos)", "answer": ["ofrecieran", "ofreciesen"] },
+    { "type": "choice", "q": "Me ha pedido que ___ mañana.", "options": ["venga", "vengo", "vine"], "answer": 0 },
+    { "type": "order", "answer": "Era obligatorio que lleváramos uniforme.", "en": "We had to wear a uniform." }
+  ]
+}

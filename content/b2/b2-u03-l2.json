@@ -1,0 +1,89 @@
+{
+  "id": "b2-u03-l2",
+  "title": "Situaciones hipotéticas",
+  "goals": [
+    "I can make guesses about the present and the past with the future and conditional",
+    "I can form and use the future perfect (habrá llegado)",
+    "I can speculate with deber de, a lo mejor and puede que"
+  ],
+  "vocab": [
+    { "es": "habrá llegado", "en": "he / she must have arrived", "ex": "Ya habrá llegado a casa." },
+    { "es": "estaría", "en": "he / she was probably", "ex": "No contestó; estaría durmiendo." },
+    { "es": "deber de", "en": "must (supposition)", "ex": "Debe de tener unos cuarenta años." },
+    { "es": "suponer", "en": "to suppose", "ex": "Supongo que se habrá olvidado." },
+    { "es": "la hipótesis", "en": "hypothesis", "ex": "Tengo varias hipótesis." },
+    { "es": "el misterio", "en": "mystery", "ex": "Es un misterio sin resolver." },
+    { "es": "las huellas", "en": "footprints; fingerprints", "ex": "Había huellas en la nieve." },
+    { "es": "desaparecer", "en": "to disappear", "ex": "El cuadro desapareció del museo." },
+    { "es": "el testigo", "en": "witness", "ex": "Un testigo vio a un hombre alto." },
+    { "es": "sospechar", "en": "to suspect", "ex": "La policía sospecha del vigilante." }
+  ],
+  "grammar": {
+    "title": "Conjecture: future, future perfect and conditional",
+    "explanation": [
+      "Spanish uses tenses to show a guess. Future = guess about the present: Estará en casa (He's probably at home). Future perfect (habré, habrás, habrá… + participle) = guess about the recent past: Habrá perdido el tren (He's probably missed the train). Conditional = guess about the past: Serían las diez cuando llegó (It must have been about ten).",
+      "The future perfect also describes something that will be finished by a point in the future: Para el viernes habré terminado el informe. This tense now unlocks in the Verbs drills.",
+      "Other ways: deber de + infinitive (Debe de estar cansado), a lo mejor + indicative, puede que + subjunctive, seguramente."
+    ],
+    "table": {
+      "head": ["time of the guess", "certain", "guess"],
+      "rows": [
+        ["present", "Está en casa.", "Estará en casa."],
+        ["recent past", "Ha perdido el tren.", "Habrá perdido el tren."],
+        ["past", "Eran las diez.", "Serían las diez."],
+        ["future (finished by)", "—", "Para junio habré terminado."]
+      ]
+    },
+    "examples": [
+      { "es": "—Marta no contesta. —Estará en una reunión.", "en": "Marta isn't answering. — She's probably in a meeting." },
+      { "es": "¿Dónde habré dejado las gafas?", "en": "Where can I have left my glasses?" },
+      { "es": "Cuando se fue la luz, serían las once.", "en": "When the power went off, it must have been about eleven." },
+      { "es": "Para 2030 habremos cambiado la forma de trabajar.", "en": "By 2030 we'll have changed the way we work." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "El misterio del cuadro desaparecido",
+    "lines": [
+      { "who": "Inspectora", "es": "Bueno, ¿qué sabemos? El cuadro estaba en la sala 4 a las ocho, cuando cerró el museo. Esta mañana ya no estaba." },
+      { "who": "Agente", "es": "No hay ninguna ventana rota, así que el ladrón habrá entrado por la puerta. Tendría una llave." },
+      { "who": "Inspectora", "es": "O alguien le habrá abierto desde dentro. ¿Quién tiene llaves?" },
+      { "who": "Agente", "es": "El director, la conservadora y el vigilante de noche. El vigilante dice que hizo su ronda a las doce y no vio nada." },
+      { "who": "Inspectora", "es": "Pues algo raro habrá pasado. ¿Y las cámaras?" },
+      { "who": "Agente", "es": "Se apagaron a la una y cuarto. Alguien las desconectaría, porque no hubo ningún apagón." },
+      { "who": "Inspectora", "es": "Interesante. ¿Hay algún testigo?" },
+      { "who": "Agente", "es": "Una vecina vio una furgoneta blanca en la puerta trasera. Dice que serían las dos." },
+      { "who": "Inspectora", "es": "El cuadro mide casi dos metros. El ladrón no estaría solo. Debe de haber al menos dos personas implicadas." },
+      { "who": "Agente", "es": "¿Sospecha del vigilante?" },
+      { "who": "Inspectora", "es": "Todavía no sospecho de nadie. Pero para mañana habremos hablado con todos. Alguien habrá visto algo más." }
+    ],
+    "en": [
+      "Inspector: Right, what do we know? The painting was in room 4 at eight, when the museum closed. This morning it was gone. — Officer: There are no broken windows, so the thief probably came in through the door. They must have had a key. — Inspector: Or someone must have let them in from inside. Who has keys? — Officer: The director, the curator and the night guard. The guard says he did his round at twelve and saw nothing. — Inspector: Well, something odd must have happened. And the cameras?",
+      "Officer: They went off at a quarter past one. Someone must have disconnected them, because there was no power cut. — Inspector: Interesting. Any witnesses? — Officer: A neighbour saw a white van at the back door. She says it must have been about two. — Inspector: The painting is almost two metres tall. The thief can't have been alone. There must be at least two people involved. — Officer: Do you suspect the guard? — Inspector: I don't suspect anyone yet. But by tomorrow we'll have spoken to everyone. Someone will have seen something else."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why does the inspector think there were at least two thieves?", "options": ["the painting is almost two metres tall", "there were two vans", "two witnesses saw them"], "answer": 0 },
+    { "type": "choice", "q": "Guess about the past: \"It must have been about midnight.\"", "options": ["Sería medianoche.", "Será medianoche.", "Era medianoche seguro."], "answer": 0 },
+    { "type": "gap", "q": "No contesta; ___ durmiendo. (estar, future)", "answer": "estará" },
+    { "type": "gap", "q": "Para el lunes ___ terminado el proyecto. (haber, nosotros)", "answer": "habremos" },
+    { "type": "match", "pairs": [["Estará cansado.", "He's probably tired."], ["Habrá salido.", "He's probably gone out."], ["Estaría cansado.", "He was probably tired."], ["Debe de estar cansado.", "He must be tired."]] },
+    { "type": "order", "answer": "¿Dónde habré dejado las llaves?", "en": "Where can I have left my keys?" }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Look around your home or street and make six guesses: about your neighbours, about something that has just happened, and about what will be finished by next year.",
+    "checklist": [
+      "I used the future for guesses about the present",
+      "I used the future perfect for the recent past and for things finished by a future date",
+      "I used the conditional for a guess about the past"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "Ya ___ llegado a casa. (haber, él, future)", "answer": "habrá" },
+    { "type": "choice", "q": "\"He must be about fifty\" =", "options": ["Tendrá unos cincuenta años.", "Tuvo unos cincuenta años.", "Tenga unos cincuenta años."], "answer": 0 },
+    { "type": "gap", "q": "Debe ___ estar en la oficina.", "answer": "de" },
+    { "type": "choice", "q": "Cuando llegué, ___ las tres. (guess)", "options": ["serían", "serán", "habrán sido"], "answer": 0 },
+    { "type": "order", "answer": "Para junio habré terminado la carrera.", "en": "By June I'll have finished my degree." }
+  ]
+}

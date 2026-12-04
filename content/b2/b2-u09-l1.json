@@ -1,0 +1,87 @@
+{
+  "id": "b2-u09-l1",
+  "title": "Sistemas educativos",
+  "goals": [
+    "I can describe and compare education systems",
+    "I can use advanced comparisons: cuanto más… más, el doble de, mucho más… que",
+    "I can talk about my own education in detail"
+  ],
+  "vocab": [
+    { "es": "la educación primaria", "en": "primary education", "ex": "La primaria dura seis años." },
+    { "es": "la educación secundaria", "en": "secondary education", "ex": "La secundaria es obligatoria hasta los dieciséis." },
+    { "es": "el bachillerato", "en": "final two years of school (A-levels)", "ex": "Hice el bachillerato de ciencias." },
+    { "es": "la formación profesional", "en": "vocational training", "ex": "La formación profesional tiene mucha demanda." },
+    { "es": "la carrera", "en": "university degree", "ex": "Estudié la carrera de Derecho." },
+    { "es": "la beca", "en": "scholarship, grant", "ex": "Conseguí una beca para estudiar." },
+    { "es": "la matrícula", "en": "enrolment; tuition fee", "ex": "La matrícula cuesta mil euros." },
+    { "es": "la selectividad", "en": "university entrance exam (Spain)", "ex": "Aprobé la selectividad con buena nota." },
+    { "es": "el rendimiento", "en": "performance, results", "ex": "El rendimiento de los alumnos ha mejorado." },
+    { "es": "la ratio", "en": "pupil-teacher ratio", "ex": "La ratio es de veinticinco alumnos por clase." }
+  ],
+  "grammar": {
+    "title": "Advanced comparisons",
+    "explanation": [
+      "Intensify comparisons with mucho, bastante, un poco, algo + más / menos: Es mucho más caro que… Es un poco menos exigente. Multiply: el doble de, el triple de, la mitad de: Cuesta el doble que en mi país. Tiene la mitad de alumnos.",
+      "Proportional comparison: cuanto más / menos…, más / menos… (the more…, the more…): Cuanto más estudias, más aprendes. With nouns, cuanto agrees: Cuantas más horas, mejores resultados.",
+      "Other structures: igual de + adjective + que (just as… as), no tan… como, a diferencia de (unlike), al igual que (like), mientras que (whereas). Más de / menos de before numbers: más de la mitad."
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["mucho / bastante más… que", "En Finlandia hay bastantes menos deberes que aquí."],
+        ["el doble de / la mitad de", "La matrícula cuesta el doble que hace diez años."],
+        ["cuanto más…, más…", "Cuanto más leen los niños, mejor escriben."],
+        ["igual de… que", "La FP es igual de importante que la universidad."],
+        ["a diferencia de", "A diferencia de España, en Chile el año escolar empieza en marzo."]
+      ]
+    },
+    "examples": [
+      { "es": "En mi país, la universidad es mucho más cara que en Alemania.", "en": "In my country, university is much more expensive than in Germany." },
+      { "es": "Cuantos menos alumnos hay en clase, más atención reciben.", "en": "The fewer pupils there are in a class, the more attention they get." },
+      { "es": "A diferencia de lo que se piensa, la FP tiene muchas salidas.", "en": "Contrary to what people think, vocational training has many job prospects." },
+      { "es": "Más de la mitad de los estudiantes trabaja mientras estudia.", "en": "More than half of students work while they study." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Estudiar en España y en Chile",
+    "body": [
+      "Camila es chilena y estudia un máster en Salamanca. Le hemos pedido que compare los dos sistemas educativos.",
+      "«Lo primero que me sorprendió fue el calendario. En Chile, el año escolar empieza en marzo y termina en diciembre, mientras que en España empieza en septiembre y termina en junio. Al principio me sentía un poco perdida.",
+      "En cuanto a la universidad, la diferencia más grande es el precio. En Chile, las universidades privadas pueden costar el doble o el triple que una universidad pública española. Aunque en los últimos años se ha ampliado la gratuidad para muchos estudiantes, muchos de mis amigos todavía están pagando sus créditos.",
+      "Para entrar en la universidad, en Chile hacemos una prueba nacional, al igual que en España se hace la selectividad. Pero aquí me parece que la nota media del bachillerato cuenta bastante más.",
+      "Otra diferencia es la formación profesional. En España tiene mucho más prestigio que antes, y cuantas más empresas colaboran con los centros, más fácil es encontrar trabajo. En Chile también existe, pero todavía hay muchas familias que piensan que la universidad es el único camino.»"
+    ],
+    "en": [
+      "Camila is Chilean and is doing a master's degree in Salamanca. We asked her to compare the two education systems.",
+      "\"The first thing that surprised me was the calendar. In Chile, the school year starts in March and ends in December, whereas in Spain it starts in September and ends in June. At first I felt a bit lost.",
+      "As for university, the biggest difference is the price. In Chile, private universities can cost twice or three times as much as a Spanish state university. Although free tuition has been extended to many students in recent years, many of my friends are still paying off their loans.",
+      "To get into university, in Chile we take a national test, just as in Spain there's the selectividad. But here it seems to me that the average mark from the bachillerato counts quite a lot more.",
+      "Another difference is vocational training. In Spain it has much more prestige than before, and the more companies work with the schools, the easier it is to find work. It exists in Chile too, but there are still many families who think university is the only path.\""
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "When does the school year start in Chile?", "options": ["in March", "in September", "in January"], "answer": 0 },
+    { "type": "choice", "q": "Cuanto más estudias, ___ aprendes.", "options": ["más", "mejor más", "tanto"], "answer": 0 },
+    { "type": "gap", "q": "La matrícula cuesta el ___ que hace diez años. (twice as much)", "answer": "doble" },
+    { "type": "gap", "q": "A ___ de España, en Chile el curso empieza en marzo. (unlike)", "answer": "diferencia" },
+    { "type": "match", "pairs": [["la beca", "scholarship"], ["la matrícula", "tuition fee"], ["la carrera", "degree"], ["la formación profesional", "vocational training"]] },
+    { "type": "order", "answer": "Cuantos menos alumnos hay, más atención reciben.", "en": "The fewer pupils there are, the more attention they get." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Compare the education system of your country with Spain's or another country you know (180–210 words).",
+    "checklist": [
+      "I used intensified comparisons (mucho más, bastante menos…)",
+      "I used cuanto más…, más… and a multiplier (el doble de, la mitad de)",
+      "I used a diferencia de, al igual que or mientras que"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"Much more expensive than\" =", "options": ["mucho más caro que", "muy más caro que", "más mucho caro de"], "answer": 0 },
+    { "type": "gap", "q": "Más ___ la mitad de los alumnos aprobó.", "answer": "de" },
+    { "type": "gap", "q": "La FP es igual ___ importante que la universidad.", "answer": "de" },
+    { "type": "choice", "q": "Cuantas ___ horas duermes, peor rindes.", "options": ["menos", "menor", "poco"], "answer": 0 },
+    { "type": "order", "answer": "En Chile, el curso empieza en marzo.", "en": "In Chile, the school year starts in March." }
+  ]
+}

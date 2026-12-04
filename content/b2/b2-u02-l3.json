@@ -1,0 +1,89 @@
+{
+  "id": "b2-u02-l3",
+  "title": "Consejos en pasado",
+  "goals": [
+    "I can report the advice and warnings people gave me",
+    "I can use me aconsejó que, me recomendó que, me advirtió que",
+    "I can say what I would have liked people to tell me"
+  ],
+  "vocab": [
+    { "es": "aconsejar", "en": "to advise", "ex": "Me aconsejó que ahorrara." },
+    { "es": "recomendar", "en": "to recommend", "ex": "Me recomendó que leyera ese libro." },
+    { "es": "advertir", "en": "to warn", "ex": "Me advirtió que no firmara nada." },
+    { "es": "sugerir", "en": "to suggest", "ex": "Sugirió que fuéramos en tren." },
+    { "es": "insistir en que", "en": "to insist that", "ex": "Insistió en que me quedara a cenar." },
+    { "es": "hacer caso", "en": "to pay attention, to listen", "ex": "No le hice caso y me equivoqué." },
+    { "es": "la letra pequeña", "en": "small print", "ex": "Lee siempre la letra pequeña." },
+    { "es": "el préstamo", "en": "loan", "ex": "Me aconsejaron que no pidiera un préstamo." },
+    { "es": "el mentor", "en": "mentor", "ex": "Mi mentora me dio muy buenos consejos." },
+    { "es": "me habría gustado que", "en": "I would have liked (someone) to", "ex": "Me habría gustado que me lo dijeras antes." }
+  ],
+  "grammar": {
+    "title": "Reporting past advice",
+    "explanation": [
+      "Verbs of advising and suggesting in the past are followed by que + imperfect subjunctive when the subject changes: Me aconsejó que estudiara idiomas. Nos sugirió que saliéramos temprano. Insistió en que lo pensara.",
+      "Advertir has two uses. To warn someone not to do something: subjunctive (Me advirtió que no fuera solo). To inform them of a fact: indicative (Me advirtió que el camino era peligroso). The same happens with decir: Me dijo que tuviera cuidado (order) / Me dijo que hacía frío (information).",
+      "To talk about advice you wish you'd had: Me habría gustado que alguien me dijera / hubiera dicho… The second form (pluperfect subjunctive) refers more clearly to the past; you'll practise it in C1."
+    ],
+    "table": {
+      "head": ["verb", "example"],
+      "rows": [
+        ["aconsejar que", "Mi madre me aconsejó que no dejara los estudios."],
+        ["recomendar que", "El médico me recomendó que caminara más."],
+        ["advertir que (warning)", "Me advirtió que no firmara sin leer."],
+        ["advertir que (fact)", "Me advirtió que el contrato era de un año."],
+        ["insistir en que", "Insistió en que lo llamara al llegar."]
+      ]
+    },
+    "examples": [
+      { "es": "Mi primera jefa me aconsejó que nunca dejara de aprender.", "en": "My first boss advised me never to stop learning." },
+      { "es": "El banco me advirtió que leyera la letra pequeña.", "en": "The bank warned me to read the small print." },
+      { "es": "No le hice caso a mi padre y me arrepentí.", "en": "I didn't listen to my father and I regretted it." },
+      { "es": "Me habría gustado que alguien me explicara cómo funcionaban los impuestos.", "en": "I'd have liked someone to explain to me how taxes worked." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Los mejores consejos que me dieron",
+    "body": [
+      "Pedimos a nuestros lectores que nos contaran el mejor consejo que habían recibido. Estas son algunas respuestas.",
+      "Clara, 41: «Cuando empecé a trabajar, mi mentora me aconsejó que nunca aceptara la primera oferta de sueldo. Me pareció un consejo un poco atrevido, pero le hice caso y funcionó. Desde entonces, siempre negocio.»",
+      "Andrés, 58: «Mi abuelo insistía en que aprendiera un oficio con las manos, además de estudiar. Me enseñó carpintería. Hoy, después de treinta años en una oficina, la carpintería es lo que me hace feliz.»",
+      "Lucía, 26: «Un profesor de la universidad me recomendó que me fuera un año al extranjero. Me daba miedo, pero me fui a Montreal. Fue la mejor decisión de mi vida.»",
+      "Pedro, 35: «Mi padre me advirtió que no pidiera un préstamo para comprar un coche caro. No le hice caso y estuve cinco años pagándolo. Me habría gustado escucharle.»",
+      "Marisa, 67: «Mi madre me dijo que no dejara nunca a mis amigas por un novio. Tenía razón: mis amigas siguen aquí, el novio no.»"
+    ],
+    "en": [
+      "We asked our readers to tell us the best advice they'd ever received. Here are some of the answers.",
+      "Clara, 41: \"When I started working, my mentor advised me never to accept the first salary offer. It seemed a slightly bold piece of advice, but I listened to her and it worked. Since then, I always negotiate.\"",
+      "Andrés, 58: \"My grandfather insisted that I learn a trade with my hands, as well as studying. He taught me carpentry. Today, after thirty years in an office, carpentry is what makes me happy.\"",
+      "Lucía, 26: \"A university lecturer recommended that I go abroad for a year. I was scared, but I went to Montreal. It was the best decision of my life.\"",
+      "Pedro, 35: \"My father warned me not to take out a loan to buy an expensive car. I didn't listen and spent five years paying it off. I wish I'd listened to him.\"",
+      "Marisa, 67: \"My mother told me never to drop my friends for a boyfriend. She was right: my friends are still here, the boyfriend isn't.\""
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Who didn't follow the advice and regretted it?", "options": ["Pedro", "Clara", "Lucía"], "answer": 0 },
+    { "type": "choice", "q": "Me dijo que ___ cuidado. (an order)", "options": ["tuviera", "tenía", "tendría"], "answer": 0 },
+    { "type": "gap", "q": "El médico me recomendó que ___ más. (caminar)", "answer": ["caminara", "caminase"] },
+    { "type": "gap", "q": "Me advirtió que no ___ nada sin leerlo. (firmar, yo)", "answer": ["firmara", "firmase"] },
+    { "type": "match", "pairs": [["hacer caso", "to listen to advice"], ["la letra pequeña", "small print"], ["advertir", "to warn"], ["sugerir", "to suggest"]] },
+    { "type": "order", "answer": "Mi abuelo insistía en que aprendiera un oficio.", "en": "My grandfather insisted I learn a trade." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write about three pieces of advice people gave you (160–190 words): who gave them, whether you listened, and what happened. Finish with advice you wish someone had given you.",
+    "checklist": [
+      "I used three different advice verbs + que + imperfect subjunctive",
+      "I used hacer caso (or no hacer caso)",
+      "I used me habría gustado que…"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Me advirtió que la carretera ___ peligrosa. (a fact)", "options": ["era", "fuera", "sea"], "answer": 0 },
+    { "type": "gap", "q": "Nos sugirió que ___ en tren. (ir, nosotros)", "answer": ["fuéramos", "fuésemos"] },
+    { "type": "gap", "q": "Insistió ___ que me quedara.", "answer": "en" },
+    { "type": "choice", "q": "\"I didn't listen to him\" =", "options": ["No le hice caso.", "No le hice escuchar.", "No le hice el caso."], "answer": 0 },
+    { "type": "order", "answer": "Me aconsejó que nunca dejara de aprender.", "en": "She advised me never to stop learning." }
+  ]
+}

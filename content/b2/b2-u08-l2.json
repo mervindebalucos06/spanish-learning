@@ -1,0 +1,88 @@
+{
+  "id": "b2-u08-l2",
+  "title": "Ventajas e inconvenientes",
+  "goals": [
+    "I can weigh up the pros and cons of technology",
+    "I can use time clauses with the subjunctive for the future: cuando, en cuanto, hasta que, antes de que",
+    "I can set conditions with siempre que, con tal de que, a no ser que"
+  ],
+  "vocab": [
+    { "es": "en cuanto", "en": "as soon as", "ex": "En cuanto llegue, te llamo." },
+    { "es": "hasta que", "en": "until", "ex": "No me iré hasta que termines." },
+    { "es": "antes de que", "en": "before", "ex": "Apaga el móvil antes de que empiece la película." },
+    { "es": "siempre que", "en": "as long as", "ex": "Puedes usar la tablet siempre que hagas los deberes." },
+    { "es": "con tal de que", "en": "provided that", "ex": "Lo haré con tal de que me ayudes." },
+    { "es": "a no ser que", "en": "unless", "ex": "Iremos a no ser que llueva." },
+    { "es": "la pantalla", "en": "screen", "ex": "Pasa demasiadas horas delante de la pantalla." },
+    { "es": "la adicción", "en": "addiction", "ex": "Algunos expertos hablan de adicción al móvil." },
+    { "es": "el control parental", "en": "parental controls", "ex": "Hemos activado el control parental." },
+    { "es": "la brecha digital", "en": "digital divide", "ex": "La brecha digital afecta a las personas mayores." }
+  ],
+  "grammar": {
+    "title": "Time and condition clauses with the subjunctive",
+    "explanation": [
+      "Time clauses (cuando, en cuanto, hasta que, mientras, después de que) take the indicative for habits and the past, but the subjunctive when they refer to the future: Cuando tengo tiempo, leo (habit) / Cuando tenga tiempo, leeré (future). En cuanto llegó, cenamos / En cuanto llegue, cenaremos.",
+      "Antes de que always takes the subjunctive: Vete antes de que llueva. Salimos antes de que empezara la tormenta.",
+      "Conditions other than si always take the subjunctive: siempre que / siempre y cuando (as long as), con tal de que (provided that), a no ser que / a menos que (unless), en caso de que (in case): Te presto el portátil siempre que me lo devuelvas mañana."
+    ],
+    "table": {
+      "head": ["connector", "habit / past (indicative)", "future (subjunctive)"],
+      "rows": [
+        ["cuando", "Cuando llego, ceno.", "Cuando llegue, cenaré."],
+        ["en cuanto", "En cuanto salió, llovió.", "En cuanto salga, te aviso."],
+        ["hasta que", "Esperé hasta que vino.", "Esperaré hasta que venga."],
+        ["antes de que", "—", "Vete antes de que cierren."],
+        ["siempre que / a no ser que", "—", "Iré, a no ser que llueva."]
+      ]
+    },
+    "examples": [
+      { "es": "Cuando mis hijos tengan catorce años, les compraré un móvil.", "en": "When my children are fourteen, I'll buy them a phone." },
+      { "es": "No le daré la contraseña hasta que termine los deberes.", "en": "I won't give him the password until he finishes his homework." },
+      { "es": "Puedes jugar siempre que no sea más de una hora.", "en": "You can play as long as it's not more than an hour." },
+      { "es": "Las videollamadas son geniales, a no ser que falle la conexión.", "en": "Video calls are great, unless the connection fails." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "¿Móvil a los doce años?",
+    "lines": [
+      { "who": "Madre", "es": "Lucas quiere un móvil. Dice que todos sus amigos tienen uno." },
+      { "who": "Padre", "es": "Ya, pero tiene doce años. Yo prefiero esperar hasta que cumpla catorce." },
+      { "who": "Madre", "es": "Por un lado, lo entiendo: con el móvil estaría más localizado y podría hablar con sus amigos. La verdad es que me quedaría más tranquila cuando vuelva solo del colegio." },
+      { "who": "Padre", "es": "Por otro lado, ya pasa demasiadas horas delante de la pantalla. Y en internet hay muchos peligros: acoso, contenidos inapropiados…" },
+      { "who": "Madre", "es": "¿Y si le damos uno sencillo, sin redes sociales? Podría tenerlo siempre que lo deje en el salón por la noche." },
+      { "who": "Padre", "es": "Me parece razonable, con tal de que activemos el control parental. Y nada de móvil en la mesa." },
+      { "who": "Madre", "es": "De acuerdo. Y en cuanto notemos que le afecta a los estudios, se lo quitamos." },
+      { "who": "Padre", "es": "Vale. Pero hablemos con él antes de que se lo compremos, para que entienda las normas." },
+      { "who": "Madre", "es": "Perfecto. Se lo decimos cuando llegue esta tarde." }
+    ],
+    "en": [
+      "Mother: Lucas wants a phone. He says all his friends have one. — Father: Yes, but he's twelve. I'd rather wait until he turns fourteen. — Mother: On the one hand, I understand: with a phone he'd be easier to reach and could talk to his friends. Honestly, I'd feel calmer when he comes home from school on his own. — Father: On the other hand, he already spends too many hours in front of a screen. And there are many dangers online: bullying, inappropriate content…",
+      "Mother: What if we give him a simple one, without social media? He could have it as long as he leaves it in the living room at night. — Father: That seems reasonable, provided we turn on parental controls. And no phones at the table. — Mother: Agreed. And as soon as we notice it's affecting his studies, we take it away. — Father: OK. But let's talk to him before we buy it, so he understands the rules. — Mother: Perfect. We'll tell him when he gets home this afternoon."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What condition does the father add?", "options": ["parental controls must be turned on", "the phone must be expensive", "he must pay for it himself"], "answer": 0 },
+    { "type": "choice", "q": "Te llamaré en cuanto ___ a casa.", "options": ["llegue", "llego", "llegaré"], "answer": 0 },
+    { "type": "gap", "q": "Iremos al parque a no ser que ___. (llover)", "answer": "llueva" },
+    { "type": "gap", "q": "Cuando ___ tiempo, normalmente leo. (tener, yo; habit)", "answer": "tengo" },
+    { "type": "match", "pairs": [["en cuanto", "as soon as"], ["siempre que", "as long as"], ["a no ser que", "unless"], ["la brecha digital", "digital divide"]] },
+    { "type": "order", "answer": "Esperaré hasta que termines.", "en": "I'll wait until you finish." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write the rules you would set for a teenager's first phone (150–180 words), explaining the pros and cons.",
+    "checklist": [
+      "I used cuando / en cuanto / hasta que + subjunctive for the future",
+      "I used at least two conditions (siempre que, con tal de que, a no ser que)",
+      "I used antes de que + subjunctive"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Cuando ___ mayor, seré astronauta.", "options": ["sea", "soy", "seré"], "answer": 0 },
+    { "type": "gap", "q": "Apaga el ordenador antes de que ___ tu padre. (llegar)", "answer": "llegue" },
+    { "type": "gap", "q": "Te lo presto con tal de que me lo ___ mañana. (devolver, tú)", "answer": "devuelvas" },
+    { "type": "choice", "q": "Ayer esperé hasta que ___.", "options": ["vino", "venga", "viene"], "answer": 0 },
+    { "type": "order", "answer": "Puedes jugar siempre que hagas los deberes.", "en": "You can play as long as you do your homework." }
+  ]
+}

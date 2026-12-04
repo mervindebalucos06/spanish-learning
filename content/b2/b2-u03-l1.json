@@ -1,0 +1,84 @@
+{
+  "id": "b2-u03-l1",
+  "title": "Si tuviera dinero…",
+  "goals": [
+    "I can talk about unreal or unlikely situations with si + imperfect subjunctive",
+    "I can contrast real conditions (si tengo) with unreal ones (si tuviera)",
+    "I can use de + infinitive and en tu lugar as alternatives"
+  ],
+  "vocab": [
+    { "es": "si tuviera", "en": "if I had", "ex": "Si tuviera tiempo, aprendería japonés." },
+    { "es": "si fuera", "en": "if I were", "ex": "Si fuera tú, no lo haría." },
+    { "es": "si pudiera", "en": "if I could", "ex": "Si pudiera, viviría en la playa." },
+    { "es": "tocar la lotería", "en": "to win the lottery", "ex": "Si me tocara la lotería, dejaría de trabajar." },
+    { "es": "el alcalde", "en": "mayor", "ex": "Si fuera alcaldesa, haría más parques." },
+    { "es": "el superpoder", "en": "superpower", "ex": "¿Qué superpoder te gustaría tener?" },
+    { "es": "volverse invisible", "en": "to become invisible", "ex": "Si pudiera volverme invisible…" },
+    { "es": "en tu lugar", "en": "in your place", "ex": "En tu lugar, aceptaría la oferta." },
+    { "es": "de ser así", "en": "if that were the case", "ex": "De ser así, te avisaría." },
+    { "es": "donar", "en": "to donate", "ex": "Donaría la mitad del dinero." }
+  ],
+  "grammar": {
+    "title": "Unreal conditions: si + imperfect subjunctive",
+    "explanation": [
+      "For situations that are impossible, unreal now, or very unlikely, use si + imperfect subjunctive and the conditional in the result: Si tuviera dinero, viajaría (I don't have it). Si fuera presidente, bajaría los impuestos. The order can change: Viajaría si tuviera dinero.",
+      "Compare with real conditions: Si tengo tiempo, iré (it's possible) / Si tuviera tiempo, iría (I don't, or it's unlikely). Never use the conditional after si: Si tendría is a common mistake.",
+      "Alternatives: de + infinitive (De tener dinero, viajaría), yo que tú / en tu lugar + conditional (En tu lugar, no diría nada)."
+    ],
+    "table": {
+      "head": ["type", "si clause", "result"],
+      "rows": [
+        ["real, possible", "Si llueve,", "no saldré. (future)"],
+        ["unreal / unlikely", "Si lloviera,", "no saldría. (conditional)"],
+        ["unreal now", "Si fuera rico,", "me compraría una isla."],
+        ["alternative", "De ser rico,", "me compraría una isla."]
+      ]
+    },
+    "examples": [
+      { "es": "Si me tocara la lotería, lo primero que haría sería viajar.", "en": "If I won the lottery, the first thing I'd do would be to travel." },
+      { "es": "¿Qué harías si pudieras volverte invisible?", "en": "What would you do if you could become invisible?" },
+      { "es": "Si viviera más cerca, te visitaría más a menudo.", "en": "If I lived closer, I'd visit you more often." },
+      { "es": "En tu lugar, no aceptaría ese trabajo.", "en": "In your place, I wouldn't accept that job." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Encuesta: ¿Qué harías si…?",
+    "body": [
+      "Hicimos tres preguntas en la calle. Estas son algunas de las respuestas más curiosas.",
+      "¿Qué harías si te tocaran tres millones de euros? «Lo primero, pagaría la hipoteca de mis padres», dice Antonio, 34 años. «Después, si me quedara dinero, abriría un restaurante en mi pueblo.» Carmen, 52 años, lo tiene claro: «Donaría la mitad a una asociación de investigación contra el cáncer. Con el resto, viajaría hasta que me cansara.»",
+      "¿Qué cambiarías si fueras alcalde o alcaldesa de tu ciudad? «Si yo fuera alcaldesa, prohibiría los coches en el centro y pondría árboles en todas las calles», responde Lucía, 19 años. Su amigo Marcos no está de acuerdo: «Si hiciera eso, la gente que vive fuera no podría llegar al trabajo.»",
+      "¿Qué superpoder elegirías si pudieras tener uno? Las respuestas fueron muy variadas. Muchos jóvenes dijeron que les gustaría volar. «Si pudiera teletransportarme, no tendría que coger el metro nunca más», bromea Raúl, 27 años. Y Pilar, 70 años, sonríe: «Si pudiera, volvería a tener veinte años, pero sabiendo lo que sé ahora.»"
+    ],
+    "en": [
+      "We asked three questions in the street. Here are some of the most curious answers.",
+      "What would you do if you won three million euros? \"First, I'd pay off my parents' mortgage,\" says Antonio, 34. \"Then, if I had money left, I'd open a restaurant in my village.\" Carmen, 52, is clear about it: \"I'd donate half to a cancer research charity. With the rest, I'd travel until I got tired.\"",
+      "What would you change if you were mayor of your city? \"If I were mayor, I'd ban cars in the centre and put trees in every street,\" answers Lucía, 19. Her friend Marcos disagrees: \"If you did that, people who live outside couldn't get to work.\"",
+      "What superpower would you choose if you could have one? The answers were very varied. Lots of young people said they'd like to fly. \"If I could teleport, I'd never have to take the metro again,\" jokes Raúl, 27. And Pilar, 70, smiles: \"If I could, I'd be twenty again, but knowing what I know now.\""
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What would Carmen do with half the money?", "options": ["donate it to cancer research", "open a restaurant", "pay a mortgage"], "answer": 0 },
+    { "type": "choice", "q": "Si ___ más tiempo, leería más.", "options": ["tuviera", "tendría", "tengo"], "answer": 0 },
+    { "type": "gap", "q": "Si fuera rico, me ___ una casa en la playa. (comprar, conditional)", "answer": "compraría" },
+    { "type": "gap", "q": "¿Qué harías si ___ volar? (poder, tú)", "answer": ["pudieras", "pudieses"] },
+    { "type": "match", "pairs": [["Si llueve, no saldré.", "possible"], ["Si lloviera, no saldría.", "unlikely"], ["De tener dinero…", "if I had money"], ["En tu lugar…", "if I were you"]] },
+    { "type": "order", "answer": "Si me tocara la lotería, dejaría de trabajar.", "en": "If I won the lottery, I'd stop working." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Answer the three survey questions yourself (160–190 words), giving reasons for each answer.",
+    "checklist": [
+      "I used si + imperfect subjunctive + conditional at least five times",
+      "I never used the conditional after si",
+      "I used de + infinitive or en mi lugar once"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which is correct?", "options": ["Si tuviera tiempo, iría.", "Si tendría tiempo, iría.", "Si tuviera tiempo, iré."], "answer": 0 },
+    { "type": "gap", "q": "Si (yo) ___ tú, no lo haría. (ser)", "answer": ["fuera", "fuese"] },
+    { "type": "gap", "q": "Si viviéramos más cerca, nos ___ más. (ver, conditional)", "answer": "veríamos" },
+    { "type": "choice", "q": "It might really happen: «Si ___ mañana, iremos al cine.»", "options": ["llueve", "lloviera", "llovería"], "answer": 0 },
+    { "type": "order", "answer": "¿Qué harías si pudieras volverte invisible?", "en": "What would you do if you could become invisible?" }
+  ]
+}

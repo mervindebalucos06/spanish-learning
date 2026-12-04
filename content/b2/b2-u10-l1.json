@@ -1,0 +1,87 @@
+{
+  "id": "b2-u10-l1",
+  "title": "Escribir una reseña",
+  "goals": [
+    "I can write a review of a book, restaurant or show",
+    "I can use evaluative language: me pareció, resulta, lo mejor es que",
+    "I can understand how adjective position changes meaning"
+  ],
+  "vocab": [
+    { "es": "la reseña", "en": "review", "ex": "Escribí una reseña del restaurante." },
+    { "es": "el argumento", "en": "plot", "ex": "El argumento es muy original." },
+    { "es": "el personaje", "en": "character", "ex": "El personaje principal es una detective." },
+    { "es": "el ritmo", "en": "pace, rhythm", "ex": "El ritmo es un poco lento al principio." },
+    { "es": "engancharse", "en": "to get hooked", "ex": "Me enganché desde la primera página." },
+    { "es": "decepcionante", "en": "disappointing", "ex": "El final fue decepcionante." },
+    { "es": "imprescindible", "en": "a must, essential", "ex": "Es una lectura imprescindible." },
+    { "es": "recomendable", "en": "recommendable", "ex": "Es muy recomendable." },
+    { "es": "resultar", "en": "to turn out to be, to come across as", "ex": "El libro resulta un poco largo." },
+    { "es": "la relación calidad-precio", "en": "value for money", "ex": "La relación calidad-precio es excelente." }
+  ],
+  "grammar": {
+    "title": "Evaluating and adjective position",
+    "explanation": [
+      "To evaluate: me pareció / me ha parecido + adjective, resulta + adjective (resulta muy entretenida), lo mejor / lo peor / lo más interesante es que…, lo + adjective + que es (No te imaginas lo divertida que es). Hedge with un poco, algo, bastante, demasiado.",
+      "Some adjectives change meaning depending on their position. Before the noun, the meaning is subjective or figurative; after it, objective: un gran libro (a great book) / un libro grande (a big book); un viejo amigo (an old, long-standing friend) / un amigo viejo (an elderly friend); una pura casualidad (sheer chance) / agua pura (pure water); un pobre hombre (unfortunate) / un hombre pobre (with no money).",
+      "Bueno and malo before a masculine singular noun become buen / mal: un buen libro, un mal final. Grande becomes gran before any singular noun: una gran película."
+    ],
+    "table": {
+      "head": ["before the noun", "after the noun"],
+      "rows": [
+        ["un gran escritor (great)", "un escritor grande (tall, big)"],
+        ["un viejo amigo (long-standing)", "un amigo viejo (elderly)"],
+        ["un pobre chico (poor thing)", "un chico pobre (not rich)"],
+        ["un nuevo libro (another one)", "un libro nuevo (brand new)"],
+        ["el único libro (the only)", "un libro único (unique)"]
+      ]
+    },
+    "examples": [
+      { "es": "Me pareció una gran novela, aunque el final resulta algo previsible.", "en": "I thought it was a great novel, although the ending is somewhat predictable." },
+      { "es": "Lo mejor de la serie es que cada personaje tiene su propia historia.", "en": "The best thing about the series is that each character has their own story." },
+      { "es": "No te imaginas lo emocionante que es.", "en": "You can't imagine how exciting it is." },
+      { "es": "Es un restaurante pequeño con una relación calidad-precio excelente.", "en": "It's a small restaurant with excellent value for money." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Reseña: «La casa del faro»",
+    "body": [
+      "La casa del faro es la nueva novela de Elena Márquez, una gran escritora que ya nos había sorprendido con su debut hace tres años. Esta vez, la autora nos lleva a un pequeño pueblo de la costa gallega en los años cincuenta.",
+      "El argumento gira en torno a Rosa, una joven maestra que llega al pueblo y descubre que la anterior maestra desapareció sin dejar rastro. Poco a poco, Rosa empieza a investigar, y lo que encuentra cambiará la vida de todo el pueblo.",
+      "Lo mejor de la novela es, sin duda, la ambientación. Márquez describe el mar, la niebla y el silencio de los inviernos con tanta precisión que casi se puede oler la sal. Los personajes secundarios también están muy bien construidos, especialmente el viejo farero, un pobre hombre que guarda demasiados secretos.",
+      "Sin embargo, el ritmo me pareció algo lento en la primera parte, y algunos lectores pueden desanimarse. Además, el final resulta un poco precipitado: después de trescientas páginas de misterio, todo se resuelve en apenas diez.",
+      "En definitiva, se trata de una novela muy recomendable para los amantes del misterio y de las historias con atmósfera. Yo me enganché a partir del capítulo cinco y no pude dejarla hasta terminarla. Puntuación: cuatro estrellas de cinco."
+    ],
+    "en": [
+      "La casa del faro is the new novel by Elena Márquez, a great writer who had already surprised us with her debut three years ago. This time, the author takes us to a small village on the Galician coast in the 1950s.",
+      "The plot revolves around Rosa, a young teacher who arrives in the village and discovers that the previous teacher disappeared without a trace. Little by little, Rosa starts to investigate, and what she finds will change the life of the whole village.",
+      "The best thing about the novel is, without doubt, the setting. Márquez describes the sea, the fog and the silence of the winters so precisely that you can almost smell the salt. The supporting characters are also very well drawn, especially the old lighthouse keeper, a poor man who keeps too many secrets.",
+      "However, I found the pace somewhat slow in the first part, and some readers may lose heart. Moreover, the ending feels a bit rushed: after three hundred pages of mystery, everything is solved in barely ten.",
+      "All in all, it's a highly recommendable novel for lovers of mystery and atmospheric stories. I got hooked from chapter five and couldn't put it down until I'd finished it. Rating: four stars out of five."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does the reviewer criticise about the ending?", "options": ["it's rushed", "it's too long", "it's sad"], "answer": 0 },
+    { "type": "choice", "q": "\"A long-standing friend\" =", "options": ["un viejo amigo", "un amigo viejo", "un amigo antiguo viejo"], "answer": 0 },
+    { "type": "gap", "q": "Lo ___ de la película es la música. (best)", "answer": "mejor" },
+    { "type": "gap", "q": "Es un ___ libro. (bueno, before the noun)", "answer": "buen" },
+    { "type": "match", "pairs": [["el argumento", "plot"], ["engancharse", "to get hooked"], ["decepcionante", "disappointing"], ["imprescindible", "a must"]] },
+    { "type": "order", "answer": "Me pareció una gran novela.", "en": "I thought it was a great novel." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a review (180–210 words) of a book, film, restaurant or concert you've enjoyed recently, with a rating at the end.",
+    "checklist": [
+      "I introduced the work, summarised it, praised it and criticised something",
+      "I used me pareció, resulta and lo mejor / lo peor es…",
+      "I used at least one adjective whose meaning depends on its position"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"A big (in size) house\" =", "options": ["una casa grande", "una gran casa", "una grande casa"], "answer": 0 },
+    { "type": "gap", "q": "El final ___ un poco previsible. (resultar)", "answer": "resulta" },
+    { "type": "gap", "q": "No te imaginas lo divertida ___ es.", "answer": "que" },
+    { "type": "choice", "q": "un pobre hombre means:", "options": ["an unfortunate man", "a man with no money", "an old man"], "answer": 0 },
+    { "type": "order", "answer": "Es una lectura muy recomendable.", "en": "It's a highly recommendable read." }
+  ]
+}

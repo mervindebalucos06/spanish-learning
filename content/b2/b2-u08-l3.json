@@ -1,0 +1,87 @@
+{
+  "id": "b2-u08-l3",
+  "title": "El futuro del trabajo",
+  "goals": [
+    "I can make predictions with different degrees of certainty",
+    "I can use es probable que, es posible que, no es seguro que + subjunctive",
+    "I can use para cuando + subjunctive with the future perfect"
+  ],
+  "vocab": [
+    { "es": "la automatización", "en": "automation", "ex": "La automatización cambiará muchas profesiones." },
+    { "es": "sustituir", "en": "to replace", "ex": "Las máquinas sustituirán algunas tareas." },
+    { "es": "el puesto de trabajo", "en": "job, position", "ex": "Se crearán nuevos puestos de trabajo." },
+    { "es": "reciclarse", "en": "to retrain", "ex": "Muchos trabajadores tendrán que reciclarse." },
+    { "es": "la formación continua", "en": "lifelong learning", "ex": "La formación continua será clave." },
+    { "es": "a largo plazo", "en": "in the long term", "ex": "A largo plazo, los efectos serán positivos." },
+    { "es": "a corto plazo", "en": "in the short term", "ex": "A corto plazo, habrá problemas." },
+    { "es": "las competencias", "en": "skills", "ex": "Las competencias digitales son esenciales." },
+    { "es": "la creatividad", "en": "creativity", "ex": "La creatividad es difícil de automatizar." },
+    { "es": "previsiblemente", "en": "foreseeably", "ex": "Previsiblemente, aumentará el teletrabajo." }
+  ],
+  "grammar": {
+    "title": "Degrees of certainty about the future",
+    "explanation": [
+      "Certain or very likely (indicative): seguro que, estoy convencido de que, sin duda, está claro que + future: Sin duda, la tecnología cambiará el trabajo. Previsiblemente / probablemente + future (or subjunctive).",
+      "Possible (subjunctive): es probable que, es posible que, puede que, no es seguro que, es difícil que, dudo que + present subjunctive: Es probable que desaparezcan algunos empleos. No es seguro que la IA sustituya a los médicos.",
+      "Para cuando + subjunctive + future perfect: what will already have happened by a future moment: Para cuando mis hijos terminen la universidad, muchas profesiones habrán cambiado."
+    ],
+    "table": {
+      "head": ["certainty", "structure", "example"],
+      "rows": [
+        ["high", "seguro que / sin duda + future", "Sin duda habrá más teletrabajo."],
+        ["likely", "es probable que + subj.", "Es probable que trabajemos menos horas."],
+        ["possible", "puede que / es posible que + subj.", "Puede que surjan profesiones nuevas."],
+        ["unlikely", "es difícil que / dudo que + subj.", "Es difícil que los robots sustituyan a los profesores."],
+        ["by then", "para cuando + subj. + fut. perf.", "Para cuando me jubile, todo habrá cambiado."]
+      ]
+    },
+    "examples": [
+      { "es": "Es probable que muchas tareas administrativas se automaticen.", "en": "Many administrative tasks are likely to be automated." },
+      { "es": "Dudo que una máquina pueda sustituir la creatividad humana.", "en": "I doubt a machine can replace human creativity." },
+      { "es": "Para cuando termines la carrera, habrán aparecido profesiones nuevas.", "en": "By the time you finish your degree, new professions will have appeared." },
+      { "es": "Sin duda, la formación continua será imprescindible.", "en": "Without doubt, lifelong learning will be essential." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "¿Nos quitarán el trabajo las máquinas?",
+    "body": [
+      "Cada vez que aparece una nueva tecnología, surge el mismo miedo: que las máquinas nos quiten el trabajo. Ocurrió con la máquina de vapor, con los ordenadores y ahora ocurre con la inteligencia artificial.",
+      "Los expertos coinciden en algunas previsiones. Sin duda, las tareas más repetitivas se automatizarán: es muy probable que la contabilidad básica, la atención telefónica o la traducción de textos sencillos dependan cada vez más de las máquinas. A corto plazo, esto puede provocar la pérdida de algunos puestos de trabajo.",
+      "Sin embargo, es difícil que la tecnología sustituya por completo las profesiones que requieren creatividad, empatía o pensamiento crítico. Es posible que un programa ayude a un médico a diagnosticar, pero dudo que los pacientes quieran recibir una mala noticia de una máquina.",
+      "Además, la historia demuestra que a largo plazo se crean nuevos empleos. Hace veinte años nadie trabajaba como desarrollador de aplicaciones o gestor de redes sociales. Para cuando los niños de hoy terminen sus estudios, previsiblemente habrán aparecido profesiones que todavía no tienen nombre.",
+      "La clave, por lo tanto, no es resistirse al cambio, sino prepararse. La formación continua será imprescindible: muchos trabajadores tendrán que reciclarse varias veces a lo largo de su vida."
+    ],
+    "en": [
+      "Every time a new technology appears, the same fear arises: that machines will take our jobs. It happened with the steam engine, with computers and now it's happening with artificial intelligence.",
+      "Experts agree on some forecasts. Without doubt, the most repetitive tasks will be automated: it's very likely that basic accounting, phone customer service or the translation of simple texts will depend more and more on machines. In the short term, this may cause the loss of some jobs.",
+      "However, it's unlikely that technology will completely replace professions that require creativity, empathy or critical thinking. A program may help a doctor diagnose, but I doubt patients want to receive bad news from a machine.",
+      "Moreover, history shows that in the long term new jobs are created. Twenty years ago nobody worked as an app developer or social media manager. By the time today's children finish their studies, professions that don't yet have a name will foreseeably have appeared.",
+      "The key, therefore, is not to resist change but to prepare for it. Lifelong learning will be essential: many workers will have to retrain several times during their lives."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Which professions are hard to automate, according to the text?", "options": ["those requiring creativity and empathy", "accounting jobs", "phone customer service"], "answer": 0 },
+    { "type": "choice", "q": "Es probable que ___ nuevas profesiones.", "options": ["surjan", "surgen", "surgirán"], "answer": 0 },
+    { "type": "gap", "q": "Para cuando te ___, todo habrá cambiado. (jubilar)", "answer": "jubiles" },
+    { "type": "gap", "q": "Sin duda, la tecnología ___ el trabajo. (cambiar, future)", "answer": "cambiará" },
+    { "type": "match", "pairs": [["a largo plazo", "in the long term"], ["reciclarse", "to retrain"], ["la automatización", "automation"], ["las competencias", "skills"]] },
+    { "type": "order", "answer": "Dudo que una máquina sustituya a un profesor.", "en": "I doubt a machine will replace a teacher." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "How will your profession (or one you know) change in the next twenty years? Write 180–210 words with predictions of different certainty.",
+    "checklist": [
+      "I used sin duda / seguro que + future for certain predictions",
+      "I used es probable que, puede que and dudo que + subjunctive",
+      "I used para cuando + subjunctive + future perfect"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Seguro que ___ más teletrabajo.", "options": ["habrá", "haya", "hubiera"], "answer": 0 },
+    { "type": "gap", "q": "Es difícil que los robots ___ a los médicos. (sustituir)", "answer": "sustituyan" },
+    { "type": "gap", "q": "Para cuando terminemos, ya ___ anochecido. (haber, future)", "answer": "habrá" },
+    { "type": "choice", "q": "\"In the short term\" =", "options": ["a corto plazo", "en corto plazo", "por poco plazo"], "answer": 0 },
+    { "type": "order", "answer": "La formación continua será imprescindible.", "en": "Lifelong learning will be essential." }
+  ]
+}

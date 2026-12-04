@@ -1,0 +1,85 @@
+{
+  "id": "b2-u04-l1",
+  "title": "Dice que / dijo que",
+  "goals": [
+    "I can report statements with full tense changes",
+    "I can change time and place expressions: hoy → aquel día, aquí → allí",
+    "I can use a range of reporting verbs: afirmar, reconocer, negar, asegurar"
+  ],
+  "vocab": [
+    { "es": "afirmar", "en": "to state, to claim", "ex": "Afirmó que no sabía nada." },
+    { "es": "asegurar", "en": "to assure, to insist", "ex": "Aseguró que llegaría a tiempo." },
+    { "es": "reconocer", "en": "to admit", "ex": "Reconoció que se había equivocado." },
+    { "es": "negar", "en": "to deny", "ex": "Negó que fuera culpable." },
+    { "es": "confesar", "en": "to confess", "ex": "Confesó que tenía miedo." },
+    { "es": "añadir", "en": "to add", "ex": "Añadió que no volvería a pasar." },
+    { "es": "al día siguiente", "en": "the next day", "ex": "Dijo que vendría al día siguiente." },
+    { "es": "aquel día", "en": "that day", "ex": "Dijo que aquel día estaba cansado." },
+    { "es": "la víspera", "en": "the day before", "ex": "Contó que la víspera había llovido." },
+    { "es": "la rueda de prensa", "en": "press conference", "ex": "Lo anunció en una rueda de prensa." }
+  ],
+  "grammar": {
+    "title": "Reported statements: tense and time changes",
+    "explanation": [
+      "When the reporting verb is in the past, tenses usually move back: present → imperfect; present perfect / preterite → pluperfect; future → conditional; present subjunctive → imperfect subjunctive. The imperfect, pluperfect and conditional don't change. «Estoy cansado» → Dijo que estaba cansado. «He terminado» → Dijo que había terminado. «Lo haré» → Dijo que lo haría.",
+      "If what was said is still true, you can keep the original tense: Me dijo que es vegetariana (she still is). Time and place words change when the context changes: hoy → aquel día, mañana → al día siguiente, ayer → el día anterior / la víspera, ahora → entonces, aquí → allí, este → aquel.",
+      "Use precise reporting verbs: afirmar, asegurar, explicar, reconocer, admitir, confesar, añadir. Negar que takes the subjunctive: Negó que lo supiera."
+    ],
+    "table": {
+      "head": ["direct speech", "reported (past)"],
+      "rows": [
+        ["«Trabajo aquí.»", "Dijo que trabajaba allí."],
+        ["«Ayer vi a Ana.»", "Dijo que el día anterior había visto a Ana."],
+        ["«Mañana lo llamaré.»", "Dijo que al día siguiente lo llamaría."],
+        ["«Quiero que vengas.»", "Dijo que quería que fuera."],
+        ["«No sé nada.»", "Negó que supiera nada."]
+      ]
+    },
+    "examples": [
+      { "es": "El ministro aseguró que los precios bajarían el año siguiente.", "en": "The minister assured that prices would fall the following year." },
+      { "es": "La actriz reconoció que había pasado una época difícil.", "en": "The actress admitted that she had gone through a difficult time." },
+      { "es": "El jugador negó que quisiera dejar el club.", "en": "The player denied that he wanted to leave the club." },
+      { "es": "Me dijo que es alérgica al marisco.", "en": "She told me she's allergic to seafood (still true)." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "La entrenadora habla tras la derrota",
+    "body": [
+      "Tras la derrota de ayer por tres a cero, la entrenadora de la selección, Beatriz Ortega, dio una rueda de prensa que duró casi media hora.",
+      "Ortega reconoció que su equipo no había jugado bien y que el rival había sido mejor «en todos los aspectos». Explicó que varias jugadoras no estaban al cien por cien porque habían tenido problemas físicos durante la semana, aunque añadió que eso no era una excusa.",
+      "Cuando un periodista le preguntó por su futuro, la entrenadora negó que estuviera pensando en dimitir. Aseguró que tenía la confianza de la federación y que el equipo se recuperaría en el siguiente partido. «Mañana empezamos a trabajar», dijo. Según fuentes del club, el entrenamiento comenzará al día siguiente a las diez.",
+      "Por último, Ortega confesó que aquella había sido «una de las noches más duras» de su carrera, pero afirmó que estaba orgullosa de sus jugadoras y que todavía creía en la clasificación."
+    ],
+    "en": [
+      "After yesterday's three-nil defeat, the national team coach, Beatriz Ortega, gave a press conference that lasted almost half an hour.",
+      "Ortega admitted her team hadn't played well and that the opponents had been better \"in every respect\". She explained that several players weren't one hundred per cent because they had had physical problems during the week, although she added that this was no excuse.",
+      "When a journalist asked about her future, the coach denied that she was thinking of resigning. She assured that she had the federation's confidence and that the team would recover in the next match. \"Tomorrow we start working,\" she said. According to club sources, training will begin the next day at ten.",
+      "Finally, Ortega confessed that it had been \"one of the hardest nights\" of her career, but stated that she was proud of her players and still believed in qualifying."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What did the coach deny?", "options": ["that she was thinking of resigning", "that the team had played badly", "that some players were injured"], "answer": 0 },
+    { "type": "choice", "q": "«Lo haré mañana.» → Dijo que lo haría ___.", "options": ["al día siguiente", "mañana mismo", "ayer"], "answer": 0 },
+    { "type": "gap", "q": "«Me he equivocado.» → Reconoció que se ___ equivocado. (haber)", "answer": "había" },
+    { "type": "gap", "q": "Negó que ___ la verdad. (saber, él)", "answer": ["supiera", "supiese"] },
+    { "type": "match", "pairs": [["hoy", "aquel día"], ["mañana", "al día siguiente"], ["aquí", "allí"], ["ahora", "entonces"]] },
+    { "type": "order", "answer": "Aseguró que llegaría a tiempo.", "en": "He assured us he would arrive on time." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Find a short interview with a famous person (or invent one) and report it as a news article (150–180 words), without direct quotes except one.",
+    "checklist": [
+      "I used at least five different reporting verbs",
+      "I changed the tenses and time expressions correctly",
+      "I used negar que + subjunctive once"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Estoy cansada.» → Dijo que ___ cansada.", "options": ["estaba", "estuvo", "estaría"], "answer": 0 },
+    { "type": "gap", "q": "«Ayer perdí el móvil.» → Dijo que el día anterior ___ perdido el móvil. (haber)", "answer": "había" },
+    { "type": "gap", "q": "«Volveré pronto.» → Aseguró que ___ pronto. (volver)", "answer": "volvería" },
+    { "type": "choice", "q": "Still true now: «Soy vegetariana.» → Me dijo que ___ vegetariana.", "options": ["es", "sería", "fuera"], "answer": 0 },
+    { "type": "order", "answer": "Reconoció que se había equivocado.", "en": "She admitted she had made a mistake." }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "b2-u07-l2",
+  "title": "Propuestas",
+  "goals": [
+    "I can make proposals with propongo que, habría que, sería conveniente que",
+    "I can use the conditional + imperfect subjunctive for recommendations",
+    "I can present a plan of action"
+  ],
+  "vocab": [
+    { "es": "proponer", "en": "to propose", "ex": "Propongo que reduzcamos el plástico." },
+    { "es": "habría que", "en": "we ought to, it would be necessary to", "ex": "Habría que invertir más en energías renovables." },
+    { "es": "sería conveniente que", "en": "it would be advisable that", "ex": "Sería conveniente que las empresas pagaran más." },
+    { "es": "las energías renovables", "en": "renewable energy", "ex": "Las energías renovables son cada vez más baratas." },
+    { "es": "fomentar", "en": "to promote, to encourage", "ex": "Hay que fomentar el transporte público." },
+    { "es": "sancionar", "en": "to penalise", "ex": "Habría que sancionar a quien contamine." },
+    { "es": "el reciclaje", "en": "recycling", "ex": "El reciclaje no es suficiente." },
+    { "es": "la economía circular", "en": "circular economy", "ex": "La economía circular reutiliza los materiales." },
+    { "es": "las ayudas", "en": "grants, subsidies", "ex": "Hay ayudas para instalar placas solares." },
+    { "es": "las placas solares", "en": "solar panels", "ex": "Pusimos placas solares en el tejado." }
+  ],
+  "grammar": {
+    "title": "Making proposals",
+    "explanation": [
+      "Personal proposals: propongo que / sugiero que / pido que + present subjunctive: Propongo que el ayuntamiento cree más carriles bici. Impersonal: hay que / es necesario / es urgente + infinitive or que + present subjunctive.",
+      "More polite or hypothetical: the conditional. Habría que / se debería / deberíamos + infinitive: Habría que reducir el consumo. With a change of subject, conditional + que + imperfect subjunctive: Sería conveniente que los gobiernos invirtieran más. Me gustaría que todos recicláramos. Lo ideal sería que…",
+      "To justify a proposal, combine it with a si clause: Si se fomentara el tren, habría menos tráfico aéreo."
+    ],
+    "table": {
+      "head": ["strength", "structure", "example"],
+      "rows": [
+        ["direct", "propongo que + pres. subj.", "Propongo que prohibamos los vasos de plástico."],
+        ["urgent", "es urgente que + pres. subj.", "Es urgente que actuemos."],
+        ["polite", "habría que + inf.", "Habría que plantar más árboles."],
+        ["polite, other subject", "sería conveniente que + imp. subj.", "Sería conveniente que las tiendas cobraran las bolsas."],
+        ["ideal", "lo ideal sería que + imp. subj.", "Lo ideal sería que nadie usara el coche en el centro."]
+      ]
+    },
+    "examples": [
+      { "es": "Propongo que el colegio instale placas solares.", "en": "I propose that the school installs solar panels." },
+      { "es": "Habría que sancionar a las empresas que contaminan los ríos.", "en": "Companies that pollute rivers ought to be penalised." },
+      { "es": "Lo ideal sería que el transporte público fuera gratuito.", "en": "Ideally, public transport would be free." },
+      { "es": "Si se reutilizaran más materiales, se generarían menos residuos.", "en": "If more materials were reused, less waste would be produced." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Diez propuestas para un barrio más verde",
+    "body": [
+      "La asociación de vecinos del barrio de San Isidro ha presentado al ayuntamiento un documento con diez propuestas. Resumimos las más importantes.",
+      "En cuanto a la movilidad, los vecinos proponen que se cree un carril bici que conecte el barrio con el centro y que se amplíen las aceras. Consideran que sería conveniente que los autobuses pasaran cada diez minutos, y no cada veinte como ahora.",
+      "En materia de energía, piden que el ayuntamiento instale placas solares en todos los edificios públicos y que se ofrezcan ayudas a las comunidades de vecinos que quieran hacerlo.",
+      "Sobre los residuos, el documento señala que habría que poner contenedores de residuos orgánicos en todas las calles y organizar un mercado mensual de segunda mano para fomentar la economía circular.",
+      "Por último, los vecinos proponen convertir un solar abandonado en un huerto urbano. «Lo ideal sería que cada barrio tuviera uno», explica la presidenta de la asociación. «Si los niños aprendieran a cultivar, entenderían mejor de dónde viene lo que comemos.»"
+    ],
+    "en": [
+      "The San Isidro residents' association has presented a document with ten proposals to the council. We summarise the most important ones.",
+      "Regarding mobility, residents propose creating a cycle lane connecting the neighbourhood with the centre and widening the pavements. They believe it would be advisable for buses to run every ten minutes, not every twenty as now.",
+      "On energy, they ask the council to install solar panels on all public buildings and to offer grants to residents' associations who want to do so.",
+      "On waste, the document says organic waste bins should be put in every street and a monthly second-hand market organised to promote the circular economy.",
+      "Finally, residents propose turning an abandoned plot into an urban vegetable garden. \"Ideally, every neighbourhood would have one,\" explains the association's president. \"If children learnt to grow food, they'd understand better where what we eat comes from.\""
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What do residents want to do with the abandoned plot?", "options": ["turn it into an urban garden", "build a car park", "put solar panels on it"], "answer": 0 },
+    { "type": "choice", "q": "Sería conveniente que los autobuses ___ más a menudo.", "options": ["pasaran", "pasen", "pasan"], "answer": 0 },
+    { "type": "gap", "q": "Propongo que (nosotros) ___ menos plástico. (usar)", "answer": "usemos" },
+    { "type": "gap", "q": "___ que invertir más en energía solar. (it would be necessary)", "answer": "habría" },
+    { "type": "match", "pairs": [["fomentar", "to promote"], ["sancionar", "to penalise"], ["las ayudas", "grants"], ["las placas solares", "solar panels"]] },
+    { "type": "order", "answer": "Lo ideal sería que el transporte fuera gratuito.", "en": "Ideally, transport would be free." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a letter to your local council (170–200 words) with four proposals to make your area greener. Justify each one.",
+    "checklist": [
+      "I used propongo que + present subjunctive",
+      "I used habría que and sería conveniente que + imperfect subjunctive",
+      "I justified at least one proposal with si + imperfect subjunctive"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Es urgente que ___ medidas.", "options": ["tomemos", "tomáramos", "tomamos"], "answer": 0 },
+    { "type": "gap", "q": "Lo ideal sería que todos ___. (reciclar, nosotros)", "answer": ["recicláramos", "reciclásemos"] },
+    { "type": "gap", "q": "Si se ___ el tren, habría menos vuelos. (fomentar)", "answer": ["fomentara", "fomentase"] },
+    { "type": "choice", "q": "\"We ought to plant more trees\" =", "options": ["Habría que plantar más árboles.", "Habría plantar más árboles.", "Habrá que plantaría más árboles."], "answer": 0 },
+    { "type": "order", "answer": "Propongo que el colegio instale placas solares.", "en": "I propose that the school install solar panels." }
+  ]
+}

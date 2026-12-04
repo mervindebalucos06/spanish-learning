@@ -1,0 +1,87 @@
+{
+  "id": "b2-u06-l2",
+  "title": "Contrastar",
+  "goals": [
+    "I can contrast ideas with sin embargo, no obstante, en cambio, mientras que",
+    "I can concede with aunque, a pesar de (que), si bien",
+    "I can choose indicative or subjunctive after aunque"
+  ],
+  "vocab": [
+    { "es": "sin embargo", "en": "however", "ex": "Es caro; sin embargo, merece la pena." },
+    { "es": "no obstante", "en": "nevertheless", "ex": "No obstante, hay excepciones." },
+    { "es": "en cambio", "en": "on the other hand, whereas", "ex": "Ana es tímida; su hermano, en cambio, no." },
+    { "es": "mientras que", "en": "while, whereas", "ex": "Unos trabajan, mientras que otros descansan." },
+    { "es": "a pesar de", "en": "despite", "ex": "A pesar de la lluvia, salimos." },
+    { "es": "a pesar de que", "en": "even though", "ex": "A pesar de que estaba cansada, siguió." },
+    { "es": "si bien", "en": "although (formal)", "ex": "Si bien es cierto, no es suficiente." },
+    { "es": "aun así", "en": "even so", "ex": "Llovía; aun así, fuimos a la playa." },
+    { "es": "por el contrario", "en": "on the contrary", "ex": "No es aburrido; por el contrario, es fascinante." },
+    { "es": "el inconveniente", "en": "drawback", "ex": "El único inconveniente es el precio." }
+  ],
+  "grammar": {
+    "title": "Contrast and concession",
+    "explanation": [
+      "Contrast between two sentences: sin embargo, no obstante (formal), aun así. Within a sentence: pero, mientras que, en cambio. Correction after a negative: no… sino (No es caro, sino barato). Por el contrario emphasises the opposite.",
+      "Concession (accepting an idea but continuing): aunque, a pesar de que, si bien. With the indicative, you accept a real fact: Aunque llueve, saldré (it is raining). With the subjunctive, it's a possibility or doesn't matter: Aunque llueva, saldré (even if it rains). A pesar de + noun / infinitive: A pesar del frío… A pesar de estar cansado…",
+      "Si bien always takes the indicative and is formal: Si bien el proyecto es interesante, es demasiado caro."
+    ],
+    "table": {
+      "head": ["connector", "example"],
+      "rows": [
+        ["aunque + indicative (fact)", "Aunque es caro, lo voy a comprar."],
+        ["aunque + subjunctive (possible)", "Aunque sea caro, lo voy a comprar."],
+        ["a pesar de + noun / inf.", "A pesar del tráfico, llegamos a tiempo."],
+        ["si bien + indicative", "Si bien tiene ventajas, también tiene riesgos."],
+        ["mientras que", "El norte es lluvioso, mientras que el sur es seco."]
+      ]
+    },
+    "examples": [
+      { "es": "El teletrabajo ahorra tiempo; no obstante, puede aislar a los trabajadores.", "en": "Remote work saves time; nevertheless, it can isolate workers." },
+      { "es": "Aunque me lo pidas mil veces, no voy a cambiar de opinión.", "en": "Even if you ask me a thousand times, I won't change my mind." },
+      { "es": "A pesar de haber estudiado mucho, suspendió.", "en": "Despite having studied a lot, he failed." },
+      { "es": "No lo hizo por dinero, sino por amor.", "en": "He didn't do it for money, but for love." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Turismo: ¿bendición o problema?",
+    "body": [
+      "El turismo es una de las principales fuentes de ingresos de muchos países de habla hispana. Crea empleo, permite conservar el patrimonio y da a conocer la cultura local. Sin embargo, en los últimos años, cada vez más voces alertan de sus efectos negativos.",
+      "En ciudades como Barcelona o Palma, muchos vecinos se quejan de que el centro se ha convertido en un parque temático. Si bien es cierto que los turistas dejan dinero, también es verdad que los alquileres han subido tanto que muchos residentes han tenido que mudarse. Los comercios tradicionales, en cambio, desaparecen y son sustituidos por tiendas de recuerdos.",
+      "A pesar de estos problemas, pocos proponen eliminar el turismo; la mayoría propone gestionarlo mejor. Algunas ciudades han introducido tasas turísticas o han limitado los pisos turísticos. No obstante, los resultados son todavía modestos.",
+      "Por otro lado, en zonas rurales la situación es muy diferente: allí el turismo puede ser la única forma de evitar la despoblación. Mientras que en las grandes ciudades sobra, en muchos pueblos falta.",
+      "Aunque no exista una solución perfecta, parece claro que el reto es encontrar un equilibrio entre los visitantes y quienes viven allí todo el año."
+    ],
+    "en": [
+      "Tourism is one of the main sources of income for many Spanish-speaking countries. It creates jobs, helps preserve heritage and makes local culture known. However, in recent years, more and more voices have warned of its negative effects.",
+      "In cities like Barcelona or Palma, many residents complain that the centre has turned into a theme park. Although it's true that tourists spend money, it's also true that rents have risen so much that many residents have had to move. Traditional shops, on the other hand, are disappearing and being replaced by souvenir shops.",
+      "Despite these problems, few people propose getting rid of tourism; most propose managing it better. Some cities have introduced tourist taxes or limited holiday flats. Nevertheless, the results are still modest.",
+      "On the other hand, in rural areas the situation is very different: there tourism may be the only way to prevent depopulation. While big cities have too much of it, many villages don't have enough.",
+      "Even if there is no perfect solution, it seems clear that the challenge is to find a balance between visitors and those who live there all year round."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why is tourism positive in rural areas?", "options": ["it can prevent depopulation", "rents fall", "there are fewer shops"], "answer": 0 },
+    { "type": "choice", "q": "Aunque ___ mañana, iremos de excursión. (it may rain)", "options": ["llueva", "llueve", "lloverá"], "answer": 0 },
+    { "type": "gap", "q": "A pesar ___ tráfico, llegamos a tiempo.", "answer": "del" },
+    { "type": "gap", "q": "No es aburrido, ___ fascinante.", "answer": "sino" },
+    { "type": "match", "pairs": [["no obstante", "nevertheless"], ["en cambio", "on the other hand"], ["aun así", "even so"], ["si bien", "although"]] },
+    { "type": "order", "answer": "Es caro; sin embargo, merece la pena.", "en": "It's expensive; however, it's worth it." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a balanced paragraph (150–180 words) on the pros and cons of tourism, social media or fast fashion.",
+    "checklist": [
+      "I used at least five contrast or concession connectors",
+      "I used aunque once with the indicative and once with the subjunctive",
+      "I used a pesar de + noun or infinitive"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Aunque ___ cansada, terminé el trabajo. (I was tired: a fact)", "options": ["estaba", "estuviera", "esté"], "answer": 0 },
+    { "type": "gap", "q": "A pesar de ___ estudiado, suspendió. (haber)", "answer": "haber" },
+    { "type": "choice", "q": "The north is rainy ___ the south is dry.", "options": ["mientras que", "sino", "a pesar de"], "answer": 0 },
+    { "type": "gap", "q": "Si ___ es cierto, no es suficiente.", "answer": "bien" },
+    { "type": "order", "answer": "Aunque me lo pidas, no lo haré.", "en": "Even if you ask me, I won't do it." }
+  ]
+}

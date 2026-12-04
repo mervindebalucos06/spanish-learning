@@ -1,0 +1,89 @@
+{
+  "id": "b2-u10-l2",
+  "title": "Cine y series",
+  "goals": [
+    "I can talk about films and series in detail",
+    "I can express consequence with tan… que, tanto… que, de tal manera que",
+    "I can recommend or warn against a series"
+  ],
+  "vocab": [
+    { "es": "la temporada", "en": "season (of a series)", "ex": "La segunda temporada es aún mejor." },
+    { "es": "el capítulo", "en": "episode", "ex": "Me vi tres capítulos seguidos." },
+    { "es": "el reparto", "en": "cast", "ex": "El reparto es excelente." },
+    { "es": "el guion", "en": "script", "ex": "El guion está muy bien escrito." },
+    { "es": "la banda sonora", "en": "soundtrack", "ex": "La banda sonora es preciosa." },
+    { "es": "en versión original", "en": "in the original language", "ex": "Prefiero verla en versión original." },
+    { "es": "los subtítulos", "en": "subtitles", "ex": "La vi con subtítulos en español." },
+    { "es": "hacer un spoiler", "en": "to give a spoiler", "ex": "¡No me hagas spoilers!" },
+    { "es": "darse un atracón", "en": "to binge-watch", "ex": "Me di un atracón de series el fin de semana." },
+    { "es": "estar basada en", "en": "to be based on", "ex": "Está basada en hechos reales." }
+  ],
+  "grammar": {
+    "title": "Expressing consequence",
+    "explanation": [
+      "Tan + adjective / adverb + que: Era tan aburrida que me dormí. Tanto / tanta / tantos / tantas + noun + que: Había tantos personajes que me perdí. Verb + tanto que: Me gustó tanto que la vi dos veces.",
+      "De tal manera / de tal modo / de tal forma que: Lo explica de tal manera que todo el mundo lo entiende. Así que, de modo que (so): No tenía subtítulos, así que no entendí nada.",
+      "These consequence structures take the indicative when they describe a real result. With a negative main clause they often take the subjunctive: No es tan buena que merezca un Óscar."
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["tan + adj. + que", "El final fue tan triste que lloré."],
+        ["tanto/a/os/as + noun + que", "Tenía tantas ganas de verla que fui al estreno."],
+        ["verb + tanto que", "Me reí tanto que me dolía la tripa."],
+        ["de tal manera que", "Lo dirige de tal manera que no puedes dejar de mirar."],
+        ["así que / de modo que", "Era tarde, así que la dejé para mañana."]
+      ]
+    },
+    "examples": [
+      { "es": "La serie engancha tanto que me di un atracón en un fin de semana.", "en": "The series is so addictive that I binge-watched it in a weekend." },
+      { "es": "Había tantos personajes que tuve que hacer una lista.", "en": "There were so many characters that I had to make a list." },
+      { "es": "Los actores hablan tan rápido que necesito subtítulos.", "en": "The actors speak so fast that I need subtitles." },
+      { "es": "No es tan mala que no merezca la pena verla.", "en": "It's not so bad that it's not worth watching." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "¿Qué vemos esta noche?",
+    "lines": [
+      { "who": "Nacho", "es": "¿Qué vemos esta noche? ¿Has visto algo bueno últimamente?" },
+      { "who": "Bea", "es": "Acabo de terminar una serie argentina buenísima. Me enganchó tanto que me vi la primera temporada en dos días." },
+      { "who": "Nacho", "es": "¿De qué va?" },
+      { "who": "Bea", "es": "Está basada en hechos reales: un robo a un banco en Buenos Aires en los años dos mil. El guion está tan bien escrito que, aunque sabes cómo termina, no puedes dejar de verla." },
+      { "who": "Nacho", "es": "Suena bien. ¿Y el reparto?" },
+      { "who": "Bea", "es": "Excelente. El protagonista actúa de tal manera que al final te cae bien, aunque es un ladrón. Eso sí, hablan con tanto acento porteño que yo tuve que ponerle subtítulos." },
+      { "who": "Nacho", "es": "No me importa. Yo siempre veo las series en versión original. ¿Cuántas temporadas tiene?" },
+      { "who": "Bea", "es": "Dos. La segunda no es tan buena como la primera, pero vale la pena. Y la banda sonora es preciosa." },
+      { "who": "Nacho", "es": "Vale, pues empezamos esta. Pero no me hagas spoilers, ¿eh?" },
+      { "who": "Bea", "es": "Te lo prometo. Aunque cuando llegues al capítulo cinco, vas a querer hablar conmigo." }
+    ],
+    "en": [
+      "Nacho: What shall we watch tonight? Have you seen anything good lately? — Bea: I've just finished a brilliant Argentinian series. It hooked me so much I watched the first season in two days. — Nacho: What's it about? — Bea: It's based on real events: a bank robbery in Buenos Aires in the two-thousands. The script is so well written that, even though you know how it ends, you can't stop watching. — Nacho: Sounds good. And the cast?",
+      "Bea: Excellent. The lead actor plays it in such a way that in the end you like him, even though he's a thief. Mind you, they speak with such a strong Buenos Aires accent that I had to put subtitles on. — Nacho: I don't mind. I always watch series in the original language. How many seasons has it got? — Bea: Two. The second isn't as good as the first, but it's worth it. And the soundtrack is beautiful. — Nacho: OK, let's start this one. But no spoilers, eh? — Bea: I promise. Although when you get to episode five, you'll want to talk to me."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why did Bea use subtitles?", "options": ["because of the strong Buenos Aires accent", "because the sound was bad", "because it was in English"], "answer": 0 },
+    { "type": "choice", "q": "Había ___ gente que no pudimos entrar.", "options": ["tanta", "tan", "tanto"], "answer": 0 },
+    { "type": "gap", "q": "El final fue ___ triste que lloré.", "answer": "tan" },
+    { "type": "gap", "q": "Me reí ___ que me dolía la tripa.", "answer": "tanto" },
+    { "type": "match", "pairs": [["el reparto", "cast"], ["el guion", "script"], ["la temporada", "season"], ["darse un atracón", "to binge-watch"]] },
+    { "type": "order", "answer": "Me gustó tanto que la vi dos veces.", "en": "I liked it so much that I watched it twice." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Recommend a film or series to a friend for two minutes: plot (without spoilers), cast, script, what you liked and what you didn't.",
+    "checklist": [
+      "I used tan… que and tanto… que",
+      "I used de tal manera que or así que",
+      "I used film and TV vocabulary (reparto, guion, temporada…)"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Estaba ___ cansado que me dormí en el cine.", "options": ["tan", "tanto", "tal"], "answer": 0 },
+    { "type": "gap", "q": "Tenía ___ ganas de verla que fui al estreno. (so much)", "answer": "tantas" },
+    { "type": "choice", "q": "\"It's based on real events\" =", "options": ["Está basada en hechos reales.", "Es basada de hechos reales.", "Se basa por hechos reales."], "answer": 0 },
+    { "type": "gap", "q": "Lo explica de tal ___ que todos lo entienden.", "answer": ["manera", "modo", "forma"] },
+    { "type": "order", "answer": "Prefiero ver las series en versión original.", "en": "I prefer to watch series in the original language." }
+  ]
+}

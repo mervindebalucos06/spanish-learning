@@ -1,0 +1,87 @@
+{
+  "id": "b2-u10-l3",
+  "title": "Tradiciones",
+  "goals": [
+    "I can describe traditions and festivals in detail",
+    "I can use soler, acostumbrar, se suele and tener la costumbre de",
+    "I can combine all B2 grammar in an extended text"
+  ],
+  "vocab": [
+    { "es": "la tradición", "en": "tradition", "ex": "Es una tradición de origen medieval." },
+    { "es": "la fiesta patronal", "en": "patron saint's festival", "ex": "Las fiestas patronales son en agosto." },
+    { "es": "el desfile", "en": "parade", "ex": "El desfile pasa por la calle principal." },
+    { "es": "el disfraz", "en": "costume", "ex": "Llevaba un disfraz de calavera." },
+    { "es": "la ofrenda", "en": "offering", "ex": "Ponen una ofrenda en el altar." },
+    { "es": "rendir homenaje", "en": "to pay tribute", "ex": "Se rinde homenaje a los difuntos." },
+    { "es": "los difuntos", "en": "the dead, the departed", "ex": "Se recuerda a los difuntos." },
+    { "es": "remontarse a", "en": "to date back to", "ex": "La fiesta se remonta al siglo XVI." },
+    { "es": "tener la costumbre de", "en": "to be in the habit of", "ex": "Tenemos la costumbre de cenar juntos." },
+    { "es": "declarar de interés turístico", "en": "to declare of tourist interest", "ex": "La fiesta fue declarada de interés turístico." }
+  ],
+  "grammar": {
+    "title": "Customs, origins and B2 review",
+    "explanation": [
+      "Habits and customs: soler + infinitive (Solemos ir al pueblo en agosto; Solía ser una fiesta pequeña), se suele + infinitive (impersonal: Se suele comer cordero), tener la costumbre de / acostumbrar a + infinitive, es tradición + infinitive / que + subjunctive (Es tradición que los novios bailen primero).",
+      "Origins: remontarse a, tener su origen en, proceder de, nacer como: La fiesta se remonta a la época prehispánica.",
+      "This lesson brings together B2: the passive (fue declarada), relatives (el día en el que…), the subjunctive in time clauses (cuando llegue noviembre…), the imperfect subjunctive (los abuelos querían que…) and connectors (sin embargo, de ahí que…)."
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["soler + inf.", "En mi familia solemos cenar a las diez."],
+        ["se suele + inf.", "En Navidad se suele comer turrón."],
+        ["tener la costumbre de", "Tienen la costumbre de regalar flores."],
+        ["es tradición que + subj.", "Es tradición que el más joven lea un poema."],
+        ["remontarse a", "La tradición se remonta al siglo XVI."]
+      ]
+    },
+    "examples": [
+      { "es": "El Día de Muertos se remonta a tradiciones indígenas anteriores a la llegada de los españoles.", "en": "The Day of the Dead dates back to indigenous traditions before the arrival of the Spanish." },
+      { "es": "En muchas casas se suele montar un altar con fotos de los difuntos.", "en": "In many homes people usually set up an altar with photos of the dead." },
+      { "es": "Es tradición que las familias pasen la noche en el cementerio.", "en": "It's traditional for families to spend the night in the cemetery." },
+      { "es": "Cuando era pequeña, mi abuela quería que la ayudara a preparar el pan de muerto.", "en": "When I was little, my grandmother wanted me to help her make pan de muerto." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "El Día de Muertos: una fiesta para recordar",
+    "body": [
+      "El Día de Muertos es una de las tradiciones más conocidas de México. Se celebra el 1 y el 2 de noviembre y sus orígenes se remontan a las culturas prehispánicas, que creían que la muerte no era un final, sino parte de un ciclo. Con la llegada de los españoles, estas creencias se mezclaron con las fiestas católicas de Todos los Santos y los Fieles Difuntos.",
+      "Contrariamente a lo que muchos extranjeros piensan, no es una fiesta triste. Las familias creen que, durante esos días, las almas de sus seres queridos vuelven a visitarlas. Por eso, se suele montar en casa un altar en el que se colocan fotos, velas, flores de cempasúchil, de color naranja intenso, y los platos favoritos de los difuntos. Es tradición que haya también pan de muerto y calaveras de azúcar con los nombres de los vivos y de los muertos.",
+      "En muchos pueblos, las familias tienen la costumbre de pasar la noche en el cementerio, limpiando las tumbas, comiendo y contando historias. En otras ciudades se organizan desfiles en los que la gente se disfraza de calavera.",
+      "En 2008, la fiesta fue inscrita por la UNESCO en la lista del Patrimonio Cultural Inmaterial de la Humanidad. Su popularidad ha crecido tanto en los últimos años que hoy se celebra también en muchas comunidades mexicanas fuera del país. Como dice un refrán, nadie muere del todo mientras alguien lo recuerde."
+    ],
+    "en": [
+      "The Day of the Dead is one of Mexico's best-known traditions. It's celebrated on 1 and 2 November and its origins date back to pre-Hispanic cultures, which believed that death wasn't an end but part of a cycle. With the arrival of the Spanish, these beliefs blended with the Catholic festivals of All Saints and All Souls.",
+      "Contrary to what many foreigners think, it isn't a sad festival. Families believe that, during those days, the souls of their loved ones come back to visit them. That's why people usually set up an altar at home on which they place photos, candles, marigolds of an intense orange colour and the dead person's favourite dishes. It's traditional for there also to be pan de muerto and sugar skulls with the names of the living and the dead.",
+      "In many villages, families have the custom of spending the night in the cemetery, cleaning the graves, eating and telling stories. In other cities parades are organised in which people dress up as skulls.",
+      "In 2008, the festival was inscribed by UNESCO on the list of the Intangible Cultural Heritage of Humanity. Its popularity has grown so much in recent years that today it's also celebrated in many Mexican communities outside the country. As a saying goes, nobody fully dies as long as someone remembers them."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What do families believe happens during these days?", "options": ["the souls of their loved ones return to visit", "the dead must be forgotten", "it's a time of mourning and silence"], "answer": 0 },
+    { "type": "choice", "q": "Es tradición que los novios ___ primero.", "options": ["bailen", "bailan", "bailaron"], "answer": 0 },
+    { "type": "gap", "q": "La fiesta se ___ al siglo XVI. (remontar)", "answer": "remonta" },
+    { "type": "gap", "q": "En Navidad se ___ comer turrón. (soler)", "answer": "suele" },
+    { "type": "match", "pairs": [["el desfile", "parade"], ["la ofrenda", "offering"], ["el disfraz", "costume"], ["rendir homenaje", "to pay tribute"]] },
+    { "type": "order", "answer": "Tenemos la costumbre de cenar todos juntos.", "en": "We have the custom of having dinner all together." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Describe a tradition or festival from your country (220–250 words): its origins, how it's celebrated, what it means to you, and how it has changed. This is the B2 final writing task.",
+    "checklist": [
+      "I explained the origins with remontarse a or tener su origen en",
+      "I used soler, se suele and es tradición que + subjunctive",
+      "I used at least one passive, one relative with a preposition and one imperfect subjunctive",
+      "I used at least five connectors to organise the text"
+    ],
+    "model": "En Filipinas, la Navidad es la fiesta más importante del año y, de hecho, es una de las más largas del mundo: se suele empezar a celebrar en septiembre. Sus orígenes se remontan a la época colonial española, cuando se introdujeron las misas de aguinaldo, que hoy se llaman Simbang Gabi. Es tradición que las familias asistan a nueve misas al amanecer antes del 25 de diciembre. Después, se suele desayunar bibingka, un pastel de arroz que se vende a la salida de la iglesia. En las casas se cuelgan parols, unas estrellas de colores con las que se decoran también las calles. Cuando yo era pequeña, mi abuela quería que fuéramos a todas las misas, aunque tuviéramos que levantarnos a las cuatro. Hoy muchas familias viven en el extranjero; de ahí que la Nochebuena sea el momento en el que todos intentan reunirse. Para mí, la Navidad no es solo una fiesta religiosa, sino el día en el que la familia vuelve a estar junta."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Cuando era pequeña, ___ ir al pueblo en verano.", "options": ["solía", "suelo", "soliera"], "answer": 0 },
+    { "type": "gap", "q": "La fiesta fue ___ de interés turístico en 1980. (declarar, participle)", "answer": "declarada" },
+    { "type": "gap", "q": "Es tradición que ___ flores en las tumbas. (haber)", "answer": "haya" },
+    { "type": "choice", "q": "Es el día ___ se recuerda a los difuntos.", "options": ["en el que", "en que el", "cual"], "answer": 0 },
+    { "type": "order", "answer": "La tradición se remonta a la época prehispánica.", "en": "The tradition dates back to pre-Hispanic times." }
+  ]
+}

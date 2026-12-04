@@ -1,0 +1,88 @@
+{
+  "id": "b2-u06-l1",
+  "title": "Ordenar ideas",
+  "goals": [
+    "I can structure an argument with ordering and adding connectors",
+    "I can use formal connectors: asimismo, por otra parte, cabe destacar",
+    "I can introduce a topic and give examples"
+  ],
+  "vocab": [
+    { "es": "en primer lugar", "en": "firstly", "ex": "En primer lugar, analizaremos las causas." },
+    { "es": "en segundo lugar", "en": "secondly", "ex": "En segundo lugar, veremos las consecuencias." },
+    { "es": "asimismo", "en": "likewise, also", "ex": "Asimismo, se reducirían los costes." },
+    { "es": "por otra parte", "en": "furthermore; on the other hand", "ex": "Por otra parte, hay que tener en cuenta el precio." },
+    { "es": "además de", "en": "as well as", "ex": "Además de barato, es rápido." },
+    { "es": "no solo… sino también", "en": "not only… but also", "ex": "No solo es útil, sino también divertido." },
+    { "es": "cabe destacar", "en": "it is worth highlighting", "ex": "Cabe destacar el papel de los jóvenes." },
+    { "es": "en cuanto a", "en": "as for, regarding", "ex": "En cuanto al coste, es asumible." },
+    { "es": "por ejemplo", "en": "for example", "ex": "Por ejemplo, en Finlandia no hay deberes." },
+    { "es": "es decir", "en": "that is to say", "ex": "Es decir, nadie sale perdiendo." }
+  ],
+  "grammar": {
+    "title": "Connectors to order and add ideas",
+    "explanation": [
+      "To introduce the topic: Hoy en día… / En los últimos años… / Uno de los temas más debatidos es… To order: en primer lugar, en segundo lugar, por último; por un lado… por otro (lado)…; para empezar, a continuación, finalmente.",
+      "To add information: además, también, asimismo (formal), por otra parte, incluso (even), no solo… sino (también)…, además de + noun / infinitive. To highlight: cabe destacar / señalar que…, hay que tener en cuenta que…, lo más importante es que…",
+      "To explain or give examples: es decir, o sea (informal), por ejemplo, como, en concreto. To change topic: en cuanto a, respecto a, por lo que se refiere a."
+    ],
+    "table": {
+      "head": ["function", "informal", "formal"],
+      "rows": [
+        ["order", "primero, luego, al final", "en primer lugar, a continuación, por último"],
+        ["add", "además, también", "asimismo, por otra parte, cabe añadir que"],
+        ["highlight", "lo importante es que", "cabe destacar que"],
+        ["explain", "o sea", "es decir"],
+        ["change topic", "y lo de…", "en cuanto a / respecto a"]
+      ]
+    },
+    "examples": [
+      { "es": "No solo mejora la salud, sino que también ahorra dinero.", "en": "Not only does it improve health, it also saves money." },
+      { "es": "Además de contaminar menos, el tren es más cómodo.", "en": "As well as polluting less, the train is more comfortable." },
+      { "es": "Cabe destacar que el 70 % de los encuestados está a favor.", "en": "It's worth highlighting that 70% of those surveyed are in favour." },
+      { "es": "En cuanto a la financiación, se buscarán fondos europeos.", "en": "As for funding, European funds will be sought." }
+    ],
+    "note": "After no solo, use sino with a noun or adjective (no solo útil sino barato) and sino que with a verb (no solo ahorra sino que contamina menos)."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "¿Deberían eliminarse los deberes escolares?",
+    "body": [
+      "En los últimos años, uno de los temas más debatidos en educación es el de los deberes. Muchas familias se quejan de que sus hijos pasan demasiadas horas haciendo tareas en casa. En este artículo analizaremos los principales argumentos a favor de reducirlos.",
+      "En primer lugar, los niños necesitan tiempo libre. Jugar, hacer deporte o simplemente aburrirse es fundamental para su desarrollo. Además, el exceso de deberes genera estrés, no solo en los alumnos, sino también en los padres, que a menudo no saben cómo ayudar.",
+      "En segundo lugar, los deberes aumentan las desigualdades. Es decir, los alumnos cuyas familias tienen tiempo y formación para ayudarles salen beneficiados, mientras que los demás se quedan atrás.",
+      "Por otra parte, cabe destacar que varios estudios no encuentran una relación clara entre la cantidad de deberes y los resultados en primaria. Finlandia, por ejemplo, tiene muy buenos resultados con pocos deberes.",
+      "En cuanto a la secundaria, la situación es diferente: allí algunos deberes pueden ayudar a desarrollar la autonomía. Por último, conviene recordar que lo importante no es la cantidad, sino la calidad de las tareas."
+    ],
+    "en": [
+      "In recent years, one of the most debated topics in education has been homework. Many families complain that their children spend too many hours doing tasks at home. In this article we'll analyse the main arguments for reducing it.",
+      "Firstly, children need free time. Playing, doing sport or simply being bored is essential for their development. Moreover, too much homework causes stress, not only for pupils, but also for parents, who often don't know how to help.",
+      "Secondly, homework increases inequality. That is to say, pupils whose families have the time and education to help them benefit, while the others fall behind.",
+      "Furthermore, it is worth highlighting that several studies find no clear link between the amount of homework and results at primary level. Finland, for example, gets very good results with little homework.",
+      "As for secondary school, the situation is different: there, some homework can help develop independence. Finally, it's worth remembering that what matters is not quantity but the quality of the tasks."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why does homework increase inequality, according to the text?", "options": ["some families can help more than others", "it costs money", "teachers grade unfairly"], "answer": 0 },
+    { "type": "choice", "q": "A formal way to add an idea:", "options": ["asimismo", "o sea", "y lo de"], "answer": 0 },
+    { "type": "gap", "q": "No solo es barato, ___ también rápido.", "answer": "sino" },
+    { "type": "gap", "q": "Cabe ___ que la mayoría está a favor. (highlight)", "answer": "destacar" },
+    { "type": "match", "pairs": [["es decir", "that is to say"], ["en cuanto a", "as for"], ["asimismo", "likewise"], ["por último", "finally"]] },
+    { "type": "order", "answer": "En primer lugar, los niños necesitan tiempo libre.", "en": "Firstly, children need free time." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write the introduction and two body paragraphs of an essay (170–200 words) arguing for one change in your city or school system.",
+    "checklist": [
+      "I introduced the topic with a general sentence",
+      "I used at least six ordering and adding connectors",
+      "I used no solo… sino también and es decir"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "No solo ahorra dinero, ___ contamina menos.", "options": ["sino que", "sino", "pero"], "answer": 0 },
+    { "type": "gap", "q": "___ de ser barato, es cómodo. (as well as)", "answer": "además" },
+    { "type": "choice", "q": "To change topic formally:", "options": ["En cuanto a…", "O sea…", "Bueno, y…"], "answer": 0 },
+    { "type": "gap", "q": "En segundo ___, veremos las consecuencias.", "answer": "lugar" },
+    { "type": "order", "answer": "Cabe destacar el papel de los jóvenes.", "en": "It's worth highlighting the role of young people." }
+  ]
+}

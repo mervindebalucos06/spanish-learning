@@ -1,0 +1,92 @@
+{
+  "id": "b2-u04-l2",
+  "title": "Me preguntó si…",
+  "goals": [
+    "I can report questions with si and question words",
+    "I can report requests and orders with pedir que / decir que + subjunctive",
+    "I can report an interview or a conversation accurately"
+  ],
+  "vocab": [
+    { "es": "preguntar si", "en": "to ask whether", "ex": "Me preguntó si tenía experiencia." },
+    { "es": "querer saber", "en": "to want to know", "ex": "Quería saber cuándo podía empezar." },
+    { "es": "interesarse por", "en": "to ask about, to show interest in", "ex": "Se interesó por mi salud." },
+    { "es": "pedir que", "en": "to ask (someone) to", "ex": "Me pidió que esperara fuera." },
+    { "es": "ordenar", "en": "to order", "ex": "El policía nos ordenó que nos detuviéramos." },
+    { "es": "rogar", "en": "to beg, to request (formal)", "ex": "Les rogamos que apaguen el móvil." },
+    { "es": "la disponibilidad", "en": "availability", "ex": "Me preguntaron por mi disponibilidad." },
+    { "es": "las pretensiones salariales", "en": "salary expectations", "ex": "Me preguntaron mis pretensiones salariales." },
+    { "es": "el aspirante", "en": "candidate, applicant", "ex": "Había veinte aspirantes." },
+    { "es": "en cuanto a", "en": "as for, regarding", "ex": "En cuanto al sueldo, no dijeron nada." }
+  ],
+  "grammar": {
+    "title": "Reported questions and requests",
+    "explanation": [
+      "Yes / no questions are reported with si: «¿Hablas inglés?» → Me preguntó si hablaba inglés. Questions with a question word keep it, with its accent: «¿Dónde vives?» → Me preguntó dónde vivía. The word order is normal, not inverted.",
+      "You can also start with querer saber, interesarse por or preguntar por + noun: Se interesó por mi experiencia. Me preguntó por mi familia.",
+      "Requests and orders become que + subjunctive. If the reporting verb is past, use the imperfect subjunctive: «Espere fuera, por favor.» → Me pidió que esperara fuera. «¡Siéntense!» → Nos ordenó que nos sentáramos. Note: preguntar is for questions, pedir for requests."
+    ],
+    "table": {
+      "head": ["direct", "reported"],
+      "rows": [
+        ["«¿Tienes coche?»", "Me preguntó si tenía coche."],
+        ["«¿Cuándo puedes empezar?»", "Me preguntó cuándo podía empezar."],
+        ["«¿Por qué dejaste tu trabajo?»", "Quería saber por qué había dejado mi trabajo."],
+        ["«Mándeme el certificado.»", "Me pidió que le mandara el certificado."],
+        ["«No llegues tarde.»", "Me dijo que no llegara tarde."]
+      ]
+    },
+    "examples": [
+      { "es": "La entrevistadora me preguntó si estaría dispuesta a viajar.", "en": "The interviewer asked me if I'd be willing to travel." },
+      { "es": "Quisieron saber cuántos idiomas hablaba.", "en": "They wanted to know how many languages I spoke." },
+      { "es": "Al final me pidieron que les enviara dos referencias.", "en": "At the end they asked me to send them two references." },
+      { "es": "No me preguntaron nada en cuanto al sueldo.", "en": "They didn't ask me anything about salary." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "¿Qué tal la entrevista?",
+    "lines": [
+      { "who": "Elena", "es": "¡Cuéntamelo todo! ¿Qué te preguntaron?" },
+      { "who": "Marco", "es": "Primero me preguntaron por qué quería trabajar en una ONG después de tantos años en un banco." },
+      { "who": "Elena", "es": "¿Y qué les dijiste?" },
+      { "who": "Marco", "es": "La verdad: que necesitaba un trabajo con sentido. Luego la directora quiso saber si había trabajado alguna vez con voluntarios." },
+      { "who": "Elena", "es": "¿Y habías trabajado?" },
+      { "who": "Marco", "es": "Sí, en un banco de alimentos. Después me preguntó cómo reaccionaría si un proyecto no tuviera dinero suficiente." },
+      { "who": "Elena", "es": "Uf, qué difícil. ¿Te preguntaron por el sueldo?" },
+      { "who": "Marco", "es": "Sí, me preguntaron cuáles eran mis pretensiones salariales. Les dije que sabía que el sueldo sería más bajo y que no me importaba." },
+      { "who": "Elena", "es": "¿Y te preguntaron algo personal?" },
+      { "who": "Marco", "es": "Sí, quisieron saber si tenía hijos, y eso me sorprendió un poco. Les contesté con educación, pero creo que no deberían preguntarlo." },
+      { "who": "Elena", "es": "¿Y cómo terminó?" },
+      { "who": "Marco", "es": "Me pidieron que les enviara dos cartas de referencia y que estuviera disponible la semana que viene para una segunda entrevista. ¡Y me preguntaron si podía empezar en enero!" },
+      { "who": "Elena", "es": "¡Eso es buena señal!" }
+    ],
+    "en": [
+      "Elena: Tell me everything! What did they ask you? — Marco: First they asked me why I wanted to work for an NGO after so many years in a bank. — Elena: And what did you tell them? — Marco: The truth: that I needed a meaningful job. Then the director wanted to know if I had ever worked with volunteers. — Elena: And had you? — Marco: Yes, at a food bank. Then she asked me how I would react if a project didn't have enough money.",
+      "Elena: Phew, that's difficult. Did they ask you about salary? — Marco: Yes, they asked me what my salary expectations were. I told them I knew the salary would be lower and that I didn't mind. — Elena: And did they ask you anything personal? — Marco: Yes, they wanted to know if I had children, and that surprised me a bit. I answered politely, but I don't think they should ask that. — Elena: And how did it end? — Marco: They asked me to send them two reference letters and to be available next week for a second interview. And they asked if I could start in January! — Elena: That's a good sign!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What did they ask Marco to send?", "options": ["two reference letters", "his bank details", "a cover letter"], "answer": 0 },
+    { "type": "choice", "q": "«¿Tienes experiencia?» → Me preguntó ___ tenía experiencia.", "options": ["si", "que", "qué"], "answer": 0 },
+    { "type": "gap", "q": "«¿Dónde trabajas?» → Me preguntó ___ trabajaba.", "answer": "dónde" },
+    { "type": "gap", "q": "«Espere aquí.» → Me pidió que ___ allí. (esperar)", "answer": ["esperara", "esperase"] },
+    { "type": "match", "pairs": [["preguntar", "for questions"], ["pedir", "for requests"], ["querer saber", "to want to know"], ["interesarse por", "to ask about"]] },
+    { "type": "order", "answer": "Me preguntaron si podía empezar en enero.", "en": "They asked me if I could start in January." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write an email to a friend telling them about an interview, a medical appointment or a meeting with your landlord (150–180 words): what they asked you and what they asked you to do.",
+    "checklist": [
+      "I reported at least two yes / no questions with si",
+      "I reported at least two questions with a question word (with accent)",
+      "I reported two requests with pedir que + imperfect subjunctive"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "«¿Cuándo llegaste?» → Me preguntó cuándo ___.", "options": ["había llegado", "llegara", "llegaré"], "answer": 0 },
+    { "type": "gap", "q": "«Siéntense.» → Nos pidió que nos ___. (sentar)", "answer": ["sentáramos", "sentásemos"] },
+    { "type": "choice", "q": "\"She asked me to help her\" =", "options": ["Me pidió que la ayudara.", "Me preguntó que la ayudara.", "Me pidió si la ayudaba."], "answer": 0 },
+    { "type": "gap", "q": "Quiso ___ cuántos idiomas hablaba. (to know)", "answer": "saber" },
+    { "type": "order", "answer": "Me pidieron que enviara dos referencias.", "en": "They asked me to send two references." }
+  ]
+}

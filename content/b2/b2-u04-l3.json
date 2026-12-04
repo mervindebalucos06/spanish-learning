@@ -1,0 +1,89 @@
+{
+  "id": "b2-u04-l3",
+  "title": "Transmitir un mensaje",
+  "goals": [
+    "I can pass on messages at work and at home",
+    "I can summarise what someone said without repeating every word",
+    "I can choose the right reporting verb for the speaker's intention"
+  ],
+  "vocab": [
+    { "es": "dejar un mensaje", "en": "to leave a message", "ex": "¿Quiere dejar un mensaje?" },
+    { "es": "de parte de", "en": "on behalf of, from", "ex": "Te llamo de parte de Lucía." },
+    { "es": "recordar que", "en": "to remind that", "ex": "Te recuerdo que la reunión es a las nueve." },
+    { "es": "avisar de que", "en": "to warn, to notify that", "ex": "Avisó de que llegaría tarde." },
+    { "es": "proponer", "en": "to propose, to suggest", "ex": "Propuso que nos viéramos el martes." },
+    { "es": "quejarse de", "en": "to complain about", "ex": "Se quejó de que nadie le había avisado." },
+    { "es": "agradecer", "en": "to thank for", "ex": "Agradeció que la ayudáramos." },
+    { "es": "disculparse", "en": "to apologise", "ex": "Se disculpó por el retraso." },
+    { "es": "aplazar", "en": "to postpone", "ex": "Han aplazado la reunión." },
+    { "es": "en resumen", "en": "in short", "ex": "En resumen, que no viene." }
+  ],
+  "grammar": {
+    "title": "Reporting verbs that show intention",
+    "explanation": [
+      "Instead of always using decir, choose a verb that shows the speaker's intention. Information (+ indicative): explicar que, avisar de que, recordar que, comentar que, quejarse de que. Influence on others (+ subjunctive): pedir que, proponer que, sugerir que, recomendar que, insistir en que.",
+      "Some verbs change meaning with the mood: Insistió en que era verdad (he insisted it was true) / Insistió en que fuéramos (he insisted that we go). Agradecer que and lamentar que take the subjunctive: Agradeció que la ayudáramos.",
+      "To summarise, use connectors: en resumen, total, que…, básicamente, lo que quería decir es que… In speech, Spanish often starts a reported message with que: Que te llame tu madre, que es urgente."
+    ],
+    "table": {
+      "head": ["intention", "verb", "example"],
+      "rows": [
+        ["inform", "avisar de que + ind.", "Avisó de que el tren venía con retraso."],
+        ["remind", "recordar que + ind.", "Nos recordó que el plazo terminaba el lunes."],
+        ["complain", "quejarse de que + ind.", "Se quejó de que nadie la escuchaba."],
+        ["suggest", "proponer que + subj.", "Propuso que aplazáramos la reunión."],
+        ["thank", "agradecer que + subj.", "Agradeció que fuéramos a verla."]
+      ]
+    },
+    "examples": [
+      { "es": "Ha llamado Pablo de parte de la gestoría. Dice que te recuerda que mañana vence el plazo.", "en": "Pablo called from the accountant's. He says to remind you that the deadline is tomorrow." },
+      { "es": "La directora propuso que trabajáramos desde casa los viernes.", "en": "The director proposed that we work from home on Fridays." },
+      { "es": "Se disculpó por no haber contestado antes.", "en": "She apologised for not having replied earlier." },
+      { "es": "Total, que han aplazado la boda.", "en": "So, in short, they've postponed the wedding." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Mensajes para la jefa",
+    "body": [
+      "Hola, Marta: Te dejo un resumen de lo que ha pasado esta mañana mientras estabas en la reunión.",
+      "Ha llamado el señor Gil, de Transportes Rápidos. Se ha disculpado por el retraso del pedido y ha explicado que tuvieron un problema con uno de los camiones. Asegura que el material llegará el jueves sin falta.",
+      "También ha llamado Elena, de Recursos Humanos. Te recuerda que el plazo para aprobar las vacaciones del equipo termina el viernes y te pide que le mandes la lista cuanto antes.",
+      "El cliente de Valencia, el señor Navarro, se ha quejado de que nadie le había contestado al correo del lunes. Estaba bastante molesto. Le he dicho que lo llamarías esta tarde. Propone que os veáis la semana que viene para hablar del contrato.",
+      "Por último, Javier ha avisado de que hoy no viene porque tiene fiebre. Agradece que alguien le cubra en la reunión de las cinco. Me he ofrecido yo.",
+      "En resumen: llama al señor Navarro, manda la lista a Elena y no te preocupes por la reunión. Un saludo, Pablo."
+    ],
+    "en": [
+      "Hi Marta: Here's a summary of what happened this morning while you were in the meeting.",
+      "Mr Gil from Transportes Rápidos called. He apologised for the delay with the order and explained that they had a problem with one of their lorries. He assures us the material will arrive on Thursday without fail.",
+      "Elena from HR also called. She reminds you that the deadline to approve the team's holidays ends on Friday and asks you to send her the list as soon as possible.",
+      "The client in Valencia, Mr Navarro, complained that nobody had answered his email from Monday. He was quite annoyed. I told him you'd call him this afternoon. He suggests you meet next week to talk about the contract.",
+      "Finally, Javier has let us know he isn't coming in today because he has a temperature. He'd be grateful if someone covered for him at the five o'clock meeting. I've offered.",
+      "In short: call Mr Navarro, send the list to Elena and don't worry about the meeting. Regards, Pablo."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why was Mr Navarro annoyed?", "options": ["nobody had answered his email", "his order was late", "the meeting was cancelled"], "answer": 0 },
+    { "type": "choice", "q": "Propuso que ___ la reunión.", "options": ["aplazáramos", "aplazábamos", "aplazaremos"], "answer": 0 },
+    { "type": "gap", "q": "Te ___ que mañana hay huelga de metro. (recordar, yo)", "answer": "recuerdo" },
+    { "type": "gap", "q": "Se ___ por llegar tarde. (disculpar, él, preterite)", "answer": "disculpó" },
+    { "type": "match", "pairs": [["avisar de que", "to let know"], ["quejarse de que", "to complain that"], ["proponer que", "to suggest that"], ["agradecer que", "to be grateful that"]] },
+    { "type": "order", "answer": "Ha llamado tu madre y dice que la llames.", "en": "Your mother called and says to call her." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a note for a colleague or flatmate summarising four messages you received for them (130–160 words).",
+    "checklist": [
+      "I used at least five reporting verbs other than decir",
+      "I used the indicative for information and the subjunctive for requests and suggestions",
+      "I finished with a short summary (en resumen…)"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Insistió en que ___ verdad. (he insisted it was true)", "options": ["era", "fuera", "sea"], "answer": 0 },
+    { "type": "gap", "q": "Agradeció que la ___. (ayudar, nosotros)", "answer": ["ayudáramos", "ayudásemos"] },
+    { "type": "choice", "q": "\"I'm calling on behalf of Ana\" =", "options": ["Llamo de parte de Ana.", "Llamo por parte a Ana.", "Llamo en vez de Ana."], "answer": 0 },
+    { "type": "gap", "q": "Han ___ la reunión al lunes. (aplazar, participle)", "answer": "aplazado" },
+    { "type": "order", "answer": "Avisó de que hoy no venía.", "en": "He let us know he wasn't coming today." }
+  ]
+}

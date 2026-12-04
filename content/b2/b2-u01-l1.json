@@ -1,0 +1,88 @@
+{
+  "id": "b2-u01-l1",
+  "title": "El pluscuamperfecto",
+  "goals": [
+    "I can form the pluperfect, including irregular participles",
+    "I can say what had already happened before a moment in the past",
+    "I can use ya, todavía no and nunca with the pluperfect"
+  ],
+  "vocab": [
+    { "es": "ya había", "en": "had already", "ex": "Cuando llegué, ya había empezado la película." },
+    { "es": "todavía no había", "en": "hadn't yet", "ex": "Todavía no había cenado." },
+    { "es": "nunca había", "en": "had never", "ex": "Nunca había visto el mar." },
+    { "es": "para entonces", "en": "by then", "ex": "Para entonces, el tren ya se había ido." },
+    { "es": "darse cuenta de", "en": "to realise", "ex": "Me di cuenta de que había perdido la cartera." },
+    { "es": "a punto de", "en": "about to", "ex": "Estaba a punto de salir." },
+    { "es": "el andén", "en": "platform", "ex": "Corrí hasta el andén." },
+    { "es": "despegar", "en": "to take off (plane)", "ex": "El avión ya había despegado." },
+    { "es": "la puerta de embarque", "en": "boarding gate", "ex": "Cerraron la puerta de embarque." },
+    { "es": "dejarse algo", "en": "to leave something behind", "ex": "Me había dejado el pasaporte en casa." }
+  ],
+  "grammar": {
+    "title": "The pluperfect (pretérito pluscuamperfecto)",
+    "explanation": [
+      "Form: the imperfect of haber (había, habías, había, habíamos, habíais, habían) + past participle. The participle never changes: había comido, habíamos salido.",
+      "Use it for an action that happened before another past action: Cuando llegué a la estación, el tren ya había salido (first the train left, then I arrived). It's the \"past of the past\". This tense now unlocks in the Verbs drills.",
+      "Irregular participles are the same as in the present perfect: hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto, muerto, cubierto, descubierto, resuelto. Pronouns go before había: Ya lo había leído."
+    ],
+    "table": {
+      "head": ["person", "haber (imperfect)", "+ participle"],
+      "rows": [
+        ["yo", "había", "llegado"],
+        ["tú", "habías", "comido"],
+        ["él / ella / usted", "había", "salido"],
+        ["nosotros", "habíamos", "hecho"],
+        ["vosotros", "habíais", "visto"],
+        ["ellos / ustedes", "habían", "dicho"]
+      ]
+    },
+    "examples": [
+      { "es": "Cuando llegamos al cine, la película ya había empezado.", "en": "When we got to the cinema, the film had already started." },
+      { "es": "Nunca había probado el ceviche antes de ir a Perú.", "en": "I had never tried ceviche before going to Peru." },
+      { "es": "Me di cuenta de que me había dejado las llaves dentro.", "en": "I realised I had left the keys inside." },
+      { "es": "¿Ya habías estado en México antes?", "en": "Had you been to Mexico before?" }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "El peor día de viaje de mi vida",
+    "body": [
+      "Aquel viernes todo salió mal. Había preparado la maleta la noche anterior y había puesto el despertador a las cinco, pero se fue la luz durante la noche y el despertador no sonó. Cuando me desperté, eran las seis y media.",
+      "Pedí un taxi a toda prisa. En el coche me di cuenta de que me había dejado el pasaporte encima de la mesa. Volvimos a casa, cogí el pasaporte y salimos otra vez.",
+      "Llegué al aeropuerto a las siete y cuarto. Corrí hasta la puerta de embarque, pero ya la habían cerrado. Por la ventana vi cómo el avión, que todavía no había despegado, se alejaba hacia la pista.",
+      "Fui al mostrador de la compañía. La empleada me explicó que el siguiente vuelo salía al día siguiente. Yo nunca había perdido un avión y estaba a punto de llorar. Entonces me ofreció un asiento en un vuelo de otra compañía que salía dos horas más tarde.",
+      "Al final llegué a Roma por la noche, muy cansado pero feliz. Mis amigos ya habían cenado, pero me habían guardado un plato de pasta."
+    ],
+    "en": [
+      "That Friday everything went wrong. I had packed my suitcase the night before and had set the alarm for five, but the power went off during the night and the alarm didn't go off. When I woke up, it was half past six.",
+      "I ordered a taxi in a hurry. In the car I realised I had left my passport on the table. We went back home, I picked up the passport and we set off again.",
+      "I got to the airport at a quarter past seven. I ran to the boarding gate, but they had already closed it. Through the window I watched the plane, which hadn't taken off yet, move away towards the runway.",
+      "I went to the airline desk. The employee explained that the next flight left the following day. I had never missed a plane and I was about to cry. Then she offered me a seat on another airline's flight that left two hours later.",
+      "In the end I arrived in Rome at night, very tired but happy. My friends had already had dinner, but they had saved me a plate of pasta."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why didn't the alarm go off?", "options": ["there had been a power cut", "the writer hadn't set it", "the battery was flat"], "answer": 0 },
+    { "type": "choice", "q": "Cuando llegué, la clase ya ___.", "options": ["había empezado", "empezaba", "ha empezado"], "answer": 0 },
+    { "type": "gap", "q": "Nunca ___ visto la nieve antes de aquel invierno. (haber, yo)", "answer": "había" },
+    { "type": "gap", "q": "Ya habían ___ la puerta. (abrir, participle)", "answer": "abierto" },
+    { "type": "match", "pairs": [["hacer", "había hecho"], ["volver", "había vuelto"], ["romper", "había roto"], ["escribir", "había escrito"]] },
+    { "type": "order", "answer": "Cuando llegamos, el tren ya había salido.", "en": "When we arrived, the train had already left." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write about a day when everything went wrong (150–180 words). Make clear what had already happened at each key moment.",
+    "checklist": [
+      "I used the pluperfect at least five times, with ya, todavía no or nunca",
+      "I combined it with the preterite and the imperfect",
+      "I used at least three irregular participles"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "Me di cuenta de que ___ perdido las llaves. (haber, yo)", "answer": "había" },
+    { "type": "choice", "q": "decir → pluperfect, ellos", "options": ["habían dicho", "habían decido", "hubieron dicho"], "answer": 0 },
+    { "type": "gap", "q": "¿Ya ___ estado en Chile antes? (haber, tú)", "answer": "habías" },
+    { "type": "choice", "q": "Which happened first? «Cuando llamé, ya se había ido.»", "options": ["he left", "I called", "both at the same time"], "answer": 0 },
+    { "type": "order", "answer": "Nunca había probado un plato tan picante.", "en": "I had never tried such a spicy dish." }
+  ]
+}

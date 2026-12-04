@@ -1,0 +1,88 @@
+{
+  "id": "b2-u06-l3",
+  "title": "Concluir",
+  "goals": [
+    "I can express cause and consequence with formal connectors",
+    "I can write a strong conclusion",
+    "I can use ya que, puesto que, dado que, por lo tanto, en definitiva"
+  ],
+  "vocab": [
+    { "es": "ya que", "en": "since, as", "ex": "Ya que estás aquí, ayúdame." },
+    { "es": "puesto que", "en": "since (formal)", "ex": "Puesto que no hay quórum, se suspende la reunión." },
+    { "es": "dado que", "en": "given that", "ex": "Dado que el plazo termina hoy, hay que darse prisa." },
+    { "es": "debido a", "en": "due to", "ex": "Debido a la lluvia, se canceló el partido." },
+    { "es": "por lo tanto", "en": "therefore", "ex": "No hay dinero; por lo tanto, no se hará." },
+    { "es": "por consiguiente", "en": "consequently", "ex": "Por consiguiente, se tomarán medidas." },
+    { "es": "de ahí que", "en": "hence", "ex": "De ahí que muchos jóvenes emigren." },
+    { "es": "en definitiva", "en": "in short, ultimately", "ex": "En definitiva, es una buena idea." },
+    { "es": "en resumen", "en": "in summary", "ex": "En resumen, hay más ventajas que inconvenientes." },
+    { "es": "a modo de conclusión", "en": "by way of conclusion", "ex": "A modo de conclusión, propongo tres medidas." }
+  ],
+  "grammar": {
+    "title": "Cause, consequence and conclusion",
+    "explanation": [
+      "Cause: porque (usually after the main clause), como (always at the start: Como llovía, no salimos), ya que, puesto que, dado que (formal, at the start or middle), debido a + noun, a causa de + noun. All take the indicative.",
+      "Consequence: así que, por eso (informal); por lo tanto, por consiguiente, en consecuencia (formal). De ahí que is formal and takes the subjunctive: Los sueldos son bajos; de ahí que muchos jóvenes se vayan.",
+      "Conclusion: en resumen, en definitiva, en conclusión, para terminar, a modo de conclusión, por todo lo anterior. A good conclusion restates your position, summarises the main arguments and can propose a solution or a question for the future."
+    ],
+    "table": {
+      "head": ["function", "connector", "example"],
+      "rows": [
+        ["cause (start)", "como / dado que", "Como no había nadie, me fui."],
+        ["cause (formal)", "puesto que / ya que", "No firmaré, puesto que no estoy de acuerdo."],
+        ["cause + noun", "debido a / a causa de", "Debido a la huelga, no hay trenes."],
+        ["consequence", "por lo tanto / por consiguiente", "Por lo tanto, hay que actuar ya."],
+        ["consequence + subj.", "de ahí que", "De ahí que haya tanta demanda."],
+        ["conclusion", "en definitiva / en resumen", "En definitiva, la propuesta es viable."]
+      ]
+    },
+    "examples": [
+      { "es": "Dado que la población envejece, será necesario reformar las pensiones.", "en": "Given that the population is ageing, pensions will need reform." },
+      { "es": "El alquiler es carísimo; de ahí que muchos jóvenes vivan con sus padres.", "en": "Rent is very expensive; hence many young people live with their parents." },
+      { "es": "Debido al mal tiempo, el vuelo se retrasó tres horas.", "en": "Due to bad weather, the flight was delayed three hours." },
+      { "es": "En definitiva, las ventajas superan a los inconvenientes.", "en": "Ultimately, the advantages outweigh the drawbacks." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Conclusión de un ensayo: la vivienda y los jóvenes",
+    "body": [
+      "A lo largo de este ensayo hemos analizado por qué cada vez más jóvenes no pueden independizarse. Como hemos visto, el problema tiene varias causas.",
+      "En primer lugar, los precios del alquiler han subido mucho más que los sueldos, debido sobre todo a la escasez de vivienda pública y al aumento de los pisos turísticos. En segundo lugar, los contratos temporales son muy frecuentes entre los menores de treinta años; de ahí que muchos bancos no les concedan hipotecas.",
+      "Dado que la situación afecta a toda una generación, no se trata de un problema individual, sino social. Por consiguiente, la solución no puede depender solo del esfuerzo personal de cada joven.",
+      "En definitiva, consideramos que son necesarias tres medidas: construir más vivienda pública de alquiler, limitar los pisos turísticos en las zonas con más demanda y ofrecer ayudas directas a los jóvenes con contratos precarios. Si bien ninguna de ellas resolverá el problema por sí sola, juntas podrían cambiar la situación en pocos años.",
+      "Para terminar, cabe preguntarse qué tipo de sociedad queremos: una en la que los jóvenes puedan construir su propio proyecto de vida, o una en la que tengan que esperar hasta los cuarenta para hacerlo."
+    ],
+    "en": [
+      "Throughout this essay we have analysed why more and more young people cannot leave home. As we have seen, the problem has several causes.",
+      "Firstly, rents have risen much more than salaries, mainly due to the shortage of public housing and the increase in holiday flats. Secondly, temporary contracts are very common among under-thirties; hence many banks don't grant them mortgages.",
+      "Given that the situation affects an entire generation, it isn't an individual problem but a social one. Consequently, the solution cannot depend only on each young person's personal effort.",
+      "Ultimately, we believe three measures are necessary: building more public rental housing, limiting holiday flats in the areas of highest demand and offering direct aid to young people on insecure contracts. Although none of them will solve the problem on its own, together they could change the situation in a few years.",
+      "Finally, we should ask ourselves what kind of society we want: one where young people can build their own life plans, or one where they have to wait until forty to do so."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why don't banks give many young people mortgages?", "options": ["they have temporary contracts", "they have no savings", "they don't ask for them"], "answer": 0 },
+    { "type": "choice", "q": "Los sueldos son bajos; de ahí que muchos ___.", "options": ["emigren", "emigran", "emigrar"], "answer": 0 },
+    { "type": "gap", "q": "___ a la huelga, no hay trenes. (due)", "answer": "debido" },
+    { "type": "gap", "q": "___ no había nadie, me fui a casa. (as, at the start)", "answer": "como" },
+    { "type": "match", "pairs": [["por consiguiente", "consequently"], ["dado que", "given that"], ["en definitiva", "ultimately"], ["de ahí que", "hence"]] },
+    { "type": "order", "answer": "En definitiva, las ventajas superan a los inconvenientes.", "en": "Ultimately, the advantages outweigh the drawbacks." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a complete short essay (200–230 words) on a social problem in your country: introduction, causes, consequences and a conclusion with proposals.",
+    "checklist": [
+      "I used at least two formal cause connectors and two consequence connectors",
+      "I used de ahí que + subjunctive",
+      "My conclusion restates my view and proposes solutions"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which connector must go at the start of the sentence?", "options": ["como", "porque", "por lo tanto"], "answer": 0 },
+    { "type": "gap", "q": "Puesto ___ no estoy de acuerdo, no firmaré.", "answer": "que" },
+    { "type": "choice", "q": "\"Therefore\" (formal) =", "options": ["por lo tanto", "así que", "o sea"], "answer": 0 },
+    { "type": "gap", "q": "En ___, la propuesta es viable. (ultimately)", "answer": "definitiva" },
+    { "type": "order", "answer": "Dado que el plazo termina hoy, hay que darse prisa.", "en": "Given that the deadline is today, we need to hurry." }
+  ]
+}
