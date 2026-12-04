@@ -33,7 +33,13 @@ Everything you do is saved in your browser's `localStorage`.
   flashcard decks, reading glossaries, call-center terms and every form of the 64 drill verbs ("tuviera" → tener,
   imperfect subjunctive). It ignores missing accents, goes word by word through sentences, links each word to the lesson
   or verb table that teaches it, and is used automatically if the online service can't be reached.
-  Lesson vocabulary is collected into `data/course-vocab.js`: run `npm run build:vocab` after editing lessons (a test checks it).
+  Lesson vocabulary is collected into `data/course-vocab.js` by `npm run build` (a test checks it is up to date).
+- **Works offline**: on the first visit a service worker (`sw.js`) saves the whole site on the device (about 1.5 MB:
+  every page, lesson, reading, verb table and DELE task). After that the site opens and works without internet.
+  Online, files still come from the network first, so updates appear straight away. Progress made offline is saved to
+  the account when the connection returns. Settings → Offline use shows whether the copy is ready.
+  Online translation, signing in and speech recognition still need internet; audio uses voices installed on the device.
+  `sw.js` is generated: run `npm run build` after changing any site file (a test fails if it's out of date).
 - **Call Center Spanish** for bilingual agents, in neutral Latin American Spanish with *usted*:
   - **Phrases**: 72 phrases grouped by call stage (greeting, verification, hold/transfer, troubleshooting, billing, closing…), each with audio.
   - **Role-play**: four scripted calls (billing dispute, internet outage, password reset, angry customer).

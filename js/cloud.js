@@ -72,6 +72,13 @@ export async function initCloud() {
     document.addEventListener('visibilitychange', () => {
       if (document.visibilityState === 'hidden' && localStorage.getItem(DIRTY)) push();
     });
+    // Practice done offline is saved to the account when the connection comes back.
+    window.addEventListener('online', () => {
+      if (!state.user) return;
+      if (localStorage.getItem(DIRTY)) { push(); return; }
+      // Opened offline: the account couldn't be checked, so check it now.
+      if (state.status === 'error') sb.auth.getSession().then(({ data }) => { if (data.session?.user) signedIn(data.session.user); });
+    });
     if (session?.user) await signedIn(session.user);
   } catch (e) {
     console.error(e);

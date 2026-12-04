@@ -4,6 +4,7 @@
   "scripts": {
     "test": "node tests/run.js",
     "serve": "node tests/serve.js",
-    "build:vocab": "node tools/build-course-vocab.js"
+    "build:vocab": "node tools/build-course-vocab.js",
+    "build": "node tools/build-course-vocab.js && node tools/build-offline.js"
   }
 }

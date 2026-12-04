@@ -3,7 +3,30 @@ import { getSettings, updateSettings } from '../store.js';
 import { exportAll, importAll, clearAll } from '../lib/storage.js';
 import { applyTheme } from '../ui/theme.js';
 import { today } from '../lib/dates.js';
+import { offlineSupported, offlineStatus } from '../ui/offline.js';
 import { ttsSupported, voicesReady, spanishVoices, pickVoice, isLatinAmerican, setPreferredVoice, speak, ACCENTS } from '../ui/speech.js';
+
+function offlineCard() {
+  const line = h('p', { class: 'small', role: 'status', style: 'margin:0' }, 'Checking…');
+  const card = h('section', { class: 'card stack', style: 'margin-top:1rem', 'aria-labelledby': 'offline-title' },
+    h('h2', { id: 'offline-title' }, 'Offline use'),
+    line,
+    h('p', { class: 'muted small', style: 'margin:0' },
+      'Once saved, the whole site opens and works without internet on this device: lessons, flashcards, verbs, themes, reading, calls, DELE practice and the offline dictionary. ',
+      'Your progress is kept on the device and saved to your account when you are back online. ',
+      'Online translation, signing in and speaking practice (which uses the browser’s online speech recognition) need internet. ',
+      'Audio uses voices installed on the device; some "online" voices only work with internet.'));
+  if (!offlineSupported()) {
+    line.textContent = 'This browser can’t keep an offline copy of the site.';
+    return card;
+  }
+  offlineStatus().then(st => {
+    line.textContent = st.ready
+      ? `✓ Ready: the site is saved on this device (${st.files} files) and works offline.`
+      : 'Saving the site to this device… Keep this page open for a moment while online, then come back here to check.';
+  });
+  return card;
+}
 
 const region = v => (isLatinAmerican(v) ? (ACCENTS[v.lang.replace('_', '-')] || 'Latin America') : 'Spain');
 
@@ -99,6 +122,7 @@ export function mount(root) {
         Object.assign(newPerDay, { id: 'npd' })),
     ),
     voiceCard(s.voiceURI),
+    offlineCard(),
     h('div', { class: 'card stack', style: 'margin-top:1rem' },
       h('h2', {}, 'Backup'),
       h('p', { class: 'muted small' }, 'Move your progress to another device, or keep a safe copy. Clearing browser data deletes everything.'),
