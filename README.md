@@ -3,6 +3,8 @@
 A static Spanish learning site: plain HTML, CSS and JavaScript, with no build step and no backend.
 Everything you do is saved in your browser's `localStorage`.
 
+**Live site:** https://spanish-learning-sigma.vercel.app/
+
 ## Features
 
 - **Flashcards** with Leitner spaced repetition (5 boxes: 1, 2, 4, 8 and 16 days).
@@ -63,11 +65,17 @@ npm test             # runs every unit test in Node
 
 Or open `http://127.0.0.1:8080/tests/` in a browser. The tests use temporary in-memory storage, so they never touch your progress.
 
-## Deploy to GitHub Pages
+## Deploy
 
-1. Push this folder to a GitHub repository.
-2. Go to **Settings → Pages**, set **Source** to *Deploy from a branch*, and choose `main` / `(root)`.
-3. The site is published at `https://<user>.github.io/<repo>/`.
+The site is hosted on Vercel at https://spanish-learning-sigma.vercel.app/, linked to this GitHub repository.
+Every push to `main` deploys automatically; Vercel's dashboard shows each deploy.
+
+To set it up again: on vercel.com, **Add New… → Project**, import the repository, set **Framework Preset** to *Other*,
+leave the build command and output directory empty, and deploy.
+
+It also works on GitHub Pages: in the repository, **Settings → Pages**, *Deploy from a branch*, `main` / `(root)`.
+
+Progress is stored per web address, so each address (Vercel, GitHub Pages, localhost) keeps its own data.
 
 Routing uses the URL hash (`#/verbs`), so no 404 workarounds are needed.
 
