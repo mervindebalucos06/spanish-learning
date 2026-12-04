@@ -1,10 +1,15 @@
 import { group, test, eq, ok } from './harness.js';
-import { THEMES } from '../data/themes.js';
+import { THEMES, LEVELS } from '../data/themes.js';
 import { makeQuiz, shortGloss } from '../js/lib/quiz.js';
 import { checkAnswer, stripAccents, WRONG } from '../js/lib/answer-check.js';
 
 group('themes data', () => {
-  test('five required themes', () => eq(THEMES.map(t => t.id), ['travel', 'work', 'food', 'emotions', 'routine']));
+  test('original five themes are kept', () => { for (const id of ['travel', 'work', 'food', 'emotions', 'routine']) ok(THEMES.some(t => t.id === id), id); });
+  test('unique theme ids', () => eq(new Set(THEMES.map(t => t.id)).size, THEMES.length));
+  test('every level from A1 to C2 has at least two themes, easiest first', () => {
+    for (const l of LEVELS) ok(THEMES.filter(t => t.level === l).length >= 2, l);
+    eq(THEMES.every((t, i) => i === 0 || LEVELS.indexOf(THEMES[i - 1].level) <= LEVELS.indexOf(t.level)), true);
+  });
   test('each theme has 15+ complete, unique words', () => {
     for (const t of THEMES) {
       ok(t.words.length >= 15, `${t.id}: ${t.words.length}`);
@@ -21,7 +26,7 @@ group('themes data', () => {
 });
 
 group('quiz', () => {
-  const words = THEMES[0].words;
+  const words = THEMES.find(t => t.id === 'travel').words;
   test('10 questions, half choice half typed, no repeated word', () => {
     const q = makeQuiz(words);
     eq(q.length, 10);
