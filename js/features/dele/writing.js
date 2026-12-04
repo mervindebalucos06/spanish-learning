@@ -5,7 +5,7 @@ import { rubricToPoints } from '../../lib/dele.js';
 import { WRITING_CRITERIA, MAX_BAND, countWords, wordStatus } from '../../lib/dele-rubric.js';
 import { countdown } from './timer.js';
 import { clipPlayer, stopClips } from './clip-player.js';
-import { rubricForm } from './rubric.js';
+import { rubricForm, manualScore } from './rubric.js';
 
 const DRAFTS = 'dele-drafts';
 const draftKey = (level, setId, taskId) => `${level}/${setId}/${taskId}`;
@@ -39,16 +39,16 @@ export function writingMenu(body, level, cfg, set, start) {
         h('button', { class: 'btn small', type: 'button', onclick: () => start(i) }, 'Start'))))));
 }
 
-function taskView(level, set, t, num) {
-  const key = draftKey(level, set.id, t.id);
+function taskView(level, set, t, prefix = '') {
+  const key = prefix + draftKey(level, set.id, t.id);
   const draft = getDraft(key);
   let option = t.options ? (t.options.find(o => o.id === draft.option) || null) : t;
   let player = null;
 
   const brief = h('div', { class: 'writing-brief', lang: 'es' });
-  const drawBrief = () => brief.replaceChildren(
+  const drawBrief = () => brief.replaceChildren(h('div', {},
     option && option !== t && h('p', { style: 'margin:.5rem 0 .25rem', class: 'writing-prompt' }, option.prompt),
-    option && h('ul', { class: 'writing-points' }, option.points.map(p => h('li', {}, p))));
+    option && h('ul', { class: 'writing-points' }, option.points.map(p => h('li', {}, p)))));
 
   const area = h('textarea', {
     class: 'writing-area', lang: 'es', rows: '10', spellcheck: 'false', autocorrect: 'off', autocapitalize: 'sentences',
@@ -97,51 +97,62 @@ function taskView(level, set, t, num) {
   };
 }
 
-export function writingRun(body, level, cfg, set, taskIndex, { onQuit, onDone, setCleanup }) {
+/**
+ * Practice runs save attempts. The mock exam passes deadline (shared clock), draftPrefix, onScore(points)
+ * (instead of saving), onSubmit() when the texts are handed in, and submitted=true to reopen the self-check.
+ */
+export function writingRun(body, level, cfg, set, taskIndex, { onQuit, onDone, setCleanup, deadline, draftPrefix = '', onScore, onSubmit, submitted = false, quitLabel = '← Quit', barLabel = 'Drafts save as you type' }) {
   const all = set.tests.writing;
   const tasks = taskIndex == null ? all : [all[taskIndex]];
-  const views = tasks.map((t, i) => taskView(level, set, t, i));
+  const views = tasks.map(t => taskView(level, set, t, draftPrefix));
   const minutes = taskIndex == null ? cfg.minutes : tasks[0].minutes;
   const timeUp = h('div', { class: 'notice warn card small', hidden: true, role: 'alert' }, 'Time is up. In the exam you would stop writing now; finish your sentence and go to the self-check.');
-  const timer = countdown(Date.now() + minutes * 60000, { onEnd: () => { timeUp.hidden = false; } });
+  const timer = countdown(deadline ?? Date.now() + minutes * 60000, { onEnd: () => setTimeout(() => { if (onScore) finish(true); else timeUp.hidden = false; }) });
   setCleanup(() => { timer.stop(); stopClips(); });
 
-  const finishBtn = h('button', { class: 'btn primary block', type: 'button', onclick: finish }, 'Finish and self-check');
+  let finished = false;
+  const finishBtn = h('button', { class: 'btn primary block', type: 'button', onclick: () => finish() }, onScore ? 'Hand in and self-check' : 'Finish and self-check');
   body.replaceChildren(
     h('div', { class: 'dele-bar' },
-      h('button', { class: 'btn ghost small', type: 'button', onclick: onQuit }, '← Quit'),
-      h('span', { class: 'small muted' }, 'Drafts save as you type'), timer.el),
+      h('button', { class: 'btn ghost small', type: 'button', onclick: onQuit }, quitLabel),
+      h('span', { class: 'small muted' }, barLabel), timer.el),
     timeUp, ...views.map(v => v.el), finishBtn);
   window.scrollTo(0, 0);
 
-  function finish() {
+  if (submitted) finish(true);
+
+  function finish(forced = false) {
+    if (finished) return;
     const missing = views.find(v => v.task.options && !v.option());
-    if (missing) { alert(`Choose an option for ${missing.task.title} first.`); return; }
+    if (missing && !forced) { alert(`Choose an option for ${missing.task.title} first.`); return; }
     const empty = views.filter(v => !v.words()).length;
-    if (empty && !confirm(`${empty === views.length ? 'You haven\'t written anything' : 'One task is empty'}. Self-check anyway?`)) return;
+    if (empty && !forced && !confirm(`${empty === views.length ? 'You haven\'t written anything' : 'One task is empty'}. Self-check anyway?`)) return;
+    finished = true;
     timer.stop(); stopClips(); timeUp.hidden = true;
+    onSubmit?.();
     views.forEach(v => v.lock());
 
     const rubrics = views.map(v => {
       const n = v.words(), st = wordStatus(n, v.task.minWords, v.task.maxWords);
       const r = rubricForm(WRITING_CRITERIA, { title: `Self-check · ${v.task.title}`, onChange: refresh });
-      const model = v.option().model;
+      const models = v.option() ? [v.option()] : v.task.options;
       v.el.append(h('div', { class: 'selfcheck' },
         st !== 'ok' && h('div', { class: 'notice warn small', role: 'note' },
           `Your text has ${n} words (${STATUS_TEXT[st]} of ${v.task.minWords}–${v.task.maxWords}). `,
           st === 'under' ? 'Examiners mark short texts down in Task completion, and in Range because there is less to judge.' : 'Long texts are not rejected, but staying in range is part of the task.'),
-        h('details', { class: 'model-answer' },
-          h('summary', {}, 'Sample answer'),
-          h('div', { class: 'dele-text', lang: 'es' }, model.split(/\n{2,}/).map(p => h('p', {}, p.split('\n').flatMap((l, i) => (i ? [h('br'), l] : [l]))))),
-          h('p', { class: 'small muted', style: 'margin:.4rem 0 0' }, `${countWords(model)} words. One possible answer, not the only right one.`)),
+        !v.option() && h('div', { class: 'notice warn small', role: 'note' }, 'No option was chosen, so this task counts as not done.'),
+        models.map(o => h('details', { class: 'model-answer' },
+          h('summary', {}, models.length > 1 ? `Sample answer · ${o.title}` : 'Sample answer'),
+          h('div', { class: 'dele-text', lang: 'es' }, o.model.split(/\n{2,}/).map(p => h('p', {}, p.split('\n').flatMap((l, i) => (i ? [h('br'), l] : [l]))))),
+          h('p', { class: 'small muted', style: 'margin:.4rem 0 0' }, `${countWords(o.model)} words. One possible answer, not the only right one.`))),
         h('p', { class: 'small muted' }, 'Read your text again with the points in the task. Choose the band that describes it best for each criterion.'),
         r.el));
       return r;
     });
 
     const scoreBox = h('div', { class: 'card stack dele-result', role: 'status' });
-    const saveBtn = h('button', { class: 'btn primary block', type: 'button', disabled: true, onclick: save }, 'Save my score');
-    finishBtn.replaceWith(scoreBox, saveBtn);
+    const saveBtn = h('button', { class: 'btn primary block', type: 'button', disabled: true, onclick: save }, onScore ? 'Use my rating and continue' : 'Save my score');
+    finishBtn.replaceWith(scoreBox, saveBtn, ...(onScore ? [manualScore(cfg.points, v => { views.forEach(x => x.clearDraft()); onScore(v); })] : []));
     refresh();
     views[0].el.querySelector('.selfcheck').scrollIntoView({ block: 'start', behavior: 'smooth' });
 
@@ -160,6 +171,7 @@ export function writingRun(body, level, cfg, set, taskIndex, { onQuit, onDone, s
     function save() {
       const b = bands();
       const pts = rubricToPoints(b, cfg.points, MAX_BAND);
+      if (onScore) { views.forEach(v => v.clearDraft()); onScore(pts); return; }
       if (taskIndex == null) store.addDeleAttempt({ level, test: 'writing', mode: 'practice', score: pts, max: cfg.points });
       else store.addDeleAttempt({ level, test: 'writing', mode: 'practice', task: tasks[0].id, score: b.reduce((a, x) => a + x, 0), max: b.length * MAX_BAND });
       views.forEach(v => v.clearDraft());

@@ -4,6 +4,21 @@ import { MAX_BAND } from '../../lib/dele-rubric.js';
 
 let uid = 0;
 
+/** "Or enter a score": for a mark from a teacher or from your own judgement. Calls onUse(number). */
+export function manualScore(points, onUse) {
+  const input = h('input', { type: 'number', min: '0', max: String(points), step: '0.5', inputmode: 'decimal', class: 'score-input', 'aria-label': `Score out of ${points}`, 'data-accents': 'off' });
+  const err = h('span', { class: 'small', role: 'alert' });
+  return h('details', { class: 'model-answer manual-score' },
+    h('summary', {}, 'Or enter a score yourself (for example, a teacher\'s mark)'),
+    h('div', { class: 'btn-row', style: 'align-items:center;margin-top:.4rem' },
+      input, h('span', {}, `/ ${points}`),
+      h('button', { class: 'btn', type: 'button', onclick: () => {
+        const v = Number(String(input.value).replace(',', '.'));
+        if (input.value === '' || !(v >= 0 && v <= points)) { err.textContent = `Enter a number from 0 to ${points}.`; return; }
+        onUse(Math.round(v * 100) / 100);
+      } }, 'Use this score'), err));
+}
+
 /** Returns { el, bands() (array with null for unrated), complete() } */
 export function rubricForm(criteria, { title = 'Rate your answer', onChange } = {}) {
   const id = `rub${++uid}`;

@@ -392,6 +392,27 @@ fieldset.question .options { margin-top: .5rem; }
 .rec-status { margin-top: .4rem; }
 .playback { display: grid; gap: .35rem; margin-top: .5rem; }
 .rec-audio { width: 100%; max-width: 28rem; }
+.mock-plan { margin: 0; padding-left: 1.3rem; line-height: 1.6; }
+.mock-rules { margin: 0; padding-left: 1.1rem; line-height: 1.5; color: var(--muted); }
+.mock-result h2 { font-size: 2.2rem; }
+.mock-result.pass .mock-verdict { color: var(--ok); font-weight: 700; }
+.mock-result.fail .mock-verdict { color: var(--bad); font-weight: 700; }
+.mock-groups { display: grid; gap: .8rem; margin-top: .25rem; }
+.mock-group { padding: .6rem .75rem; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.mock-group.pass { border-color: var(--ok); }
+.mock-group.fail { border-color: var(--bad); }
+.mock-group-head { display: flex; flex-wrap: wrap; gap: .3rem .7rem; align-items: baseline; }
+.mock-group-head span:nth-child(2) { font-weight: 700; font-variant-numeric: tabular-nums; }
+.mock-group.pass .mock-group-head .small { color: var(--ok); }
+.mock-group.fail .mock-group-head .small { color: var(--bad); }
+.mock-bar { position: relative; height: 10px; margin: .5rem 0 .4rem; border-radius: 99px; background: var(--surface-2); }
+.mock-fill { position: absolute; inset: 0 auto 0 0; border-radius: 99px; background: var(--primary); }
+.mock-min { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--text); }
+.mock-tests { margin: 0; padding-left: 1.1rem; }
+.mock-review { margin-bottom: .6rem; }
+.mock-review summary { cursor: pointer; font-weight: 600; }
+.mock-review .dele-task { margin: .75rem 0 0; box-shadow: none; }
+.score-input { width: 5.5rem; padding: .45rem .55rem; font: inherit; border: 1.5px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); }
 .review-task { display: grid; gap: .35rem; padding: .5rem 0; border-bottom: 1px solid var(--border); }
 
 /* Speaking */
