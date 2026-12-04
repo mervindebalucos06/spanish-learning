@@ -1,8 +1,8 @@
 // Practise one DELE test: the whole test against the official time, or a single task.
 import { h, emptyState } from '../../ui/dom.js';
 import * as store from '../../store.js';
-import { testConfig, scaleScore } from '../../lib/dele.js';
-import { itemOffsets } from '../../lib/dele-tasks.js';
+import { testConfig, scaleScore, testKind } from '../../lib/dele.js';
+import { itemOffsets, clipsOf } from '../../lib/dele-tasks.js';
 import { loadSets, hasContent } from '../../../data/dele/index.js';
 import { autoTask } from './auto-task.js';
 import { countdown, stopwatch } from './timer.js';
@@ -10,7 +10,6 @@ import { clipPlayer, accentNotice, stopClips } from './clip-player.js';
 import { writingMenu, writingRun } from './writing.js';
 import { speakingMenu, speakingRun } from './speaking.js';
 
-const AUTO = ['reading', 'listening'];
 let cleanup = null;
 
 export function mount(body, level, testId) {
@@ -26,11 +25,12 @@ export function mount(body, level, testId) {
     const set = sets.find(s => s.tests[testId]);
     body.replaceChildren(back);
     const again = () => { cleanup?.(); cleanup = null; body.replaceChildren(); mount(body, level, testId); };
-    if (AUTO.includes(cfg.skill)) menu(body, level, cfg, set);
-    else if (cfg.skill === 'writing') writingMenu(body, level, cfg, set, i => writingRun(body, level, cfg, set, i, {
+    const kind = testKind(cfg.skill);
+    if (kind === 'auto') menu(body, level, cfg, set);
+    else if (kind === 'writing') writingMenu(body, level, cfg, set, i => writingRun(body, level, cfg, set, i, {
       onQuit: again, onDone: again, setCleanup: fn => { cleanup?.(); cleanup = fn; },
     }));
-    else if (cfg.skill === 'speaking') speakingMenu(body, level, cfg, set, i => speakingRun(body, level, cfg, set, i, {
+    else if (kind === 'speaking') speakingMenu(body, level, cfg, set, i => speakingRun(body, level, cfg, set, i, {
       onQuit: again, onDone: again, setCleanup: fn => { cleanup?.(); cleanup = fn; },
     }));
     else body.append(emptyState('Coming soon', 'This test type is being built.'));
@@ -65,13 +65,13 @@ function run(body, level, cfg, set, taskIndex) {
   const all = set.tests[cfg.id];
   const offsets = itemOffsets(all);
   const chosen = taskIndex == null ? all.map((t, i) => [t, offsets[i]]) : [[all[taskIndex], offsets[taskIndex]]];
-  const listening = cfg.skill === 'listening';
+  const listening = clipsOf(chosen.map(([t]) => t)).length > 0;
   const players = [];
   const player = (clip, label) => { const p = clipPlayer(clip, { label }); players.push(p); return p.el; };
   const views = chosen.map(([t, start]) => autoTask(t, {
     start, onChange: updateCount,
-    media: listening && t.audio ? player(t.audio, 'Play recording') : null,
-    itemMedia: listening ? it => it.audio && player(it.audio, 'Play') : null,
+    media: t.audio ? player(t.audio, 'Play recording') : null,
+    itemMedia: it => it.audio && player(it.audio, 'Play'),
   }));
   const notice = h('div');
   if (listening) accentNotice(chosen.map(([t]) => t)).then(n => notice.replaceWith(n));

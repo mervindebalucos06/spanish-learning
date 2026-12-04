@@ -8,13 +8,14 @@ import { speakAs, stopSpeaking, ttsSupported } from '../../ui/speech.js';
 import { countdown, fmtClock } from './timer.js';
 import { rubricForm, manualScore } from './rubric.js';
 import { recSupported, startRecording, micError } from './recorder.js';
+import { sourceTexts } from './writing.js';
 
 const TASK_CRIT = SPEAKING_CRITERIA.find(c => c.id === 'task');
 const OTHER_CRIT = SPEAKING_CRITERIA.filter(c => c.id !== 'task');
 
 export function speakingMenu(body, level, cfg, set, start) {
-  const tasks = set.tests.speaking;
-  const attempts = store.getDeleAttempts().filter(a => a.level === level && a.test === 'speaking' && !a.task);
+  const tasks = set.tests[cfg.id];
+  const attempts = store.getDeleAttempts().filter(a => a.level === level && a.test === cfg.id && !a.task);
   const best = attempts.length ? Math.max(...attempts.map(a => a.score)) : null;
   body.append(
     h('div', { class: 'card stack' },
@@ -38,6 +39,7 @@ export function speakingMenu(body, level, cfg, set, start) {
 function taskBrief(t) {
   return [
     h('p', { class: 'writing-prompt', lang: 'es', style: 'margin:0 0 .4rem' }, t.prompt),
+    sourceTexts(t.texts),
     t.scene && h('div', { class: 'scene' },
       h('div', { class: 'small muted' }, '📷 The photo shows (described in English, so the Spanish words are yours to find):'),
       h('p', { style: 'margin:.3rem 0 0' }, t.scene)),
@@ -47,7 +49,7 @@ function taskBrief(t) {
 
 // The mock exam passes onScore(points) instead of saving, and its own quit label.
 export function speakingRun(body, level, cfg, set, taskIndex, { onQuit, onDone, setCleanup, onScore, quitLabel = '← Quit' }) {
-  const all = set.tests.speaking;
+  const all = set.tests[cfg.id];
   const tasks = taskIndex == null ? all : [all[taskIndex]];
   const results = tasks.map(() => ({ url: null, seconds: 0, done: false }));
   const notes = tasks.map(() => '');
@@ -198,15 +200,15 @@ export function speakingRun(body, level, cfg, set, taskIndex, { onQuit, onDone, 
       scoreBox.replaceChildren(
         h('h2', { style: 'margin:0' }, done ? `${rubricToPoints(b, cfg.points, MAX_BAND)} / ${cfg.points} points` : `${b.filter(x => x != null).length} of ${b.length} criteria rated`),
         h('p', { class: 'small muted', style: 'margin:0' }, done
-          ? (taskIndex == null ? 'Self-rated score for the whole speaking test.' : `Self-rating for this task, scaled to the ${cfg.points}-point test.`) + ' You need about 15 of 25 to be on track for Group 2.'
+          ? (taskIndex == null ? 'Self-rated score for the whole speaking test.' : `Self-rating for this task, scaled to the ${cfg.points}-point test.`) + ` You need about ${Math.round(cfg.points * 0.6)} of ${cfg.points} to be on track.`
           : 'Rate every criterion to see your score.'));
       saveBtn.disabled = !done;
     }
     function save() {
       const b = r.bands();
       if (onScore) { onScore(rubricToPoints(b, cfg.points, MAX_BAND)); return; }
-      if (taskIndex == null) store.addDeleAttempt({ level, test: 'speaking', mode: 'practice', score: rubricToPoints(b, cfg.points, MAX_BAND), max: cfg.points });
-      else store.addDeleAttempt({ level, test: 'speaking', mode: 'practice', task: tasks[0].id, score: b.reduce((a, x) => a + x, 0), max: b.length * MAX_BAND });
+      if (taskIndex == null) store.addDeleAttempt({ level, test: cfg.id, mode: 'practice', score: rubricToPoints(b, cfg.points, MAX_BAND), max: cfg.points });
+      else store.addDeleAttempt({ level, test: cfg.id, mode: 'practice', task: tasks[0].id, score: b.reduce((a, x) => a + x, 0), max: b.length * MAX_BAND });
       saveBtn.replaceWith(h('div', { class: 'btn-row' },
         h('span', { class: 'small', role: 'status' }, '✓ Saved. Your recordings are discarded when you leave this page.'),
         h('button', { class: 'btn', type: 'button', onclick: onDone }, 'Back to tasks')));

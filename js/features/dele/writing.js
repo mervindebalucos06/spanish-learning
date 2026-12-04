@@ -19,8 +19,8 @@ function putDraft(key, d) {
 const STATUS_TEXT = { under: 'below the minimum', ok: 'within the range', over: 'over the maximum' };
 
 export function writingMenu(body, level, cfg, set, start) {
-  const tasks = set.tests.writing;
-  const attempts = store.getDeleAttempts().filter(a => a.level === level && a.test === 'writing' && !a.task);
+  const tasks = set.tests[cfg.id];
+  const attempts = store.getDeleAttempts().filter(a => a.level === level && a.test === cfg.id && !a.task);
   const best = attempts.length ? Math.max(...attempts.map(a => a.score)) : null;
   body.append(
     h('div', { class: 'card stack' },
@@ -37,6 +37,12 @@ export function writingMenu(body, level, cfg, set, start) {
       h('div', { class: 'list-actions' },
         getDraft(draftKey(level, set.id, t.id)).text && h('span', { class: 'chip' }, 'Draft'),
         h('button', { class: 'btn small', type: 'button', onclick: () => start(i) }, 'Start'))))));
+}
+
+// Source texts for integrated tasks (C1, C2): read before writing.
+export function sourceTexts(texts) {
+  return texts?.length ? h('div', { class: 'dele-texts' }, texts.map(x => h('article', { class: 'dele-text', lang: 'es' },
+    x.title && h('h4', {}, x.title), x.body.split(/\n{2,}/).map(p => h('p', {}, p))))) : null;
 }
 
 function taskView(level, set, t, prefix = '') {
@@ -78,12 +84,12 @@ function taskView(level, set, t, prefix = '') {
   drawBrief();
   update();
 
-  if (t.audio) player = clipPlayer(t.audio, { label: 'Play the message' });
+  if (t.audio) player = clipPlayer(t.audio, { label: t.audioLabel || 'Play the message' });
 
   const el = h('section', { class: 'dele-task card' },
     h('h3', { style: 'margin:0 0 .35rem' }, t.title, h('span', { class: 'muted small' }, ` · ${t.minWords}–${t.maxWords} words`)),
     h('p', { class: 'writing-prompt', lang: 'es', style: 'margin:0 0 .5rem' }, t.prompt),
-    player?.el, chooser, brief,
+    sourceTexts(t.texts), player?.el, chooser, brief,
     h('label', { class: 'small muted', style: 'display:block;margin:.75rem 0 .3rem' }, 'Your text (spell-check is off, as in the exam)'),
     area, counter);
 
@@ -102,7 +108,7 @@ function taskView(level, set, t, prefix = '') {
  * (instead of saving), onSubmit() when the texts are handed in, and submitted=true to reopen the self-check.
  */
 export function writingRun(body, level, cfg, set, taskIndex, { onQuit, onDone, setCleanup, deadline, draftPrefix = '', onScore, onSubmit, submitted = false, quitLabel = '← Quit', barLabel = 'Drafts save as you type' }) {
-  const all = set.tests.writing;
+  const all = set.tests[cfg.id];
   const tasks = taskIndex == null ? all : [all[taskIndex]];
   const views = tasks.map(t => taskView(level, set, t, draftPrefix));
   const minutes = taskIndex == null ? cfg.minutes : tasks[0].minutes;
@@ -164,7 +170,7 @@ export function writingRun(body, level, cfg, set, taskIndex, { onQuit, onDone, s
       scoreBox.replaceChildren(
         h('h2', { style: 'margin:0' }, done ? `${pts} / ${cfg.points} points` : `${rated.length} of ${bands().length} criteria rated`),
         h('p', { class: 'small muted', style: 'margin:0' }, done
-          ? (taskIndex == null ? 'Self-rated score for the whole writing test.' : `Self-rating for this task, scaled to the ${cfg.points}-point test.`) + ' You need about 15 of 25 to be on track for Group 1.'
+          ? (taskIndex == null ? 'Self-rated score for the whole writing test.' : `Self-rating for this task, scaled to the ${cfg.points}-point test.`) + ` You need about ${Math.round(cfg.points * 0.6)} of ${cfg.points} to be on track.`
           : 'Rate every criterion to see your score.'));
       saveBtn.disabled = !done;
     }
@@ -172,8 +178,8 @@ export function writingRun(body, level, cfg, set, taskIndex, { onQuit, onDone, s
       const b = bands();
       const pts = rubricToPoints(b, cfg.points, MAX_BAND);
       if (onScore) { views.forEach(v => v.clearDraft()); onScore(pts); return; }
-      if (taskIndex == null) store.addDeleAttempt({ level, test: 'writing', mode: 'practice', score: pts, max: cfg.points });
-      else store.addDeleAttempt({ level, test: 'writing', mode: 'practice', task: tasks[0].id, score: b.reduce((a, x) => a + x, 0), max: b.length * MAX_BAND });
+      if (taskIndex == null) store.addDeleAttempt({ level, test: cfg.id, mode: 'practice', score: pts, max: cfg.points });
+      else store.addDeleAttempt({ level, test: cfg.id, mode: 'practice', task: tasks[0].id, score: b.reduce((a, x) => a + x, 0), max: b.length * MAX_BAND });
       views.forEach(v => v.clearDraft());
       saveBtn.replaceWith(h('div', { class: 'btn-row' },
         h('span', { class: 'small', role: 'status' }, '✓ Saved.'),

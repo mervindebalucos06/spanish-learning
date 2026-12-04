@@ -3,6 +3,7 @@ import { CONTENT, loadSets } from '../data/dele/index.js';
 import { DELE_CONFIG } from '../data/dele-config.js';
 import { countWords, wordStatus, WRITING_CRITERIA, SPEAKING_CRITERIA, MAX_BAND } from '../js/lib/dele-rubric.js';
 import { validateTask, validateListening, itemOffsets, scoreTask, accentsOf, parseClip, clipsOf } from '../js/lib/dele-tasks.js';
+import { testKind } from '../js/lib/dele.js';
 
 const levels = Object.keys(CONTENT);
 const loaded = Object.fromEntries(await Promise.all(levels.map(async l => [l, await loadSets(l)])));
@@ -17,14 +18,19 @@ group('DELE content', () => {
   });
   for (const l of levels) for (const set of loaded[l]) for (const [testId, tasks] of Object.entries(set.tests)) {
     const cfg = DELE_CONFIG[l].tests.find(t => t.id === testId);
-    if (!['reading', 'listening'].includes(cfg.skill)) continue;
+    if (testKind(cfg.skill) !== 'auto') continue;
+    const hasAudio = clipsOf(tasks).length > 0;
     test(`${l} ${set.id} ${testId}: tasks and items match the official structure`, () => {
-      eq([tasks.length, tasks.reduce((n, t) => n + t.items.length, 0)], [cfg.tasks, cfg.items]);
+      eq(tasks.length, cfg.tasks, 'tasks');
+      if (cfg.items) eq(tasks.reduce((n, t) => n + t.items.length, 0), cfg.items, 'items');
       eq(new Set(tasks.map(t => t.id)).size, tasks.length, 'unique task ids');
     });
     test(`${l} ${set.id} ${testId}: every task is valid`, () => {
-      const check = cfg.skill === 'listening' ? validateListening : validateTask;
-      for (const t of tasks) eq([t.id, check(t)], [t.id, []]);
+      for (const t of tasks) {
+        const listen = t.audio || t.items.some(i => i.audio);
+        eq([t.id, (listen ? validateListening : validateTask)(t)], [t.id, []]);
+      }
+      if (/listening/.test(cfg.skill)) ok(hasAudio, 'listening test has audio');
     });
     test(`${l} ${set.id} ${testId}: numbering (instructions, gaps) follows the paper`, () => {
       const offs = itemOffsets(tasks);
@@ -56,9 +62,9 @@ group('DELE content', () => {
         eq(scoreTask(t, ans), { correct: t.items.length, total: t.items.length });
       }
     });
-    if (cfg.skill === 'listening') test(`${l} ${set.id} listening: accents`, () => {
+    if (hasAudio) test(`${l} ${set.id} ${testId}: accents`, () => {
       const acc = accentsOf(tasks);
-      if (l === 'A2') eq(acc, ['es-MX']);
+      if (l === 'A1' || l === 'A2') eq(acc, ['es-MX']);
       else ok(acc.length >= 4, `several countries from B1 (${acc})`);
       for (const c of clipsOf(tasks)) ok(parseClip(c).every(x => x.lang && x.text), 'every line has a voice');
     });
@@ -67,14 +73,14 @@ group('DELE content', () => {
 
 group('DELE writing', () => {
   for (const l of levels) for (const set of loaded[l]) {
-    const tasks = set.tests.writing;
+    const cfg = DELE_CONFIG[l].tests.find(t => testKind(t.skill) === 'writing');
+    const tasks = set.tests[cfg.id];
     if (!tasks) continue;
-    const cfg = DELE_CONFIG[l].tests.find(t => t.id === 'writing');
-    test(`${l} ${set.id} writing: structure and timing`, () => {
+    test(`${l} ${set.id} ${cfg.id}: structure and timing`, () => {
       eq(tasks.length, cfg.tasks);
       eq(tasks.reduce((n, t) => n + t.minutes, 0), cfg.minutes, 'task minutes add up to the test');
     });
-    test(`${l} ${set.id} writing: prompts and sample answers`, () => {
+    test(`${l} ${set.id} ${cfg.id}: prompts and sample answers`, () => {
       for (const t of tasks) {
         ok(t.id && t.title && t.prompt && t.minWords > 0 && t.maxWords > t.minWords, `${t.id}: fields`);
         if (t.audio) eq(validateListening({ id: 'x', title: 'x', instructions: 'x', type: 'mc', audio: t.audio, items: [{ q: 'q', options: ['a', 'b', 'c'], answer: 0 }] }), []);
@@ -105,15 +111,15 @@ group('DELE writing', () => {
 
 group('DELE speaking', () => {
   for (const l of levels) for (const set of loaded[l]) {
-    const tasks = set.tests.speaking;
+    const cfg = DELE_CONFIG[l].tests.find(t => testKind(t.skill) === 'speaking');
+    const tasks = set.tests[cfg.id];
     if (!tasks) continue;
-    const cfg = DELE_CONFIG[l].tests.find(t => t.id === 'speaking');
-    test(`${l} ${set.id} speaking: structure and timing`, () => {
+    test(`${l} ${set.id} ${cfg.id}: structure and timing`, () => {
       eq(tasks.length, cfg.tasks);
       eq(tasks.reduce((n, t) => n + t.prep, 0), cfg.prep, 'preparation minutes match the exam');
       ok(tasks.reduce((n, t) => n + t.speak, 0) <= cfg.minutes, 'speaking time fits the exam');
     });
-    test(`${l} ${set.id} speaking: prompts`, () => {
+    test(`${l} ${set.id} ${cfg.id}: prompts`, () => {
       for (const t of tasks) {
         ok(t.id && t.title && t.prompt && t.speak > 0 && t.prep >= 0, `${t.id}: fields`);
         ok(t.points?.length >= 2 && t.tips?.length >= 3, `${t.id}: points and tips`);

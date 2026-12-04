@@ -11,6 +11,7 @@
 //   writing tasks:  { id, title, prompt, minWords, maxWords, minutes, options? }
 //   speaking tasks: { id, title, prompt, prep, speak, options? }
 export const CONTENT = {
+  A1: { tests: ['reading', 'listening', 'writing', 'speaking'], load: () => import('./a1.js') },
   A2: { tests: ['reading', 'listening', 'writing', 'speaking'], load: () => import('./a2.js') },
   B1: { tests: ['reading', 'listening', 'writing', 'speaking'], load: () => import('./b1.js') },
   B2: { tests: ['reading', 'listening', 'writing', 'speaking'], load: () => import('./b2.js') },
