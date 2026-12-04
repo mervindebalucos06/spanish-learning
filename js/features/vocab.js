@@ -1,6 +1,6 @@
-import { h, feedback, answerInput, emptyState } from '../ui/dom.js';
+import { h, feedback, answerInput, emptyState, segmented } from '../ui/dom.js';
 import * as store from '../store.js';
-import { THEMES } from '../../data/themes.js';
+import { THEMES, LEVELS } from '../../data/themes.js';
 import { makeQuiz } from '../lib/quiz.js';
 import { checkAnswer, CORRECT, WRONG } from '../lib/answer-check.js';
 
@@ -23,16 +23,25 @@ function bestScores() {
 
 function renderIndex(root) {
   const best = bestScores();
-  root.append(
-    h('div', { class: 'page-head' }, h('h1', {}, 'Vocabulary by theme'), h('p', {}, 'Learn a set of words, then test yourself with a 10-question quiz.')),
-    h('div', { class: 'grid' }, THEMES.map(t => h('a', { class: 'card theme-card', href: `#/vocab/${t.id}` },
+  const card = t => h('a', { class: 'card theme-card', href: `#/vocab/${t.id}` },
       h('span', { class: 'theme-icon', 'aria-hidden': 'true' }, t.icon),
       h('div', {},
         h('div', { class: 'theme-name' }, t.name),
         h('div', { class: 'muted small', lang: 'es' }, t.es),
         h('div', { class: 'small', style: 'margin-top:.35rem' },
           h('span', { class: 'chip' }, `${t.words.length} words`), ' ',
-          best[t.id] != null && h('span', { class: 'chip primary' }, `Best ${best[t.id]}%`)))))));
+          best[t.id] != null && h('span', { class: 'chip primary' }, `Best ${best[t.id]}%`))));
+  const list = h('div');
+  const draw = f => list.replaceChildren(...LEVELS.filter(l => f === 'all' || l === f).map(level => h('section', { style: 'margin-bottom:1.25rem' },
+    h('h2', { class: 'small muted', style: 'text-transform:uppercase;letter-spacing:.08em' }, `Level ${level}`),
+    h('div', { class: 'grid' }, THEMES.filter(t => t.level === level).map(card)))));
+  const saved = store.getSettings().vocabLevel || 'all';
+  root.append(
+    h('div', { class: 'page-head' }, h('h1', {}, 'Vocabulary by level'), h('p', {}, 'Themed word sets from A1 beginner words to C2 idioms. Learn a set, then test yourself with a 10-question quiz.')),
+    h('div', { class: 'option-row', style: 'margin-bottom:1rem' }, h('span', { class: 'option-label' }, 'Level'),
+      segmented('Vocabulary level', [['all', 'All'], ...LEVELS.map(l => [l, l])], saved, f => { store.updateSettings({ vocabLevel: f }); draw(f); })),
+    list);
+  draw(saved);
 }
 
 // ---------------------------------------------------------------------------
@@ -44,7 +53,7 @@ function renderTheme(root, theme) {
   root.append(
     h('a', { href: '#/vocab', class: 'btn ghost small', style: 'margin-bottom:.5rem' }, '← All themes'),
     h('div', { class: 'page-head' },
-      h('h1', {}, theme.icon, ' ', theme.name),
+      h('h1', {}, theme.icon, ' ', theme.name, ' ', h('span', { class: 'chip' }, theme.level)),
       h('p', { lang: 'es' }, theme.es, best != null ? ` · best quiz score ${best}%` : '')),
     h('div', { class: 'btn-row', style: 'margin-bottom:1rem' },
       h('a', { class: 'btn primary', href: `#/vocab/${theme.id}/quiz` }, 'Take the quiz'),

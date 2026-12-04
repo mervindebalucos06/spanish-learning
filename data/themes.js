@@ -1,9 +1,11 @@
 // Themed vocabulary (A2–B1). Each word: [spanish, english, example].
 // English alternatives are comma-separated.
 
-export const THEMES = [
+import { MORE_THEMES } from './themes-levels.js';
+
+const BASE = [
   {
-    id: 'travel', name: 'Travel', es: 'Los viajes', icon: '✈️',
+    id: 'travel', level: 'A2', name: 'Travel', es: 'Los viajes', icon: '✈️',
     words: [
       ['el billete', 'ticket', 'Compré el billete de tren por internet.'],
       ['el pasaporte', 'passport', 'No olvides el pasaporte.'],
@@ -25,7 +27,7 @@ export const THEMES = [
     ],
   },
   {
-    id: 'work', name: 'Work', es: 'El trabajo', icon: '💼',
+    id: 'work', level: 'B1', name: 'Work', es: 'El trabajo', icon: '💼',
     words: [
       ['el jefe', 'boss', 'Mi jefe es muy exigente.'],
       ['el compañero de trabajo', 'coworker, colleague', 'Como con mis compañeros de trabajo.'],
@@ -47,7 +49,7 @@ export const THEMES = [
     ],
   },
   {
-    id: 'food', name: 'Food', es: 'La comida', icon: '🍲',
+    id: 'food', level: 'A2', name: 'Food', es: 'La comida', icon: '🍲',
     words: [
       ['el ajo', 'garlic', 'Esta salsa lleva mucho ajo.'],
       ['la cebolla', 'onion', 'Corta la cebolla muy fina.'],
@@ -69,7 +71,7 @@ export const THEMES = [
     ],
   },
   {
-    id: 'emotions', name: 'Emotions', es: 'Las emociones', icon: '💬',
+    id: 'emotions', level: 'B1', name: 'Emotions', es: 'Las emociones', icon: '💬',
     words: [
       ['alegre', 'cheerful, happy', 'Es una persona muy alegre.'],
       ['enfadado', 'angry, annoyed', '¿Por qué estás enfadado?'],
@@ -91,7 +93,7 @@ export const THEMES = [
     ],
   },
   {
-    id: 'routine', name: 'Daily routine', es: 'La rutina diaria', icon: '☀️',
+    id: 'routine', level: 'A2', name: 'Daily routine', es: 'La rutina diaria', icon: '☀️',
     words: [
       ['despertarse', 'to wake up', 'Me despierto a las siete.'],
       ['levantarse', 'to get up', 'Los domingos me levanto tarde.'],
@@ -113,3 +115,7 @@ export const THEMES = [
     ],
   },
 ];
+
+// Every theme from A1 to C2, easiest level first.
+export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+export const THEMES = [...BASE, ...MORE_THEMES].sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level));
