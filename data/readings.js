@@ -2,7 +2,9 @@
 // `glossary` covers every word not in data/common-words.js (enforced by tests).
 // Question `answer` is the index of the correct option.
 
-export const READINGS = [
+import { MORE_READINGS } from './readings-levels.js';
+
+const BASE = [
   {
     id: 'mi-barrio',
     title: 'Mi barrio',
@@ -320,6 +322,10 @@ Hoy, aunque ella ya no está, sigo recordando aquellas tardes. Creo que gracias 
     ],
   },
 ];
+
+// A1 and B2–C2 passages live in readings-levels.js. Order: easiest first.
+const ORDER = ['A1', 'A2', 'A2+', 'B1', 'B2', 'C1', 'C2'];
+export const READINGS = [...BASE, ...MORE_READINGS].sort((a, b) => ORDER.indexOf(a.level) - ORDER.indexOf(b.level));
 
 export const WORD_RE = /[\p{L}]+/gu;
 

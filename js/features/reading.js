@@ -1,9 +1,11 @@
-import { h, emptyState } from '../ui/dom.js';
+import { h, emptyState, segmented } from '../ui/dom.js';
 import * as store from '../store.js';
 import { READINGS, WORD_RE } from '../../data/readings.js';
 import { COMMON } from '../../data/common-words.js';
 
-const LEVELS = ['A2', 'A2+', 'B1'];
+const LEVELS = ['A1', 'A2', 'A2+', 'B1', 'B2', 'C1', 'C2'];
+const FILTERS = [['all', 'All'], ['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['C1', 'C1'], ['C2', 'C2']];
+const inFilter = (level, f) => f === 'all' || level.replace('+', '') === f;
 
 export function lookup(reading, word) {
   const k = word.toLowerCase();
@@ -26,9 +28,8 @@ export function mount(root, params) {
 
 function renderIndex(root) {
   const rec = store.getRecord('reading');
-  root.append(
-    h('div', { class: 'page-head' }, h('h1', {}, 'Reading'), h('p', {}, 'Short graded texts. Tap any word for its translation, then answer the questions.')),
-    ...LEVELS.map(level => h('section', { style: 'margin-bottom:1.25rem' },
+  const list = h('div');
+  const draw = f => list.replaceChildren(...LEVELS.filter(l => inFilter(l, f) && READINGS.some(r => r.level === l)).map(level => h('section', { style: 'margin-bottom:1.25rem' },
       h('h2', { class: 'small muted', style: 'text-transform:uppercase;letter-spacing:.08em' }, `Level ${level}`),
       h('div', { class: 'grid' }, READINGS.filter(r => r.level === level).map(r => {
         const best = rec[r.id]?.best;
@@ -40,6 +41,13 @@ function renderIndex(root) {
               h('span', { class: 'chip' }, `${words} words`), ' ',
               best != null && h('span', { class: 'chip primary' }, `✓ ${best}/${r.questions.length}`))));
       })))));
+  const saved = store.getSettings().readingLevel || 'all';
+  root.append(
+    h('div', { class: 'page-head' }, h('h1', {}, 'Reading'), h('p', {}, 'Graded texts from A1 to C2. Tap any word for its translation, then answer the questions.')),
+    h('div', { class: 'option-row', style: 'margin-bottom:1rem' }, h('span', { class: 'option-label' }, 'Level'),
+      segmented('Reading level', FILTERS, saved, f => { store.updateSettings({ readingLevel: f }); draw(f); })),
+    list);
+  draw(saved);
 }
 
 // ---------------------------------------------------------------------------
