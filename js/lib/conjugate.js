@@ -1,4 +1,4 @@
-// Rule-based conjugation for six tenses, driven by the verb data in data/verbs.js.
+// Rule-based conjugation for eleven tenses (six simple, the imperfect subjunctive and four compound), driven by the verb data in data/verbs.js.
 // Regular forms come from endings; irregular verbs supply stem overrides or full tables.
 
 import { VERBS } from '../../data/verbs.js';
@@ -10,7 +10,30 @@ export const TENSES = [
   { id: 'future', name: 'Future', es: 'Futuro simple' },
   { id: 'conditional', name: 'Conditional', es: 'Condicional' },
   { id: 'subjunctive', name: 'Present subjunctive', es: 'Presente de subjuntivo' },
+  { id: 'perfect', name: 'Present perfect', es: 'Pretérito perfecto', level: 'B1' },
+  { id: 'pluperfect', name: 'Pluperfect', es: 'Pretérito pluscuamperfecto', level: 'B1' },
+  { id: 'imperfectSubjunctive', name: 'Imperfect subjunctive', es: 'Pretérito imperfecto de subjuntivo', level: 'B2' },
+  { id: 'futurePerfect', name: 'Future perfect', es: 'Futuro compuesto', level: 'B2' },
+  { id: 'conditionalPerfect', name: 'Conditional perfect', es: 'Condicional compuesto', level: 'C1' },
 ];
+
+// Forms of haber for the compound tenses: auxiliary + past participle.
+const AUX = {
+  perfect: ['he', 'has', 'ha', 'hemos', 'habéis', 'han'],
+  pluperfect: ['había', 'habías', 'había', 'habíamos', 'habíais', 'habían'],
+  futurePerfect: ['habré', 'habrás', 'habrá', 'habremos', 'habréis', 'habrán'],
+  conditionalPerfect: ['habría', 'habrías', 'habría', 'habríamos', 'habríais', 'habrían'],
+};
+
+// Past participle: irregular ones are given as `part`; -er/-ir stems ending in a vowel take an accent (leído, oído, traído).
+export function participle(verb) {
+  if (verb.part) return verb.part;
+  const stem = verb.inf.slice(0, -2);
+  if (verbType(verb.inf) === 'ar') return stem + 'ado';
+  return stem + (/[aeo]$/.test(stem) ? 'ído' : 'ido');
+}
+
+const ACCENT = { a: 'á', e: 'é', i: 'í', o: 'ó', u: 'ú' };
 
 export const PERSONS = ['yo', 'tú', 'él / ella / usted', 'nosotros', 'vosotros', 'ellos / ellas / ustedes'];
 
@@ -70,6 +93,14 @@ export function conjugate(verb, tense) {
   const type = verbType(verb.inf);
   const stem = verb.inf.slice(0, -2);
   const { change } = verb;
+
+  if (AUX[tense]) return AUX[tense].map(a => `${a} ${participle(verb)}`);
+  if (tense === 'imperfectSubjunctive') {
+    // From the ellos preterite: hablaron -> habla-ra; nosotros stresses the vowel before -ramos.
+    const base = conjugate(verb, 'preterite')[5].replace(/ron$/, '');
+    const stressed = base.slice(0, -1) + (ACCENT[base.at(-1)] ?? base.at(-1));
+    return ['ra', 'ras', 'ra', 'ramos', 'rais', 'ran'].map((e, i) => (i === 3 ? stressed : base) + e);
+  }
 
   switch (tense) {
     case 'present': {

@@ -49,7 +49,7 @@ function renderSetup(body) {
         store.updateSettings({ vbTenses: [...selected] });
         updateStart();
       },
-    }, t.name, a?.pct != null && h('span', { class: 'muted small' }, ` · ${a.pct}%`));
+    }, t.name, t.level && h('span', { class: 'muted small' }, ` ${t.level}+`), a?.pct != null && h('span', { class: 'muted small' }, ` · ${a.pct}%`));
   }));
 
   const counts = Object.fromEntries(SETS.map(([k]) => [k, k === 'all' ? VERBS.length : VERBS.filter(v => v.group === k).length]));
