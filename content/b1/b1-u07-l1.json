@@ -1,0 +1,92 @@
+{
+  "id": "b1-u07-l1",
+  "title": "Que, quien, donde",
+  "goals": [
+    "I can join sentences with que, quien and donde",
+    "I can use the relative with a preposition: el que, la que, con quien",
+    "I can define people, things and places"
+  ],
+  "vocab": [
+    { "es": "que", "en": "that, which, who", "ex": "El chico que vive arriba es médico." },
+    { "es": "quien", "en": "who, whom", "ex": "Es la persona con quien hablé." },
+    { "es": "donde", "en": "where", "ex": "Es el pueblo donde nací." },
+    { "es": "el que", "en": "the one that, which", "ex": "La empresa para la que trabajo es grande." },
+    { "es": "cuyo", "en": "whose", "ex": "Es el autor cuyo libro leímos." },
+    { "es": "el objeto", "en": "object, thing", "ex": "Es un objeto que se usa en la cocina." },
+    { "es": "la herramienta", "en": "tool", "ex": "Es una herramienta que sirve para cortar." },
+    { "es": "definir", "en": "to define", "ex": "¿Puedes definir esta palabra?" },
+    { "es": "adivinar", "en": "to guess", "ex": "Adivina qué es." },
+    { "es": "el sitio", "en": "place, spot", "ex": "Es un sitio donde se compra pan." }
+  ],
+  "grammar": {
+    "title": "Relative pronouns",
+    "explanation": [
+      "Que is the most common relative: it works for people and things, as subject or object: El libro que me prestaste. La mujer que vive aquí. Donde (= en el que) is for places: El bar donde nos conocimos.",
+      "After a preposition, use el que / la que / los que / las que (agreeing with the noun): La empresa para la que trabajo. El amigo con el que viajé. For people you can also use quien / quienes: El amigo con quien viajé.",
+      "Quien alone (without a preposition) is used in non-defining clauses with commas and in sayings: Mi tía, quien vive en Lima, viene mañana. Cuyo / cuya (whose) agrees with the thing owned: El vecino cuya hija es actriz. It's formal and mostly written."
+    ],
+    "table": {
+      "head": ["relative", "use", "example"],
+      "rows": [
+        ["que", "people and things", "La chica que conocí ayer es pintora."],
+        ["donde", "places", "Este es el café donde trabajo."],
+        ["preposition + el / la que", "after a preposition", "La casa en la que vivo es pequeña."],
+        ["preposition + quien", "people after a preposition", "El profesor con quien hablé es muy amable."],
+        ["cuyo / cuya", "whose (formal)", "Es la autora cuya novela ganó el premio."]
+      ]
+    },
+    "examples": [
+      { "es": "El restaurante donde cenamos ayer es peruano.", "en": "The restaurant where we had dinner yesterday is Peruvian." },
+      { "es": "Es la compañera con la que comparto despacho.", "en": "She's the colleague I share an office with." },
+      { "es": "Las fotos que me mandaste son preciosas.", "en": "The photos you sent me are beautiful." },
+      { "es": "Es una cosa que sirve para abrir botellas.", "en": "It's a thing that's used to open bottles." }
+    ],
+    "note": "In English you can leave out \"that\" (the book I read). In Spanish you can never leave out que: el libro que leí."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Juego: ¿Qué es?",
+    "body": [
+      "¿Te gustan las adivinanzas? Lee estas definiciones y adivina de qué se habla. Las soluciones están al final.",
+      "1. Es un objeto que tienen casi todas las casas. Es una cosa con la que abrimos las puertas y que normalmente llevamos en el bolsillo o en el bolso. Cuando la perdemos, no podemos entrar en casa.",
+      "2. Es un sitio donde hay muchos libros. Es un lugar en el que puedes estudiar en silencio y donde puedes llevarte libros a casa sin pagar.",
+      "3. Es una persona que trabaja en un hospital, pero que no es médico. Es la persona a quien llamas cuando necesitas algo por la noche y la que te pone las inyecciones.",
+      "4. Es una herramienta que usan los cocineros y con la que se cortan las verduras, la carne y el pan.",
+      "5. Es un aparato que tiene casi todo el mundo, con el que hablamos, hacemos fotos y escribimos mensajes, y sin el que muchas personas no pueden vivir.",
+      "Soluciones: 1. la llave; 2. la biblioteca; 3. el enfermero o la enfermera; 4. el cuchillo; 5. el móvil."
+    ],
+    "en": [
+      "Do you like riddles? Read these definitions and guess what's being described. The answers are at the end.",
+      "1. It's an object almost every home has. It's a thing we open doors with and that we usually carry in a pocket or bag. When we lose it, we can't get into the house.",
+      "2. It's a place where there are lots of books. It's a place where you can study in silence and where you can take books home without paying.",
+      "3. It's a person who works in a hospital, but who isn't a doctor. It's the person you call when you need something at night and the one who gives you injections.",
+      "4. It's a tool that chefs use and which vegetables, meat and bread are cut with.",
+      "5. It's a device almost everybody has, which we talk with, take photos and write messages with, and which many people can't live without.",
+      "Answers: 1. the key; 2. the library; 3. the nurse; 4. the knife; 5. the mobile phone."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Which definition describes a place?", "options": ["number 2", "number 1", "number 4"], "answer": 0 },
+    { "type": "choice", "q": "Es el pueblo ___ nació mi madre.", "options": ["donde", "que", "quien"], "answer": 0 },
+    { "type": "gap", "q": "La chica ___ me llamó es mi prima.", "answer": "que" },
+    { "type": "gap", "q": "La empresa para la ___ trabajo es italiana.", "answer": "que" },
+    { "type": "match", "pairs": [["la llave", "abre puertas"], ["el cuchillo", "corta el pan"], ["la biblioteca", "presta libros"], ["el móvil", "hace fotos"]] },
+    { "type": "order", "answer": "Es el restaurante donde nos conocimos.", "en": "It's the restaurant where we met." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write five riddles like the ones in the text: two objects, two places and one profession (one or two sentences each).",
+    "checklist": [
+      "I used que, donde and a preposition + el / la que",
+      "I used quien or con quien at least once",
+      "I didn't leave out que anywhere"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"The book you lent me\" =", "options": ["El libro que me prestaste.", "El libro me prestaste.", "El libro quien me prestaste."], "answer": 0 },
+    { "type": "gap", "q": "Es el amigo con ___ viajé a Chile. (who)", "answer": ["quien", "el que"] },
+    { "type": "choice", "q": "La casa en ___ vivo es pequeña.", "options": ["la que", "que la", "quien"], "answer": 0 },
+    { "type": "gap", "q": "Es el bar ___ trabajo los sábados. (where)", "answer": "donde" },
+    { "type": "order", "answer": "Las fotos que me mandaste son preciosas.", "en": "The photos you sent me are beautiful." }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "b1-u03-l1",
+  "title": "Formas del subjuntivo",
+  "goals": [
+    "I can form the present subjunctive of regular verbs",
+    "I can form the most common irregular subjunctives",
+    "I can recognise when a sentence needs the subjunctive"
+  ],
+  "vocab": [
+    { "es": "el subjuntivo", "en": "subjunctive", "ex": "El subjuntivo expresa deseos y dudas." },
+    { "es": "el deseo", "en": "wish", "ex": "Mi deseo es que seas feliz." },
+    { "es": "esperar que", "en": "to hope that", "ex": "Espero que te guste." },
+    { "es": "que", "en": "that; may (in wishes)", "ex": "¡Que tengas un buen día!" },
+    { "es": "sea", "en": "be (ser, subjunctive)", "ex": "Espero que sea fácil." },
+    { "es": "vaya", "en": "go (ir, subjunctive)", "ex": "¡Que te vaya bien!" },
+    { "es": "haya", "en": "there be (haber, subjunctive)", "ex": "Espero que haya sitio." },
+    { "es": "tenga", "en": "have (tener, subjunctive)", "ex": "¡Que tengas suerte!" },
+    { "es": "sepa", "en": "know (saber, subjunctive)", "ex": "Espero que sepa la respuesta." },
+    { "es": "esté", "en": "be (estar, subjunctive)", "ex": "Espero que estés bien." }
+  ],
+  "grammar": {
+    "title": "The present subjunctive: forms",
+    "explanation": [
+      "The subjunctive is not a tense but a mood: it's used for things that are wished, felt, doubted or not yet real. It almost always appears after que, in a second clause: Espero que vengas.",
+      "To form it, take the yo form of the present, remove the -o and swap the vowel: -ar verbs take -e endings, -er and -ir verbs take -a endings. hablar → hablo → hable; comer → como → coma; vivir → vivo → viva. Irregular yo forms carry over: tener → tengo → tenga, hacer → hago → haga, decir → digo → diga, salir → salga, venir → venga, conocer → conozca.",
+      "Six verbs don't follow the yo rule: ser → sea, ir → vaya, estar → esté, haber → haya, saber → sepa, dar → dé. Stem-changing -ar and -er verbs keep the change except in nosotros / vosotros: pueda, podamos. This tense now unlocks in the Verbs drills."
+    ],
+    "table": {
+      "head": ["person", "hablar", "comer", "tener", "ser", "ir"],
+      "rows": [
+        ["yo", "hable", "coma", "tenga", "sea", "vaya"],
+        ["tú", "hables", "comas", "tengas", "seas", "vayas"],
+        ["él / ella / usted", "hable", "coma", "tenga", "sea", "vaya"],
+        ["nosotros", "hablemos", "comamos", "tengamos", "seamos", "vayamos"],
+        ["vosotros", "habléis", "comáis", "tengáis", "seáis", "vayáis"],
+        ["ellos / ustedes", "hablen", "coman", "tengan", "sean", "vayan"]
+      ]
+    },
+    "examples": [
+      { "es": "Espero que el examen sea fácil.", "en": "I hope the exam is easy." },
+      { "es": "¡Que tengas un buen viaje!", "en": "Have a good trip!" },
+      { "es": "Espero que haya buen tiempo el sábado.", "en": "I hope the weather is good on Saturday." },
+      { "es": "Ojalá podamos vernos pronto.", "en": "I hope we can see each other soon." }
+    ],
+    "note": "You already know these forms: usted commands (hable, coma, venga) are the same as the subjunctive."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Mensajes para una despedida",
+    "body": [
+      "Mañana Clara deja la empresa para irse a vivir a Canadá. Sus compañeros le han escrito mensajes en una tarjeta.",
+      "«Clara, te vamos a echar mucho de menos. Esperamos que encuentres un trabajo tan bueno como este (pero con compañeros peores, ¡claro!). Un abrazo, el equipo de ventas.»",
+      "«¡Que tengas un buen viaje y que te vaya genial en Toronto! Espero que no haga demasiado frío… y que aprendas a esquiar. Besos, Mario.»",
+      "«Querida Clara: espero que seas muy feliz en tu nueva vida. Ojalá podamos visitarte pronto. Y no olvides que aquí siempre tendrás tu casa. Teresa.»",
+      "«Espero que sepas lo importante que has sido para este departamento. Gracias por tu paciencia y tu buen humor. ¡Que todo salga bien! Tu jefe, Joaquín.»",
+      "«Clara, espero que estés tranquila con el cambio. Llámanos cuando quieras. ¡Que disfrutes mucho! Ana y Luis.»"
+    ],
+    "en": [
+      "Tomorrow Clara is leaving the company to go and live in Canada. Her colleagues have written messages in a card.",
+      "\"Clara, we're going to miss you a lot. We hope you find a job as good as this one (but with worse colleagues, of course!). A hug, the sales team.\"",
+      "\"Have a good trip and may everything go brilliantly in Toronto! I hope it isn't too cold… and that you learn to ski. Kisses, Mario.\"",
+      "\"Dear Clara: I hope you're very happy in your new life. I hope we can visit you soon. And don't forget that you'll always have a home here. Teresa.\"",
+      "\"I hope you know how important you've been to this department. Thank you for your patience and your good humour. May everything go well! Your boss, Joaquín.\"",
+      "\"Clara, I hope you're calm about the change. Call us whenever you like. Enjoy it! Ana and Luis.\""
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Where is Clara going?", "options": ["to Canada", "to another department", "on holiday to Toronto"], "answer": 0 },
+    { "type": "choice", "q": "comer → él, subjunctive", "options": ["coma", "come", "comiera"], "answer": 0 },
+    { "type": "gap", "q": "Espero que (tú) ___ bien. (estar)", "answer": "estés" },
+    { "type": "gap", "q": "¡Que ___ un buen día! (tener, tú)", "answer": "tengas" },
+    { "type": "match", "pairs": [["hacer", "haga"], ["decir", "diga"], ["salir", "salga"], ["conocer", "conozca"]] },
+    { "type": "order", "answer": "Espero que te guste el regalo.", "en": "I hope you like the present." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write five short messages for a card: for a friend who is moving abroad, a colleague who is retiring, someone with an exam, someone who is ill and a couple who are getting married.",
+    "checklist": [
+      "Every message has espero que + subjunctive or ¡Que + subjunctive!",
+      "I used at least three irregular subjunctives (sea, vaya, tenga…)",
+      "The verb agrees with the person (tengas, tengáis, tengan)"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "ir → tú, subjunctive", "options": ["vayas", "vas", "irás"], "answer": 0 },
+    { "type": "gap", "q": "Espero que ___ sitio en el restaurante. (haber)", "answer": "haya" },
+    { "type": "gap", "q": "Espero que el viaje ___ bonito. (ser)", "answer": "sea" },
+    { "type": "choice", "q": "vivir → nosotros, subjunctive", "options": ["vivamos", "vivimos", "vivemos"], "answer": 0 },
+    { "type": "order", "answer": "¡Que te vaya muy bien!", "en": "Good luck! (May it go very well for you!)" }
+  ]
+}

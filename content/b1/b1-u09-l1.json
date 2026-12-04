@@ -1,0 +1,82 @@
+{
+  "id": "b1-u09-l1",
+  "title": "El currículum",
+  "goals": [
+    "I can write a Spanish-style CV",
+    "I can describe my education, experience and skills",
+    "I can use the language of job adverts"
+  ],
+  "vocab": [
+    { "es": "el currículum", "en": "CV, résumé", "ex": "Envíe su currículum antes del día 10." },
+    { "es": "la experiencia laboral", "en": "work experience", "ex": "Tengo cinco años de experiencia laboral." },
+    { "es": "la formación", "en": "education, training", "ex": "En formación pon tus estudios." },
+    { "es": "el título", "en": "degree, qualification", "ex": "Tengo el título de enfermería." },
+    { "es": "el puesto", "en": "position, post", "ex": "Me interesa el puesto de recepcionista." },
+    { "es": "las prácticas", "en": "internship, work placement", "ex": "Hice prácticas en un hotel." },
+    { "es": "el nivel de idiomas", "en": "language level", "ex": "Nivel de inglés: C1." },
+    { "es": "la jornada completa", "en": "full-time", "ex": "Ofrecemos contrato a jornada completa." },
+    { "es": "las habilidades", "en": "skills", "ex": "Tengo buenas habilidades de comunicación." },
+    { "es": "encargarse de", "en": "to be in charge of", "ex": "Me encargaba de atender a los clientes." },
+    { "es": "la incorporación inmediata", "en": "immediate start", "ex": "Se ofrece incorporación inmediata." }
+  ],
+  "grammar": {
+    "title": "Talking about your career",
+    "explanation": [
+      "For a finished job or course, use the preterite with dates: Trabajé en Iberia de 2019 a 2022. Estudié Turismo en la Universidad de Málaga. For tasks you did regularly in a past job, use the imperfect: Me encargaba de las reservas. Atendía a los clientes.",
+      "For your current situation, use the present or the present perfect: Trabajo como recepcionista desde 2023. He trabajado en tres hoteles. Desde hace + time: Estudio alemán desde hace dos años.",
+      "In Spanish CVs, sections are often written without verbs: 2019–2022: Recepcionista. Hotel Sol, Málaga. Tareas: reservas, atención al cliente."
+    ],
+    "table": {
+      "head": ["section", "example"],
+      "rows": [
+        ["Datos personales", "Nombre, teléfono, correo, ciudad"],
+        ["Formación", "2015–2019: Grado en Turismo. Universidad de Málaga."],
+        ["Experiencia laboral", "2019–2023: Recepcionista. Hotel Sol (Málaga)."],
+        ["Idiomas", "Inglés: C1. Francés: B1."],
+        ["Habilidades", "Trabajo en equipo, Excel, atención al cliente"]
+      ]
+    },
+    "examples": [
+      { "es": "Estudié Administración de Empresas en Bogotá.", "en": "I studied Business Administration in Bogotá." },
+      { "es": "En mi último trabajo me encargaba de la atención al cliente.", "en": "In my last job I was in charge of customer service." },
+      { "es": "Trabajo como diseñadora gráfica desde hace tres años.", "en": "I've been working as a graphic designer for three years." },
+      { "es": "He hecho prácticas en dos empresas internacionales.", "en": "I've done internships at two international companies." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Oferta de empleo y un currículum",
+    "body": [
+      "OFERTA. Hotel de cuatro estrellas en Sevilla busca recepcionista. Requisitos: título en Turismo o similar; experiencia mínima de dos años en un puesto similar; nivel alto de inglés (se valorarán otros idiomas); buenas habilidades de comunicación y trabajo en equipo. Se ofrece: contrato indefinido a jornada completa, turnos rotativos, incorporación inmediata. Envíe su currículum y una carta de presentación a empleo@hotelgiralda.ejemplo.",
+      "CURRÍCULUM. Datos personales: Laura Méndez Ruiz. Sevilla. 640 000 000. Formación: 2016–2020, Grado en Turismo, Universidad de Sevilla. 2018, curso de Erasmus en Lisboa. Experiencia laboral: 2022–actualidad, recepcionista en Hostal Triana (Sevilla): check-in y check-out, reservas por teléfono y correo, atención a clientes internacionales. 2020–2022, auxiliar de recepción en Hotel Costa Luz (Cádiz): me encargaba de las reservas de grupos y de resolver incidencias. Idiomas: español nativo; inglés C1; portugués B2. Habilidades: programas de reservas hoteleras, trabajo en equipo, resolución de problemas."
+    ],
+    "en": [
+      "JOB OFFER. Four-star hotel in Seville is looking for a receptionist. Requirements: degree in Tourism or similar; minimum two years' experience in a similar position; high level of English (other languages will be valued); good communication and teamwork skills. We offer: permanent full-time contract, rotating shifts, immediate start. Send your CV and a cover letter to empleo@hotelgiralda.ejemplo.",
+      "CV. Personal details: Laura Méndez Ruiz. Seville. 640 000 000. Education: 2016–2020, Degree in Tourism, University of Seville. 2018, Erasmus year in Lisbon. Work experience: 2022–present, receptionist at Hostal Triana (Seville): check-in and check-out, bookings by phone and email, dealing with international guests. 2020–2022, reception assistant at Hotel Costa Luz (Cádiz): I was in charge of group bookings and solving problems. Languages: Spanish (native); English C1; Portuguese B2. Skills: hotel booking software, teamwork, problem solving."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Does Laura meet the experience requirement?", "options": ["yes, she has more than two years", "no, she has only one year", "the text doesn't say"], "answer": 0 },
+    { "type": "choice", "q": "In my last job I used to answer the phone:", "options": ["Contestaba el teléfono.", "Contesté el teléfono una vez.", "He contestado el teléfono."], "answer": 0 },
+    { "type": "gap", "q": "Trabajo aquí desde ___ dos años. (for)", "answer": "hace" },
+    { "type": "gap", "q": "Me ___ de las reservas de grupos. (encargarse, imperfect)", "answer": "encargaba" },
+    { "type": "match", "pairs": [["el puesto", "position"], ["las prácticas", "internship"], ["la jornada completa", "full-time"], ["la formación", "education"]] },
+    { "type": "order", "answer": "Tengo cinco años de experiencia laboral.", "en": "I have five years of work experience." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write your CV in Spanish for a job you'd like, using the sections from the grammar table. Add a three-line professional profile at the top.",
+    "checklist": [
+      "I included personal details, education, experience, languages and skills",
+      "I used the imperfect for regular tasks in past jobs",
+      "I used desde / desde hace for my current situation"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"Work experience\" =", "options": ["experiencia laboral", "experiencia trabajosa", "experimento laboral"], "answer": 0 },
+    { "type": "gap", "q": "___ Turismo en la Universidad de Granada. (estudiar, yo, preterite)", "answer": "estudié" },
+    { "type": "choice", "q": "\"Immediate start\" in a job advert:", "options": ["incorporación inmediata", "comienzo rápido", "empieza ya mismo"], "answer": 0 },
+    { "type": "gap", "q": "Me interesa el ___ de recepcionista. (position)", "answer": "puesto" },
+    { "type": "order", "answer": "En mi último trabajo atendía a los clientes.", "en": "In my last job I dealt with customers." }
+  ]
+}

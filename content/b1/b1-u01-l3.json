@@ -1,0 +1,87 @@
+{
+  "id": "b1-u01-l3",
+  "title": "Si tengo tiempo, iré",
+  "goals": [
+    "I can talk about real conditions with si + present",
+    "I can say what will happen if something happens",
+    "I can give warnings and make deals with si…"
+  ],
+  "vocab": [
+    { "es": "si", "en": "if", "ex": "Si llueve, nos quedaremos en casa." },
+    { "es": "en caso de", "en": "in case of", "ex": "En caso de duda, llámame." },
+    { "es": "en ese caso", "en": "in that case", "ex": "¿No hay entradas? En ese caso, iremos otro día." },
+    { "es": "el plan B", "en": "plan B, backup plan", "ex": "Si no hay entradas, tenemos un plan B." },
+    { "es": "perder el tren", "en": "to miss the train", "ex": "Si no te das prisa, perderás el tren." },
+    { "es": "darse prisa", "en": "to hurry", "ex": "Date prisa o llegaremos tarde." },
+    { "es": "aprobar", "en": "to pass (an exam)", "ex": "Si estudias, aprobarás." },
+    { "es": "quedarse en casa", "en": "to stay at home", "ex": "Si estoy cansado, me quedaré en casa." },
+    { "es": "el pronóstico", "en": "forecast", "ex": "El pronóstico dice que nevará." },
+    { "es": "avisar", "en": "to let know, to warn", "ex": "Si llego tarde, te avisaré." }
+  ],
+  "grammar": {
+    "title": "Real conditions: si + present",
+    "explanation": [
+      "To talk about a real or likely condition, use si + present in the condition. In the result, use the future, ir a + infinitive, the present, or a command: Si tengo tiempo, iré. Si vienes, te enseño la casa. Si ves a Ana, dale recuerdos.",
+      "Never use the future or the present subjunctive after si when it means \"if\": Si llueve (not si lloverá, not si llueva). The order can change: Iré si tengo tiempo. When the si clause comes first, put a comma after it."
+    ],
+    "table": {
+      "head": ["condition (si + present)", "result"],
+      "rows": [
+        ["Si llueve,", "no saldremos. (future)"],
+        ["Si tienes hambre,", "hay pizza en la nevera. (present)"],
+        ["Si no estudias,", "vas a suspender. (ir a)"],
+        ["Si ves a Pablo,", "dile que me llame. (command)"],
+        ["Si calientas el agua a 100 °C,", "hierve. (general truth)"]
+      ]
+    },
+    "examples": [
+      { "es": "Si tengo tiempo esta tarde, pasaré por tu casa.", "en": "If I have time this afternoon, I'll drop by your house." },
+      { "es": "Si no te das prisa, vas a perder el tren.", "en": "If you don't hurry up, you're going to miss the train." },
+      { "es": "Si necesitas algo, avísame.", "en": "If you need anything, let me know." },
+      { "es": "No iremos a la montaña si el pronóstico es malo.", "en": "We won't go to the mountains if the forecast is bad." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Planes para el puente",
+    "lines": [
+      { "who": "Sergio", "es": "¿Qué hacemos este puente? Tenemos cuatro días libres." },
+      { "who": "Carla", "es": "Yo quiero ir a la sierra. Si hace buen tiempo, podemos hacer la ruta de los lagos." },
+      { "who": "Sergio", "es": "He visto el pronóstico y dice que el sábado lloverá. Si llueve, la ruta será peligrosa." },
+      { "who": "Carla", "es": "Vale, necesitamos un plan B. Si llueve el sábado, visitaremos el pueblo y los museos, y el domingo haremos la ruta." },
+      { "who": "Sergio", "es": "Me parece bien. ¿Y dónde dormimos? Si no reservamos hoy, no encontraremos nada." },
+      { "who": "Carla", "es": "Tienes razón. Si me pasas el enlace del albergue, lo reservo ahora mismo." },
+      { "who": "Sergio", "es": "Te lo mando. Ah, y si vamos en coche, tendremos que salir temprano para evitar el tráfico." },
+      { "who": "Carla", "es": "Si salimos a las siete, llegaremos antes de las diez. Yo conduzco a la ida y tú a la vuelta." },
+      { "who": "Sergio", "es": "Trato hecho. Si hay algún cambio, te aviso." }
+    ],
+    "en": [
+      "Sergio: What shall we do this long weekend? We've got four days off. — Carla: I want to go to the mountains. If the weather's good, we can do the lakes trail. — Sergio: I've seen the forecast and it says it'll rain on Saturday. If it rains, the trail will be dangerous. — Carla: OK, we need a plan B. If it rains on Saturday, we'll visit the village and the museums, and on Sunday we'll do the trail. — Sergio: Sounds good. And where do we sleep? If we don't book today, we won't find anything.",
+      "Carla: You're right. If you send me the hostel link, I'll book it right now. — Sergio: I'll send it to you. Oh, and if we go by car, we'll have to leave early to avoid the traffic. — Carla: If we leave at seven, we'll arrive before ten. I'll drive there and you drive back. — Sergio: Deal. If there's any change, I'll let you know."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What will they do if it rains on Saturday?", "options": ["visit the village and the museums", "stay at the hostel all day", "go home"], "answer": 0 },
+    { "type": "choice", "q": "Si ___ tiempo, te llamaré.", "options": ["tengo", "tendré", "tenga"], "answer": 0 },
+    { "type": "gap", "q": "Si no te das prisa, ___ el autobús. (perder, tú, future)", "answer": "perderás" },
+    { "type": "gap", "q": "Si ves a Marta, ___ recuerdos. (dar, tú command + le)", "answer": "dale" },
+    { "type": "match", "pairs": [["avisar", "to let know"], ["darse prisa", "to hurry"], ["el pronóstico", "forecast"], ["aprobar", "to pass"]] },
+    { "type": "order", "answer": "Si llueve, nos quedaremos en casa.", "en": "If it rains, we'll stay at home." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a message to a friend about a weekend plan (100–130 words). Include a plan A, a plan B if something goes wrong, and two warnings.",
+    "checklist": [
+      "I used si + present in every condition (never si + future)",
+      "I used the future, ir a, the present and a command in the results",
+      "I put a comma after the si clause when it came first"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which is correct?", "options": ["Si llueve, no iré.", "Si lloverá, no iré.", "Si llueva, no iré."], "answer": 0 },
+    { "type": "gap", "q": "Si estudias mucho, ___. (aprobar, tú, future)", "answer": "aprobarás" },
+    { "type": "gap", "q": "Si necesitas algo, ___. (llamar, tú command + me)", "answer": "llámame" },
+    { "type": "choice", "q": "Si (nosotros) ___ a las siete, llegaremos pronto.", "options": ["salimos", "saldremos", "salíamos"], "answer": 0 },
+    { "type": "order", "answer": "Si hay algún cambio, te avisaré.", "en": "If there's any change, I'll let you know." }
+  ]
+}

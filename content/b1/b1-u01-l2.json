@@ -1,0 +1,89 @@
+{
+  "id": "b1-u01-l2",
+  "title": "Promesas y planes",
+  "goals": [
+    "I can make promises with the future",
+    "I can choose between the future, ir a + infinitive and the present for plans",
+    "I can talk about New Year's resolutions"
+  ],
+  "vocab": [
+    { "es": "prometer", "en": "to promise", "ex": "Te prometo que no llegaré tarde." },
+    { "es": "la promesa", "en": "promise", "ex": "Siempre cumple sus promesas." },
+    { "es": "cumplir", "en": "to keep (a promise); to fulfil", "ex": "Esta vez cumpliré mi promesa." },
+    { "es": "el propósito", "en": "resolution, aim", "ex": "Mi propósito de Año Nuevo es leer más." },
+    { "es": "a partir de ahora", "en": "from now on", "ex": "A partir de ahora haré deporte." },
+    { "es": "dejar de", "en": "to stop (doing)", "ex": "Voy a dejar de fumar." },
+    { "es": "ponerse en forma", "en": "to get fit", "ex": "Este año me pondré en forma." },
+    { "es": "ahorrar", "en": "to save (money)", "ex": "Ahorraré para un viaje." },
+    { "es": "apuntarse a", "en": "to sign up for", "ex": "Me apuntaré a un curso de cocina." },
+    { "es": "te lo juro", "en": "I swear", "ex": "No se lo diré a nadie, te lo juro." }
+  ],
+  "grammar": {
+    "title": "Future, ir a or present?",
+    "explanation": [
+      "Spanish has three ways to talk about the future. The present is for fixed arrangements and timetables: El tren sale a las ocho. Mañana ceno con Luis. Ir a + infinitive is for plans and intentions you have already decided: Este verano voy a aprender a nadar.",
+      "The future tense is for promises, decisions you make at the moment of speaking, and predictions: Te ayudaré. No volverá a pasar. Te llamaré esta noche sounds more like a promise than Voy a llamarte esta noche. For an instant offer, the present is also very common: Ya lo cojo yo.",
+      "Useful for promises: Te prometo que + future, Te juro que + future, A partir de ahora + future, No volveré a + infinitive (I won't … again)."
+    ],
+    "table": {
+      "head": ["form", "use", "example"],
+      "rows": [
+        ["present", "fixed arrangement or timetable", "El vuelo sale a las 6:40."],
+        ["ir a + inf.", "a plan already decided", "Vamos a casarnos en mayo."],
+        ["future", "a promise or instant decision", "Tranquila, yo lo haré."],
+        ["future", "a prediction", "Mañana hará frío."],
+        ["no volver a + inf.", "won't … again", "No volveré a llegar tarde."]
+      ]
+    },
+    "examples": [
+      { "es": "Te prometo que limpiaré la cocina esta noche.", "en": "I promise I'll clean the kitchen tonight." },
+      { "es": "Este año voy a apuntarme a un gimnasio.", "en": "This year I'm going to sign up for a gym." },
+      { "es": "—El teléfono está sonando. —Ya lo cojo yo.", "en": "The phone's ringing. — I'll get it." },
+      { "es": "No volveré a olvidar tu cumpleaños.", "en": "I won't forget your birthday again." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Propósitos de Año Nuevo",
+    "lines": [
+      { "who": "Elena", "es": "Bueno, Dani, ¿cuáles son tus propósitos para este año?" },
+      { "who": "Dani", "es": "Este año va a ser diferente. Me voy a poner en forma: ya me he apuntado a un gimnasio y empiezo el lunes." },
+      { "who": "Elena", "es": "¿Otra vez? El año pasado dijiste lo mismo y fuiste tres veces." },
+      { "who": "Dani", "es": "Ya, pero esta vez cumpliré mi promesa, te lo juro. Además, voy a dejar de comer tanto azúcar. ¿Y tú?" },
+      { "who": "Elena", "es": "Yo quiero ahorrar. En septiembre me voy a vivir sola y necesito dinero para el piso." },
+      { "who": "Dani", "es": "¡Qué bien! ¿Y cómo lo vas a hacer?" },
+      { "who": "Elena", "es": "Cocinaré en casa en vez de comer fuera y no compraré ropa en tres meses." },
+      { "who": "Dani", "es": "¿Tres meses sin comprar ropa? No lo conseguirás." },
+      { "who": "Elena", "es": "¿Apostamos? Si lo consigo, me invitarás a cenar. Si tú vas al gimnasio todo el mes, te invitaré yo." },
+      { "who": "Dani", "es": "Trato hecho. A partir de ahora, los dos seremos personas nuevas." }
+    ],
+    "en": [
+      "Elena: Well, Dani, what are your resolutions for this year? — Dani: This year is going to be different. I'm going to get fit: I've already signed up for a gym and I start on Monday. — Elena: Again? Last year you said the same thing and went three times. — Dani: I know, but this time I'll keep my promise, I swear. Also, I'm going to stop eating so much sugar. And you? — Elena: I want to save. In September I'm moving out on my own and I need money for the flat.",
+      "Dani: Great! And how are you going to do it? — Elena: I'll cook at home instead of eating out and I won't buy clothes for three months. — Dani: Three months without buying clothes? You won't manage it. — Elena: Want to bet? If I manage it, you'll take me out for dinner. If you go to the gym all month, I'll treat you. — Dani: Deal. From now on, we'll both be new people."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why does Elena want to save?", "options": ["she's moving into her own flat in September", "she wants to travel", "she wants to buy clothes"], "answer": 0 },
+    { "type": "choice", "q": "A fixed timetable: \"The film starts at 9.\"", "options": ["La película empieza a las nueve.", "La película empezará a las nueve, te lo juro.", "La película va a empezar, prometo."], "answer": 0 },
+    { "type": "gap", "q": "Te ___ que llegaré a tiempo. (prometer)", "answer": "prometo" },
+    { "type": "gap", "q": "No ___ a hacerlo, lo siento. (volver, yo, future)", "answer": "volveré" },
+    { "type": "match", "pairs": [["ahorrar", "to save money"], ["dejar de", "to stop doing"], ["apuntarse a", "to sign up for"], ["cumplir", "to keep a promise"]] },
+    { "type": "order", "answer": "A partir de ahora haré deporte todos los días.", "en": "From now on I'll do sport every day." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Tell a friend your three resolutions for next year and how you'll keep them. Then promise them three things.",
+    "checklist": [
+      "I used ir a + infinitive for decided plans",
+      "I used the future for promises (te prometo que…, te juro que…)",
+      "I used a partir de ahora or no volveré a…"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "You decide right now to help: \"I'll carry it.\"", "options": ["Yo lo llevo.", "Yo lo llevaba.", "Yo lo he llevado."], "answer": 0 },
+    { "type": "gap", "q": "Este verano ___ a aprender a nadar. (ir, yo)", "answer": "voy" },
+    { "type": "gap", "q": "Te lo juro: no se lo ___ a nadie. (decir, yo)", "answer": "diré" },
+    { "type": "choice", "q": "\"I'll get fit\" =", "options": ["Me pondré en forma.", "Me pondré la forma.", "Pondré en forma me."], "answer": 0 },
+    { "type": "order", "answer": "Esta vez cumpliré mi promesa.", "en": "This time I'll keep my promise." }
+  ]
+}

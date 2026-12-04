@@ -1,0 +1,89 @@
+{
+  "id": "b1-u05-l3",
+  "title": "Expresar acuerdo y desacuerdo",
+  "goals": [
+    "I can agree and disagree in a discussion",
+    "I can partly agree and add a counter-argument",
+    "I can interrupt and take my turn politely"
+  ],
+  "vocab": [
+    { "es": "estoy totalmente de acuerdo", "en": "I completely agree", "ex": "Estoy totalmente de acuerdo contigo." },
+    { "es": "en parte", "en": "partly", "ex": "Estoy de acuerdo en parte." },
+    { "es": "sin embargo", "en": "however", "ex": "Es caro; sin embargo, vale la pena." },
+    { "es": "aunque", "en": "although", "ex": "Aunque es caro, lo compraré." },
+    { "es": "no es para tanto", "en": "it's not that bad", "ex": "Tranquilo, no es para tanto." },
+    { "es": "perdona que te interrumpa", "en": "sorry to interrupt", "ex": "Perdona que te interrumpa, pero eso no es así." },
+    { "es": "desde mi punto de vista", "en": "from my point of view", "ex": "Desde mi punto de vista, es injusto." },
+    { "es": "eso depende", "en": "that depends", "ex": "Eso depende de cada persona." },
+    { "es": "el argumento", "en": "argument, point", "ex": "Es un buen argumento." },
+    { "es": "prohibir los coches", "en": "to ban cars", "ex": "Quieren prohibir los coches en el centro." }
+  ],
+  "grammar": {
+    "title": "The language of discussion",
+    "explanation": [
+      "Agree: Estoy (totalmente) de acuerdo. Tienes toda la razón. Eso es. Claro, claro. Partly agree: Estoy de acuerdo en parte, pero… Sí, pero… Puede ser, aunque… Disagree: No estoy de acuerdo. Yo no lo veo así. No es verdad que + subjunctive.",
+      "Notice: No estoy de acuerdo con que + subjunctive: No estoy de acuerdo con que suban los precios. Interrupt politely: Perdona que te interrumpa, pero… / Un momento, déjame terminar. Concede and contrast: Es verdad que…, pero… / Aunque + indicative (a fact you accept): Aunque es caro, vale la pena."
+    ],
+    "table": {
+      "head": ["function", "expressions"],
+      "rows": [
+        ["agree", "Estoy totalmente de acuerdo. / Tienes toda la razón."],
+        ["partly agree", "En parte sí, pero… / Puede ser, aunque…"],
+        ["disagree", "Yo no lo veo así. / No es verdad que + subj."],
+        ["interrupt", "Perdona que te interrumpa, pero…"],
+        ["hold the turn", "Déjame terminar. / Un momento."],
+        ["concede", "Es verdad que…, pero… / Aunque…"]
+      ]
+    },
+    "examples": [
+      { "es": "Tienes toda la razón: el centro está lleno de coches.", "en": "You're absolutely right: the centre is full of cars." },
+      { "es": "Es verdad que contamina, pero mucha gente necesita el coche.", "en": "It's true that it pollutes, but lots of people need the car." },
+      { "es": "No estoy de acuerdo con que prohíban todos los coches.", "en": "I don't agree with them banning all cars." },
+      { "es": "Perdona que te interrumpa, pero eso no es exactamente así.", "en": "Sorry to interrupt, but that's not exactly right." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Reunión de vecinos: ¿un centro sin coches?",
+    "lines": [
+      { "who": "Presidenta", "es": "El ayuntamiento quiere prohibir los coches en el centro a partir de enero. ¿Qué opináis?" },
+      { "who": "Tomás", "es": "Desde mi punto de vista, es una idea excelente. Habrá menos ruido y menos contaminación." },
+      { "who": "Amparo", "es": "Estoy de acuerdo en parte. Es verdad que el aire está fatal, pero ¿qué pasa con las personas mayores? Mi madre no puede ir andando a todas partes." },
+      { "who": "Tomás", "es": "Para eso hay autobuses y taxis, que sí podrán entrar." },
+      { "who": "Amparo", "es": "Perdona que te interrumpa, pero los autobuses pasan cada veinte minutos. No es verdad que sea tan fácil." },
+      { "who": "Jorge", "es": "Yo tengo una tienda y no estoy de acuerdo con que lo hagan tan rápido. Mis clientes vienen en coche." },
+      { "who": "Tomás", "es": "Ya, pero en otras ciudades las tiendas venden más cuando las calles son peatonales." },
+      { "who": "Jorge", "es": "Eso depende de cada ciudad. Aunque puede funcionar, necesitamos más tiempo." },
+      { "who": "Presidenta", "es": "Entonces, ¿proponemos al ayuntamiento empezar más tarde y mejorar el transporte público?" },
+      { "who": "Amparo", "es": "Eso es. Estoy totalmente de acuerdo." }
+    ],
+    "en": [
+      "Chair: The council wants to ban cars in the centre from January. What do you think? — Tomás: From my point of view, it's an excellent idea. There'll be less noise and less pollution. — Amparo: I partly agree. It's true the air is awful, but what about older people? My mother can't walk everywhere. — Tomás: That's what buses and taxis are for, and they'll be allowed in. — Amparo: Sorry to interrupt, but the buses come every twenty minutes. It isn't true that it's that easy.",
+      "Jorge: I have a shop and I don't agree with them doing it so fast. My customers come by car. — Tomás: Yes, but in other cities shops sell more when the streets are pedestrianised. — Jorge: That depends on each city. Although it may work, we need more time. — Chair: So, shall we propose to the council starting later and improving public transport? — Amparo: Exactly. I completely agree."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What do the neighbours finally propose?", "options": ["starting later and improving public transport", "banning cars immediately", "rejecting the plan completely"], "answer": 0 },
+    { "type": "choice", "q": "You partly agree:", "options": ["Puede ser, aunque…", "Tienes toda la razón.", "Yo no lo veo así."], "answer": 0 },
+    { "type": "gap", "q": "No es verdad que el plan ___ malo. (ser)", "answer": "sea" },
+    { "type": "gap", "q": "Perdona que te ___, pero no es así. (interrumpir)", "answer": "interrumpa" },
+    { "type": "match", "pairs": [["sin embargo", "however"], ["aunque", "although"], ["eso depende", "that depends"], ["en parte", "partly"]] },
+    { "type": "order", "answer": "Desde mi punto de vista, es una buena idea.", "en": "From my point of view, it's a good idea." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Debate with yourself: one minute for and one minute against banning cars from city centres. Use the language of discussion in both.",
+    "checklist": [
+      "I agreed, partly agreed and disagreed",
+      "I used no es verdad que or no estoy de acuerdo con que + subjunctive",
+      "I used es verdad que…, pero… or aunque to concede a point"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"You're absolutely right\" =", "options": ["Tienes toda la razón.", "Tienes todo razón.", "Eres toda la razón."], "answer": 0 },
+    { "type": "gap", "q": "No estoy de acuerdo con que ___ los precios. (subir, ellos)", "answer": "suban" },
+    { "type": "choice", "q": "You want to keep speaking:", "options": ["Déjame terminar.", "No es para tanto.", "Eso es."], "answer": 0 },
+    { "type": "gap", "q": "Es ___ que contamina, pero es necesario. (true)", "answer": "verdad" },
+    { "type": "order", "answer": "Estoy de acuerdo en parte, pero no del todo.", "en": "I partly agree, but not completely." }
+  ]
+}

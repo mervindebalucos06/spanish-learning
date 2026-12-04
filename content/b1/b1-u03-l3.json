@@ -1,0 +1,86 @@
+{
+  "id": "b1-u03-l3",
+  "title": "Ojalá",
+  "goals": [
+    "I can express hopes with ojalá + subjunctive",
+    "I can give good wishes for occasions: birthdays, exams, illness, trips",
+    "I can react to other people's news with a wish"
+  ],
+  "vocab": [
+    { "es": "ojalá", "en": "I hope, let's hope", "ex": "Ojalá haga sol mañana." },
+    { "es": "¡que te mejores!", "en": "get well soon!", "ex": "¿Estás enferma? ¡Que te mejores!" },
+    { "es": "¡que aproveche!", "en": "enjoy your meal!", "ex": "Aquí tenéis la paella. ¡Que aproveche!" },
+    { "es": "¡que lo pases bien!", "en": "have a good time!", "ex": "¿Te vas a la fiesta? ¡Que lo pases bien!" },
+    { "es": "¡que cumplas muchos más!", "en": "many happy returns!", "ex": "¡Feliz cumpleaños y que cumplas muchos más!" },
+    { "es": "¡que descanses!", "en": "sleep well! rest well!", "ex": "Buenas noches, ¡que descanses!" },
+    { "es": "¡mucha suerte!", "en": "good luck!", "ex": "Mañana tienes el examen. ¡Mucha suerte!" },
+    { "es": "el brindis", "en": "toast (with drinks)", "ex": "Vamos a hacer un brindis por los novios." },
+    { "es": "los novios", "en": "bride and groom; couple", "ex": "Ojalá los novios sean muy felices." },
+    { "es": "la oposición", "en": "public service exam", "ex": "Ojalá apruebe la oposición." }
+  ],
+  "grammar": {
+    "title": "Ojalá and ¡Que…! for wishes",
+    "explanation": [
+      "Ojalá (from Arabic, \"if God wills\") always takes the subjunctive: Ojalá llueva. Ojalá tengas suerte. You can add que: Ojalá que llueva. It's used alone as a reply too: —¿Crees que vendrá? —¡Ojalá!",
+      "For good wishes to someone, Spanish uses ¡Que + subjunctive!: ¡Que tengas buen viaje! ¡Que te mejores! ¡Que os vaya bien! These are very common and sound warm and natural.",
+      "Ojalá + present subjunctive is for things that are possible. You'll learn ojalá + imperfect subjunctive (ojalá tuviera) for unlikely wishes in B2."
+    ],
+    "table": {
+      "head": ["occasion", "wish"],
+      "rows": [
+        ["an exam", "¡Que te salga bien! / Ojalá apruebes."],
+        ["someone is ill", "¡Que te mejores!"],
+        ["a trip", "¡Que tengas buen viaje!"],
+        ["a meal", "¡Que aproveche!"],
+        ["going to bed", "¡Que descanses! / ¡Que duermas bien!"],
+        ["a birthday", "¡Que cumplas muchos más!"]
+      ]
+    },
+    "examples": [
+      { "es": "Ojalá encuentres un trabajo pronto.", "en": "I hope you find a job soon." },
+      { "es": "—¿Crees que nos darán el piso? —¡Ojalá!", "en": "Do you think they'll give us the flat? — I hope so!" },
+      { "es": "¡Que os lo paséis muy bien en la boda!", "en": "Have a great time at the wedding!" },
+      { "es": "Ojalá no haya mucho tráfico.", "en": "Let's hope there isn't much traffic." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "El brindis de la boda",
+    "body": [
+      "Buenas noches a todos. Para quien no me conozca, soy Rubén, el hermano de Irene. Prometo ser breve, porque sé que queréis bailar.",
+      "Irene, Tomás: hoy es un día muy especial. Os conocisteis hace ocho años en una clase de salsa, y Tomás le pisó el pie a Irene unas cuarenta veces. Por suerte, ella le dio una segunda oportunidad.",
+      "Tengo muchos deseos para vosotros. Ojalá sigáis riéndoos juntos como el primer día. Ojalá viajéis por todo el mundo, como siempre habéis soñado. Ojalá tengáis paciencia el uno con el otro en los días difíciles, porque también llegarán. Y ojalá Tomás aprenda por fin a bailar salsa.",
+      "Mamá y papá están muy orgullosos, y yo también. Así que os pido a todos que levantéis las copas. ¡Por Irene y Tomás! ¡Que seáis muy felices y que os vaya todo muy bien! ¡Vivan los novios!"
+    ],
+    "en": [
+      "Good evening, everyone. For anyone who doesn't know me, I'm Rubén, Irene's brother. I promise to be brief, because I know you want to dance.",
+      "Irene, Tomás: today is a very special day. You met eight years ago in a salsa class, and Tomás stepped on Irene's foot about forty times. Luckily, she gave him a second chance.",
+      "I have many wishes for you. I hope you keep laughing together like on the first day. I hope you travel all over the world, as you've always dreamed. I hope you're patient with each other on the difficult days, because they will come too. And I hope Tomás finally learns to dance salsa.",
+      "Mum and Dad are very proud, and so am I. So I'm asking everyone to raise your glasses. To Irene and Tomás! May you be very happy and may everything go really well for you! Long live the bride and groom!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "How did Irene and Tomás meet?", "options": ["in a salsa class", "at work", "at a wedding"], "answer": 0 },
+    { "type": "choice", "q": "Your friend is ill. You say:", "options": ["¡Que te mejores!", "¡Que aproveche!", "¡Que cumplas muchos más!"], "answer": 0 },
+    { "type": "gap", "q": "Ojalá (tú) ___ el examen. (aprobar)", "answer": "apruebes" },
+    { "type": "gap", "q": "Ojalá no ___ a llover. (volver)", "answer": "vuelva" },
+    { "type": "match", "pairs": [["¡Que aproveche!", "Enjoy your meal!"], ["¡Que descanses!", "Sleep well!"], ["¡Que lo pases bien!", "Have a good time!"], ["el brindis", "toast"]] },
+    { "type": "order", "answer": "Ojalá encuentres trabajo pronto.", "en": "I hope you find work soon." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Give a one-minute toast at a friend's birthday or wedding. Tell a short story about them and finish with at least four wishes.",
+    "checklist": [
+      "I used ojalá + subjunctive at least three times",
+      "I used ¡Que + subjunctive! at least once",
+      "I told a short anecdote in the past before the wishes"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Ojalá ___ buen tiempo el domingo.", "options": ["haga", "hace", "hará"], "answer": 0 },
+    { "type": "gap", "q": "¡Que ___ buen viaje! (tener, tú)", "answer": "tengas" },
+    { "type": "choice", "q": "Someone serves food. You say:", "options": ["¡Que aproveche!", "¡Que te mejores!", "¡Que descanses!"], "answer": 0 },
+    { "type": "gap", "q": "Ojalá los novios ___ muy felices. (ser)", "answer": "sean" },
+    { "type": "order", "answer": "¡Que os lo paséis muy bien!", "en": "Have a great time (all of you)!" }
+  ]
+}

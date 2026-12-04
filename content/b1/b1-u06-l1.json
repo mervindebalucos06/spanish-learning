@@ -1,0 +1,85 @@
+{
+  "id": "b1-u06-l1",
+  "title": "Para: finalidad y destino",
+  "goals": [
+    "I can use para for purpose, destination, recipient and deadline",
+    "I can use para + infinitive and para que + subjunctive",
+    "I can explain what things are for"
+  ],
+  "vocab": [
+    { "es": "para + infinitivo", "en": "in order to", "ex": "Estudio español para viajar." },
+    { "es": "para que", "en": "so that", "ex": "Te lo explico para que lo entiendas." },
+    { "es": "¿para qué?", "en": "what for?", "ex": "¿Para qué sirve esto?" },
+    { "es": "servir para", "en": "to be used for", "ex": "Esta app sirve para aprender idiomas." },
+    { "es": "para mí", "en": "for me; in my opinion", "ex": "Este regalo es para ti." },
+    { "es": "salir para", "en": "to leave for", "ex": "Mañana salimos para Bogotá." },
+    { "es": "para el lunes", "en": "by Monday", "ex": "Necesito el informe para el lunes." },
+    { "es": "el aparato", "en": "device, gadget", "ex": "¿Para qué sirve este aparato?" },
+    { "es": "el cargador", "en": "charger", "ex": "El cargador sirve para cargar el móvil." },
+    { "es": "estar para", "en": "to be about to", "ex": "El tren está para salir." }
+  ],
+  "grammar": {
+    "title": "Uses of para",
+    "explanation": [
+      "Para looks forward, towards a goal. Use it for: purpose (Trabajo para vivir), destination (Salgo para Lima), recipient (Las flores son para mi madre), deadline (Lo necesito para el viernes), opinion (Para mí, es fácil) and use (Una taza para el café).",
+      "Para + infinitive when the subject is the same: Ahorro para comprar un coche. Para que + subjunctive when the subject changes: Ahorro para que mis hijos estudien. Ask about purpose with ¿Para qué…?"
+    ],
+    "table": {
+      "head": ["use", "example"],
+      "rows": [
+        ["purpose", "Vengo para hablar contigo."],
+        ["purpose (other subject)", "Te llamo para que me ayudes."],
+        ["destination", "El avión sale para Quito."],
+        ["recipient", "Este pastel es para ti."],
+        ["deadline", "Hay que terminarlo para el lunes."],
+        ["opinion", "Para mí, es la mejor película."]
+      ]
+    },
+    "examples": [
+      { "es": "Me he apuntado a un curso para mejorar mi inglés.", "en": "I've signed up for a course to improve my English." },
+      { "es": "Te dejo las llaves para que entres cuando quieras.", "en": "I'm leaving you the keys so that you can come in whenever you want." },
+      { "es": "¿Para cuándo necesitas la traducción?", "en": "When do you need the translation by?" },
+      { "es": "Para ser tan joven, habla muy bien.", "en": "For someone so young, he speaks very well." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Inventos que cambiaron la vida diaria",
+    "body": [
+      "Muchos objetos que usamos todos los días nacieron para resolver un problema concreto. La fregona, por ejemplo, la inventó en España Manuel Jalón en los años cincuenta para limpiar el suelo sin ponerse de rodillas. Hoy está en casi todas las casas.",
+      "El chupachups también es un invento español. Su creador quería un caramelo con palo para comerlo sin mancharse las manos. Para el diseño del logotipo, pidió ayuda a un pintor muy famoso: Salvador Dalí.",
+      "Otro ejemplo es el futbolín. Alejandro Finisterre lo inventó en un hospital, durante la guerra, para los niños heridos que no podían jugar al fútbol: así también podían divertirse.",
+      "Y tú, ¿qué inventarías? ¿Para qué serviría tu invento? Para muchos expertos, los mejores inventos son los más simples: los que sirven para hacer la vida un poco más fácil."
+    ],
+    "en": [
+      "Many objects we use every day were born to solve a specific problem. The mop, for example, was invented in Spain by Manuel Jalón in the fifties to clean the floor without kneeling down. Today it's in almost every home.",
+      "The Chupa Chups lollipop is also a Spanish invention. Its creator wanted a sweet on a stick to eat it without getting your hands dirty. For the logo design, he asked a very famous painter for help: Salvador Dalí.",
+      "Another example is table football. Alejandro Finisterre invented it in a hospital, during the war, for injured children who couldn't play football: that way they could have fun too.",
+      "And you, what would you invent? What would your invention be for? For many experts, the best inventions are the simplest: the ones that make life a little easier."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why was the mop invented?", "options": ["so people didn't have to clean on their knees", "for hospitals", "for children to play"], "answer": 0 },
+    { "type": "choice", "q": "Te llamo para que me ___.", "options": ["ayudes", "ayudas", "ayudar"], "answer": 0 },
+    { "type": "gap", "q": "Ahorro ___ comprar una casa. (in order to)", "answer": "para" },
+    { "type": "gap", "q": "¿Para ___ sirve este botón? (what)", "answer": "qué" },
+    { "type": "match", "pairs": [["Salgo para Lima.", "destination"], ["Es para ti.", "recipient"], ["Para el lunes.", "deadline"], ["Para mí, es fácil.", "opinion"]] },
+    { "type": "order", "answer": "Estudio español para trabajar en México.", "en": "I study Spanish to work in Mexico." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Invent a useful object (100–130 words). Describe what it's for, who it's for, and why people need it.",
+    "checklist": [
+      "I used para + infinitive and para que + subjunctive",
+      "I used servir para",
+      "I used para for a recipient or an opinion"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Lo necesito ___ mañana. (by)", "options": ["para", "por", "en"], "answer": 0 },
+    { "type": "gap", "q": "Hablo despacio para que me ___. (entender, tú)", "answer": "entiendas" },
+    { "type": "choice", "q": "\"This charger is for the phone\" =", "options": ["Este cargador es para el móvil.", "Este cargador es por el móvil.", "Este cargador sirve por el móvil."], "answer": 0 },
+    { "type": "gap", "q": "Esta aplicación sirve ___ aprender idiomas.", "answer": "para" },
+    { "type": "order", "answer": "Te dejo las llaves para que entres.", "en": "I'm leaving you the keys so you can get in." }
+  ]
+}

@@ -13,7 +13,7 @@ Everything you do is saved in your browser's `localStorage`.
   with a self-check list, and a 5-question quiz (3 right completes it). Each unit ends with a 10-question review and each
   level with a 20-question test; 70% on the level test unlocks the next level, and the DELE placement quiz can unlock
   levels too. Finishing a lesson adds its words to a Course flashcard deck, and verb tenses unlock in the drills as the
-  course reaches them. A1 and A2 are complete (60 lessons); B1–C2 are listed as outlines. See CURRICULUM.md.
+  course reaches them. A1, A2 and B1 are complete (90 lessons); B2–C2 are listed as outlines. See CURRICULUM.md.
 - **Flashcards** with Leitner spaced repetition (5 boxes: 1, 2, 4, 8 and 16 days).
   Flip or type mode, ES→EN / EN→ES / mixed. Add, edit and delete your own cards.
   Three decks: a General starter deck of 100 A2–B1 words, a Call center deck of 62 terms, and a Course deck filled by the lessons you finish.

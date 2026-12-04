@@ -1,0 +1,89 @@
+{
+  "id": "b1-u05-l1",
+  "title": "Creer y no creer",
+  "goals": [
+    "I can give an opinion with creo que, pienso que, me parece que + indicative",
+    "I can express doubt with no creo que, no pienso que + subjunctive",
+    "I can use dudo que and no estoy seguro de que"
+  ],
+  "vocab": [
+    { "es": "creo que", "en": "I think that", "ex": "Creo que tienes razón." },
+    { "es": "no creo que", "en": "I don't think that", "ex": "No creo que llueva." },
+    { "es": "dudo que", "en": "I doubt that", "ex": "Dudo que lleguen a tiempo." },
+    { "es": "no estoy seguro de que", "en": "I'm not sure that", "ex": "No estoy seguro de que sea buena idea." },
+    { "es": "estoy convencido de que", "en": "I'm convinced that", "ex": "Estoy convencida de que ganaremos." },
+    { "es": "suponer", "en": "to suppose, to assume", "ex": "Supongo que vendrá más tarde." },
+    { "es": "imaginar", "en": "to imagine", "ex": "Me imagino que estarás cansado." },
+    { "es": "el teletrabajo", "en": "remote work", "ex": "El teletrabajo tiene muchas ventajas." },
+    { "es": "la productividad", "en": "productivity", "ex": "No creo que baje la productividad." },
+    { "es": "aislado", "en": "isolated", "ex": "Algunas personas se sienten aisladas." }
+  ],
+  "grammar": {
+    "title": "Opinion (indicative) vs doubt (subjunctive)",
+    "explanation": [
+      "Verbs of opinion in the affirmative take the indicative: Creo que es verdad. Pienso que tienes razón. Me parece que va a llover. Supongo que vendrá. Estoy seguro de que lo sabe.",
+      "In the negative, they express doubt, so they take the subjunctive: No creo que sea verdad. No pienso que tengas razón. No me parece que vaya a llover. No estoy seguro de que lo sepa.",
+      "Dudar que always takes the subjunctive: Dudo que venga. In questions, both are possible: ¿Crees que vendrá? / ¿Crees que venga? (the second sounds more doubtful)."
+    ],
+    "table": {
+      "head": ["affirmative (indicative)", "negative or doubt (subjunctive)"],
+      "rows": [
+        ["Creo que es caro.", "No creo que sea caro."],
+        ["Pienso que viene.", "No pienso que venga."],
+        ["Me parece que tiene razón.", "No me parece que tenga razón."],
+        ["Estoy seguro de que lo sabe.", "No estoy seguro de que lo sepa."],
+        ["—", "Dudo que llegue a tiempo."]
+      ]
+    },
+    "examples": [
+      { "es": "Creo que el teletrabajo es el futuro.", "en": "I think remote work is the future." },
+      { "es": "No creo que todas las empresas lo acepten.", "en": "I don't think all companies will accept it." },
+      { "es": "Dudo que sea tan fácil como dices.", "en": "I doubt it's as easy as you say." },
+      { "es": "Supongo que dependerá del trabajo.", "en": "I suppose it'll depend on the job." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "¿Teletrabajo para siempre?",
+    "lines": [
+      { "who": "Moderadora", "es": "Hoy debatimos sobre el teletrabajo. Gonzalo, ¿cree que es el futuro?" },
+      { "who": "Gonzalo", "es": "Sí, estoy convencido de que es el futuro. La gente ahorra tiempo y dinero en transporte, y creo que la productividad aumenta." },
+      { "who": "Moderadora", "es": "Inés, ¿está de acuerdo?" },
+      { "who": "Inés", "es": "Solo en parte. Es verdad que tiene ventajas, pero no creo que sea bueno para todo el mundo. Muchas personas se sienten aisladas en casa." },
+      { "who": "Gonzalo", "es": "Bueno, pero no pienso que eso sea un problema del teletrabajo. Se puede trabajar en una cafetería o en un espacio compartido." },
+      { "who": "Inés", "es": "Ya, pero dudo que los jóvenes aprendan igual sin compañeros a su lado. Cuando empiezas, necesitas preguntar cosas todo el tiempo." },
+      { "who": "Moderadora", "es": "¿Y qué pasará con las oficinas?" },
+      { "who": "Gonzalo", "es": "Supongo que serán más pequeñas y se usarán para reuniones." },
+      { "who": "Inés", "es": "En eso tiene razón. Me parece que el modelo híbrido es la mejor solución: dos o tres días en casa y el resto en la oficina." },
+      { "who": "Gonzalo", "es": "No estoy seguro de que funcione en todas las empresas, pero es un buen punto de partida." }
+    ],
+    "en": [
+      "Moderator: Today we're debating remote work. Gonzalo, do you think it's the future? — Gonzalo: Yes, I'm convinced it's the future. People save time and money on transport, and I think productivity goes up. — Moderator: Inés, do you agree? — Inés: Only partly. It's true it has advantages, but I don't think it's good for everyone. Many people feel isolated at home. — Gonzalo: Well, but I don't think that's a problem with remote work. You can work in a café or a shared space.",
+      "Inés: Yes, but I doubt young people learn as well without colleagues beside them. When you're starting out, you need to ask things all the time. — Moderator: And what will happen to offices? — Gonzalo: I suppose they'll be smaller and used for meetings. — Inés: He's right about that. I think the hybrid model is the best solution: two or three days at home and the rest in the office. — Gonzalo: I'm not sure it'll work in every company, but it's a good starting point."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does Inés think is the best solution?", "options": ["a hybrid model", "100% remote work", "always working in the office"], "answer": 0 },
+    { "type": "choice", "q": "Creo que Marta ___ razón.", "options": ["tiene", "tenga", "tener"], "answer": 0 },
+    { "type": "gap", "q": "No creo que ___ buena idea. (ser)", "answer": "sea" },
+    { "type": "gap", "q": "Dudo que (ellos) ___ a tiempo. (llegar)", "answer": "lleguen" },
+    { "type": "match", "pairs": [["suponer", "to suppose"], ["aislado", "isolated"], ["el teletrabajo", "remote work"], ["dudar", "to doubt"]] },
+    { "type": "order", "answer": "No estoy seguro de que funcione.", "en": "I'm not sure it'll work." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write your opinion on remote work, school uniforms or social media for children (130–160 words). Give your view and say what you doubt about the other side.",
+    "checklist": [
+      "I used creo que / pienso que / me parece que + indicative",
+      "I used no creo que / dudo que + subjunctive at least twice",
+      "I used supongo que or estoy convencido de que"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "No pienso que ___ un problema.", "options": ["sea", "es", "será"], "answer": 0 },
+    { "type": "gap", "q": "Estoy segura de que lo ___. (saber, él)", "answer": "sabe" },
+    { "type": "gap", "q": "No estoy segura de que lo ___. (saber, él)", "answer": "sepa" },
+    { "type": "choice", "q": "Me parece que ___ a llover.", "options": ["va", "vaya", "ir"], "answer": 0 },
+    { "type": "order", "answer": "Dudo que sea tan fácil.", "en": "I doubt it's that easy." }
+  ]
+}

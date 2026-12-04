@@ -1,0 +1,89 @@
+{
+  "id": "b1-u02-l1",
+  "title": "Deseos con condicional",
+  "goals": [
+    "I can form the conditional, regular and irregular",
+    "I can express wishes with me gustaría, me encantaría, preferiría",
+    "I can talk about my dream life"
+  ],
+  "vocab": [
+    { "es": "me gustaría", "en": "I'd like", "ex": "Me gustaría vivir cerca del mar." },
+    { "es": "me encantaría", "en": "I'd love", "ex": "Me encantaría conocer Japón." },
+    { "es": "preferiría", "en": "I'd prefer", "ex": "Preferiría quedarme en casa." },
+    { "es": "el sueño", "en": "dream", "ex": "Mi sueño es tener un restaurante." },
+    { "es": "dar la vuelta al mundo", "en": "to travel around the world", "ex": "Me gustaría dar la vuelta al mundo." },
+    { "es": "dedicarse a", "en": "to work as, to devote oneself to", "ex": "Me encantaría dedicarme a la música." },
+    { "es": "tener tiempo libre", "en": "to have free time", "ex": "Tendría más tiempo libre." },
+    { "es": "la casa de campo", "en": "country house", "ex": "Viviría en una casa de campo." },
+    { "es": "montar un negocio", "en": "to set up a business", "ex": "Montaría un negocio con mi hermana." },
+    { "es": "el lujo", "en": "luxury", "ex": "No necesito lujos para ser feliz." }
+  ],
+  "grammar": {
+    "title": "The conditional (condicional simple)",
+    "explanation": [
+      "The conditional means \"would\". Add -ía, -ías, -ía, -íamos, -íais, -ían to the whole infinitive: viajaría, comerías, viviría. Every verb takes the same endings.",
+      "The irregular stems are exactly the same as in the future: tendr-, pondr-, saldr-, vendr-, podr-, sabr-, habr-, querr-, dir-, har-. So: tendría, podría, haría, diría, habría.",
+      "Use it for wishes (Me gustaría ser piloto), for imagined situations (Con más dinero, viajaría más) and to be polite (¿Podría ayudarme?). This tense now unlocks in the Verbs drills."
+    ],
+    "table": {
+      "head": ["person", "viajar", "tener", "hacer", "poder"],
+      "rows": [
+        ["yo", "viajaría", "tendría", "haría", "podría"],
+        ["tú", "viajarías", "tendrías", "harías", "podrías"],
+        ["él / ella / usted", "viajaría", "tendría", "haría", "podría"],
+        ["nosotros", "viajaríamos", "tendríamos", "haríamos", "podríamos"],
+        ["vosotros", "viajaríais", "tendríais", "haríais", "podríais"],
+        ["ellos / ustedes", "viajarían", "tendrían", "harían", "podrían"]
+      ]
+    },
+    "examples": [
+      { "es": "Me gustaría trabajar menos y tener más tiempo libre.", "en": "I'd like to work less and have more free time." },
+      { "es": "Con un año libre, daría la vuelta al mundo.", "en": "With a year off, I'd travel around the world." },
+      { "es": "Mis padres preferirían vivir en el campo.", "en": "My parents would prefer to live in the countryside." },
+      { "es": "¿Qué harías con un millón de euros?", "en": "What would you do with a million euros?" }
+    ],
+    "note": "Don't confuse the conditional (comería, I would eat) with the imperfect (comía, I used to eat). The conditional always has the full infinitive before the ending."
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Mi vida ideal",
+    "body": [
+      "Me llamo Rocío, tengo treinta y cuatro años y trabajo en un banco en Madrid. No me puedo quejar: tengo un buen sueldo y compañeros simpáticos. Pero a veces, en el metro, me pongo a imaginar mi vida ideal.",
+      "En mi vida ideal, no viviría en una gran ciudad. Tendría una casa de campo en Asturias, cerca del mar, con un huerto y dos perros. Me levantaría sin despertador y desayunaría en el jardín.",
+      "No trabajaría en una oficina. Me encantaría dedicarme a la cerámica: montaría un pequeño taller y vendería mis piezas por internet. No ganaría mucho dinero, pero tampoco necesitaría lujos.",
+      "Por las tardes daría largos paseos por la playa y por las noches leería o cocinaría para mis amigos. Una vez al año haría un viaje largo a un país que no conozco.",
+      "¿Lo haré algún día? No lo sé. De momento, me he apuntado a un curso de cerámica los sábados. Es un primer paso."
+    ],
+    "en": [
+      "My name is Rocío, I'm thirty-four and I work at a bank in Madrid. I can't complain: I have a good salary and friendly colleagues. But sometimes, on the metro, I start imagining my ideal life.",
+      "In my ideal life, I wouldn't live in a big city. I'd have a country house in Asturias, near the sea, with a vegetable garden and two dogs. I'd get up without an alarm clock and have breakfast in the garden.",
+      "I wouldn't work in an office. I'd love to work in ceramics: I'd set up a small workshop and sell my pieces online. I wouldn't earn much money, but I wouldn't need luxuries either.",
+      "In the afternoons I'd take long walks on the beach and in the evenings I'd read or cook for my friends. Once a year I'd take a long trip to a country I don't know.",
+      "Will I do it one day? I don't know. For now, I've signed up for a ceramics course on Saturdays. It's a first step."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What would Rocío like to do for a living?", "options": ["make and sell ceramics", "work in a bank", "be a cook"], "answer": 0 },
+    { "type": "choice", "q": "\"I would have\" =", "options": ["tendría", "tenería", "tenía"], "answer": 0 },
+    { "type": "gap", "q": "Con más dinero, (yo) ___ más. (viajar)", "answer": "viajaría" },
+    { "type": "gap", "q": "¿Qué ___ tú en mi lugar? (hacer)", "answer": "harías" },
+    { "type": "match", "pairs": [["salir", "saldría"], ["decir", "diría"], ["poner", "pondría"], ["haber", "habría"]] },
+    { "type": "order", "answer": "Me encantaría vivir en una casa de campo.", "en": "I'd love to live in a country house." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Describe your ideal life (130–160 words): where you'd live, what you'd do for work, a typical day, and what you wouldn't need.",
+    "checklist": [
+      "I used at least ten verbs in the conditional",
+      "I used me gustaría or me encantaría",
+      "I used at least three irregular conditionals (tendría, haría, podría…)"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "Me ___ conocer Argentina. (gustar, conditional)", "answer": "gustaría" },
+    { "type": "choice", "q": "nosotros / poder → conditional", "options": ["podríamos", "poderíamos", "podíamos"], "answer": 0 },
+    { "type": "gap", "q": "Yo no ___ nada a nadie. (decir, conditional)", "answer": "diría" },
+    { "type": "choice", "q": "Which one means \"I used to eat\"?", "options": ["comía", "comería", "comí"], "answer": 0 },
+    { "type": "order", "answer": "Con un año libre, daría la vuelta al mundo.", "en": "With a year off, I'd travel around the world." }
+  ]
+}

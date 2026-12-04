@@ -1,0 +1,82 @@
+{
+  "id": "b1-u07-l3",
+  "title": "Busco un piso que tenga…",
+  "goals": [
+    "I can describe something I'm looking for that may not exist",
+    "I can choose indicative (known) or subjunctive (unknown) after que",
+    "I can understand and write a flat-share or job advert"
+  ],
+  "vocab": [
+    { "es": "buscar", "en": "to look for", "ex": "Busco un piso que tenga terraza." },
+    { "es": "el compañero de trabajo", "en": "colleague, co-worker", "ex": "Necesitamos un compañero que hable inglés." },
+    { "es": "luminoso", "en": "bright, full of light", "ex": "Quiero un piso que sea luminoso." },
+    { "es": "amueblado", "en": "furnished", "ex": "Busco un estudio amueblado." },
+    { "es": "estar bien comunicado", "en": "to have good transport links", "ex": "Busco una zona que esté bien comunicada." },
+    { "es": "admitir mascotas", "en": "to allow pets", "ex": "¿Hay algún piso que admita mascotas?" },
+    { "es": "los gastos incluidos", "en": "bills included", "ex": "El alquiler es de 400 euros con gastos incluidos." },
+    { "es": "no hay nadie que", "en": "there's nobody who", "ex": "No hay nadie que cocine como mi abuela." },
+    { "es": "¿conoces a alguien que…?", "en": "do you know anyone who…?", "ex": "¿Conoces a alguien que sepa alemán?" },
+    { "es": "el anuncio", "en": "advert, ad", "ex": "He puesto un anuncio en internet." }
+  ],
+  "grammar": {
+    "title": "Relative clauses: indicative or subjunctive?",
+    "explanation": [
+      "If you're describing something that exists and you know it, use the indicative: Vivo en un piso que tiene terraza. Tengo un compañero que habla chino.",
+      "If you're describing something you're looking for, want or need, and you don't know if it exists, use the subjunctive: Busco un piso que tenga terraza. Necesito un compañero que hable chino.",
+      "After negatives (no hay nada / nadie / ningún… que) and in questions about existence (¿Hay alguien que…? ¿Conoces algún sitio que…?), use the subjunctive too: No hay nadie que lo sepa. ¿Hay algún restaurante que abra los lunes? Note: with a known specific person after buscar, use a: Busco a una chica que se llama Eva (I know her)."
+    ],
+    "table": {
+      "head": ["known (indicative)", "unknown or non-existent (subjunctive)"],
+      "rows": [
+        ["Vivo en un piso que tiene ascensor.", "Busco un piso que tenga ascensor."],
+        ["Conozco a alguien que habla ruso.", "¿Conoces a alguien que hable ruso?"],
+        ["Hay un bar que abre a las seis.", "No hay ningún bar que abra a las seis."],
+        ["Tengo un jefe que me escucha.", "Quiero un jefe que me escuche."]
+      ]
+    },
+    "examples": [
+      { "es": "Buscamos un piso que esté cerca del metro y que admita mascotas.", "en": "We're looking for a flat that's near the metro and allows pets." },
+      { "es": "¿Hay alguien aquí que sepa arreglar esto?", "en": "Is there anyone here who knows how to fix this?" },
+      { "es": "No hay nada que me guste más que dormir la siesta.", "en": "There's nothing I like more than having a nap." },
+      { "es": "Al final encontré un piso que tiene una terraza enorme.", "en": "In the end I found a flat that has an enormous terrace." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Anuncios: pisos compartidos",
+    "body": [
+      "ANUNCIO 1. Hola, soy Marcos, tengo 28 años y trabajo como diseñador. Busco una habitación en un piso compartido que esté en el centro o que esté bien comunicado. Prefiero un piso que sea luminoso y que tenga lavadora. Tengo un gato muy tranquilo, así que necesito un piso que admita mascotas. Máximo 450 euros con gastos incluidos.",
+      "ANUNCIO 2. Somos dos chicas, Alba y Noelia, y tenemos una habitación libre en un piso precioso en el barrio de Gracia. El piso tiene tres dormitorios, una cocina nueva y un balcón que da a una plaza. Buscamos a alguien que sea ordenado, que no fume y que tenga horarios normales. ¡Si sabes cocinar, mejor! El precio es de 420 euros más gastos.",
+      "ANUNCIO 3. ¿Hay alguien que busque piso para septiembre? Dejo mi habitación en un piso amueblado con dos estudiantes de medicina. Es una casa tranquila donde se puede estudiar. No hay ningún problema con las mascotas. 400 euros todo incluido."
+    ],
+    "en": [
+      "AD 1. Hi, I'm Marcos, I'm 28 and I work as a designer. I'm looking for a room in a shared flat that's in the centre or has good transport links. I'd prefer a flat that's bright and has a washing machine. I have a very calm cat, so I need a flat that allows pets. Maximum 450 euros with bills included.",
+      "AD 2. We're two girls, Alba and Noelia, and we have a free room in a lovely flat in the Gràcia neighbourhood. The flat has three bedrooms, a new kitchen and a balcony overlooking a square. We're looking for someone who is tidy, doesn't smoke and keeps normal hours. If you can cook, even better! The price is 420 euros plus bills.",
+      "AD 3. Is anyone looking for a flat for September? I'm leaving my room in a furnished flat with two medical students. It's a quiet house where you can study. Pets are no problem. 400 euros all included."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Which advert says pets are welcome?", "options": ["advert 3", "advert 2", "none of them"], "answer": 0 },
+    { "type": "choice", "q": "Tengo un piso que ___ terraza. (I know it)", "options": ["tiene", "tenga", "tener"], "answer": 0 },
+    { "type": "gap", "q": "Busco un trabajo que ___ cerca de casa. (estar)", "answer": "esté" },
+    { "type": "gap", "q": "No hay nadie que ___ la respuesta. (saber)", "answer": "sepa" },
+    { "type": "match", "pairs": [["amueblado", "furnished"], ["luminoso", "bright"], ["los gastos incluidos", "bills included"], ["el anuncio", "advert"]] },
+    { "type": "order", "answer": "¿Conoces a alguien que hable alemán?", "en": "Do you know anyone who speaks German?" }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write two adverts (60–80 words each): one looking for your ideal flatmate, and one describing your real home for someone to rent.",
+    "checklist": [
+      "The first advert uses busco / necesito / quiero + que + subjunctive",
+      "The second advert describes a real flat with que + indicative",
+      "I used no hay nadie que or ¿hay alguien que…? once"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Necesitamos un camarero que ___ inglés.", "options": ["hable", "habla", "hablar"], "answer": 0 },
+    { "type": "gap", "q": "¿Hay algún restaurante que ___ los lunes? (abrir)", "answer": "abra" },
+    { "type": "choice", "q": "Conozco a un chico que ___ ruso.", "options": ["habla", "hable", "hablara"], "answer": 0 },
+    { "type": "gap", "q": "Quiero un jefe que me ___. (escuchar)", "answer": "escuche" },
+    { "type": "order", "answer": "Busco un piso que tenga ascensor.", "en": "I'm looking for a flat that has a lift." }
+  ]
+}

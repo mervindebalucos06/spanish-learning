@@ -1,0 +1,97 @@
+{
+  "id": "b1-u08-l2",
+  "title": "Normas y prohibiciones",
+  "goals": [
+    "I can understand signs and rules in public places",
+    "I can express rules with se prohíbe, está prohibido, no se puede, hay que",
+    "I can explain the rules of a place to someone"
+  ],
+  "vocab": [
+    { "es": "está prohibido", "en": "it's forbidden", "ex": "Está prohibido fumar aquí." },
+    { "es": "se prohíbe", "en": "it is prohibited", "ex": "Se prohíbe el paso." },
+    { "es": "no se permite", "en": "it's not allowed", "ex": "No se permite la entrada con perros." },
+    { "es": "no se puede", "en": "you can't", "ex": "No se puede aparcar aquí." },
+    { "es": "es obligatorio", "en": "it's compulsory", "ex": "Es obligatorio llevar casco." },
+    { "es": "hay que", "en": "you have to, one must", "ex": "Hay que hacer cola." },
+    { "es": "la multa", "en": "fine (penalty)", "ex": "Le pusieron una multa de cien euros." },
+    { "es": "el socorrista", "en": "lifeguard", "ex": "Pregunta al socorrista." },
+    { "es": "el gorro de baño", "en": "swimming cap", "ex": "Es obligatorio usar gorro de baño." },
+    { "es": "la norma", "en": "rule", "ex": "Hay que respetar las normas." }
+  ],
+  "grammar": {
+    "title": "Expressing rules and prohibitions",
+    "explanation": [
+      "Impersonal rules: está prohibido / se prohíbe / no se permite + infinitive or noun (Está prohibido fumar. Se prohíbe la entrada). No se puede + infinitive (No se puede comer aquí). Hay que / es obligatorio / es necesario + infinitive for obligations.",
+      "Signs often use the infinitive: No fumar. No tocar. Mantener la puerta cerrada. In instructions to the public you'll see usted / ustedes commands: No deje objetos de valor. Apaguen los móviles.",
+      "When the rule applies to a specific person, use que + subjunctive: Está prohibido que los niños entren solos. No se permite que los clientes traigan comida."
+    ],
+    "table": {
+      "head": ["meaning", "expression", "example"],
+      "rows": [
+        ["forbidden", "está prohibido + inf.", "Está prohibido hacer fotos."],
+        ["forbidden", "se prohíbe + noun", "Se prohíbe la entrada a menores."],
+        ["not allowed", "no se permite / no se puede + inf.", "No se puede usar el móvil."],
+        ["compulsory", "es obligatorio / hay que + inf.", "Es obligatorio ducharse."],
+        ["sign", "infinitive", "No tocar."]
+      ]
+    },
+    "examples": [
+      { "es": "En la biblioteca no se puede hablar por teléfono.", "en": "In the library you can't talk on the phone." },
+      { "es": "Está prohibido que los menores de dieciséis años entren solos.", "en": "Under-sixteens are not allowed to come in on their own." },
+      { "es": "Hay que ducharse antes de entrar en la piscina.", "en": "You have to shower before going into the pool." },
+      { "es": "Si aparcas aquí, te pondrán una multa.", "en": "If you park here, you'll get a fine." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Normas de la piscina municipal",
+    "body": [
+      "Bienvenidos a la piscina municipal. Para la seguridad y la comodidad de todos, les pedimos que respeten las siguientes normas.",
+      "1. Es obligatorio ducharse antes de entrar en el agua y usar gorro de baño en la piscina cubierta.",
+      "2. Está prohibido correr alrededor de la piscina. El suelo está mojado y es peligroso.",
+      "3. No se permite comer ni beber en la zona de baño. Pueden usar la cafetería o la zona de césped.",
+      "4. Se prohíbe la entrada de animales, excepto perros guía.",
+      "5. Los menores de catorce años tienen que estar acompañados por un adulto. Está prohibido que los niños pequeños se bañen solos.",
+      "6. No se puede saltar de cabeza en la zona poco profunda.",
+      "7. No dejen objetos de valor en los vestuarios. Hay taquillas en la entrada.",
+      "8. Sigan siempre las instrucciones del socorrista.",
+      "El incumplimiento de estas normas puede tener como consecuencia la expulsión de la instalación. Gracias por su colaboración y ¡que disfruten del baño!"
+    ],
+    "en": [
+      "Welcome to the municipal pool. For everyone's safety and comfort, we ask you to respect the following rules.",
+      "1. You must shower before getting into the water and wear a swimming cap in the indoor pool.",
+      "2. Running around the pool is forbidden. The floor is wet and dangerous.",
+      "3. Eating and drinking are not allowed in the bathing area. You can use the café or the grass area.",
+      "4. Animals are not allowed in, except guide dogs.",
+      "5. Under-fourteens must be accompanied by an adult. Young children are not allowed to swim alone.",
+      "6. No diving in the shallow area.",
+      "7. Don't leave valuables in the changing rooms. There are lockers at the entrance.",
+      "8. Always follow the lifeguard's instructions.",
+      "Breaking these rules may result in being asked to leave the facility. Thank you for your cooperation and enjoy your swim!"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Where can you eat?", "options": ["in the café or on the grass", "next to the pool", "in the changing rooms"], "answer": 0 },
+    { "type": "choice", "q": "A sign says: \"No tocar\". It means:", "options": ["Don't touch.", "Don't take photos.", "Don't enter."], "answer": 0 },
+    { "type": "gap", "q": "Está ___ fumar en el hospital. (forbidden)", "answer": "prohibido" },
+    { "type": "gap", "q": "___ que hacer cola para entrar. (you have to)", "answer": "hay" },
+    { "type": "match", "pairs": [["la multa", "fine"], ["el socorrista", "lifeguard"], ["la norma", "rule"], ["es obligatorio", "it's compulsory"]] },
+    { "type": "order", "answer": "No se permite comer en la zona de baño.", "en": "Eating isn't allowed in the bathing area." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write the rules for a place you know: your workplace, a gym, a library or your home (8 rules).",
+    "checklist": [
+      "I used at least four different structures (está prohibido, no se puede, hay que…)",
+      "I used one sign-style infinitive",
+      "I used está prohibido que + subjunctive once"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "\"Entry is prohibited\" =", "options": ["Se prohíbe la entrada.", "Se prohíben entrar.", "Es prohibido la entrada."], "answer": 0 },
+    { "type": "gap", "q": "Es ___ llevar casco en la moto. (compulsory)", "answer": "obligatorio" },
+    { "type": "gap", "q": "Está prohibido que los niños ___ solos. (bañarse)", "answer": "se bañen" },
+    { "type": "choice", "q": "Instruction to the public (ustedes):", "options": ["Apaguen los móviles.", "Apagad los móviles, señores.", "Apagan los móviles."], "answer": 0 },
+    { "type": "order", "answer": "Aquí no se puede aparcar.", "en": "You can't park here." }
+  ]
+}

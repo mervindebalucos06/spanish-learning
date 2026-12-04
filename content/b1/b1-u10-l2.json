@@ -1,0 +1,90 @@
+{
+  "id": "b1-u10-l2",
+  "title": "Contar lo que ha pasado",
+  "goals": [
+    "I can report what someone said with dice que and dijo que",
+    "I can change tenses and pronouns when I report",
+    "I can pass on messages and news"
+  ],
+  "vocab": [
+    { "es": "decir que", "en": "to say that", "ex": "Dice que llegará tarde." },
+    { "es": "contar que", "en": "to tell that", "ex": "Me contó que se casaba." },
+    { "es": "explicar que", "en": "to explain that", "ex": "Explicó que no había billetes." },
+    { "es": "preguntar si", "en": "to ask whether", "ex": "Me preguntó si quería ir." },
+    { "es": "comentar", "en": "to mention", "ex": "Comentó que estaba cansada." },
+    { "es": "enterarse de", "en": "to find out about", "ex": "Me he enterado de lo de Sara." },
+    { "es": "el recado", "en": "message (passed on)", "ex": "Te dejo un recado de tu jefe." },
+    { "es": "el cotilleo", "en": "gossip", "ex": "No me gustan los cotilleos." },
+    { "es": "al parecer", "en": "apparently", "ex": "Al parecer, se van a mudar." },
+    { "es": "anunciar", "en": "to announce", "ex": "Anunció que dejaba la empresa." }
+  ],
+  "grammar": {
+    "title": "Reported speech",
+    "explanation": [
+      "If the reporting verb is in the present (dice, explica, comenta), the tenses don't change: «Estoy cansado» → Dice que está cansado. Only pronouns and possessives change: «Mi coche» → su coche.",
+      "If the reporting verb is in the past (dijo, explicó, me contó), the tenses usually shift back: present → imperfect (Dijo que estaba cansado), preterite or present perfect → pluperfect or preterite (Dijo que había perdido / perdió el tren), future → conditional (Dijo que vendría). The imperfect stays the same.",
+      "Questions: yes / no questions use si (Me preguntó si tenía hambre); other questions keep the question word with its accent (Me preguntó dónde vivía). Commands use que + subjunctive: «Ven» → Dice que vengas."
+    ],
+    "table": {
+      "head": ["direct speech", "dice que…", "dijo que…"],
+      "rows": [
+        ["«Estoy enfermo.»", "Dice que está enfermo.", "Dijo que estaba enfermo."],
+        ["«Iré mañana.»", "Dice que irá mañana.", "Dijo que iría al día siguiente."],
+        ["«He perdido las llaves.»", "Dice que ha perdido las llaves.", "Dijo que había perdido las llaves."],
+        ["«¿Vienes?»", "Pregunta si vienes.", "Preguntó si venías."],
+        ["«Llámame.»", "Dice que lo llames.", "—"]
+      ]
+    },
+    "examples": [
+      { "es": "Marta dice que no puede venir porque está enferma.", "en": "Marta says she can't come because she's ill." },
+      { "es": "Me contó que se iba a vivir a Chile.", "en": "She told me she was going to live in Chile." },
+      { "es": "El jefe preguntó si habíamos terminado el informe.", "en": "The boss asked if we had finished the report." },
+      { "es": "Tu madre ha llamado. Dice que la llames.", "en": "Your mother called. She says to call her." }
+    ],
+    "note": "Había + participle (había perdido) is the pluperfect. You can recognise it now; you'll practise it fully in B2."
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "¿Te has enterado?",
+    "lines": [
+      { "who": "Irene", "es": "¿Te has enterado de lo de Carlos?" },
+      { "who": "Fran", "es": "No, ¿qué ha pasado?" },
+      { "who": "Irene", "es": "Ayer en la reunión anunció que dejaba la empresa. Dijo que le habían ofrecido un trabajo en Berlín y que se iría en enero." },
+      { "who": "Fran", "es": "¡No me digas! ¿Y qué más dijo?" },
+      { "who": "Irene", "es": "Explicó que era una oportunidad única y que su novia también buscaría trabajo allí. Comentó que estaba un poco triste, pero muy ilusionado." },
+      { "who": "Fran", "es": "¿Y la jefa? ¿Cómo reaccionó?" },
+      { "who": "Irene", "es": "Al parecer, le preguntó si podían hacer algo para convencerle. Él dijo que no, que ya lo había decidido." },
+      { "who": "Fran", "es": "Pues le voy a escribir. Ah, por cierto, Lucía me ha dejado un recado para ti. Dice que la llames, que es urgente." },
+      { "who": "Irene", "es": "¿Te dijo para qué?" },
+      { "who": "Fran", "es": "Me preguntó si tenías las llaves del almacén. Dice que no las encuentra." }
+    ],
+    "en": [
+      "Irene: Have you heard about Carlos? — Fran: No, what's happened? — Irene: Yesterday in the meeting he announced he was leaving the company. He said he'd been offered a job in Berlin and that he'd leave in January. — Fran: No way! And what else did he say? — Irene: He explained that it was a unique opportunity and that his girlfriend would look for work there too. He mentioned that he was a bit sad, but really excited. — Fran: And the boss? How did she react?",
+      "Irene: Apparently, she asked him if they could do anything to convince him. He said no, that he'd already decided. — Fran: Well, I'm going to write to him. Oh, by the way, Lucía left a message for you. She says to call her, that it's urgent. — Irene: Did she tell you what for? — Fran: She asked me if you had the storeroom keys. She says she can't find them."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "When is Carlos leaving?", "options": ["in January", "next week", "he hasn't decided"], "answer": 0 },
+    { "type": "choice", "q": "«Estoy cansada.» → Dijo que ___ cansada.", "options": ["estaba", "está", "estará"], "answer": 0 },
+    { "type": "gap", "q": "«Vendré el lunes.» → Dijo que ___ el lunes. (venir)", "answer": "vendría" },
+    { "type": "gap", "q": "«¿Tienes hambre?» → Me preguntó ___ tenía hambre.", "answer": "si" },
+    { "type": "match", "pairs": [["está", "estaba"], ["irá", "iría"], ["ha perdido", "había perdido"], ["puede", "podía"]] },
+    { "type": "order", "answer": "Tu madre ha llamado y dice que la llames.", "en": "Your mother called and says to call her." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Report a conversation you had recently (real or invented) to a friend who wasn't there (100–130 words).",
+    "checklist": [
+      "I used dijo que, me contó que and explicó que with the tense changes",
+      "I reported one yes / no question with si and one with a question word",
+      "I reported one command with que + subjunctive"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Me caso en mayo.» → Me contó que se ___ en mayo.", "options": ["casaba", "casa", "casó"], "answer": 0 },
+    { "type": "gap", "q": "«¿Dónde vives?» → Me preguntó ___ vivía. (where)", "answer": "dónde" },
+    { "type": "gap", "q": "«Llámame.» → Dice que la ___. (llamar, tú)", "answer": "llames" },
+    { "type": "choice", "q": "«Lo haré mañana.» → Dijo que lo ___ al día siguiente.", "options": ["haría", "hará", "hacía"], "answer": 0 },
+    { "type": "order", "answer": "Al parecer, se van a mudar a Chile.", "en": "Apparently, they're going to move to Chile." }
+  ]
+}

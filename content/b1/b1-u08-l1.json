@@ -1,0 +1,86 @@
+{
+  "id": "b1-u08-l1",
+  "title": "Mandatos negativos",
+  "goals": [
+    "I can form negative commands for tú, usted, vosotros and ustedes",
+    "I can tell someone not to do something",
+    "I can see the link between negative commands and the subjunctive"
+  ],
+  "vocab": [
+    { "es": "no toques", "en": "don't touch", "ex": "No toques eso, está caliente." },
+    { "es": "no te preocupes", "en": "don't worry", "ex": "No te preocupes, todo saldrá bien." },
+    { "es": "no corras", "en": "don't run", "ex": "No corras por el pasillo." },
+    { "es": "no hagas ruido", "en": "don't make noise", "ex": "No hagas ruido, el bebé duerme." },
+    { "es": "no vayas", "en": "don't go", "ex": "No vayas sola por la noche." },
+    { "es": "no digas nada", "en": "don't say anything", "ex": "No digas nada a nadie." },
+    { "es": "no llegues tarde", "en": "don't be late", "ex": "No llegues tarde mañana." },
+    { "es": "no se olvide", "en": "don't forget (usted)", "ex": "No se olvide del paraguas." },
+    { "es": "la advertencia", "en": "warning", "ex": "El cartel tiene una advertencia." },
+    { "es": "tener cuidado", "en": "to be careful", "ex": "Ten cuidado con el perro." }
+  ],
+  "grammar": {
+    "title": "Negative commands",
+    "explanation": [
+      "All negative commands use the present subjunctive: no + subjunctive. tú: no hables, no comas, no salgas. usted: no hable, no coma. vosotros: no habléis, no comáis. ustedes: no hablen, no coman.",
+      "Irregular subjunctives keep their form: no vayas (ir), no seas (ser), no hagas (hacer), no digas (decir), no pongas (poner), no tengas (tener), no vengas (venir).",
+      "Compare affirmative and negative tú commands: habla → no hables; come → no comas; haz → no hagas; ve → no vayas; pon → no pongas. The affirmative tú and vosotros forms are special; the negative ones always come from the subjunctive."
+    ],
+    "table": {
+      "head": ["infinitive", "tú (+)", "tú (−)", "usted (−)", "vosotros (−)"],
+      "rows": [
+        ["hablar", "habla", "no hables", "no hable", "no habléis"],
+        ["comer", "come", "no comas", "no coma", "no comáis"],
+        ["hacer", "haz", "no hagas", "no haga", "no hagáis"],
+        ["ir", "ve", "no vayas", "no vaya", "no vayáis"],
+        ["decir", "di", "no digas", "no diga", "no digáis"],
+        ["ser", "sé", "no seas", "no sea", "no seáis"]
+      ]
+    },
+    "examples": [
+      { "es": "No abras la puerta a desconocidos.", "en": "Don't open the door to strangers." },
+      { "es": "No seas tan pesado, por favor.", "en": "Don't be so annoying, please." },
+      { "es": "No salgáis sin abrigo, hace mucho frío.", "en": "Don't go out without a coat, it's very cold." },
+      { "es": "Señora, no deje la maleta aquí.", "en": "Madam, don't leave the suitcase here." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Consejos de una madre antes de un viaje",
+    "body": [
+      "Mi hijo Álvaro, de diecinueve años, se va de Erasmus a Polonia. Le he escrito una lista de consejos. Ya sé que no los va a leer, pero me quedo más tranquila.",
+      "Querido Álvaro: No pierdas el pasaporte. Guárdalo en un sitio seguro y no lo lleves siempre encima. No dejes la mochila sola en el aeropuerto. No comas solo pizza: aprende a cocinar algo sano. Y no te gastes todo el dinero de la beca en el primer mes.",
+      "No vayas solo por la noche por zonas que no conoces. No hagas tonterías en las fiestas y no subas fotos de todo a las redes. Tus abuelos te siguen en Instagram.",
+      "No te olvides de llamarnos los domingos. No digas «estoy bien» y cuelgues: cuéntanos cosas. Y sobre todo, no tengas miedo de hablar con gente nueva, no seas tímido y aprovecha la experiencia. ¡No te preocupes por nosotros! Te quiero. Mamá."
+    ],
+    "en": [
+      "My son Álvaro, who's nineteen, is going on Erasmus to Poland. I've written him a list of advice. I know he won't read it, but it makes me feel better.",
+      "Dear Álvaro: Don't lose your passport. Keep it somewhere safe and don't carry it on you all the time. Don't leave your backpack alone at the airport. Don't eat only pizza: learn to cook something healthy. And don't spend all your grant money in the first month.",
+      "Don't walk alone at night in areas you don't know. Don't do silly things at parties and don't upload photos of everything to social media. Your grandparents follow you on Instagram.",
+      "Don't forget to call us on Sundays. Don't say \"I'm fine\" and hang up: tell us things. And above all, don't be afraid to talk to new people, don't be shy and make the most of the experience. Don't worry about us! Love you. Mum."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why shouldn't Álvaro upload photos of everything?", "options": ["his grandparents follow him on Instagram", "it's dangerous", "it costs money"], "answer": 0 },
+    { "type": "choice", "q": "hacer → tú, negative command", "options": ["no hagas", "no haz", "no haces"], "answer": 0 },
+    { "type": "gap", "q": "No ___ tan tarde, mañana trabajas. (volver, tú)", "answer": "vuelvas" },
+    { "type": "gap", "q": "Niños, no ___ en la piscina. (correr, vosotros)", "answer": "corráis" },
+    { "type": "match", "pairs": [["ve", "no vayas"], ["di", "no digas"], ["pon", "no pongas"], ["sé", "no seas"]] },
+    { "type": "order", "answer": "No te preocupes, todo saldrá bien.", "en": "Don't worry, everything will be fine." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write ten pieces of advice for a friend who is going to live alone for the first time (five things to do, five things not to do).",
+    "checklist": [
+      "I used five affirmative and five negative tú commands",
+      "I used at least three irregular negative forms (no vayas, no hagas…)",
+      "I used one reflexive negative (no te olvides, no te preocupes)"
+    ]
+  },
+  "quiz": [
+    { "type": "gap", "q": "No ___ nada a nadie, es un secreto. (decir, tú)", "answer": "digas" },
+    { "type": "choice", "q": "ir → usted, negative command", "options": ["no vaya", "no va", "no ve"], "answer": 0 },
+    { "type": "gap", "q": "No ___ tan pesado. (ser, tú)", "answer": "seas" },
+    { "type": "choice", "q": "abrir → ustedes, negative command", "options": ["no abran", "no abren", "no abrid"], "answer": 0 },
+    { "type": "order", "answer": "No abras la puerta a desconocidos.", "en": "Don't open the door to strangers." }
+  ]
+}

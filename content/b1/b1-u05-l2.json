@@ -1,0 +1,89 @@
+{
+  "id": "b1-u05-l2",
+  "title": "Quizás y tal vez",
+  "goals": [
+    "I can express possibility with quizás, tal vez, probablemente, a lo mejor",
+    "I can choose indicative or subjunctive after them",
+    "I can make guesses about the present and the future"
+  ],
+  "vocab": [
+    { "es": "quizás", "en": "maybe, perhaps", "ex": "Quizás venga mañana." },
+    { "es": "tal vez", "en": "perhaps", "ex": "Tal vez tengas razón." },
+    { "es": "a lo mejor", "en": "maybe (always indicative)", "ex": "A lo mejor está enfermo." },
+    { "es": "posiblemente", "en": "possibly", "ex": "Posiblemente lleguen tarde." },
+    { "es": "puede que", "en": "it may be that", "ex": "Puede que no haya entradas." },
+    { "es": "es posible que", "en": "it's possible that", "ex": "Es posible que cambie de trabajo." },
+    { "es": "igual", "en": "maybe (colloquial, indicative)", "ex": "Igual nos vemos en la fiesta." },
+    { "es": "no contestar", "en": "not to answer", "ex": "Le llamo, pero no contesta." },
+    { "es": "quedarse sin batería", "en": "to run out of battery", "ex": "A lo mejor se ha quedado sin batería." },
+    { "es": "estar preocupado", "en": "to be worried", "ex": "Estoy preocupada por Raúl." }
+  ],
+  "grammar": {
+    "title": "Expressing possibility",
+    "explanation": [
+      "Quizás (quizá), tal vez, probablemente and posiblemente can take the indicative or the subjunctive. The subjunctive makes it sound less certain: Quizás viene (I think he might) / Quizás venga (I'm less sure). If the word comes after the verb, use the indicative: Viene, quizás.",
+      "A lo mejor and igual (colloquial) always take the indicative: A lo mejor está en casa. Igual llega tarde. Puede que and es posible que always take the subjunctive: Puede que llueva. Es posible que no lo sepa.",
+      "To guess about the present, you can also use the future: Estará en el atasco (He's probably in a traffic jam)."
+    ],
+    "table": {
+      "head": ["expression", "mood", "example"],
+      "rows": [
+        ["a lo mejor / igual", "indicative", "A lo mejor tiene el móvil apagado."],
+        ["quizás / tal vez", "indicative or subjunctive", "Quizás está / esté cansado."],
+        ["probablemente / posiblemente", "indicative or subjunctive", "Probablemente llegue tarde."],
+        ["puede que / es posible que", "subjunctive", "Puede que no haya sitio."],
+        ["future of probability", "future", "Estará durmiendo."]
+      ]
+    },
+    "examples": [
+      { "es": "A lo mejor se ha quedado sin batería.", "en": "Maybe his battery has run out." },
+      { "es": "Tal vez no quiera hablar del tema.", "en": "Perhaps she doesn't want to talk about it." },
+      { "es": "Puede que lleguemos un poco tarde.", "en": "We might arrive a bit late." },
+      { "es": "—¿Dónde está Elena? —Estará en el gimnasio.", "en": "Where's Elena? — She's probably at the gym." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "¿Dónde está Raúl?",
+    "lines": [
+      { "who": "Sofía", "es": "Son las nueve y media y Raúl no ha llegado. Quedamos a las nueve." },
+      { "who": "Pablo", "es": "Tranquila. A lo mejor hay mucho tráfico. Los viernes siempre es horrible." },
+      { "who": "Sofía", "es": "Ya, pero le he llamado tres veces y no contesta." },
+      { "who": "Pablo", "es": "Igual se ha quedado sin batería. Le pasa muchísimo." },
+      { "who": "Sofía", "es": "Puede que tengas razón. O quizás se ha olvidado. Esta semana ha tenido mucho trabajo." },
+      { "who": "Pablo", "es": "¿Olvidarse de su propio cumpleaños? Lo dudo." },
+      { "who": "Sofía", "es": "Es verdad. Tal vez esté buscando aparcamiento. Por aquí es imposible aparcar." },
+      { "who": "Pablo", "es": "Mira, es posible que no sepa que hemos cambiado de restaurante. ¿Se lo dijiste?" },
+      { "who": "Sofía", "es": "¡Ay, no! Creo que no se lo dije. Estará esperándonos en el otro restaurante." },
+      { "who": "Pablo", "es": "Pues probablemente esté muy enfadado. Vamos a buscarlo." }
+    ],
+    "en": [
+      "Sofía: It's half past nine and Raúl hasn't arrived. We arranged to meet at nine. — Pablo: Relax. Maybe there's a lot of traffic. Fridays are always awful. — Sofía: I know, but I've called him three times and he doesn't answer. — Pablo: Maybe his battery's run out. It happens to him all the time. — Sofía: You might be right. Or perhaps he's forgotten. He's had a lot of work this week.",
+      "Pablo: Forget his own birthday? I doubt it. — Sofía: True. Perhaps he's looking for a parking space. Round here it's impossible to park. — Pablo: Look, it's possible he doesn't know we've changed restaurants. Did you tell him? — Sofía: Oh, no! I don't think I told him. He'll be waiting for us at the other restaurant. — Pablo: Well, he's probably very angry. Let's go and find him."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Where is Raúl probably?", "options": ["at the other restaurant", "at home asleep", "at the gym"], "answer": 0 },
+    { "type": "choice", "q": "A lo mejor ___ en casa.", "options": ["está", "esté", "estar"], "answer": 0 },
+    { "type": "gap", "q": "Puede que no ___ entradas. (haber)", "answer": "haya" },
+    { "type": "gap", "q": "Es posible que (yo) ___ de trabajo este año. (cambiar)", "answer": "cambie" },
+    { "type": "match", "pairs": [["a lo mejor", "+ indicative"], ["puede que", "+ subjunctive"], ["quizás", "+ either"], ["Estará cansado.", "guess with the future"]] },
+    { "type": "order", "answer": "A lo mejor se ha quedado sin batería.", "en": "Maybe his battery has run out." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Your friend hasn't answered your messages for two days. Make six guesses about why, from the most likely to the least likely.",
+    "checklist": [
+      "I used a lo mejor or igual with the indicative",
+      "I used puede que or es posible que with the subjunctive",
+      "I used the future of probability once (estará…)"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Igual ___ tarde.", "options": ["llega", "llegue", "llegar"], "answer": 0 },
+    { "type": "gap", "q": "Puede que (nosotros) ___ un poco tarde. (llegar)", "answer": "lleguemos" },
+    { "type": "choice", "q": "Which sentence is NOT correct?", "options": ["A lo mejor venga.", "Quizás venga.", "Tal vez viene."], "answer": 0 },
+    { "type": "gap", "q": "—¿Dónde está Luis? —___ en el trabajo. (estar, future)", "answer": "estará" },
+    { "type": "order", "answer": "Tal vez no quiera hablar del tema.", "en": "Perhaps she doesn't want to talk about it." }
+  ]
+}

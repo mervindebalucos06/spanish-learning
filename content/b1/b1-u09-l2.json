@@ -1,0 +1,90 @@
+{
+  "id": "b1-u09-l2",
+  "title": "La entrevista de trabajo",
+  "goals": [
+    "I can answer typical job interview questions",
+    "I can talk about my strengths, weaknesses and motivation",
+    "I can ask the interviewer questions politely"
+  ],
+  "vocab": [
+    { "es": "el punto fuerte", "en": "strength", "ex": "Mi punto fuerte es la organización." },
+    { "es": "el punto débil", "en": "weakness", "ex": "Mi punto débil es que soy perfeccionista." },
+    { "es": "responsable", "en": "responsible, reliable", "ex": "Soy una persona muy responsable." },
+    { "es": "trabajar bajo presión", "en": "to work under pressure", "ex": "Sé trabajar bajo presión." },
+    { "es": "la motivación", "en": "motivation", "ex": "Mi motivación es aprender." },
+    { "es": "el sueldo", "en": "salary", "ex": "¿Cuál sería el sueldo?" },
+    { "es": "el periodo de prueba", "en": "probation period", "ex": "Hay un periodo de prueba de tres meses." },
+    { "es": "aportar", "en": "to contribute, to bring", "ex": "¿Qué puede aportar a la empresa?" },
+    { "es": "el reto", "en": "challenge", "ex": "Me gustan los retos." },
+    { "es": "dentro de cinco años", "en": "in five years' time", "ex": "¿Dónde se ve dentro de cinco años?" }
+  ],
+  "grammar": {
+    "title": "Mixing tenses in an interview",
+    "explanation": [
+      "A job interview uses almost every tense you know. Present: Soy organizada. Present perfect for experience: He trabajado con clientes internacionales. Preterite for finished jobs: En 2021 empecé en una agencia. Imperfect for past tasks: Me ocupaba de las redes sociales.",
+      "Future and conditional for plans and hypotheses: Dentro de cinco años me gustaría dirigir un equipo. Aportaría mi experiencia en ventas. Subjunctive for what you hope for: Busco una empresa en la que pueda crecer. Espero que valoren mi experiencia.",
+      "Polite questions to the interviewer use the conditional: ¿Podría decirme cuál sería el horario? ¿Cuándo sabría algo?"
+    ],
+    "table": {
+      "head": ["question", "useful answer"],
+      "rows": [
+        ["¿Por qué quiere trabajar aquí?", "Porque me interesa… y creo que puedo aportar…"],
+        ["¿Cuáles son sus puntos fuertes?", "Soy… / Se me da bien…"],
+        ["¿Y sus puntos débiles?", "A veces soy… pero estoy aprendiendo a…"],
+        ["¿Dónde se ve dentro de cinco años?", "Me gustaría… / Espero que…"],
+        ["¿Tiene alguna pregunta?", "Sí, ¿podría decirme…?"]
+      ]
+    },
+    "examples": [
+      { "es": "Se me da bien trabajar en equipo y sé trabajar bajo presión.", "en": "I'm good at working in a team and I know how to work under pressure." },
+      { "es": "A veces soy demasiado perfeccionista, pero estoy aprendiendo a delegar.", "en": "Sometimes I'm too much of a perfectionist, but I'm learning to delegate." },
+      { "es": "Busco una empresa en la que pueda seguir aprendiendo.", "en": "I'm looking for a company where I can keep learning." },
+      { "es": "¿Podría decirme cuándo sabré algo del proceso?", "en": "Could you tell me when I'll hear about the process?" }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Una entrevista en una agencia de marketing",
+    "lines": [
+      { "who": "Entrevistadora", "es": "Buenos días, Daniel. Cuéntenos un poco sobre usted." },
+      { "who": "Daniel", "es": "Buenos días. Estudié Publicidad en Valencia y llevo cuatro años trabajando en marketing digital. En mi último trabajo me ocupaba de las campañas en redes sociales." },
+      { "who": "Entrevistadora", "es": "¿Por qué quiere trabajar con nosotros?" },
+      { "who": "Daniel", "es": "Conozco sus campañas y me parecen muy creativas. Busco una empresa en la que pueda asumir más responsabilidad, y creo que podría aportar mi experiencia con clientes internacionales." },
+      { "who": "Entrevistadora", "es": "¿Cuáles son sus puntos fuertes?" },
+      { "who": "Daniel", "es": "Soy muy organizado y se me da bien trabajar bajo presión. El año pasado lanzamos una campaña en solo dos semanas y fue un éxito." },
+      { "who": "Entrevistadora", "es": "¿Y algún punto débil?" },
+      { "who": "Daniel", "es": "A veces me cuesta decir que no y acepto demasiados proyectos. Ahora intento planificar mejor y priorizar." },
+      { "who": "Entrevistadora", "es": "Muy bien. ¿Tiene alguna pregunta?" },
+      { "who": "Daniel", "es": "Sí. ¿Podría decirme cómo sería un día normal en el puesto? ¿Y cuándo sabría algo del proceso?" },
+      { "who": "Entrevistadora", "es": "Le llamaremos antes del viernes. Muchas gracias por venir." }
+    ],
+    "en": [
+      "Interviewer: Good morning, Daniel. Tell us a little about yourself. — Daniel: Good morning. I studied Advertising in Valencia and I've been working in digital marketing for four years. In my last job I was responsible for social media campaigns. — Interviewer: Why do you want to work with us? — Daniel: I know your campaigns and I find them very creative. I'm looking for a company where I can take on more responsibility, and I think I could bring my experience with international clients. — Interviewer: What are your strengths?",
+      "Daniel: I'm very organised and I'm good at working under pressure. Last year we launched a campaign in just two weeks and it was a success. — Interviewer: And any weaknesses? — Daniel: Sometimes I find it hard to say no and I accept too many projects. Now I try to plan better and prioritise. — Interviewer: Very good. Do you have any questions? — Daniel: Yes. Could you tell me what a normal day in the job would be like? And when would I hear about the process? — Interviewer: We'll call you before Friday. Thank you very much for coming."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is Daniel's weakness?", "options": ["he finds it hard to say no", "he's disorganised", "he doesn't speak English"], "answer": 0 },
+    { "type": "choice", "q": "\"I'm good at working in a team\" =", "options": ["Se me da bien trabajar en equipo.", "Me doy bien trabajar en equipo.", "Soy bueno trabajo en equipo."], "answer": 0 },
+    { "type": "gap", "q": "Busco una empresa en la que ___ crecer. (poder, yo)", "answer": "pueda" },
+    { "type": "gap", "q": "Mi punto ___ es la paciencia. (strong)", "answer": "fuerte" },
+    { "type": "match", "pairs": [["el reto", "challenge"], ["el sueldo", "salary"], ["aportar", "to contribute"], ["el periodo de prueba", "probation period"]] },
+    { "type": "order", "answer": "Sé trabajar bajo presión y me gustan los retos.", "en": "I can work under pressure and I like challenges." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Answer the five questions in the grammar table aloud, as if in a real interview for a job you'd like. Speak for 30 seconds on each.",
+    "checklist": [
+      "I used at least four different tenses",
+      "I used se me da bien and one subjunctive (una empresa en la que pueda…)",
+      "I asked the interviewer a polite question with ¿podría…?"
+    ]
+  },
+  "quiz": [
+    { "type": "choice", "q": "Talking about regular tasks in your last job:", "options": ["Me ocupaba de los clientes.", "Me ocupé de los clientes cada día.", "Me ocuparé de los clientes."], "answer": 0 },
+    { "type": "gap", "q": "Dentro de cinco años me ___ dirigir un equipo. (gustar, conditional)", "answer": "gustaría" },
+    { "type": "gap", "q": "Llevo cuatro años ___ en marketing. (trabajar, gerund)", "answer": "trabajando" },
+    { "type": "choice", "q": "A polite question to the interviewer:", "options": ["¿Podría decirme cuál sería el horario?", "¿Qué horario hay o qué?", "Dígame el horario."], "answer": 0 },
+    { "type": "order", "answer": "¿Qué puede aportar usted a la empresa?", "en": "What can you bring to the company?" }
+  ]
+}

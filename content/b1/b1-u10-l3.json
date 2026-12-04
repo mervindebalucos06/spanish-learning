@@ -1,0 +1,88 @@
+{
+  "id": "b1-u10-l3",
+  "title": "Mi opinión sobre…",
+  "goals": [
+    "I can write a structured opinion text",
+    "I can use connectors to organise arguments: en primer lugar, además, sin embargo, en conclusión",
+    "I can use everything from B1 in one piece of writing"
+  ],
+  "vocab": [
+    { "es": "en primer lugar", "en": "firstly", "ex": "En primer lugar, hay que pensar en el coste." },
+    { "es": "además", "en": "moreover, also", "ex": "Además, es bueno para la salud." },
+    { "es": "por un lado", "en": "on the one hand", "ex": "Por un lado, es cómodo." },
+    { "es": "por otro lado", "en": "on the other hand", "ex": "Por otro lado, es caro." },
+    { "es": "sin embargo", "en": "however", "ex": "Sin embargo, no todos están de acuerdo." },
+    { "es": "por lo tanto", "en": "therefore", "ex": "Por lo tanto, creo que es necesario." },
+    { "es": "en conclusión", "en": "in conclusion", "ex": "En conclusión, estoy a favor." },
+    { "es": "estar a favor de", "en": "to be in favour of", "ex": "Estoy a favor de la semana de cuatro días." },
+    { "es": "estar en contra de", "en": "to be against", "ex": "Muchos empresarios están en contra." },
+    { "es": "la semana laboral", "en": "working week", "ex": "La semana laboral tiene cuarenta horas." }
+  ],
+  "grammar": {
+    "title": "Organising an opinion text",
+    "explanation": [
+      "A clear opinion text has four parts. Introduction: present the topic and your view (Hoy en día se habla mucho de… En mi opinión…). Arguments for: En primer lugar… Además… Por otro lado… Counter-argument: Es verdad que… / Sin embargo… / Aunque… Conclusion: En conclusión… / Por lo tanto… / Por todo esto, creo que…",
+      "Remember the mood rules: creo que / pienso que / está claro que + indicative; no creo que / es importante que / es necesario que + subjunctive. Use the conditional to imagine consequences: Con una semana más corta, la gente tendría más tiempo."
+    ],
+    "table": {
+      "head": ["part", "connectors"],
+      "rows": [
+        ["introduction", "Hoy en día… / En mi opinión… / Desde mi punto de vista…"],
+        ["adding", "En primer lugar… / Además… / Por otro lado…"],
+        ["contrasting", "Sin embargo… / Aunque… / Es verdad que…, pero…"],
+        ["consequence", "Por lo tanto… / Por eso… / Así que…"],
+        ["conclusion", "En conclusión… / Por todo esto… / En resumen…"]
+      ]
+    },
+    "examples": [
+      { "es": "Hoy en día se habla mucho de la semana laboral de cuatro días.", "en": "Nowadays there's a lot of talk about the four-day working week." },
+      { "es": "Es verdad que algunas empresas tendrían problemas; sin embargo, otras ya lo han probado con éxito.", "en": "It's true some companies would have problems; however, others have already tried it successfully." },
+      { "es": "No creo que la productividad baje.", "en": "I don't think productivity would fall." },
+      { "es": "Por todo esto, estoy a favor de probarla.", "en": "For all these reasons, I'm in favour of trying it." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "¿Una semana laboral de cuatro días?",
+    "body": [
+      "Hoy en día se habla mucho de la semana laboral de cuatro días. Varias empresas en España y en otros países ya la han probado. En mi opinión, es una idea que vale la pena.",
+      "En primer lugar, los trabajadores tendrían más tiempo para su familia, sus aficiones y su salud. Según varios estudios, las personas que trabajan cuatro días están menos estresadas y se ponen enfermas con menos frecuencia. Además, no creo que la productividad baje: cuando tenemos menos tiempo, nos organizamos mejor y perdemos menos horas en reuniones inútiles.",
+      "Por otro lado, habría ventajas para las ciudades: con un día menos de desplazamientos, habría menos tráfico y menos contaminación.",
+      "Sin embargo, es verdad que no todos los sectores pueden aplicarla de la misma manera. Un hospital o un supermercado necesitan personal todos los días. Por lo tanto, es importante que cada empresa busque su propia fórmula y que el cambio sea progresivo.",
+      "En conclusión, estoy a favor de la semana de cuatro días, aunque creo que hay que probarla con cuidado. Ojalá más empresas se animen a intentarlo."
+    ],
+    "en": [
+      "Nowadays there's a lot of talk about the four-day working week. Several companies in Spain and other countries have already tried it. In my opinion, it's an idea worth pursuing.",
+      "Firstly, workers would have more time for their family, their hobbies and their health. According to several studies, people who work four days are less stressed and fall ill less often. Moreover, I don't think productivity would fall: when we have less time, we organise ourselves better and waste fewer hours in pointless meetings.",
+      "On the other hand, there would be advantages for cities: with one day less of commuting, there would be less traffic and less pollution.",
+      "However, it's true that not all sectors can apply it in the same way. A hospital or a supermarket needs staff every day. Therefore, it's important that each company finds its own formula and that the change is gradual.",
+      "In conclusion, I'm in favour of the four-day week, although I think it has to be tried carefully. I hope more companies decide to try it."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What problem does the writer accept?", "options": ["some sectors need staff every day", "productivity would fall", "workers would earn less"], "answer": 0 },
+    { "type": "choice", "q": "A connector for contrast:", "options": ["sin embargo", "además", "en primer lugar"], "answer": 0 },
+    { "type": "gap", "q": "Es importante que cada empresa ___ su fórmula. (buscar)", "answer": "busque" },
+    { "type": "gap", "q": "Estoy a ___ de la propuesta. (in favour)", "answer": "favor" },
+    { "type": "match", "pairs": [["por lo tanto", "therefore"], ["en conclusión", "in conclusion"], ["además", "moreover"], ["estar en contra de", "to be against"]] },
+    { "type": "order", "answer": "En conclusión, estoy a favor de la propuesta.", "en": "In conclusion, I'm in favour of the proposal." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write an opinion text (150–180 words) on one of these: the four-day week, banning mobile phones in schools, or tourist taxes in popular cities. This is the B1 final writing task.",
+    "checklist": [
+      "My text has an introduction, two arguments, a counter-argument and a conclusion",
+      "I used at least six different connectors",
+      "I used creo que + indicative and no creo que / es importante que + subjunctive",
+      "I used the conditional to talk about consequences"
+    ],
+    "model": "Hoy en día muchos colegios se preguntan si deben prohibir los móviles. En mi opinión, es una buena medida. En primer lugar, los alumnos se concentran mejor sin notificaciones. Además, en el recreo hablarían y jugarían más entre ellos. Por otro lado, se reducirían problemas como el acoso en las redes. Sin embargo, es verdad que el móvil puede ser útil en algunas clases, por ejemplo para buscar información. Por lo tanto, no creo que sea necesario prohibirlo totalmente: es importante que los profesores decidan cuándo se puede usar. En conclusión, estoy a favor de limitar los móviles en los colegios, pero con normas claras y flexibles."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which connector introduces a conclusion?", "options": ["en resumen", "además", "sin embargo"], "answer": 0 },
+    { "type": "gap", "q": "No creo que la productividad ___. (bajar)", "answer": "baje" },
+    { "type": "gap", "q": "Con menos horas, la gente ___ más tiempo libre. (tener, conditional)", "answer": "tendría" },
+    { "type": "choice", "q": "Creo que la idea ___ buena.", "options": ["es", "sea", "fuera"], "answer": 0 },
+    { "type": "order", "answer": "Sin embargo, no todos están de acuerdo.", "en": "However, not everyone agrees." }
+  ]
+}
