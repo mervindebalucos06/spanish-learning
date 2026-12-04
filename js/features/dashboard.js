@@ -6,6 +6,8 @@ import { buildDeckSession, boxCounts, deckOf, INTERVALS } from '../lib/leitner.j
 import { TENSES } from '../lib/conjugate.js';
 import { CATEGORIES } from '../lib/listening.js';
 import { ROLEPLAYS } from '../../data/roleplays.js';
+import { deleSummary, RECENT, levelConfig } from '../lib/dele.js';
+import { hasContent } from '../../data/dele/index.js';
 
 const fmtDay = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
 const initial = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'narrow' });
@@ -55,6 +57,8 @@ export function mount(root) {
 
     reviewsChart(reviewsSeries(activity, d, 14), d),
     tenseCard(tenseAccuracy(activity)),
+    deleCard(store.getSettings().deleLevel),
+
     callCenterCard(ccSummary(activity), store.getRecord('roleplay'), cards.filter(c => deckOf(c) === 'callcenter')),
 
     h('div', { class: 'card', style: 'margin-top:1rem' },
@@ -143,6 +147,53 @@ function barRow(name, pct, detail, emptyText) {
       has && h('div', { class: 'tr-fill', style: `width:${pct}%` })),
     h('div', { class: 'tr-pct' }, has ? `${pct}%` : '—'),
     h('div', { class: 'tr-detail muted small' }, has ? detail : emptyText));
+}
+
+// "reading + writing" for a group of the level's exam
+function groupTests(level, groupId) {
+  const cfg = levelConfig(level);
+  const g = cfg.groups.find(x => x.id === groupId);
+  return g ? g.tests.map(id => cfg.tests.find(t => t.id === id).skill).join(' + ') : '';
+}
+
+function deleCard(level) {
+  const s = deleSummary(level, store.getDeleAttempts(), store.getDeleMocks());
+  const ready = hasContent(level);
+  const any = s.tests.some(t => t.n) || s.mock;
+  const weak = s.tests.find(t => t.id === s.weakest);
+  const head = h('div', { class: 'row spread' },
+    h('h2', { id: 'dele-title', style: 'margin:0' }, `✪ DELE ${level}`),
+    h('a', { class: 'btn small', href: `#/dele/${level}` }, 'Practise'));
+  if (!any) {
+    return h('section', { class: 'card', style: 'margin-top:1rem', 'aria-labelledby': 'dele-title' }, head,
+      h('p', { class: 'muted', style: 'margin:.75rem 0 0' }, ready
+        ? `No DELE ${level} practice yet. Try one test, or the placement quiz to check your target level.`
+        : `Practice content for DELE ${level} isn't available yet. A2, B1 and B2 have full practice tests.`),
+      h('div', { class: 'btn-row', style: 'margin-top:.75rem' },
+        h('a', { class: 'btn small', href: '#/dele/placement' }, 'Placement quiz'),
+        ready && h('a', { class: 'btn small', href: `#/dele/${level}/reading` }, 'Reading practice')));
+  }
+  const m = s.mock;
+  return h('section', { class: 'card', style: 'margin-top:1rem', 'aria-labelledby': 'dele-title' }, head,
+    weak && h('div', { class: 'dele-weakest', role: 'note' },
+      h('div', {}, h('strong', {}, 'Weakest: '), `${weak.name} (${weak.pct}%)`),
+      h('a', { class: 'btn small primary', href: `#/dele/${level}/${weak.id}` }, `Practise ${weak.name.split(' ')[0].toLowerCase()}`)),
+    h('h3', { style: 'margin:1rem 0 .5rem' }, `Scores by test · average of the last ${RECENT} attempts`),
+    h('ul', { class: 'tense-rows dele-rows' }, s.tests.map(t => {
+      const row = barRow(t.id === s.weakest ? `${t.name} · Weakest` : t.name, t.pct,
+        `${t.n} attempt${t.n === 1 ? '' : 's'}${t.selfRated ? ' · self-rated' : ''}`, 'Not practised yet');
+      if (t.id === s.weakest) row.classList.add('is-weakest');
+      return row;
+    })),
+    h('h3', { style: 'margin:1.25rem 0 .5rem' }, 'Latest mock exam'),
+    m
+      ? h('div', {},
+        h('p', { style: 'margin:0 0 .5rem' }, h('strong', {}, `${m.total} / 100`), ` on ${fmtDay(m.date)} · `,
+          m.pass ? '✓ pass' : '✗ not a pass yet'),
+        h('ul', { class: 'tense-rows' }, m.groups.map((g, i) => barRow(`Group ${i + 1} (${groupTests(level, g.id)})`, Math.round((g.score / g.max) * 100),
+          `${g.score} / ${g.max} · ${g.pass ? `✓ reached ${g.min}` : `✗ needs ${g.min}`}`, ''))))
+      : h('p', { class: 'muted small', style: 'margin:0' }, ready ? 'No mock exam yet. ' : 'Mock exams need practice content for all four tests. ',
+        ready && h('a', { href: `#/dele/${level}/mock` }, 'Take a mock exam')));
 }
 
 function callCenterCard(cc, best, ccCards) {
