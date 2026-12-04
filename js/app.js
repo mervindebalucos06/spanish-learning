@@ -1,6 +1,8 @@
 import { initAccentBars } from './ui/accent-bar.js';
 import { h } from './ui/dom.js';
 import { initTheme } from './ui/theme.js';
+import { setPreferredVoice } from './ui/speech.js';
+import { getSettings } from './store.js';
 
 // Each feature module exports mount(container, params) and may return a cleanup function.
 const ROUTES = {
@@ -56,5 +58,6 @@ async function render() {
 
 initTheme();
 initAccentBars(document.body);
+setPreferredVoice(getSettings().voiceURI);
 window.addEventListener('hashchange', render);
 render();

@@ -21,6 +21,7 @@ const DEFAULT_SETTINGS = {
   ccRate: 'normal',   // call-center audio speed: normal | slow
   fcDeck: 'all',      // flashcard deck filter: all | general | callcenter
   deleLevel: 'A2',    // DELE target level
+  voiceURI: '',       // chosen Spanish voice ('' = automatic, Latin American first)
 };
 
 export function getSettings() {
