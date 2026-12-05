@@ -642,3 +642,13 @@ a.lesson-link:hover { border-color: var(--primary); background: var(--primary-so
 @media (max-width: 520px) {
   .wotd-archive a { grid-template-columns: 1fr; gap: .1rem; }
 }
+
+/* ---------- Roadmap ---------- */
+.roadmap-hero { display: block; }
+.roadmap-hero .progress { background: rgba(255,255,255,.25); }
+.roadmap-hero .progress > div { background: #fff; }
+.roadmap-hero .level-badge { background: #fff; color: #4a28d6; }
+.roadmap-hero a { color: #fff; }
+.roadmap-links { display: flex; flex-wrap: wrap; gap: .4rem; }
+.lesson-dot.started { border-color: var(--ok); color: var(--ok); }
+.lesson-dot.soon { border-style: dashed; }

@@ -63,7 +63,8 @@ function renderIndex(root, cur) {
 
   put(root,
     h('div', { class: 'page-head' }, h('h1', {}, 'Course: A1 → C2'),
-      h('p', {}, 'A step-by-step Spanish course following the CEFR levels. Each lesson has words, grammar, a text, practice, a task and a short quiz.')),
+      h('p', {}, 'A step-by-step Spanish course following the CEFR levels. Each lesson has words, grammar, a text, practice, a task and a short quiz.'),
+      h('a', { class: 'btn', href: '#/roadmap' }, '🗺️ Learning roadmap: what to learn at each level')),
     next && h('div', { class: 'card hero', style: 'margin-bottom:1rem' },
       h('div', {},
         h('div', { class: 'hero-label' }, `Next up · ${next.level.id} · Unit ${next.unitIndex + 1}`),
@@ -117,6 +118,7 @@ function renderLevel(root, cur, level) {
       h('p', {}, level.summary),
       h('p', { class: 'small muted' }, h('strong', {}, 'Grammar: '), level.grammar)),
     h('div', { class: 'row', style: 'margin-bottom:1rem' },
+      h('a', { class: 'btn', href: `#/roadmap/${level.id.toLowerCase()}` }, `🗺️ ${level.id} roadmap`),
       h('a', { class: 'btn', href: `#/dele/${level.id}` }, `Prepare for DELE ${level.id} →`)),
     !unlocked && h('div', { class: 'card notice' },
       h('strong', {}, '🔒 This level is locked'),
