@@ -6,12 +6,14 @@ import { getSettings } from './store.js';
 import { initCloud, getState as cloudState, enabled as cloudEnabled } from './cloud.js';
 import { registerOffline } from './ui/offline.js';
 import { renderFooter } from './ui/support.js';
+import { initInstall } from './ui/install.js';
 
 // Each feature module exports mount(container, params) and may return a cleanup function.
 const ROUTES = {
   '': () => import('./features/dashboard.js'),
   course: () => import('./features/course.js'),
   roadmap: () => import('./features/roadmap.js'),
+  mistakes: () => import('./features/mistakes.js'),
   flashcards: () => import('./features/flashcards.js'),
   verbs: () => import('./features/verbs.js'),
   vocab: () => import('./features/vocab.js'),
@@ -90,6 +92,7 @@ function updateAccountButton() {
 }
 
 initTheme();
+initInstall();
 initAccentBars(document.body);
 setPreferredVoice(getSettings().voiceURI);
 window.addEventListener('hashchange', render);

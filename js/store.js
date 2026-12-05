@@ -4,6 +4,7 @@ import { load, save } from './lib/storage.js';
 import { createCard } from './lib/leitner.js';
 import { today } from './lib/dates.js';
 import { normalizeProgress } from './lib/course.js';
+import { recordResult } from './lib/mistakes.js';
 import { recordCardReview, recordVerb, recordEvent, recordRoleplay, recordListen, recordSpell, recordSpeak } from './lib/stats.js';
 import { STARTER_DECK } from '../data/starter-deck.js';
 import { CALLCENTER_DECK } from '../data/callcenter-deck.js';
@@ -181,4 +182,26 @@ export function getCourse() {
 export function saveCourse(progress) {
   save('course', progress);
   return progress;
+}
+
+// ---- My mistakes (see js/lib/mistakes.js) ----------------------------------------
+
+export function getMistakes() {
+  return load('mistakes', []);
+}
+
+// Records answers, each [entry, right]: a wrong one is added to the list, a right one counts towards removing it.
+export function logResults(results) {
+  const before = getMistakes();
+  const after = results.reduce((list, [entry, right]) => recordResult(list, entry, right, today()), before);
+  if (after !== before) save('mistakes', after);
+  return after;
+}
+
+export function removeMistake(key) {
+  save('mistakes', getMistakes().filter(m => m.key !== key));
+}
+
+export function clearMistakes() {
+  save('mistakes', []);
 }
