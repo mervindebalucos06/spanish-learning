@@ -11,6 +11,7 @@ import { renderFooter } from './ui/support.js';
 const ROUTES = {
   '': () => import('./features/dashboard.js'),
   course: () => import('./features/course.js'),
+  roadmap: () => import('./features/roadmap.js'),
   flashcards: () => import('./features/flashcards.js'),
   verbs: () => import('./features/verbs.js'),
   vocab: () => import('./features/vocab.js'),

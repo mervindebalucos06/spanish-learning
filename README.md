@@ -14,6 +14,11 @@ Everything you do is saved in your browser's `localStorage`.
   level with a 20-question test; 70% on the level test unlocks the next level, and the DELE placement quiz can unlock
   levels too. Finishing a lesson adds its words to a Course flashcard deck, and verb tenses unlock in the drills as the
   course reaches them. A1 to B2 are complete (120 lessons); C1 and C2 are listed as outlines. See CURRICULUM.md.
+- **Learning roadmap** (`#/roadmap`, linked from the Course pages): for each level A1 → C2, what you can do by the end
+  and a checklist of the grammar, vocabulary and speaking/writing topics to learn (`data/roadmap.js`). Each topic links
+  to the lesson that teaches it and ticks off as those lessons are finished; C1–C2 topics show as "coming soon".
+  It also points to the level's verb tenses, vocabulary themes, readings and DELE practice. A test checks that every
+  written lesson appears on the roadmap.
 - **Word of the Day** (`#/word`, with a card on Progress): one of 62 words a day (verbs, nouns, adjectives and
   expressions, A1–B1), the same for everyone and in a fixed order (`data/word-of-day.js`). Each word shows its meaning, syllables and stress,
   audio, forms (gender and plural, or the four adjective forms), three examples with English, common phrases,
