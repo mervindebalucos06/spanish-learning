@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = '6761afa06f10';
+const VERSION = '87acc97a0b8f';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -139,6 +139,7 @@ const FILES = [
     "./css/components.css",
     "./data/callcenter-deck.js",
     "./data/callcenter-phrases.js",
+    "./data/clips.js",
     "./data/common-words.js",
     "./data/course-vocab.js",
     "./data/dele-config.js",
@@ -164,6 +165,7 @@ const FILES = [
     "./data/themes-levels.js",
     "./data/themes.js",
     "./data/verbs.js",
+    "./data/videos.js",
     "./data/word-of-day.js",
     "./images/gcash-qr.jpeg",
     "./images/icons/apple-touch-icon.png",
@@ -204,6 +206,7 @@ const FILES = [
     "./js/features/settings.js",
     "./js/features/translate.js",
     "./js/features/verbs.js",
+    "./js/features/videos.js",
     "./js/features/vocab.js",
     "./js/features/word.js",
     "./js/lib/answer-check.js",
@@ -215,6 +218,7 @@ const FILES = [
     "./js/lib/dele-tasks.js",
     "./js/lib/dele.js",
     "./js/lib/dictionary.js",
+    "./js/lib/feed.js",
     "./js/lib/leitner.js",
     "./js/lib/listening.js",
     "./js/lib/mistakes.js",

@@ -26,6 +26,7 @@ group('privacy and support', () => {
     const NAMES = {
       'fonts.googleapis.com': 'Google Fonts', 'fonts.gstatic.com': 'Google Fonts', 'esm.sh': 'esm.sh',
       'api.mymemory.translated.net': 'MyMemory', 'mymemory.translated.net': 'MyMemory', 'supabase.co': 'Supabase',
+      'youtube-nocookie.com': 'YouTube', 'youtube.com': 'YouTube',
     };
     const hosts = new Set();
     for (const f of await offlineFiles()) {
