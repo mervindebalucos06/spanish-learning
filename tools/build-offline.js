@@ -7,8 +7,8 @@ import { readFile, readdir, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 
 const root = new URL('../', import.meta.url);
-const DIRS = ['css', 'js', 'data', 'content'];
-const TYPES = /\.(js|json|css|html|svg|png|webmanifest)$/;
+const DIRS = ['css', 'js', 'data', 'content', 'images'];
+const TYPES = /\.(js|json|css|html|svg|png|jpe?g|webmanifest)$/;
 
 async function walk(dir) {
   const out = [];

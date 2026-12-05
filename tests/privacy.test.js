@@ -1,12 +1,19 @@
 import { group, test, eq, ok } from './harness.js';
 import { donationsEnabled } from '../js/ui/support.js';
-import { DONATE_URL, CONTACT_EMAIL } from '../js/config.js';
+import { DONATE_URL, CONTACT_EMAIL, GCASH_QR } from '../js/config.js';
 
 const isNode = typeof process !== 'undefined' && !!process.versions?.node;
 
 group('privacy and support', () => {
-  test('donation buttons only appear with a real https link', () => {
-    eq(donationsEnabled(), /^https:\/\//.test(DONATE_URL));
+  test('donation buttons only appear once a Ko-fi link or GCash QR is set', () => {
+    eq(donationsEnabled(), /^https:\/\//.test(DONATE_URL) || !!GCASH_QR);
+  });
+  test('the GCash QR picture exists and is saved for offline use', async () => {
+    if (!isNode || !GCASH_QR) return;
+    const { access } = await import('node:fs/promises');
+    await access(new URL('../' + GCASH_QR, import.meta.url));
+    const { offlineFiles } = await import('../tools/build-offline.js');
+    ok((await offlineFiles()).includes(GCASH_QR), 'not in the offline copy: ' + GCASH_QR);
   });
   test('contact email, when set, looks like an email address', () => {
     ok(!CONTACT_EMAIL || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(CONTACT_EMAIL), 'CONTACT_EMAIL is not an email address');

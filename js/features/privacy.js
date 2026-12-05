@@ -1,5 +1,5 @@
 import { h } from '../ui/dom.js';
-import { CONTACT_EMAIL, DONATE_URL } from '../config.js';
+import { CONTACT_EMAIL, DONATE_URL, GCASH_QR } from '../config.js';
 
 export const PRIVACY_UPDATED = '5 December 2026';
 
@@ -63,6 +63,7 @@ export function mount(root) {
         [h('strong', {}, 'MyMemory'), ' translates what you type in the online translator. Don’t type personal details there; the offline dictionary sends nothing.'],
         [h('strong', {}, 'Your browser’s speech services:'), ' audio uses voices on your device. Speaking practice uses your browser’s speech recognition, which in Chrome and Edge sends your voice to Google or Microsoft to turn it into text. Hablemos never stores recordings.'],
         DONATE_URL && [h('strong', {}, 'Ko-fi'), ' handles donations. If you donate, we see only what Ko-fi shows us (such as your name and message, if you add them).'],
+        GCASH_QR && [h('strong', {}, 'GCash'), ' handles GCash donations, which happen in your GCash app, not on this site. We see what GCash shows a receiver, such as your name and the amount.'],
       ].filter(Boolean))),
 
     section('Children',

@@ -45,7 +45,8 @@ Everything you do is saved in your browser's `localStorage`.
 - **Privacy page** (`#/privacy`, linked in the footer and on the sign-in page): what is stored on the device and in
   accounts, who can see it, how to delete it, and every outside service the site uses (a test checks none is left out).
 - **Donations**: set `DONATE_URL` (e.g. your Ko-fi link) in `js/config.js` to show "♥ Support Hablemos" in the footer,
-  on Progress and in Settings. Set `CONTACT_EMAIL` there too; the privacy page shows it for questions and deletion requests.
+  on Progress and in Settings, and `GCASH_QR` (a picture in `images/`) for a "Donate via GCash" pop-up with the QR code.
+  Set `CONTACT_EMAIL` there too; the privacy page shows it for questions and deletion requests.
 - **Call Center Spanish** for bilingual agents, in neutral Latin American Spanish with *usted*:
   - **Phrases**: 72 phrases grouped by call stage (greeting, verification, hold/transfer, troubleshooting, billing, closing…), each with audio.
   - **Role-play**: four scripted calls (billing dispute, internet outage, password reset, angry customer).
