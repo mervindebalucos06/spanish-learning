@@ -25,6 +25,11 @@ Everything you do is saved in your browser's `localStorage`.
 - **Installable app**: `manifest.webmanifest` and the icons in `images/icons/` let learners add the site to the home screen
   or desktop. Settings has an "Install the app" card (a button where the browser offers one, steps for iPhone and Android
   otherwise), and Progress shows an Install banner while the browser offers it.
+- **Videos** (`#/videos`, in the menu; a ▶ icon in the top bar on phones): a full-screen feed you swipe up through, like TikTok.
+  It mixes 29 YouTube Shorts by Spanish teachers and native speakers (`data/videos.js`, played in YouTube's privacy-enhanced
+  player, credited and linked to YouTube) with the site's own clips: a word with audio, a grammar or culture tip
+  (`data/clips.js`) and quick "what does it mean?" quizzes whose wrong answers go to My mistakes. Only the slide on
+  screen has a player. Filters: All / Videos / Words & tips. Offline it shows only the site's own clips.
 - **Word of the Day** (`#/word`, with a card on Progress): one of 62 words a day (verbs, nouns, adjectives and
   expressions, A1–B1), the same for everyone and in a fixed order (`data/word-of-day.js`). Each word shows its meaning, syllables and stress,
   audio, forms (gender and plural, or the four adjective forms), three examples with English, common phrases,

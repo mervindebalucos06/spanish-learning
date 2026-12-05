@@ -14,6 +14,7 @@ const ROUTES = {
   course: () => import('./features/course.js'),
   roadmap: () => import('./features/roadmap.js'),
   mistakes: () => import('./features/mistakes.js'),
+  videos: () => import('./features/videos.js'),
   flashcards: () => import('./features/flashcards.js'),
   verbs: () => import('./features/verbs.js'),
   vocab: () => import('./features/vocab.js'),

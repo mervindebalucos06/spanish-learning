@@ -60,6 +60,7 @@ export function mount(root) {
         [h('strong', {}, 'Google Fonts'), ' supplies the site’s typeface, so Google receives your IP address when it loads.'],
         [h('strong', {}, 'Google and Supabase'), ' handle signing in.'],
         [h('strong', {}, 'esm.sh'), ' delivers the sign-in code library to your browser.'],
+        [h('strong', {}, 'YouTube'), ' plays the videos in the Videos feed, in its privacy-enhanced mode (youtube-nocookie.com). A video loads only when it is on your screen; YouTube then receives your IP address and may show ads, under Google’s privacy policy.'],
         [h('strong', {}, 'MyMemory'), ' translates what you type in the online translator. Don’t type personal details there; the offline dictionary sends nothing.'],
         [h('strong', {}, 'Your browser’s speech services:'), ' audio uses voices on your device. Speaking practice uses your browser’s speech recognition, which in Chrome and Edge sends your voice to Google or Microsoft to turn it into text. Hablemos never stores recordings.'],
         DONATE_URL && [h('strong', {}, 'Ko-fi'), ' handles donations. If you donate, we see only what Ko-fi shows us (such as your name and message, if you add them).'],
