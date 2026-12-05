@@ -63,7 +63,7 @@ function render(root, cur, params) {
     h('section', { class: 'card', style: 'margin-bottom:1rem' },
       h('h2', {}, `By the end of ${r.level} you can…`),
       h('ul', { class: 'goal-list', style: 'margin-bottom:0' }, r.canDo.map(c => h('li', {}, c)))),
-    SECTIONS.map(([id, title, icon]) => sectionCard(cur, p, r, unlocked, id, title, icon)),
+    ...SECTIONS.map(([id, title, icon]) => sectionCard(cur, p, r, unlocked, id, title, icon)),
     practiceCard(r, level),
   );
 }
