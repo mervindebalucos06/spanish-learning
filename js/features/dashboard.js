@@ -11,6 +11,7 @@ import { deleSummary, RECENT, levelConfig } from '../lib/dele.js';
 import { hasContent } from '../../data/dele/index.js';
 import { loadCurriculum } from '../lib/content.js';
 import * as C from '../lib/course.js';
+import { wordOfDayCard } from './word.js';
 
 const fmtDay = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
 const initial = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'narrow' });
@@ -58,6 +59,7 @@ export function mount(root) {
       stat(cardAcc.pct == null ? '—' : `${cardAcc.pct}%`, 'flashcard accuracy'),
       stat(cards.length, 'cards in your deck')),
 
+    wordOfDayCard(d),
     courseCard(),
     reviewsChart(reviewsSeries(activity, d, 14), d),
     tenseCard(tenseAccuracy(activity)),

@@ -20,5 +20,6 @@ import './dictionary.test.js';
 import './offline.test.js';
 import './examples.test.js';
 import './privacy.test.js';
+import './word.test.js';
 
 export { runAll } from './harness.js';
