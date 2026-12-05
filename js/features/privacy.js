@@ -39,7 +39,7 @@ export function mount(root) {
       p('We then store, linked to your account:'),
       list([
         'your name, email address and profile photo;',
-        'your practice data: flashcards, course progress, verb and quiz scores, DELE practice results and settings;',
+        'your practice data: flashcards, course progress, verb and quiz scores, the questions you got wrong (My mistakes), DELE practice results and settings;',
         'a short summary (streak, last active day, number of reviews) so the site administrator can follow learners’ progress.',
       ]),
       p('This is stored with Supabase, the database service the site uses. You can see and change your own data; ',

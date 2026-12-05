@@ -2,6 +2,7 @@ import { h, feedback, answerInput, emptyState, segmented } from '../ui/dom.js';
 import * as store from '../store.js';
 import { THEMES, LEVELS } from '../../data/themes.js';
 import { makeQuiz } from '../lib/quiz.js';
+import { fromTheme } from '../lib/mistakes.js';
 import { checkAnswer, CORRECT, WRONG } from '../lib/answer-check.js';
 
 let cleanupKeys = null;
@@ -107,6 +108,7 @@ function run(body, theme) {
     const done = (res) => {
       answered = true;
       results.push({ q, result: res.result });
+      store.logResults([[fromTheme(theme, q), res.result !== WRONG]]);
       after.append(feedback(res), next);
       next.focus();
       setTimeout(() => setKeys(e => { if (e.key === 'Enter') { e.preventDefault(); next.click(); } }), 0);

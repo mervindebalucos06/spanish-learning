@@ -21,7 +21,7 @@ async function walk(dir) {
 }
 
 export async function offlineFiles() {
-  const files = ['index.html'];
+  const files = ['index.html', 'manifest.webmanifest'];
   for (const d of DIRS) files.push(...await walk(d));
   return files.sort((a, b) => (a === 'index.html' ? -1 : b === 'index.html' ? 1 : a < b ? -1 : 1));
 }

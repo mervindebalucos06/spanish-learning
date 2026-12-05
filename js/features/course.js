@@ -10,6 +10,7 @@ import * as store from '../store.js';
 import { loadCurriculum, loadContent } from '../lib/content.js';
 import * as C from '../lib/course.js';
 import { makeItem } from './course/items.js';
+import { fromCourse } from '../lib/mistakes.js';
 import { playButton, stopAll } from '../ui/play-button.js';
 import { today } from '../lib/dates.js';
 
@@ -64,7 +65,9 @@ function renderIndex(root, cur) {
   put(root,
     h('div', { class: 'page-head' }, h('h1', {}, 'Course: A1 → C2'),
       h('p', {}, 'A step-by-step Spanish course following the CEFR levels. Each lesson has words, grammar, a text, practice, a task and a short quiz.'),
-      h('a', { class: 'btn', href: '#/roadmap' }, '🗺️ Learning roadmap: what to learn at each level')),
+      h('div', { class: 'btn-row', style: 'justify-content:flex-start' },
+        h('a', { class: 'btn', href: '#/roadmap', style: 'flex:none' }, '🗺️ Learning roadmap'),
+        h('a', { class: 'btn', href: '#/mistakes', style: 'flex:none' }, '✗ My mistakes'))),
     next && h('div', { class: 'card hero', style: 'margin-bottom:1rem' },
       h('div', {},
         h('div', { class: 'hero-label' }, `Next up · ${next.level.id} · Unit ${next.unitIndex + 1}`),
@@ -205,7 +208,7 @@ function sectionView(section, lesson, ctx) {
     case 'vocab': return vocabView(lesson);
     case 'grammar': return grammarView(lesson.grammar);
     case 'text': return textView(lesson.text);
-    case 'practice': return practiceView(lesson);
+    case 'practice': return practiceView(lesson, ctx);
     case 'task': return taskView(lesson.task);
     case 'quiz': return quizView(lesson, ctx);
     default: return goalsView(lesson);
@@ -262,12 +265,19 @@ function textView(t) {
       h('div', { class: 'muted' }, paragraphs(t.en))));
 }
 
+// Grades and marks every question, and keeps the ones answered wrong in My mistakes.
+function gradeAll(items, made, from, href) {
+  const results = made.map((m, i) => { const r = C.grade(items[i], m.response()); m.mark(r); return r; });
+  store.logResults(made.flatMap((m, i) => (m.answered() ? [[fromCourse(items[i], from, href), C.countsAsRight(results[i])]] : [])));
+  return results;
+}
+
 function itemList(items) {
   const made = items.map((item, i) => makeItem(item, i + 1));
   return { made, el: h('ol', { class: 'dele-items' }, made.map(m => m.el)) };
 }
 
-function practiceView(lesson) {
+function practiceView(lesson, { level, meta }) {
   const wrap = h('div');
   const draw = () => {
     const { made, el } = itemList(lesson.exercises);
@@ -275,7 +285,7 @@ function practiceView(lesson) {
     const check = h('button', { class: 'btn primary', type: 'button' }, 'Check answers');
     const again = h('button', { class: 'btn', type: 'button', hidden: true, onclick: draw }, 'Try again');
     check.addEventListener('click', () => {
-      const results = made.map((m, i) => { const r = C.grade(lesson.exercises[i], m.response()); m.mark(r); return r; });
+      const results = gradeAll(lesson.exercises, made, `${meta.title} · practice`, lessonHref(level, meta, 'practice'));
       const s = C.score(results);
       result.textContent = `${s.right} / ${s.total} right.`;
       check.hidden = true;
@@ -317,7 +327,7 @@ function quizView(lesson, { level, meta, cur }) {
     const out = h('div');
     submit.addEventListener('click', () => {
       if (!made.every(m => m.answered()) && !confirm('Some questions are unanswered. Submit anyway?')) return;
-      const results = made.map((m, i) => { const r = C.grade(lesson.quiz[i], m.response()); m.mark(r); return r; });
+      const results = gradeAll(lesson.quiz, made, `${meta.title} · quiz`, lessonHref(level, meta, 'quiz'));
       submit.hidden = true;
       out.replaceChildren(lessonResult(lesson, meta, level, cur, C.score(results), draw));
       out.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -376,7 +386,7 @@ async function renderReview(root, cur, { level, unit, unitIndex }, alive) {
     h('div', { class: 'page-head' },
       h('h1', {}, `Unit ${unitIndex + 1} review`),
       h('p', { lang: 'es' }, unit.title, h('span', { class: 'muted' }, ` · ${C.REVIEW_LENGTH} questions from the unit's lessons. ${C.TEST_PASS}% to pass.`))));
-  runTest(root, C.buildTest(lessons, C.REVIEW_LENGTH), (s) => {
+  runTest(root, C.buildTest(lessons, C.REVIEW_LENGTH), `Unit ${unitIndex + 1} review (${level.id})`, (s) => {
     const p = store.saveCourse(C.recordReview(store.getCourse(), unit.id, s.pct, today()));
     const passed = s.pct >= C.TEST_PASS;
     const nextUnit = level.units[unitIndex + 1];
@@ -405,7 +415,7 @@ async function renderLevelTest(root, cur, level, alive) {
   }
   const lessons = await loadLessons(level.units.flatMap(u => u.lessons));
   if (!alive()) return;
-  runTest(root, C.buildTest(lessons, C.LEVEL_TEST_LENGTH), (s) => {
+  runTest(root, C.buildTest(lessons, C.LEVEL_TEST_LENGTH), `${level.id} level test`, (s) => {
     const nextId = C.nextLevel(level.id);
     store.saveCourse(C.recordLevelTest(store.getCourse(), level.id, s.pct, today()));
     const passed = s.pct >= C.TEST_PASS;
@@ -420,7 +430,7 @@ async function renderLevelTest(root, cur, level, alive) {
 }
 
 // Shows all questions, grades them on submit, then shows the score and whatever onDone returns.
-function runTest(root, items, onDone) {
+function runTest(root, items, from, onDone) {
   const wrap = h('div');
   root.append(wrap);
   const { made, el } = itemList(items);
@@ -428,7 +438,7 @@ function runTest(root, items, onDone) {
   const out = h('div');
   submit.addEventListener('click', () => {
     if (!made.every(m => m.answered()) && !confirm('Some questions are unanswered. Submit anyway?')) return;
-    const results = made.map((m, i) => { const r = C.grade(items[i], m.response()); m.mark(r); return r; });
+    const results = gradeAll(items, made, from, location.hash);
     submit.hidden = true;
     store.logEvent('lessons');
     const s = C.score(results);

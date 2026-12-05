@@ -13,6 +13,8 @@ import { loadCurriculum } from '../lib/content.js';
 import * as C from '../lib/course.js';
 import { wordOfDayCard } from './word.js';
 import { roadmapCard } from './roadmap.js';
+import { mistakesCard } from './mistakes.js';
+import { installBanner } from '../ui/install.js';
 
 const fmtDay = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
 const initial = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'narrow' });
@@ -60,9 +62,11 @@ export function mount(root) {
       stat(cardAcc.pct == null ? '—' : `${cardAcc.pct}%`, 'flashcard accuracy'),
       stat(cards.length, 'cards in your deck')),
 
+    installBanner(),
     wordOfDayCard(d),
     courseCard(),
     roadmapCard(),
+    mistakesCard(),
     reviewsChart(reviewsSeries(activity, d, 14), d),
     tenseCard(tenseAccuracy(activity)),
     deleCard(store.getSettings().deleLevel),

@@ -5,6 +5,7 @@ import { applyTheme } from '../ui/theme.js';
 import { today } from '../lib/dates.js';
 import { offlineSupported, offlineStatus } from '../ui/offline.js';
 import { supportCard } from '../ui/support.js';
+import { installCard } from '../ui/install.js';
 import { ttsSupported, voicesReady, spanishVoices, pickVoice, isLatinAmerican, setPreferredVoice, speak, ACCENTS } from '../ui/speech.js';
 
 function offlineCard() {
@@ -123,6 +124,7 @@ export function mount(root) {
         Object.assign(newPerDay, { id: 'npd' })),
     ),
     voiceCard(s.voiceURI),
+    installCard(),
     offlineCard(),
     supportCard(),
     h('div', { class: 'card stack', style: 'margin-top:1rem' },

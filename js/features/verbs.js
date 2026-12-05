@@ -2,6 +2,7 @@ import { h, segmented, feedback, answerInput } from '../ui/dom.js';
 import * as store from '../store.js';
 import { VERBS, TENSES, PERSONS, conjugate, getVerb, stripPronoun } from '../lib/conjugate.js';
 import { checkAnswer, WRONG } from '../lib/answer-check.js';
+import { fromVerb } from '../lib/mistakes.js';
 import { tenseAccuracy } from '../lib/stats.js';
 import { loadCurriculum } from '../lib/content.js';
 import { tenseStatus } from '../lib/course.js';
@@ -160,6 +161,7 @@ function startDrill(body, opts) {
       const res = checkAnswer(stripPronoun(value), q.answer);
       results.push({ q, given: value.trim(), result: res.result });
       store.logVerb(q.tense, res.result);
+      store.logResults([[fromVerb(q), res.result !== WRONG]]);
       input.disabled = true;
 
       const table = conjugationTable(verb, q.tense, q.person);

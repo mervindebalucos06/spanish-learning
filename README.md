@@ -19,6 +19,12 @@ Everything you do is saved in your browser's `localStorage`.
   to the lesson that teaches it and ticks off as those lessons are finished; C1–C2 topics show as "coming soon".
   It also points to the level's verb tenses, vocabulary themes, readings and DELE practice. A test checks that every
   written lesson appears on the roadmap.
+- **My mistakes** (`#/mistakes`, card on Progress, link on Course): every question answered wrong in lesson practice
+  and quizzes, unit reviews, level tests, verb drills and theme quizzes is saved (`js/lib/mistakes.js`, up to 300, synced
+  with the account like other progress). Practise them in sets of 10, most-missed first; two right answers in a row remove one.
+- **Installable app**: `manifest.webmanifest` and the icons in `images/icons/` let learners add the site to the home screen
+  or desktop. Settings has an "Install the app" card (a button where the browser offers one, steps for iPhone and Android
+  otherwise), and Progress shows an Install banner while the browser offers it.
 - **Word of the Day** (`#/word`, with a card on Progress): one of 62 words a day (verbs, nouns, adjectives and
   expressions, A1–B1), the same for everyone and in a fixed order (`data/word-of-day.js`). Each word shows its meaning, syllables and stress,
   audio, forms (gender and plural, or the four adjective forms), three examples with English, common phrases,

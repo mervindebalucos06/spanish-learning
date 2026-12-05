@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = 'd5ead6dc2367';
+const VERSION = '6761afa06f10';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -166,6 +166,10 @@ const FILES = [
     "./data/verbs.js",
     "./data/word-of-day.js",
     "./images/gcash-qr.jpeg",
+    "./images/icons/apple-touch-icon.png",
+    "./images/icons/icon-192.png",
+    "./images/icons/icon-512.png",
+    "./images/icons/icon-maskable-512.png",
     "./js/app.js",
     "./js/cloud.js",
     "./js/config.js",
@@ -193,6 +197,7 @@ const FILES = [
     "./js/features/dele/timer.js",
     "./js/features/dele/writing.js",
     "./js/features/flashcards.js",
+    "./js/features/mistakes.js",
     "./js/features/privacy.js",
     "./js/features/reading.js",
     "./js/features/roadmap.js",
@@ -212,6 +217,7 @@ const FILES = [
     "./js/lib/dictionary.js",
     "./js/lib/leitner.js",
     "./js/lib/listening.js",
+    "./js/lib/mistakes.js",
     "./js/lib/politeness.js",
     "./js/lib/quiz.js",
     "./js/lib/roadmap.js",
@@ -227,11 +233,13 @@ const FILES = [
     "./js/store.js",
     "./js/ui/accent-bar.js",
     "./js/ui/dom.js",
+    "./js/ui/install.js",
     "./js/ui/offline.js",
     "./js/ui/play-button.js",
     "./js/ui/speech.js",
     "./js/ui/support.js",
-    "./js/ui/theme.js"
+    "./js/ui/theme.js",
+    "./manifest.webmanifest"
   ];
 
 // Libraries and fonts from other sites that are safe to keep a copy of.

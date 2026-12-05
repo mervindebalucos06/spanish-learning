@@ -22,6 +22,7 @@ import './examples.test.js';
 import './privacy.test.js';
 import './word.test.js';
 import './roadmap.test.js';
+import './mistakes.test.js';
 
 export { runAll } from './harness.js';
 
