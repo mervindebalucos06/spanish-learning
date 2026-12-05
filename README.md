@@ -14,6 +14,11 @@ Everything you do is saved in your browser's `localStorage`.
   level with a 20-question test; 70% on the level test unlocks the next level, and the DELE placement quiz can unlock
   levels too. Finishing a lesson adds its words to a Course flashcard deck, and verb tenses unlock in the drills as the
   course reaches them. A1 to B2 are complete (120 lessons); C1 and C2 are listed as outlines. See CURRICULUM.md.
+- **Word of the Day** (`#/word`, with a card on Progress): one of 62 words a day (verbs, nouns, adjectives and
+  expressions, A1–B1), the same for everyone and in a fixed order (`data/word-of-day.js`). Each word shows its meaning, syllables and stress,
+  audio, forms (gender and plural, or the four adjective forms), three examples with English, common phrases,
+  synonyms and antonyms, the word family, a usage tip and its origin. Verbs also get all eleven tenses, the gerund,
+  the past participle and the commands. Learners can add the word to their flashcards and look back at the last 30 days.
 - **Flashcards** with Leitner spaced repetition (5 boxes: 1, 2, 4, 8 and 16 days).
   Flip or type mode, ES→EN / EN→ES / mixed. Add, edit and delete your own cards.
   ▶ buttons read the Spanish word and the example sentence aloud, and each example shows its English translation

@@ -18,6 +18,7 @@ const ROUTES = {
   calls: () => import('./features/calls.js'),
   dele: () => import('./features/dele.js'),
   translate: () => import('./features/translate.js'),
+  word: () => import('./features/word.js'),
   privacy: () => import('./features/privacy.js'),
   settings: () => import('./features/settings.js'),
   account: () => import('./features/account.js'),
