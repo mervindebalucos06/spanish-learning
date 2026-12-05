@@ -12,6 +12,7 @@ import { hasContent } from '../../data/dele/index.js';
 import { loadCurriculum } from '../lib/content.js';
 import * as C from '../lib/course.js';
 import { wordOfDayCard } from './word.js';
+import { roadmapCard } from './roadmap.js';
 
 const fmtDay = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
 const initial = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'narrow' });
@@ -61,6 +62,7 @@ export function mount(root) {
 
     wordOfDayCard(d),
     courseCard(),
+    roadmapCard(),
     reviewsChart(reviewsSeries(activity, d, 14), d),
     tenseCard(tenseAccuracy(activity)),
     deleCard(store.getSettings().deleLevel),
