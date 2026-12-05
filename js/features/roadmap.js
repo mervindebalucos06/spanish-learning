@@ -4,7 +4,7 @@ import { h, emptyState } from '../ui/dom.js';
 import * as store from '../store.js';
 import { loadCurriculum } from '../lib/content.js';
 import * as C from '../lib/course.js';
-import { ROADMAP, SECTIONS, roadmapFor, levelProgress, topicStatus, topicLesson } from '../lib/roadmap.js';
+import { ROADMAP, SECTIONS, roadmapFor, topicsOf, levelProgress, topicStatus, topicLesson } from '../lib/roadmap.js';
 import { TENSES } from '../lib/conjugate.js';
 import { THEMES } from '../../data/themes.js';
 import { READINGS } from '../../data/readings.js';
@@ -24,6 +24,31 @@ export function mount(root, params) {
 // The level you are working on: the one with your next lesson, or the highest unlocked.
 export function currentLevel(cur, p) {
   return C.nextLesson(cur, p)?.level.id || C.highestUnlocked(p);
+}
+
+// Progress-page card: topics learned at your level and the next few to learn.
+export function roadmapCard() {
+  const card = h('div', { class: 'card', style: 'margin-top:1rem' }, h('h2', {}, 'Roadmap'), h('p', { class: 'muted small' }, 'Loading…'));
+  loadCurriculum().then(cur => card.replaceChildren(...roadmapSummary(cur, store.getCourse())), () => card.remove());
+  return card;
+}
+
+export function roadmapSummary(cur, p) {
+  const r = roadmapFor(currentLevel(cur, p));
+  const prog = levelProgress(cur, p, r);
+  const next = topicsOf(r).filter(t => !['done', 'soon'].includes(topicStatus(cur, p, t))).slice(0, 3);
+  return [
+    h('div', { class: 'row spread' },
+      h('h2', { style: 'margin:0' }, `Roadmap · ${r.level} ${r.name}`),
+      h('a', { class: 'btn ghost small', href: href(r.level) }, `${r.level} roadmap →`)),
+    h('div', { style: 'margin:.75rem 0 .35rem' },
+      h('div', { class: 'progress', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': prog.total, 'aria-valuenow': prog.done },
+        h('div', { style: `width:${prog.total ? (prog.done / prog.total) * 100 : 0}%` }))),
+    h('div', { class: 'small muted' }, prog.total ? `${prog.done} / ${prog.total} topics learned` : `The ${r.level} lessons are coming soon`),
+    next.length > 0 && h('div', { style: 'margin-top:.75rem' },
+      h('div', { class: 'small muted', style: 'font-weight:700;margin-bottom:.35rem' }, 'Learn next'),
+      h('ul', { class: 'lesson-list', style: 'margin:0' }, next.map(t => topicRow(cur, p, t, C.isUnlocked(p, r.level))))),
+  ].filter(Boolean);
 }
 
 function render(root, cur, params) {

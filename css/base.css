@@ -157,6 +157,10 @@ a { color: var(--primary); }
 .nav a[data-route="reading"]    { --tint: #e0407b; }
 .nav a[data-route="calls"]      { --tint: #0d9488; }
 .nav a[data-route="dele"]       { --tint: #d97706; }
+.nav a[data-route="roadmap"]    { --tint: #9333ea; }
+/* Roadmap: a sidebar link on desktop, a top-bar icon on phones (the bottom bar is full). */
+@media (min-width: 900px) { .nav-narrow { display: none !important; } }
+@media (max-width: 899px) { .nav .nav-wide { display: none; } }
 
 .nav { display: flex; gap: .25rem; }
 .nav a {
