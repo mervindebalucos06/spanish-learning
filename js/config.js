@@ -14,3 +14,6 @@ export const DONATE_URL = 'https://ko-fi.com/hablemos';
 
 // Public contact address shown on the privacy page (privacy questions, account deletion).
 export const CONTACT_EMAIL = 'mervslawliet@gmail.com';
+
+// GCash QR picture for "Donate via GCash" (a path inside the site, e.g. 'images/gcash-qr.jpeg'). Empty hides it.
+export const GCASH_QR = 'images/gcash-qr.jpeg';
