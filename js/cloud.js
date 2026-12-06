@@ -335,3 +335,24 @@ export async function pushCount() {
   if (error) throw error;
   return data;
 }
+
+// ---- Paid access (supabase/payments.sql) ------------------------------------------
+
+async function rpc(name, args) {
+  const sb = await supabase();
+  const { data, error } = await sb.rpc(name, args);
+  if (error) throw error;
+  return data;
+}
+export const submitPayment = ({ reference, amount, sender }) => rpc('submit_payment', { p_reference: reference, p_amount: amount, p_sender: sender || '' });
+export const adminPayments = () => rpc('admin_payments').then(d => d || []);
+export const decidePayment = (id, approve, note = '') => rpc('decide_payment', { p_id: id, p_approve: approve, p_note: note || null });
+export const giftDays = (userId, days) => rpc('gift_days', { p_user: userId, p_days: days });
+
+export async function myPayments() {
+  const sb = await supabase();
+  const { data, error } = await sb.from('payments').select('id, created_at, reference, amount, status, note, days')
+    .eq('user_id', state.user.id).order('created_at', { ascending: false }).limit(50);
+  if (error) throw error;
+  return data || [];
+}

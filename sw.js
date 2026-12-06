@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = 'd6584aa853e7';
+const VERSION = 'a4f8cf5b1242';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -176,6 +176,7 @@ const FILES = [
     "./images/icons/icon-192.png",
     "./images/icons/icon-512.png",
     "./images/icons/icon-maskable-512.png",
+    "./js/access.js",
     "./js/app.js",
     "./js/cloud.js",
     "./js/config.js",
@@ -205,6 +206,7 @@ const FILES = [
     "./js/features/feedback.js",
     "./js/features/flashcards.js",
     "./js/features/mistakes.js",
+    "./js/features/pay.js",
     "./js/features/privacy.js",
     "./js/features/reading.js",
     "./js/features/roadmap.js",
@@ -215,6 +217,7 @@ const FILES = [
     "./js/features/videos.js",
     "./js/features/vocab.js",
     "./js/features/word.js",
+    "./js/lib/access.js",
     "./js/lib/answer-check.js",
     "./js/lib/conjugate.js",
     "./js/lib/content.js",
@@ -246,6 +249,7 @@ const FILES = [
     "./js/lib/word-of-day.js",
     "./js/store.js",
     "./js/ui/accent-bar.js",
+    "./js/ui/access-bar.js",
     "./js/ui/dom.js",
     "./js/ui/input-timer.js",
     "./js/ui/install.js",

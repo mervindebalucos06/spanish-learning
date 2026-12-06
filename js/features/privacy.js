@@ -1,7 +1,7 @@
 import { h } from '../ui/dom.js';
 import { CONTACT_EMAIL, DONATE_URL, GCASH_QR } from '../config.js';
 
-export const PRIVACY_UPDATED = '6 December 2026';
+export const PRIVACY_UPDATED = '7 December 2026';
 
 const section = (title, ...body) => h('section', { class: 'card stack privacy-section' }, h('h2', {}, title), ...body);
 const p = (...c) => h('p', {}, ...c);
@@ -22,7 +22,7 @@ export function mount(root) {
     h('div', { class: 'card privacy-summary' },
       h('h2', {}, 'In short'),
       list([
-        'You can use the whole site without an account. Your progress then stays in your browser.',
+        'You can try the whole site free for 7 days, with or without an account. After that, access costs a small GCash payment, and paying needs an account.',
         'If you sign in, we keep your name, email, profile photo and practice progress so you can use them on any device.',
         'No ads and no tracking cookies. We count page visits anonymously, without cookies. We never sell your information.',
         'You can delete your saved progress yourself, or ask us to delete your account.',
@@ -51,6 +51,13 @@ export function mount(root) {
         'If you are signed in, it is linked to your account (name and email) so you can see what happened to it; if not, your name and email are stored only if you type them.'),
       p('Only the site administrator reads suggestions. If an idea is built, the administrator writes a short public note about what was built; ',
         'your own words, name and email are never shown to other people. Ask ', contactLink(), ' to delete a suggestion.')),
+
+    section('Payments',
+      p('Hablalia is free for the first 7 days. If you are signed in, the trial is linked to your account; without an account, its start date is kept in your browser. ',
+        'After the trial, you can pay by GCash for a number of days of access. There are no automatic charges.'),
+      p('When you report a payment, we store the GCash reference number, the amount, the name you typed for your GCash account and the date, linked to your account, ',
+        'and the date your access ends. The administrator compares this with the payments received in GCash. We never see your GCash PIN or balance. ',
+        'GCash (G-Xchange, Inc.) handles the payment itself under its own privacy policy. Payment records are kept for as long as the law requires for business records.')),
 
     section('Reviews',
       p('If you write a review, we store your star rating, your words, the name you chose to show and the date (and your account, if you are signed in). ',
