@@ -110,7 +110,7 @@ self.addEventListener('fetch', event => {
 self.addEventListener('push', event => {
   let d = {};
   try { d = event.data ? event.data.json() : {}; } catch { d = { body: event.data ? event.data.text() : '' }; }
-  event.waitUntil(self.registration.showNotification(d.title || 'Hablemos', {
+  event.waitUntil(self.registration.showNotification(d.title || 'Hablario', {
     body: d.body || '',
     icon: 'images/icons/icon-192.png',
     badge: 'images/icons/icon-192.png',

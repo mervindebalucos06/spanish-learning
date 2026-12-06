@@ -70,7 +70,7 @@ async function save(sub, prefs) {
 // Asks for permission (must follow a tap), subscribes and saves. Returns '' or an error message.
 export async function turnOn(prefs = getPrefs()) {
   const s = support();
-  if (s === 'install-first') return 'On iPhone and iPad, first add Hablemos to your Home Screen (Share → Add to Home Screen), then open it from there.';
+  if (s === 'install-first') return 'On iPhone and iPad, first add Hablario to your Home Screen (Share → Add to Home Screen), then open it from there.';
   if (s === 'blocked') return 'Notifications are blocked for this site. Allow them in your browser’s site settings, then try again.';
   if (s !== 'ok') return 'This browser can’t show notifications.';
   try {
@@ -142,7 +142,7 @@ export function notificationsCard() {
     const s = support();
     const prefs = getPrefs();
     const head = [h('h2', { id: 'push-title' }, '🔔 Notifications'),
-      h('p', { class: 'muted small' }, 'A daily reminder to practise, a note when your suggestion is built, and news about Hablemos. On this device only.')];
+      h('p', { class: 'muted small' }, 'A daily reminder to practise, a note when your suggestion is built, and news about Hablario. On this device only.')];
     if (!on) {
       const btn = h('button', { type: 'button', class: 'btn primary' }, 'Turn on notifications');
       btn.addEventListener('click', async () => {
@@ -153,7 +153,7 @@ export function notificationsCard() {
         render();
       });
       card.replaceChildren(...head,
-        s === 'install-first' ? h('p', { class: 'small' }, 'On iPhone and iPad, notifications work once Hablemos is on your Home Screen: tap Share ', h('span', { 'aria-hidden': 'true' }, '⎋'), ' → “Add to Home Screen”, open Hablemos from there, and come back to this page.')
+        s === 'install-first' ? h('p', { class: 'small' }, 'On iPhone and iPad, notifications work once Hablario is on your Home Screen: tap Share ', h('span', { 'aria-hidden': 'true' }, '⎋'), ' → “Add to Home Screen”, open Hablario from there, and come back to this page.')
           : s === 'blocked' ? h('p', { class: 'small' }, 'Notifications are blocked for this site. Allow them in your browser’s site settings (the icon left of the address), then reload.')
           : s === 'unsupported' ? h('p', { class: 'small muted' }, 'This browser can’t show notifications.')
           : h('div', {}, btn),
@@ -177,7 +177,7 @@ export function notificationsCard() {
       h('div', { class: 'option-row' }, h('span', { class: 'option-label' }, 'Remind me at'), time),
       h('p', { class: 'muted small', style: 'margin:0' }, 'Skipped on days you’ve already practised.'),
       toggle('When my suggestion is built', 'built'),
-      toggle('News about Hablemos', 'news'),
+      toggle('News about Hablario', 'news'),
       h('div', {}, off),
       note);
   };
@@ -207,7 +207,7 @@ export function pushPrompt() {
     slot.replaceChildren(h('div', { class: 'card stack push-prompt', style: 'margin-top:1rem' },
       h('h2', {}, '🔔 Never lose your streak'),
       h('p', { class: 'muted', style: 'margin:0' }, s === 'install-first'
-        ? 'Add Hablemos to your Home Screen (Share → Add to Home Screen), open it from there, and you can get a daily reminder to practise.'
+        ? 'Add Hablario to your Home Screen (Share → Add to Home Screen), open it from there, and you can get a daily reminder to practise.'
         : 'Get one short reminder a day on this device, only on days you haven’t practised yet.'),
       h('div', { class: 'row wrap' }, s === 'ok' && btn, h('button', { type: 'button', class: 'btn', onclick: dismiss }, 'No thanks')),
       note));

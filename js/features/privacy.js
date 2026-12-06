@@ -17,7 +17,7 @@ export function mount(root) {
   root.append(
     h('div', { class: 'page-head' },
       h('h1', {}, 'Privacy'),
-      h('p', {}, `How Hablemos handles your information. Last updated ${PRIVACY_UPDATED}.`)),
+      h('p', {}, `How Hablario handles your information. Last updated ${PRIVACY_UPDATED}.`)),
 
     h('div', { class: 'card privacy-summary' },
       h('h2', {}, 'In short'),
@@ -84,7 +84,7 @@ export function mount(root) {
         [h('strong', {}, 'esm.sh'), ' delivers the sign-in code library to your browser.'],
         [h('strong', {}, 'YouTube'), ' plays the videos in the Videos feed, in its privacy-enhanced mode (youtube-nocookie.com). A video loads only when it is on your screen; YouTube then receives your IP address and may show ads, under Google’s privacy policy.'],
         [h('strong', {}, 'MyMemory'), ' translates what you type in the online translator. Don’t type personal details there; the offline dictionary sends nothing.'],
-        [h('strong', {}, 'Your browser’s speech services:'), ' audio uses voices on your device. Speaking practice uses your browser’s speech recognition, which in Chrome and Edge sends your voice to Google or Microsoft to turn it into text. Hablemos never stores recordings.'],
+        [h('strong', {}, 'Your browser’s speech services:'), ' audio uses voices on your device. Speaking practice uses your browser’s speech recognition, which in Chrome and Edge sends your voice to Google or Microsoft to turn it into text. Hablario never stores recordings.'],
         DONATE_URL && [h('strong', {}, 'Ko-fi'), ' handles donations. If you donate, we see only what Ko-fi shows us (such as your name and message, if you add them).'],
         GCASH_QR && [h('strong', {}, 'GCash'), ' handles GCash donations, which happen in your GCash app, not on this site. We see what GCash shows a receiver, such as your name and the amount.'],
       ].filter(Boolean))),
