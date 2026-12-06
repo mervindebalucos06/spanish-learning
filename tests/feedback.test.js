@@ -60,3 +60,72 @@ group('suggestions and analytics', () => {
     ok(/select id, reply, link, built_at from public\.feedback/.test(sql), 'public list shows only the admin note');
   });
 });
+
+import { checkReview, reviewStats, starText } from '../js/lib/feedback.js';
+import { keyBytes, pushSupport, timeLabel, pushState, isIosUA } from '../js/lib/push.js';
+import { PUSH_PUBLIC_KEY } from '../js/config.js';
+
+group('reviews and phone notifications', () => {
+  test('a review needs 1–5 stars and a few words', () => {
+    ok(checkReview({ rating: 0, body: 'Great site' }) !== '');
+    ok(checkReview({ rating: 6, body: 'Great site' }) !== '');
+    ok(checkReview({ rating: 5, body: 'ok' }) !== '');
+    eq(checkReview({ rating: 4, body: 'Great site' }), '');
+  });
+  test('the average rating and star text', () => {
+    eq(reviewStats([]), { count: 0, average: 0 });
+    eq(reviewStats([{ rating: 5 }, { rating: 4 }, { rating: 4 }]), { count: 3, average: 4.3 });
+    eq(starText(3), '★★★☆☆');
+    eq(starText(9), '★★★★★');
+  });
+  test('the reviews setup shows only approved reviews whose writer agreed', async () => {
+    if (!isNode) return;
+    const { readFile } = await import('node:fs/promises');
+    const sql = await readFile(new URL('../supabase/reviews.sql', import.meta.url), 'utf8');
+    ok(/where approved and consent/.test(sql));
+    ok(/with check \(approved = false/.test(sql), 'visitors must not approve their own review');
+    ok(!/grant select[^;]*to anon/.test(sql));
+  });
+  test('the push key is a valid P-256 public key', () => {
+    if (!PUSH_PUBLIC_KEY) return;
+    const bytes = keyBytes(PUSH_PUBLIC_KEY);
+    eq(bytes.length, 65);
+    eq(bytes[0], 4);
+  });
+  test('which devices can get notifications', () => {
+    const base = { hasPush: true, hasSW: true, hasNotification: true, permission: 'default', ios: false, standalone: false, secure: true };
+    eq(pushSupport(base), 'ok');
+    eq(pushSupport({ ...base, ios: true }), 'install-first');
+    eq(pushSupport({ ...base, ios: true, standalone: true }), 'ok');
+    eq(pushSupport({ ...base, permission: 'denied' }), 'blocked');
+    eq(pushSupport({ ...base, hasPush: false }), 'unsupported');
+    ok(isIosUA('Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)'));
+    ok(isIosUA('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)', true));
+    ok(!isIosUA('Mozilla/5.0 (Linux; Android 14)'));
+  });
+  test('reminder times and streak state', () => {
+    eq(timeLabel('07:00'), '7:00 am');
+    eq(timeLabel('12:00'), '12:00 pm');
+    eq(timeLabel('19:30'), '7:30 pm');
+    eq(timeLabel('00:15'), '12:15 am');
+    eq(pushState({ lastActive: '2026-12-05', streak: 4, due: -2 }), { p_last_active: '2026-12-05', p_streak: 4, p_due: 0 });
+    eq(pushState({}), { p_last_active: null, p_streak: 0, p_due: 0 });
+  });
+  test('the service worker shows notifications and opens only pages of the site', async () => {
+    if (!isNode) return;
+    const { readFile } = await import('node:fs/promises');
+    const sw = await readFile(new URL('../tools/sw-template.js', import.meta.url), 'utf8');
+    ok(sw.includes("addEventListener('push'") && sw.includes("addEventListener('notificationclick'"));
+    ok(sw.includes("d.url.startsWith('#/')"));
+  });
+  test('no private push key or cron secret is in the site', async () => {
+    if (!isNode) return;
+    const { readFile } = await import('node:fs/promises');
+    const { offlineFiles } = await import('../tools/build-offline.js');
+    for (const f of await offlineFiles()) {
+      if (!/\.(js|html)$/.test(f)) continue;
+      const src = await readFile(new URL('../' + f, import.meta.url), 'utf8');
+      ok(!/VAPID_PRIVATE_KEY\s*=|CRON_SECRET\s*=|service_role\s*[:=]\s*['"]ey/i.test(src), 'secret in ' + f);
+    }
+  });
+});

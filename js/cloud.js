@@ -283,3 +283,55 @@ export async function deleteFeedback(id) {
   const { error } = await sb.from('feedback').delete().eq('id', id);
   if (error) throw error;
 }
+
+// ---- Reviews (supabase/reviews.sql) ---------------------------------------------
+
+export async function sendReview({ rating, body, name = '', consent = false }) {
+  const sb = await supabase();
+  const row = { rating, body: body.trim(), consent, name: (name.trim() || 'Anonymous').slice(0, 40) };
+  if (state.user) row.user_id = state.user.id;
+  const { error } = await sb.from('reviews').insert(row);
+  if (error) throw error;
+}
+
+export async function publicReviews() {
+  const sb = await supabase();
+  const { data, error } = await sb.rpc('public_reviews');
+  if (error) throw error;
+  return data || [];
+}
+
+export async function listReviews() {
+  const sb = await supabase();
+  const { data, error } = await sb.from('reviews').select('*').order('created_at', { ascending: false }).limit(500);
+  if (error) throw error;
+  return data || [];
+}
+
+export async function updateReview(id, patch) {
+  const sb = await supabase();
+  const { error } = await sb.from('reviews').update(patch).eq('id', id);
+  if (error) throw error;
+}
+
+export async function deleteReview(id) {
+  const sb = await supabase();
+  const { error } = await sb.from('reviews').delete().eq('id', id);
+  if (error) throw error;
+}
+
+// ---- Phone notifications sent by admins (supabase/functions/send-push) ----------------
+
+export async function sendPush(body) {
+  const sb = await supabase();
+  const { data, error } = await sb.functions.invoke('send-push', { body });
+  if (error) throw error;
+  return data;
+}
+
+export async function pushCount() {
+  const sb = await supabase();
+  const { data, error } = await sb.rpc('push_count');
+  if (error) throw error;
+  return data;
+}

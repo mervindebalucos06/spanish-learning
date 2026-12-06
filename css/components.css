@@ -778,3 +778,12 @@ body.feed-open .site-footer { display: none; }
 .fb-banner { border: 2px solid var(--primary); }
 .fb-list .row input[type="text"] { flex: 1 1 10rem; width: auto; }
 .fb-form ~ .card { margin-top: 1rem; }
+.stars-input { display: flex; gap: .25rem; }
+.stars-input button { font-size: 2rem; line-height: 1; background: none; border: none; cursor: pointer; color: var(--border); padding: .1rem; }
+.stars-input button.on { color: #f59e0b; }
+.stars-input button:focus-visible { outline: 2px solid var(--primary); border-radius: 6px; }
+.review-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.review { padding: .75rem; border-radius: 12px; background: color-mix(in srgb, #f59e0b 8%, transparent); }
+.review-stars, .review-avg { color: #f59e0b; letter-spacing: .05em; }
+.review-avg strong, .review-avg .muted { letter-spacing: normal; color: var(--text); }
+.review-avg .muted { color: var(--muted); }
