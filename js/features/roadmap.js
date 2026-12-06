@@ -8,6 +8,7 @@ import { ROADMAP, SECTIONS, roadmapFor, topicsOf, levelProgress, topicStatus, to
 import { TENSES } from '../lib/conjugate.js';
 import { THEMES } from '../../data/themes.js';
 import { READINGS } from '../../data/readings.js';
+import { STORIES } from '../../data/stories.js';
 
 const href = level => `#/roadmap/${level.toLowerCase()}`;
 
@@ -133,5 +134,6 @@ function practiceCard(r, level) {
       h('a', { class: 'btn', href: `#/dele/${r.level}` }, `DELE ${r.level} practice`)),
     links('Verb tenses', tenses.map(t => h('a', { class: 'btn small', href: '#/verbs' }, t.name))),
     links('Vocabulary themes', themes.map(t => h('a', { class: 'btn small', href: `#/vocab/${t.id}` }, `${t.icon} ${t.name}`))),
+    links('Stories to read and listen to', STORIES.filter(x => x.level === r.level).map(x => h('a', { class: 'btn small', href: `#/stories/${x.id}`, lang: 'es' }, `${x.pic} ${x.title}`))),
     links('Reading', readings.map(x => h('a', { class: 'btn small', href: `#/reading/${x.id}`, lang: 'es' }, x.title))));
 }

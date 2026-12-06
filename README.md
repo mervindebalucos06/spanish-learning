@@ -30,6 +30,16 @@ Everything you do is saved in your browser's `localStorage`.
   player, credited and linked to YouTube) with the site's own clips: a word with audio, a grammar or culture tip
   (`data/clips.js`) and quick "what does it mean?" quizzes whose wrong answers go to My mistakes. Only the slide on
   screen has a player. Filters: All / Videos / Words & tips. Offline it shows only the site's own clips.
+- **Stories** (`#/stories`, in the menu; a ❝ icon in the top bar on phones): comprehensible input. 26 graded stories
+  (`data/stories-a.js`, `data/stories-b.js`), A1 to C2, each with an English line for every sentence. Tap a word for its
+  meaning (story word list `data/story-words.js`, then the site dictionary) and the sentence in English; play reads it
+  aloud with the sentence highlighted (slow or normal); "English" shows the translations; a 3-question "¿Lo entendiste?".
+  **Listen mode** (`#/stories/<id>/listen`) blurs the text and plays one story after another. **Just right for you**
+  picks unread stories at your course level plus one a level up (`js/lib/stories.js`). Course lessons (Text step and the
+  quiz result) link to a story that uses their words; the roadmap lists each level's stories.
+- **Input time** (`js/lib/input.js`, card on Progress and Stories): minutes of Spanish read (Stories, Reading), heard
+  (story audio) and watched (Videos), counted only while the page is visible and in use (`js/ui/input-timer.js`).
+  A daily goal (5–60 min), days in a row, total hours and milestones (1, 5, 10, 25, 50, 100… hours).
 - **Word of the Day** (`#/word`, with a card on Progress): one of 62 words a day (verbs, nouns, adjectives and
   expressions, A1–B1), the same for everyone and in a fixed order (`data/word-of-day.js`). Each word shows its meaning, syllables and stress,
   audio, forms (gender and plural, or the four adjective forms), three examples with English, common phrases,

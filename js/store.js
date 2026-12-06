@@ -5,6 +5,7 @@ import { createCard } from './lib/leitner.js';
 import { today } from './lib/dates.js';
 import { normalizeProgress } from './lib/course.js';
 import { recordResult } from './lib/mistakes.js';
+import { addSeconds } from './lib/input.js';
 import { recordCardReview, recordVerb, recordEvent, recordRoleplay, recordListen, recordSpell, recordSpeak } from './lib/stats.js';
 import { STARTER_DECK } from '../data/starter-deck.js';
 import { CALLCENTER_DECK } from '../data/callcenter-deck.js';
@@ -24,6 +25,8 @@ const DEFAULT_SETTINGS = {
   fcDeck: 'all',      // flashcard deck filter: all | general | callcenter
   deleLevel: 'A2',    // DELE target level
   voiceURI: '',       // chosen Spanish voice ('' = automatic, Latin American first)
+  inputGoal: 15,      // daily minutes of Spanish read, heard or watched (Stories, Reading, Videos)
+  storyRate: 'normal', // story audio speed: slow | normal
 };
 
 export function getSettings() {
@@ -204,4 +207,17 @@ export function removeMistake(key) {
 
 export function clearMistakes() {
   save('mistakes', []);
+}
+
+// ---- Input time (see js/lib/input.js) ---------------------------------------------
+
+export function getInput() {
+  return load('input', {});
+}
+
+export function logInput(kind, seconds) {
+  const before = getInput();
+  const after = addSeconds(before, today(), kind, seconds);
+  if (after !== before) save('input', after);
+  return after;
 }

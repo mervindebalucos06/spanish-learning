@@ -8,6 +8,7 @@ import { speak, stopSpeaking } from '../ui/speech.js';
 import { buildFeed, embedUrl, watchUrl, FILTERS } from '../lib/feed.js';
 import { VIDEO_TOPICS } from '../../data/videos.js';
 import { fromTheme } from '../lib/mistakes.js';
+import { inputTimer } from '../ui/input-timer.js';
 
 export function mount(root, params) {
   const filter = FILTERS.some(f => f[0] === params[0]) ? params[0] : 'all';
@@ -67,6 +68,9 @@ export function mount(root, params) {
     if (e.key === 'ArrowUp' || e.key === 'PageUp') { e.preventDefault(); go(-1); }
   };
   document.addEventListener('keydown', onKey);
+  // Time in the feed counts as watching; a looping video with no swipes for 4 minutes stops counting.
+  const timer = inputTimer('watch', { idle: 240 });
+  timer.start();
   document.body.classList.add('feed-open');
   feed.focus({ preventScroll: true });
 
@@ -76,6 +80,7 @@ export function mount(root, params) {
     stopSpeaking();
     document.removeEventListener('keydown', onKey);
     document.body.classList.remove('feed-open');
+    timer.pause();
   };
 }
 
