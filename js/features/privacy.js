@@ -1,7 +1,7 @@
 import { h } from '../ui/dom.js';
 import { CONTACT_EMAIL, DONATE_URL, GCASH_QR } from '../config.js';
 
-export const PRIVACY_UPDATED = '5 December 2026';
+export const PRIVACY_UPDATED = '6 December 2026';
 
 const section = (title, ...body) => h('section', { class: 'card stack privacy-section' }, h('h2', {}, title), ...body);
 const p = (...c) => h('p', {}, ...c);
@@ -24,7 +24,7 @@ export function mount(root) {
       list([
         'You can use the whole site without an account. Your progress then stays in your browser.',
         'If you sign in, we keep your name, email, profile photo and practice progress so you can use them on any device.',
-        'No ads, no analytics, no tracking cookies. We never sell your information.',
+        'No ads and no tracking cookies. We count page visits anonymously, without cookies. We never sell your information.',
         'You can delete your saved progress yourself, or ask us to delete your account.',
       ])),
 
@@ -46,6 +46,16 @@ export function mount(root) {
         'the site administrator can see the name, email and progress summary of everyone who signs in. ',
         'A small sign-in token is kept in your browser so you stay signed in.')),
 
+    section('Suggestions you send',
+      p('When you use “Suggest a feature”, we store your message, the kind of message, the page you came from and the date. ',
+        'If you are signed in, it is linked to your account (name and email) so you can see what happened to it; if not, your name and email are stored only if you type them.'),
+      p('Only the site administrator reads suggestions. If an idea is built, the administrator writes a short public note about what was built; ',
+        'your own words, name and email are never shown to other people. Ask ', contactLink(), ' to delete a suggestion.')),
+
+    section('Visit counts',
+      p('We use Vercel Web Analytics to count visits: which pages are opened, which website or app sent you here, and your country, browser, device type and operating system. ',
+        'It uses no cookies and does not identify you or follow you to other websites. Your IP address is used only to make a temporary code (reset every day) that stops one visit being counted twice; it is not stored.')),
+
     section('Deleting your data',
       list([
         'Account page → “Delete my saved progress” removes your progress from your account at once.',
@@ -56,7 +66,7 @@ export function mount(root) {
     section('Other services the site uses',
       p('Some features rely on other companies. They receive only what is needed for the feature, under their own privacy policies:'),
       list([
-        [h('strong', {}, 'Vercel'), ' hosts the site. Like any web host, it records technical logs such as your IP address and browser type.'],
+        [h('strong', {}, 'Vercel'), ' hosts the site and counts visits (see “Visit counts” above). Like any web host, it records technical logs such as your IP address and browser type.'],
         [h('strong', {}, 'Google Fonts'), ' supplies the site’s typeface, so Google receives your IP address when it loads.'],
         [h('strong', {}, 'Google and Supabase'), ' handle signing in.'],
         [h('strong', {}, 'esm.sh'), ' delivers the sign-in code library to your browser.'],

@@ -40,6 +40,12 @@ Everything you do is saved in your browser's `localStorage`.
 - **Input time** (`js/lib/input.js`, card on Progress and Stories): minutes of Spanish read (Stories, Reading), heard
   (story audio) and watched (Videos), counted only while the page is visible and in use (`js/ui/input-timer.js`).
   A daily goal (5–60 min), days in a row, total hours and milestones (1, 5, 10, 25, 50, 100… hours).
+- **Suggest a feature** (`#/feedback`, in the menu, the footer and a card on Progress): anyone can send an idea,
+  a problem or other feedback (stored in the `feedback` table, `supabase/feedback.sql`). Admins manage them on the
+  same page; marking one **Built** with a short note adds it to the public “You asked, I built it” list, and the
+  learner who asked (if signed in) sees “You asked, I built it!” on Progress. Without the table it offers email.
+- **Visit counts**: Vercel Web Analytics (cookieless). Pages live after the `#`, so `js/app.js` reports each one
+  with `va('pageview')`; turn it on in Vercel → project → Analytics → Enable.
 - **Word of the Day** (`#/word`, with a card on Progress): one of 62 words a day (verbs, nouns, adjectives and
   expressions, A1–B1), the same for everyone and in a fixed order (`data/word-of-day.js`). Each word shows its meaning, syllables and stress,
   audio, forms (gender and plural, or the four adjective forms), three examples with English, common phrases,
@@ -145,6 +151,7 @@ Setup: create a Supabase project, run `supabase/setup.sql` in its SQL editor, tu
 (Authentication → Sign In / Providers) with a Google Cloud OAuth client, add the site's URL under
 Authentication → URL Configuration, and put the project URL and anon key in `js/config.js`.
 Sign in once, then add yourself as admin with the `insert into public.admins …` line at the end of `setup.sql`.
+Then run `supabase/feedback.sql` for feature suggestions.
 
 ## Deploy
 

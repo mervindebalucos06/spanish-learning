@@ -53,6 +53,7 @@ export function renderFooter(el) {
   if (!el) return;
   const dot = () => h('span', { 'aria-hidden': 'true' }, '·');
   el.replaceChildren(
+    h('a', { href: '#/feedback' }, '💬 Suggest a feature'), dot(),
     h('a', { href: '#/privacy' }, 'Privacy'),
     kofiEnabled() && dot(), supportLink({ cls: 'support-link' }),
     gcashEnabled() && dot(), gcashButton({ cls: 'support-link link-btn', label: 'GCash' }));

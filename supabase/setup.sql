@@ -66,3 +66,5 @@ grant execute on function public.is_admin() to authenticated;
 --   insert into public.admins (user_id)
 --   select id from auth.users where email = 'your.address@gmail.com';
 -- ---------------------------------------------------------------------------
+
+-- Feature suggestions: see supabase/feedback.sql (run it after this file).

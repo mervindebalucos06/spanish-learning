@@ -235,3 +235,51 @@ export async function listLearners() {
   if (error) throw error;
   return data;
 }
+
+// ---- Feature suggestions (supabase/feedback.sql) ------------------------------
+
+export async function sendFeedback({ kind, message, name = '', email = '', page = '' }) {
+  const sb = await supabase();
+  const row = { kind, message: message.trim(), page: page.slice(0, 200) };
+  if (state.user) {
+    row.user_id = state.user.id;
+    row.name = (state.user.name || '').slice(0, 80);
+    row.email = (state.user.email || '').slice(0, 200);
+  } else {
+    if (name.trim()) row.name = name.trim().slice(0, 80);
+    if (email.trim()) row.email = email.trim().slice(0, 200);
+  }
+  const { error } = await sb.from('feedback').insert(row);
+  if (error) throw error;
+}
+
+// Public list of built features (only the admin's own description of each).
+export async function builtFeatures() {
+  const sb = await supabase();
+  const { data, error } = await sb.rpc('built_features');
+  if (error) throw error;
+  return data || [];
+}
+
+// The signed-in learner's own suggestions; for admins, everyone's.
+export async function listFeedback({ all = false } = {}) {
+  if (!state.user) return [];
+  const sb = await supabase();
+  let q = sb.from('feedback').select('*').order('created_at', { ascending: false }).limit(500);
+  if (!all) q = q.eq('user_id', state.user.id);
+  const { data, error } = await q;
+  if (error) throw error;
+  return data || [];
+}
+
+export async function updateFeedback(id, patch) {
+  const sb = await supabase();
+  const { error } = await sb.from('feedback').update(patch).eq('id', id);
+  if (error) throw error;
+}
+
+export async function deleteFeedback(id) {
+  const sb = await supabase();
+  const { error } = await sb.from('feedback').delete().eq('id', id);
+  if (error) throw error;
+}

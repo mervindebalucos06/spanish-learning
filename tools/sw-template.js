@@ -97,7 +97,7 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin === self.location.origin) {
-    if (url.pathname.endsWith('/sw.js')) return;
+    if (url.pathname.endsWith('/sw.js') || url.pathname.startsWith('/_vercel/')) return; // analytics: always live
     event.respondWith(siteFile(request, event));
   } else if (RUNTIME_HOSTS.includes(url.hostname)) {
     event.respondWith(runtimeFile(request, event));
