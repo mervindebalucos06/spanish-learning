@@ -811,3 +811,4 @@ body.feed-open .site-footer { display: none; }
 .chip.pay-approved { background: color-mix(in srgb, #16a34a 15%, transparent); color: #16a34a; }
 .chip.pay-rejected { background: var(--bad-soft); color: var(--bad); }
 .pay-card ~ .card, .plan-card ~ .card { margin-top: 1rem; }
+.free-card + .card { margin-top: 1rem; }

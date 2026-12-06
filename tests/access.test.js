@@ -22,6 +22,12 @@ group('paid access', () => {
   test('only an ended trial locks pages, and never the pages needed to pay', () => {
     ok(isLocked('expired', 'flashcards'));
     ok(isLocked('expired', ''));
+    ok(!isLocked('expired', 'word'), 'Word of the Day stays free');
+    ok(!isLocked('expired', 'course', []), 'course overview stays free');
+    ok(!isLocked('expired', 'course', ['a1']), 'A1 stays free');
+    ok(!isLocked('expired', 'course', ['a1', 'a1-u01-l1', 'quiz']), 'A1 lessons stay free');
+    ok(isLocked('expired', 'course', ['a2']), 'A2 needs payment');
+    ok(isLocked('expired', 'course', ['b1', 'b1-u01-l1']), 'B1 lessons need payment');
     for (const r of ['pay', 'account', 'privacy', 'feedback', 'settings']) ok(!isLocked('expired', r), r);
     for (const s of ['trial', 'paid', 'pending', 'admin', 'unknown', 'off']) ok(!isLocked(s, 'flashcards'), s);
     ok(FREE_ROUTES.includes('pay'));

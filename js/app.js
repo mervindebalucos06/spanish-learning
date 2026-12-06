@@ -60,7 +60,7 @@ async function render() {
 
   renderAccessBar(document.getElementById('access-bar'));
   // After the free trial (and without a payment), most pages show the payment page instead.
-  const lockedOut = isLocked(name);
+  const lockedOut = isLocked(name, params);
   const loader = lockedOut ? ROUTES.pay : ROUTES[name];
   if (lockedOut) params = ['locked', name];
   if (!loader) {

@@ -2,8 +2,16 @@
 
 const DAY = 86_400_000;
 
-// Pages that stay open when the trial or payment has run out.
-export const FREE_ROUTES = ['pay', 'account', 'privacy', 'feedback', 'settings', 'admin'];
+// Pages that stay open when the trial or payment has run out. The A1 part of the course
+// (and the course overview) stays free too: see isFreePage.
+export const FREE_ROUTES = ['pay', 'account', 'privacy', 'feedback', 'settings', 'admin', 'word'];
+export const FREE_LEVEL = 'A1';
+
+export function isFreePage(route, params = []) {
+  if (FREE_ROUTES.includes(route)) return true;
+  if (route === 'course') return !params[0] || String(params[0]).toUpperCase() === FREE_LEVEL;
+  return false;
+}
 
 // { status: 'admin' | 'paid' | 'pending' | 'trial' | 'expired', until: ms | null, daysLeft }
 export function accessStatus({ now, trialEnd, paidUntil, pendingSince, admin } = {}) {
@@ -18,7 +26,7 @@ export function accessStatus({ now, trialEnd, paidUntil, pendingSince, admin } =
   return { status: 'expired', until: null, daysLeft: 0 };
 }
 
-export const isLocked = (status, route) => status === 'expired' && !FREE_ROUTES.includes(route);
+export const isLocked = (status, route, params = []) => status === 'expired' && !isFreePage(route, params);
 
 // GCash reference numbers are digits (13 on most receipts), sometimes shown with spaces.
 export const cleanReference = s => String(s || '').replace(/\D/g, '');

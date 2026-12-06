@@ -28,6 +28,7 @@ export function mount(root, params = []) {
     }
     root.replaceChildren(...[
       head(a),
+      a.status === 'expired' && freeCard(),
       a.status !== 'admin' && planCard(a, s),
       a.status !== 'admin' && (s.user ? cachedPayCard(s) : signInCard()),
       s.user && a.status !== 'admin' && mineCard(),
@@ -41,7 +42,7 @@ export function mount(root, params = []) {
       : a.status === 'paid' ? 'Your Hablalia access'
       : 'Keep learning with Hablalia';
     const sub = a.status === 'admin' ? 'Check each payment in your GCash app, then approve it.'
-      : a.status === 'expired' ? (lockedFrom != null ? 'To open this page and everything else, continue for just ₱' + PRICE_PHP + ' a month.' : `Continue for just ₱${PRICE_PHP} a month. Your progress is saved and waiting for you.`)
+      : a.status === 'expired' ? (lockedFrom != null ? 'To open this page and the rest of Hablalia, continue for just ₱' + PRICE_PHP + ' a month.' : `Continue for just ₱${PRICE_PHP} a month. Your progress is saved and waiting for you.`)
       : a.status === 'trial' ? `You have ${daysText(a.daysLeft)} left in your free ${TRIAL_DAYS}-day trial. Pay any time: your ${PAID_DAYS} days start when the trial ends.`
       : a.status === 'paid' ? `You have full access until ${fmtDay(a.until)}. Paying again adds ${PAID_DAYS} more days.`
       : a.status === 'pending' ? 'Your payment is being checked. You can keep learning meanwhile.'
@@ -49,10 +50,16 @@ export function mount(root, params = []) {
     return h('div', { class: 'page-head' }, h('h1', {}, title), sub && h('p', {}, sub));
   };
 
+  const freeCard = () => h('div', { class: 'card stack free-card' },
+    h('h2', {}, 'Still free for you'),
+    h('div', { class: 'row wrap' },
+      h('a', { class: 'btn', href: '#/course/a1' }, '✦ A1 lessons'),
+      h('a', { class: 'btn', href: '#/word' }, '☀ Word of the Day')));
+
   const planCard = a => h('div', { class: 'card plan-card' },
     h('div', { class: 'plan-price' }, h('b', {}, `₱${PRICE_PHP}`), h('span', {}, ` for ${PAID_DAYS} days`)),
     h('ul', { class: 'plan-list' },
-      h('li', {}, 'The full course, A1 → C2'),
+      h('li', {}, 'The full course, A2 → C2 (A1 is always free)'),
       h('li', {}, 'Stories with audio, videos, flashcards and verb drills'),
       h('li', {}, 'Calls, reading and DELE exam practice'),
       h('li', {}, 'Your progress saved on all your devices')),
