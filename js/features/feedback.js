@@ -31,7 +31,7 @@ export function mount(root, params = []) {
     root.replaceChildren(...[
       h('div', { class: 'page-head' },
         h('h1', {}, 'Suggest a feature'),
-        h('p', {}, 'What would make Hablemos better for you? Every message is read. You can also write a review.')),
+        h('p', {}, 'What would make Hablario better for you? Every message is read. You can also write a review.')),
       formEl,
       builtCard(),
       reviewsCard(),
@@ -118,7 +118,7 @@ export function mount(root, params = []) {
       class: n <= rating ? 'on' : '', onclick: () => { rating = n; drawStars(); },
     }, '★')));
     drawStars();
-    const body = h('textarea', { maxlength: 1000, rows: 4, placeholder: 'What do you like about Hablemos? What helped you most?', 'aria-label': 'Your review' });
+    const body = h('textarea', { maxlength: 1000, rows: 4, placeholder: 'What do you like about Hablario? What helped you most?', 'aria-label': 'Your review' });
     const name = h('input', { type: 'text', maxlength: 40, autocomplete: 'given-name', 'data-accents': 'off', placeholder: 'e.g. Ana from Manila' });
     if (s.user) name.value = (s.user.name || '').split(' ')[0];
     const consent = h('input', { type: 'checkbox', checked: true });
@@ -149,11 +149,11 @@ export function mount(root, params = []) {
       h('button', { type: 'button', class: 'btn', onclick: redrawForm }, 'Done'));
     const box = h('form', { class: 'card stack fb-form', onsubmit: onSubmit },
       h('div', { class: 'row wrap' }, kindPicker()),
-      h('div', { class: 'field' }, h('span', { class: 'muted small' }, 'How would you rate Hablemos?'), stars),
+      h('div', { class: 'field' }, h('span', { class: 'muted small' }, 'How would you rate Hablario?'), stars),
       body,
       h('label', { class: 'field' }, h('span', {}, 'Name to show with your review'), name),
       h('label', { class: 'row', style: 'gap:.5rem;align-items:flex-start' }, consent,
-        h('span', { class: 'small' }, 'Hablemos may show this review, with the name above, on the site.')),
+        h('span', { class: 'small' }, 'Hablario may show this review, with the name above, on the site.')),
       trap,
       h('div', { class: 'row wrap' }, send),
       note);
@@ -234,7 +234,7 @@ export function mount(root, params = []) {
     });
     return h('div', { class: 'card stack' },
       h('h2', {}, '🔔 Send news to phones (admin)'),
-      h('p', { class: 'muted small' }, 'Goes to every device that turned on notifications with “News about Hablemos”. Use it rarely, for things people will be glad to hear.'),
+      h('p', { class: 'muted small' }, 'Goes to every device that turned on notifications with “News about Hablario”. Use it rarely, for things people will be glad to hear.'),
       title, text, h('div', { class: 'row wrap' }, link, send), msg);
   };
 
@@ -409,7 +409,7 @@ export function suggestCard() {
       safeLink(b.link) && h('a', { href: safeLink(b.link) }, 'Try it →')));
   }, () => {});
   return h('div', { class: 'card stack', style: 'margin-top:1rem' },
-    h('h2', {}, '💬 Got an idea for Hablemos?'),
+    h('h2', {}, '💬 Got an idea for Hablario?'),
     h('p', { class: 'muted' }, 'Tell me what you’d like to see: a topic, a feature, or something that isn’t working. Enjoying it? A review helps other learners find it.'),
     latest,
     h('div', { class: 'row wrap' },

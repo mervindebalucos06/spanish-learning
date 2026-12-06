@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = '9812236f7c37';
+const VERSION = '5047498e5a1f';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -355,7 +355,7 @@ self.addEventListener('fetch', event => {
 self.addEventListener('push', event => {
   let d = {};
   try { d = event.data ? event.data.json() : {}; } catch { d = { body: event.data ? event.data.text() : '' }; }
-  event.waitUntil(self.registration.showNotification(d.title || 'Hablemos', {
+  event.waitUntil(self.registration.showNotification(d.title || 'Hablario', {
     body: d.body || '',
     icon: 'images/icons/icon-192.png',
     badge: 'images/icons/icon-192.png',

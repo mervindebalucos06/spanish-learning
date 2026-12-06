@@ -104,7 +104,7 @@ export function mount(root) {
 
   function download() {
     const blob = new Blob([exportAll()], { type: 'application/json' });
-    const a = h('a', { href: URL.createObjectURL(blob), download: `hablemos-backup-${today()}.json` });
+    const a = h('a', { href: URL.createObjectURL(blob), download: `hablario-backup-${today()}.json` });
     document.body.append(a);
     a.click();
     a.remove();

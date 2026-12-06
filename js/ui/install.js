@@ -21,7 +21,7 @@ export function installCard() {
   const draw = () => {
     const head = h('h2', { id: 'install-title' }, '📲 Install the app');
     const about = h('p', { class: 'muted small', style: 'margin:0' },
-      'Put Hablemos on your home screen or desktop. It opens full-screen like a normal app, works offline, and keeps all your progress.');
+      'Put Hablario on your home screen or desktop. It opens full-screen like a normal app, works offline, and keeps all your progress.');
     let action;
     if (isInstalled()) {
       action = h('p', { class: 'small', style: 'margin:0' }, '✓ You are using the installed app.');
@@ -35,7 +35,7 @@ export function installCard() {
           await e.userChoice.catch(() => null);
           draw();
         },
-      }, 'Install Hablemos'));
+      }, 'Install Hablario'));
     } else if (isIOS()) {
       action = h('ol', { class: 'small', style: 'margin:0;padding-left:1.2rem' },
         h('li', {}, 'Open this site in Safari.'),
@@ -44,7 +44,7 @@ export function installCard() {
     } else {
       action = h('ol', { class: 'small', style: 'margin:0;padding-left:1.2rem' },
         h('li', {}, 'Android (Chrome): tap the ⋮ menu at the top right, then “Install app” or “Add to Home screen”.'),
-        h('li', {}, 'Computer (Chrome or Edge): click the install icon at the right end of the address bar, or ⋮ menu → “Install Hablemos”.'));
+        h('li', {}, 'Computer (Chrome or Edge): click the install icon at the right end of the address bar, or ⋮ menu → “Install Hablario”.'));
     }
     card.replaceChildren(head, about, action);
   };
@@ -57,7 +57,7 @@ export function installCard() {
 export function installBanner() {
   const box = h('div');
   const draw = () => box.replaceChildren(...(deferred && !isInstalled() ? [h('div', { class: 'card row spread', style: 'margin-top:1rem' },
-    h('div', {}, h('strong', {}, '📲 Install Hablemos'), h('div', { class: 'small muted' }, 'Open it from your home screen like an app. Works offline.')),
+    h('div', {}, h('strong', {}, '📲 Install Hablario'), h('div', { class: 'small muted' }, 'Open it from your home screen like an app. Works offline.')),
     h('button', { class: 'btn primary', type: 'button', onclick: async () => { const e = deferred; deferred = null; e.prompt(); await e.userChoice.catch(() => null); notify(); } }, 'Install'))] : []));
   draw();
   watch(box, draw);

@@ -1,4 +1,4 @@
-# Hablemos curriculum: A1 → C2
+# Hablario curriculum: A1 → C2
 
 A structured course that follows the CEFR levels, using the *Plan Curricular del Instituto Cervantes* (PCIC) as the reference for what each level covers. All lesson content is original.
 
