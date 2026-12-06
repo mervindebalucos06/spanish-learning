@@ -69,3 +69,4 @@ grant execute on function public.is_admin() to authenticated;
 
 -- Feature suggestions: see supabase/feedback.sql (run it after this file).
 -- Reviews: supabase/reviews.sql. Phone notifications: supabase/push.sql and supabase/functions/send-push.
+-- Paid access (trial + GCash): supabase/payments.sql.

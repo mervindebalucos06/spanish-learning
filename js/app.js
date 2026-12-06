@@ -9,6 +9,8 @@ import { renderFooter } from './ui/support.js';
 import { initInstall } from './ui/install.js';
 import { pageFor } from './lib/feedback.js';
 import { initPush } from './ui/push.js';
+import { initAccess, isLocked } from './access.js';
+import { renderAccessBar } from './ui/access-bar.js';
 
 // Each feature module exports mount(container, params) and may return a cleanup function.
 const ROUTES = {
@@ -31,6 +33,7 @@ const ROUTES = {
   settings: () => import('./features/settings.js'),
   account: () => import('./features/account.js'),
   admin: () => import('./features/admin.js'),
+  pay: () => import('./features/pay.js'),
 };
 
 const app = document.getElementById('app');
@@ -44,7 +47,7 @@ function parseHash() {
 
 async function render() {
   const id = ++renderId;
-  const { name, params } = parseHash();
+  let { name, params } = parseHash();
   trackPage(name, params);
   if (typeof cleanup === 'function') cleanup();
   cleanup = null;
@@ -55,7 +58,11 @@ async function render() {
     if (active) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
 
-  const loader = ROUTES[name];
+  renderAccessBar(document.getElementById('access-bar'));
+  // After the free trial (and without a payment), most pages show the payment page instead.
+  const lockedOut = isLocked(name);
+  const loader = lockedOut ? ROUTES.pay : ROUTES[name];
+  if (lockedOut) params = ['locked', name];
   if (!loader) {
     app.replaceChildren(h('div', { class: 'empty card' }, h('h2', {}, 'Página no encontrada'), h('a', { href: '#/' }, 'Go home')));
     return;
@@ -104,6 +111,14 @@ setPreferredVoice(getSettings().voiceURI);
 window.addEventListener('hashchange', render);
 window.addEventListener('cloud-change', updateAccountButton);
 updateAccountButton();
+let lastStatus = false; // 'unknown' counts as unlocked
+window.addEventListener('access-change', e => {
+  renderAccessBar(document.getElementById('access-bar'));
+  const locked = e.detail.status === 'expired';
+  if (locked !== lastStatus) render(); // just locked or unlocked
+  lastStatus = locked;
+});
+initAccess();
 initCloud();
 renderFooter(document.getElementById('site-footer'));
 render();

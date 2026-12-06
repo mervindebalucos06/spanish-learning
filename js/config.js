@@ -21,3 +21,9 @@ export const GCASH_QR = 'images/gcash-qr.jpeg';
 // Phone notifications: the public half of the VAPID key pair (the private half is a secret
 // of the send-push Edge Function in Supabase, never in this repo). Empty hides notifications.
 export const PUSH_PUBLIC_KEY = 'BDLeZ7c9lCaZICqZcjUXO1BwiDpKJPCUHOAwgjVPfIqvTYRwXtyC-rzJ_QJf10I2vdzTnQajNcBdBKXIHSFFG9s';
+
+// Paid access (supabase/payments.sql): a free trial, then a GCash payment for a number of days.
+// Set PRICE_PHP to 0 to make the whole site free again. TRIAL_DAYS must match payments.sql.
+export const PRICE_PHP = 99;
+export const PAID_DAYS = 30;
+export const TRIAL_DAYS = 7;

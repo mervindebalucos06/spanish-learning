@@ -45,7 +45,7 @@ export function supportCard() {
     h('div', {},
       h('h2', {}, 'Enjoying Hablalia?'),
       h('p', { class: 'muted small', style: 'margin:0' },
-        'Hablalia is free, with no ads. If it helps you, you can support it with a small donation. It keeps the site running and helps add new lessons.')),
+        'Hablalia has no ads. If it helps you, you can also support it with a small donation. It keeps the site running and helps add new lessons.')),
     h('div', { class: 'row' }, supportLink({ cls: 'btn primary' }), gcashButton()));
 }
 

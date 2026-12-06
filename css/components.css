@@ -787,3 +787,27 @@ body.feed-open .site-footer { display: none; }
 .review-stars, .review-avg { color: #f59e0b; letter-spacing: .05em; }
 .review-avg strong, .review-avg .muted { letter-spacing: normal; color: var(--text); }
 .review-avg .muted { color: var(--muted); }
+
+/* ---- Paid access ---------------------------------------------------------------- */
+.access-bar { padding: .5rem 1rem; font-size: .9rem; font-weight: 600; }
+.access-bar[hidden] { display: none; }
+.access-bar-inner { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .4rem 1rem; text-align: center; }
+.access-bar.trial { background: var(--primary-soft); color: var(--primary); }
+.access-bar.info { background: color-mix(in srgb, #0891b2 14%, transparent); color: var(--text); }
+.access-bar.ended { background: var(--bad-soft); color: var(--bad); }
+.access-bar-btn { padding: .25rem .75rem; border-radius: 999px; background: var(--primary); color: #fff !important; text-decoration: none; white-space: nowrap; }
+.plan-card { display: grid; gap: .6rem; }
+.plan-price b { font-size: 2.2rem; font-weight: 900; }
+.plan-price span { color: var(--muted); }
+.plan-list { margin: 0; padding-left: 1.2rem; display: grid; gap: .25rem; }
+.plan-list li::marker { content: '✓  '; color: var(--good, #16a34a); }
+.pay-grid { display: grid; grid-template-columns: minmax(0, 240px) 1fr; gap: 1.25rem; align-items: start; }
+@media (max-width: 600px) { .pay-grid { grid-template-columns: 1fr; } }
+.pay-qr { display: grid; gap: .5rem; justify-items: center; }
+.pay-qr .gcash-qr { width: 100%; max-width: 240px; border-radius: 12px; background: #fff; }
+.pay-steps { margin: 0; padding-left: 1.2rem; display: grid; gap: .45rem; }
+.pay-hr { border: none; border-top: 1px solid var(--border); margin: .25rem 0; }
+.pay-ref { font-variant-numeric: tabular-nums; }
+.chip.pay-approved { background: color-mix(in srgb, #16a34a 15%, transparent); color: #16a34a; }
+.chip.pay-rejected { background: var(--bad-soft); color: var(--bad); }
+.pay-card ~ .card, .plan-card ~ .card { margin-top: 1rem; }
