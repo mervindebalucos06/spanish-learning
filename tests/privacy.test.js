@@ -1,13 +1,9 @@
 import { group, test, eq, ok } from './harness.js';
-import { donationsEnabled } from '../js/ui/support.js';
-import { DONATE_URL, CONTACT_EMAIL, GCASH_QR } from '../js/config.js';
+import { CONTACT_EMAIL, GCASH_QR } from '../js/config.js';
 
 const isNode = typeof process !== 'undefined' && !!process.versions?.node;
 
 group('privacy and support', () => {
-  test('donation buttons only appear once a Ko-fi link or GCash QR is set', () => {
-    eq(donationsEnabled(), /^https:\/\//.test(DONATE_URL) || !!GCASH_QR);
-  });
   test('the GCash QR picture exists and is saved for offline use', async () => {
     if (!isNode || !GCASH_QR) return;
     const { access } = await import('node:fs/promises');

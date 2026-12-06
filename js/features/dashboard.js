@@ -1,5 +1,4 @@
 import { h } from '../ui/dom.js';
-import { supportCard } from '../ui/support.js';
 import * as store from '../store.js';
 import { today, parseKey } from '../lib/dates.js';
 import { computeStreak, reviewsSeries, tenseAccuracy, cardAccuracy, isActiveDay, ccSummary } from '../lib/stats.js';
@@ -87,7 +86,6 @@ export function mount(root) {
         stat(totals.quizzes, 'theme quizzes taken'),
         stat(totals.readings, 'passages read'))),
     suggestCard(),
-    supportCard(),
   );
 }
 

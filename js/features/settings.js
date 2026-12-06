@@ -4,7 +4,6 @@ import { exportAll, importAll, clearAll } from '../lib/storage.js';
 import { applyTheme } from '../ui/theme.js';
 import { today } from '../lib/dates.js';
 import { offlineSupported, offlineStatus } from '../ui/offline.js';
-import { supportCard } from '../ui/support.js';
 import { installCard } from '../ui/install.js';
 import { notificationsCard } from '../ui/push.js';
 import { ttsSupported, voicesReady, spanishVoices, pickVoice, isLatinAmerican, setPreferredVoice, speak, ACCENTS } from '../ui/speech.js';
@@ -128,7 +127,6 @@ export function mount(root) {
     installCard(),
     notificationsCard(),
     offlineCard(),
-    supportCard(),
     h('div', { class: 'card stack', style: 'margin-top:1rem' },
       h('h2', {}, 'Backup'),
       h('p', { class: 'muted small' }, 'Move your progress to another device, or keep a safe copy. Clearing browser data deletes everything.'),
