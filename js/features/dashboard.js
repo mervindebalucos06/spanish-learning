@@ -15,6 +15,7 @@ import { wordOfDayCard } from './word.js';
 import { roadmapCard } from './roadmap.js';
 import { mistakesCard } from './mistakes.js';
 import { installBanner } from '../ui/install.js';
+import { inputCard, storiesCard } from './stories.js';
 
 const fmtDay = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
 const initial = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'narrow' });
@@ -63,8 +64,10 @@ export function mount(root) {
       stat(cards.length, 'cards in your deck')),
 
     installBanner(),
+    inputCard(),
     wordOfDayCard(d),
     courseCard(),
+    storiesCard(),
     roadmapCard(),
     mistakesCard(),
     reviewsChart(reviewsSeries(activity, d, 14), d),

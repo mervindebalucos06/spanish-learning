@@ -2,6 +2,7 @@ import { h, emptyState, segmented } from '../ui/dom.js';
 import * as store from '../store.js';
 import { READINGS, WORD_RE } from '../../data/readings.js';
 import { COMMON } from '../../data/common-words.js';
+import { inputTimer } from '../ui/input-timer.js';
 
 const LEVELS = ['A1', 'A2', 'A2+', 'B1', 'B2', 'C1', 'C2'];
 const FILTERS = [['all', 'All'], ['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['C1', 'C1'], ['C2', 'C2']];
@@ -44,6 +45,9 @@ function renderIndex(root) {
   const saved = store.getSettings().readingLevel || 'all';
   root.append(
     h('div', { class: 'page-head' }, h('h1', {}, 'Reading'), h('p', {}, 'Graded texts from A1 to C2. Tap any word for its translation, then answer the questions.')),
+    h('a', { class: 'card row spread', href: '#/stories', style: 'margin-bottom:1rem;text-decoration:none;color:inherit' },
+      h('div', {}, h('strong', {}, '❝ Stories'), h('div', { class: 'small muted' }, '26 easy-to-follow stories you can read or listen to, with audio and listen mode.')),
+      h('span', { class: 'btn primary small' }, 'Open →')),
     h('div', { class: 'option-row', style: 'margin-bottom:1rem' }, h('span', { class: 'option-label' }, 'Level'),
       segmented('Reading level', FILTERS, saved, f => { store.updateSettings({ readingLevel: f }); draw(f); })),
     list);
@@ -117,7 +121,9 @@ function renderReading(root, r) {
   });
   const onKey = e => { if (e.key === 'Escape') closePanel(); };
   document.addEventListener('keydown', onKey);
-  cleanup = () => document.removeEventListener('keydown', onKey);
+  const timer = inputTimer('read');
+  timer.start();
+  cleanup = () => { document.removeEventListener('keydown', onKey); timer.pause(); };
 
   root.append(
     h('a', { href: '#/reading', class: 'btn ghost small', style: 'margin-bottom:.5rem' }, '← All passages'),

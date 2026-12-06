@@ -13,6 +13,7 @@ import { makeItem } from './course/items.js';
 import { fromCourse } from '../lib/mistakes.js';
 import { playButton, stopAll } from '../ui/play-button.js';
 import { today } from '../lib/dates.js';
+import { storiesForLesson } from '../lib/stories.js';
 
 const SECTIONS = [['goals', 'Goals'], ['vocab', 'Words'], ['grammar', 'Grammar'], ['text', 'Text'], ['practice', 'Practice'], ['task', 'Task'], ['quiz', 'Quiz']];
 
@@ -198,6 +199,7 @@ async function renderLesson(root, cur, found, sectionId, alive) {
         href: lessonHref(level, meta, id), class: id === section ? 'active' : '', 'aria-current': id === section ? 'step' : null,
       }, `${i + 1}. ${label}`))),
     sectionView(section, lesson, { level, unit, meta, cur }),
+    section === 'text' && storyLink(meta.id),
     h('div', { class: 'row spread', style: 'margin-top:1.25rem' },
       idx > 0 ? h('a', { class: 'btn', href: lessonHref(level, meta, SECTIONS[idx - 1][0]) }, `← ${SECTIONS[idx - 1][1]}`) : h('span'),
       idx < SECTIONS.length - 1 ? h('a', { class: 'btn primary', href: lessonHref(level, meta, SECTIONS[idx + 1][0]) }, `${SECTIONS[idx + 1][1]} →`) : h('span')));
@@ -367,7 +369,20 @@ function lessonResult(lesson, meta, level, cur, s, retry) {
       h('button', { class: 'btn', type: 'button', onclick: retry }, 'Try again'),
       passed && nextOpen ? h('a', { class: 'btn primary', href: lessonHref(following.level, following.lesson) }, 'Next lesson →')
         : h('a', { class: `btn${passed ? ' primary' : ''}`, href: levelHref(level) }, `Back to ${level.id}`),
-      passed && endOfUnit && h('a', { class: 'btn', href: `${levelHref(level)}/review/${unit.id}` }, 'Unit review')));
+      passed && endOfUnit && h('a', { class: 'btn', href: `${levelHref(level)}/review/${unit.id}` }, 'Unit review')),
+    passed && storyLink(meta.id));
+}
+
+// "Read a story that uses these words": comprehensible input for the lesson (data/stories.js).
+function storyLink(lessonId) {
+  const s = storiesForLesson(lessonId)[0];
+  if (!s) return null;
+  return h('a', { class: 'card story-tile', href: `#/stories/${s.id}`, style: 'margin-top:1rem;text-align:left' },
+    h('span', { class: 'story-pic', 'aria-hidden': 'true' }, s.pic),
+    h('span', { class: 'story-meta' },
+      h('span', { class: 'small muted', style: 'font-weight:700' }, '📖 Read a story that uses these words'),
+      h('strong', { lang: 'es' }, s.title),
+      h('span', { class: 'small muted' }, `${s.en} · ${s.level} · read it or listen to it`)));
 }
 
 // ---------------------------------------------------------------------------

@@ -24,6 +24,7 @@ import './word.test.js';
 import './roadmap.test.js';
 import './mistakes.test.js';
 import './videos.test.js';
+import './stories.test.js';
 
 export { runAll } from './harness.js';
 

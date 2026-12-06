@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = '87acc97a0b8f';
+const VERSION = 'd510df51577e';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -162,6 +162,10 @@ const FILES = [
     "./data/roadmap.js",
     "./data/roleplays.js",
     "./data/starter-deck.js",
+    "./data/stories-a.js",
+    "./data/stories-b.js",
+    "./data/stories.js",
+    "./data/story-words.js",
     "./data/themes-levels.js",
     "./data/themes.js",
     "./data/verbs.js",
@@ -204,6 +208,7 @@ const FILES = [
     "./js/features/reading.js",
     "./js/features/roadmap.js",
     "./js/features/settings.js",
+    "./js/features/stories.js",
     "./js/features/translate.js",
     "./js/features/verbs.js",
     "./js/features/videos.js",
@@ -219,6 +224,7 @@ const FILES = [
     "./js/lib/dele.js",
     "./js/lib/dictionary.js",
     "./js/lib/feed.js",
+    "./js/lib/input.js",
     "./js/lib/leitner.js",
     "./js/lib/listening.js",
     "./js/lib/mistakes.js",
@@ -231,12 +237,14 @@ const FILES = [
     "./js/lib/spelling.js",
     "./js/lib/stats.js",
     "./js/lib/storage.js",
+    "./js/lib/stories.js",
     "./js/lib/summary.js",
     "./js/lib/translate.js",
     "./js/lib/word-of-day.js",
     "./js/store.js",
     "./js/ui/accent-bar.js",
     "./js/ui/dom.js",
+    "./js/ui/input-timer.js",
     "./js/ui/install.js",
     "./js/ui/offline.js",
     "./js/ui/play-button.js",
