@@ -33,7 +33,7 @@ export function pageFor(name = '', params = []) {
 
 // Mail fallback when the suggestions database can't be reached.
 export function mailtoFor(to, { kind = 'idea', message = '' } = {}) {
-  const subject = kind === 'problem' ? 'Hablario: something’s wrong' : 'Hablario: a suggestion';
+  const subject = kind === 'problem' ? 'Hablalia: something’s wrong' : 'Hablalia: a suggestion';
   return `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
 }
 
