@@ -52,6 +52,18 @@ export function mount(root) {
       p('Only the site administrator reads suggestions. If an idea is built, the administrator writes a short public note about what was built; ',
         'your own words, name and email are never shown to other people. Ask ', contactLink(), ' to delete a suggestion.')),
 
+    section('Reviews',
+      p('If you write a review, we store your star rating, your words, the name you chose to show and the date (and your account, if you are signed in). ',
+        'It appears on the site only if you ticked the box allowing it and the administrator approved it. Ask ', contactLink(), ' to remove your review.')),
+
+    section('Notifications',
+      p('Notifications are off unless you turn them on and your browser asks you to allow them. If you do, we store for that device: ',
+        'the push address your browser gives us, your time zone, the reminder time and the kinds of notification you chose, ',
+        'and your last practice day, streak and number of cards due (so the reminder can mention them and is skipped on days you’ve practised). ',
+        'If you are signed in, it is linked to your account.'),
+      p('Notifications are delivered by your browser’s push service (Google for Chrome and Android, Apple for iPhone and Safari, Mozilla for Firefox, Microsoft for Edge). ',
+        'Turning them off in Settings → Notifications deletes this device’s entry.')),
+
     section('Visit counts',
       p('We use Vercel Web Analytics to count visits: which pages are opened, which website or app sent you here, and your country, browser, device type and operating system. ',
         'It uses no cookies and does not identify you or follow you to other websites. Your IP address is used only to make a temporary code (reset every day) that stops one visit being counted twice; it is not stored.')),

@@ -17,3 +17,7 @@ export const CONTACT_EMAIL = 'mervslawliet@gmail.com';
 
 // GCash QR picture for "Donate via GCash" (a path inside the site, e.g. 'images/gcash-qr.jpeg'). Empty hides it.
 export const GCASH_QR = 'images/gcash-qr.jpeg';
+
+// Phone notifications: the public half of the VAPID key pair (the private half is a secret
+// of the send-push Edge Function in Supabase, never in this repo). Empty hides notifications.
+export const PUSH_PUBLIC_KEY = 'BDLeZ7c9lCaZICqZcjUXO1BwiDpKJPCUHOAwgjVPfIqvTYRwXtyC-rzJ_QJf10I2vdzTnQajNcBdBKXIHSFFG9s';

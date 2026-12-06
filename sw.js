@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = '628026770fc9';
+const VERSION = '9812236f7c37';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -231,6 +231,7 @@ const FILES = [
     "./js/lib/listening.js",
     "./js/lib/mistakes.js",
     "./js/lib/politeness.js",
+    "./js/lib/push.js",
     "./js/lib/quiz.js",
     "./js/lib/roadmap.js",
     "./js/lib/roleplay.js",
@@ -250,6 +251,7 @@ const FILES = [
     "./js/ui/install.js",
     "./js/ui/offline.js",
     "./js/ui/play-button.js",
+    "./js/ui/push.js",
     "./js/ui/speech.js",
     "./js/ui/support.js",
     "./js/ui/theme.js",
@@ -346,4 +348,33 @@ self.addEventListener('fetch', event => {
     event.respondWith(runtimeFile(request, event));
   }
   // Anything else (translation service, accounts) goes straight to the network.
+});
+
+// ---- Phone notifications (sent by supabase/functions/send-push) --------------------
+
+self.addEventListener('push', event => {
+  let d = {};
+  try { d = event.data ? event.data.json() : {}; } catch { d = { body: event.data ? event.data.text() : '' }; }
+  event.waitUntil(self.registration.showNotification(d.title || 'Hablemos', {
+    body: d.body || '',
+    icon: 'images/icons/icon-192.png',
+    badge: 'images/icons/icon-192.png',
+    tag: d.tag || undefined,
+    data: { url: typeof d.url === 'string' && d.url.startsWith('#/') ? d.url : '#/' },
+  }));
+});
+
+self.addEventListener('notificationclick', event => {
+  event.notification.close();
+  const url = new URL(event.notification.data?.url || '#/', self.registration.scope).href;
+  event.waitUntil((async () => {
+    const windows = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    const open = windows.find(w => w.url.startsWith(self.registration.scope));
+    if (open) {
+      await open.focus();
+      if ('navigate' in open) return open.navigate(url).catch(() => open.postMessage({ type: 'open', url }));
+      return open.postMessage({ type: 'open', url });
+    }
+    return self.clients.openWindow(url);
+  })());
 });

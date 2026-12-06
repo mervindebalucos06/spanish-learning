@@ -8,6 +8,7 @@ import { registerOffline } from './ui/offline.js';
 import { renderFooter } from './ui/support.js';
 import { initInstall } from './ui/install.js';
 import { pageFor } from './lib/feedback.js';
+import { initPush } from './ui/push.js';
 
 // Each feature module exports mount(container, params) and may return a cleanup function.
 const ROUTES = {
@@ -107,6 +108,7 @@ initCloud();
 renderFooter(document.getElementById('site-footer'));
 render();
 registerOffline();
+initPush();
 
 // Anonymous page counts (Vercel Web Analytics; the script is in index.html). The site's
 // pages live after the #, which the script ignores, so each page is reported here.

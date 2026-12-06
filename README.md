@@ -44,6 +44,14 @@ Everything you do is saved in your browser's `localStorage`.
   a problem or other feedback (stored in the `feedback` table, `supabase/feedback.sql`). Admins manage them on the
   same page; marking one **Built** with a short note adds it to the public “You asked, I built it” list, and the
   learner who asked (if signed in) sees “You asked, I built it!” on Progress. Without the table it offers email.
+- **Reviews** (the ⭐ Review choice on `#/feedback`, `#/feedback/review`; `supabase/reviews.sql`): stars, text and a
+  display name. Shown in “What learners say” only if the writer agreed and an admin pressed “Show on site”.
+- **Phone notifications** (Settings → Notifications, and a prompt on Progress; `js/ui/push.js`): a daily practice
+  reminder at a chosen local time (skipped once they've practised), “You asked, I built it!” and admin news.
+  Web Push: devices are stored via `supabase/push.sql`; the `send-push` Edge Function
+  (`supabase/functions/send-push`) sends them, called every 15 minutes by pg_cron for reminders. iPhone/iPad
+  need the site added to the Home Screen first. The VAPID public key is in `js/config.js`; the private key and
+  `CRON_SECRET` are Edge Function secrets only.
 - **Visit counts**: Vercel Web Analytics (cookieless). Pages live after the `#`, so `js/app.js` reports each one
   with `va('pageview')`; turn it on in Vercel → project → Analytics → Enable.
 - **Word of the Day** (`#/word`, with a card on Progress): one of 62 words a day (verbs, nouns, adjectives and

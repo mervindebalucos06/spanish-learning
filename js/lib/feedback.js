@@ -36,3 +36,22 @@ export function mailtoFor(to, { kind = 'idea', message = '' } = {}) {
   const subject = kind === 'problem' ? 'Hablemos: something’s wrong' : 'Hablemos: a suggestion';
   return `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
 }
+
+// ---- Reviews -------------------------------------------------------------------
+
+export function checkReview({ rating = 0, body = '' } = {}) {
+  if (!(rating >= 1 && rating <= 5)) return 'Please choose from 1 to 5 stars.';
+  const b = body.trim();
+  if (b.length < 3) return 'Please write a few words.';
+  if (b.length > 1000) return 'Please keep it under 1000 characters.';
+  return '';
+}
+
+export function reviewStats(list = []) {
+  const valid = list.filter(r => r.rating >= 1 && r.rating <= 5);
+  const count = valid.length;
+  const average = count ? valid.reduce((s, r) => s + r.rating, 0) / count : 0;
+  return { count, average: Math.round(average * 10) / 10 };
+}
+
+export const starText = n => '★'.repeat(Math.max(0, Math.min(5, n))) + '☆'.repeat(5 - Math.max(0, Math.min(5, n)));

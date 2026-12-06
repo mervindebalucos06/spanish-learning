@@ -104,3 +104,32 @@ self.addEventListener('fetch', event => {
   }
   // Anything else (translation service, accounts) goes straight to the network.
 });
+
+// ---- Phone notifications (sent by supabase/functions/send-push) --------------------
+
+self.addEventListener('push', event => {
+  let d = {};
+  try { d = event.data ? event.data.json() : {}; } catch { d = { body: event.data ? event.data.text() : '' }; }
+  event.waitUntil(self.registration.showNotification(d.title || 'Hablemos', {
+    body: d.body || '',
+    icon: 'images/icons/icon-192.png',
+    badge: 'images/icons/icon-192.png',
+    tag: d.tag || undefined,
+    data: { url: typeof d.url === 'string' && d.url.startsWith('#/') ? d.url : '#/' },
+  }));
+});
+
+self.addEventListener('notificationclick', event => {
+  event.notification.close();
+  const url = new URL(event.notification.data?.url || '#/', self.registration.scope).href;
+  event.waitUntil((async () => {
+    const windows = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    const open = windows.find(w => w.url.startsWith(self.registration.scope));
+    if (open) {
+      await open.focus();
+      if ('navigate' in open) return open.navigate(url).catch(() => open.postMessage({ type: 'open', url }));
+      return open.postMessage({ type: 'open', url });
+    }
+    return self.clients.openWindow(url);
+  })());
+});
