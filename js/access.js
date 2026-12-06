@@ -20,7 +20,7 @@ let state = { status: 'unknown', until: null, daysLeft: null, signedIn: false, t
 let lastFetch = 0, fetchingFor = null;
 
 export const getAccess = () => ({ ...state });
-export const isLocked = route => paymentsOn() && locked(state.status, route);
+export const isLocked = (route, params = []) => paymentsOn() && locked(state.status, route, params);
 
 function set(next) {
   const changed = JSON.stringify(next) !== JSON.stringify(state);

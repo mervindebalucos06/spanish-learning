@@ -14,6 +14,7 @@ import { fromCourse } from '../lib/mistakes.js';
 import { playButton, stopAll } from '../ui/play-button.js';
 import { today } from '../lib/dates.js';
 import { storiesForLesson } from '../lib/stories.js';
+import { isLocked } from '../access.js';
 
 const SECTIONS = [['goals', 'Goals'], ['vocab', 'Words'], ['grammar', 'Grammar'], ['text', 'Text'], ['practice', 'Practice'], ['task', 'Task'], ['quiz', 'Quiz']];
 
@@ -90,10 +91,12 @@ function renderIndex(root, cur) {
 function levelCard(cur, p, level) {
   const s = C.levelStats(cur, p, level.id);
   const unlocked = C.isUnlocked(p, level.id);
+  const needsPay = isLocked('course', [level.id]);
   return h('a', { class: `card level-card${unlocked ? '' : ' locked'}`, href: levelHref(level) },
     h('div', { class: 'row spread' },
       h('span', { class: 'level-badge' }, level.id),
-      !unlocked ? h('span', { class: 'chip' }, '🔒 Locked')
+      needsPay ? h('span', { class: 'chip' }, '🔒 Paid')
+        : !unlocked ? h('span', { class: 'chip' }, '🔒 Locked')
         : C.testPassed(p, level.id) ? h('span', { class: 'chip primary' }, '✓ Passed')
           : level.status === 'outline' ? h('span', { class: 'chip' }, 'Coming soon') : null),
     h('div', { class: 'theme-name', lang: 'es', style: 'margin-top:.5rem' }, level.name),
