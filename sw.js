@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = 'd510df51577e';
+const VERSION = '628026770fc9';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -202,6 +202,7 @@ const FILES = [
     "./js/features/dele/speaking.js",
     "./js/features/dele/timer.js",
     "./js/features/dele/writing.js",
+    "./js/features/feedback.js",
     "./js/features/flashcards.js",
     "./js/features/mistakes.js",
     "./js/features/privacy.js",
@@ -224,6 +225,7 @@ const FILES = [
     "./js/lib/dele.js",
     "./js/lib/dictionary.js",
     "./js/lib/feed.js",
+    "./js/lib/feedback.js",
     "./js/lib/input.js",
     "./js/lib/leitner.js",
     "./js/lib/listening.js",
@@ -338,7 +340,7 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin === self.location.origin) {
-    if (url.pathname.endsWith('/sw.js')) return;
+    if (url.pathname.endsWith('/sw.js') || url.pathname.startsWith('/_vercel/')) return; // analytics: always live
     event.respondWith(siteFile(request, event));
   } else if (RUNTIME_HOSTS.includes(url.hostname)) {
     event.respondWith(runtimeFile(request, event));

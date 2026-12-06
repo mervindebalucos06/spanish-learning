@@ -16,6 +16,7 @@ import { roadmapCard } from './roadmap.js';
 import { mistakesCard } from './mistakes.js';
 import { installBanner } from '../ui/install.js';
 import { inputCard, storiesCard } from './stories.js';
+import { builtBanner, suggestCard } from './feedback.js';
 
 const fmtDay = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
 const initial = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'narrow' });
@@ -63,6 +64,7 @@ export function mount(root) {
       stat(cardAcc.pct == null ? '—' : `${cardAcc.pct}%`, 'flashcard accuracy'),
       stat(cards.length, 'cards in your deck')),
 
+    builtBanner(),
     installBanner(),
     inputCard(),
     wordOfDayCard(d),
@@ -82,6 +84,7 @@ export function mount(root) {
       h('div', { class: 'stat-row', style: 'margin-top:.75rem' },
         stat(totals.quizzes, 'theme quizzes taken'),
         stat(totals.readings, 'passages read'))),
+    suggestCard(),
     supportCard(),
   );
 }

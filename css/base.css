@@ -160,6 +160,7 @@ a { color: var(--primary); }
 .nav a[data-route="roadmap"]    { --tint: #9333ea; }
 .nav a[data-route="videos"]     { --tint: #e11d48; }
 .nav a[data-route="stories"]    { --tint: #0891b2; }
+.nav a[data-route="feedback"]   { --tint: #db2777; }
 /* Small phones: the top bar keeps only the ¡ mark so its icons fit. */
 @media (max-width: 430px) { .brand > span:last-child { display: none; } .topbar-actions { gap: 0; } .topbar .icon-btn { width: 38px; } }
 @media (max-width: 375px) { .topbar .icon-btn { width: 35px; font-size: 1.05rem; } .topbar { gap: .5rem; } }

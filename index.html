@@ -42,6 +42,7 @@
       <a href="#/reading" data-route="reading"><span class="nav-icon" aria-hidden="true">¶</span><span>Reading</span></a>
       <a href="#/calls" data-route="calls"><span class="nav-icon" aria-hidden="true">☎</span><span>Calls</span></a>
       <a href="#/dele" data-route="dele"><span class="nav-icon" aria-hidden="true">✪</span><span>DELE</span></a>
+      <a href="#/feedback" data-route="feedback" class="nav-wide nav-suggest"><span class="nav-icon" aria-hidden="true">✎</span><span>Suggest</span></a>
     </nav>
     <div class="topbar-actions">
       <a class="icon-btn account-btn" id="account-btn" href="#/account" aria-label="Sign in" title="Sign in" hidden></a>
@@ -55,9 +56,12 @@
   </header>
 
   <main id="app" tabindex="-1"></main>
-  <footer class="site-footer" id="site-footer"><a href="#/privacy">Privacy</a></footer>
+  <footer class="site-footer" id="site-footer"><a href="#/feedback">💬 Suggest a feature</a> · <a href="#/privacy">Privacy</a></footer>
 
   <noscript><p class="container">This site needs JavaScript to run.</p></noscript>
+  <!-- Anonymous page counts (Vercel Web Analytics: no cookies). Pages are reported from js/app.js. -->
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js" data-disable-auto-track="1"></script>
   <script type="module" src="js/app.js"></script>
 </body>
 </html>

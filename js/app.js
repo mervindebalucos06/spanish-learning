@@ -7,6 +7,7 @@ import { initCloud, getState as cloudState, enabled as cloudEnabled } from './cl
 import { registerOffline } from './ui/offline.js';
 import { renderFooter } from './ui/support.js';
 import { initInstall } from './ui/install.js';
+import { pageFor } from './lib/feedback.js';
 
 // Each feature module exports mount(container, params) and may return a cleanup function.
 const ROUTES = {
@@ -24,6 +25,7 @@ const ROUTES = {
   dele: () => import('./features/dele.js'),
   translate: () => import('./features/translate.js'),
   word: () => import('./features/word.js'),
+  feedback: () => import('./features/feedback.js'),
   privacy: () => import('./features/privacy.js'),
   settings: () => import('./features/settings.js'),
   account: () => import('./features/account.js'),
@@ -42,6 +44,7 @@ function parseHash() {
 async function render() {
   const id = ++renderId;
   const { name, params } = parseHash();
+  trackPage(name, params);
   if (typeof cleanup === 'function') cleanup();
   cleanup = null;
 
@@ -104,3 +107,12 @@ initCloud();
 renderFooter(document.getElementById('site-footer'));
 render();
 registerOffline();
+
+// Anonymous page counts (Vercel Web Analytics; the script is in index.html). The site's
+// pages live after the #, which the script ignores, so each page is reported here.
+// The last page is remembered so a suggestion can say which page it came from.
+function trackPage(name, params) {
+  const page = pageFor(name, params);
+  if (name !== 'feedback') try { sessionStorage.setItem('hablemos-last-page', page.path); } catch {}
+  if (typeof window.va === 'function') window.va('pageview', page);
+}
