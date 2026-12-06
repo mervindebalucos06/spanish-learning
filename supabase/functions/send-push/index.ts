@@ -120,7 +120,7 @@ Deno.serve(async req => {
     if (!f || f.status !== 'built' || !f.user_id) return json({ sent: 0, note: 'not built, or sent without an account' });
     const { data: subs } = await db.from('push_subscriptions').select('*').eq('user_id', f.user_id).eq('built', true);
     const r = await sendAll(db, (subs ?? []) as Sub[], () => ({
-      title: '🎉 You asked, I built it!', body: f.reply || 'Your suggestion is now on Hablario.', url: safeUrl(f.link || '#/feedback'), tag: 'built',
+      title: '🎉 You asked, I built it!', body: f.reply || 'Your suggestion is now on Hablalia.', url: safeUrl(f.link || '#/feedback'), tag: 'built',
     }));
     return json({ sent: r.sent, removed: r.removed, failed: r.failed });
   }
