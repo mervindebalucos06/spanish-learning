@@ -67,7 +67,7 @@ Everything you do is saved in your browser's `localStorage`.
   New cards are limited per day for each deck (20 by default; change it in Settings).
 - **Verb drills** in eleven tenses: present, preterite, imperfect, future, conditional, present subjunctive,
   plus the advanced present perfect, pluperfect, imperfect subjunctive, future perfect and conditional perfect,
-  across 64 regular, stem-changing and irregular verbs (with irregular past participles). Includes full conjugation tables.
+  across 100 regular, stem-changing and irregular verbs (with irregular past participles). Includes full conjugation tables.
 - **Vocabulary by level**: 14 themes from A1 (greetings, family, colours and clothes) through B2 (environment, health)
   to C1–C2 (society and politics, everyday and advanced idioms, formal and literary words), each with a 10-question quiz.
   Filter by level.
@@ -77,7 +77,7 @@ Everything you do is saved in your browser's `localStorage`.
   through MyMemory, a free online service (no key; about 5,000 characters a day per visitor). Listen to the Spanish,
   copy the result, or add short translations to your flashcards. What people type is sent to that service, and the page says so.
   An **Offline dictionary** mode looks words and phrases up in the site's own content instead: course lessons, themes,
-  flashcard decks, reading glossaries, call-center terms and every form of the 64 drill verbs ("tuviera" → tener,
+  flashcard decks, reading glossaries, call-center terms and every form of the 100 drill verbs ("tuviera" → tener,
   imperfect subjunctive). It ignores missing accents, goes word by word through sentences, links each word to the lesson
   or verb table that teaches it, and is used automatically if the online service can't be reached.
   Lesson vocabulary is collected into `data/course-vocab.js` by `npm run prepare-site` (a test checks it is up to date).
