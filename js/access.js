@@ -21,6 +21,8 @@ let lastFetch = 0, fetchingFor = null;
 
 export const getAccess = () => ({ ...state });
 export const isLocked = (route, params = []) => paymentsOn() && locked(state.status, route, params);
+// Trial ended and not paid: the free pages with a daily limit apply it (lib/access.js FREE_LIMITS).
+export const isLimited = () => paymentsOn() && state.status === 'expired';
 
 function set(next) {
   const changed = JSON.stringify(next) !== JSON.stringify(state);

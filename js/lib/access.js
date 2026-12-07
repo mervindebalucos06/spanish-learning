@@ -2,16 +2,32 @@
 
 const DAY = 86_400_000;
 
-// Pages that stay open when the trial or payment has run out. The A1 part of the course
-// (and the course overview) stays free too: see isFreePage.
-export const FREE_ROUTES = ['pay', 'account', 'privacy', 'feedback', 'settings', 'admin', 'word'];
+// Pages that stay open when the trial or payment has run out: the daily habit is free,
+// going deeper is paid. The A1 part of the course (and the course overview) and the DELE
+// placement quiz stay free too: see isFreePage. Some free pages have a daily limit: FREE_LIMITS.
+export const FREE_ROUTES = ['pay', 'account', 'privacy', 'feedback', 'settings', 'admin', 'word',
+  '', 'videos', 'roadmap', 'translate', 'flashcards', 'stories', 'verbs', 'mistakes',
+  'challenge', 'leaderboard', 'invite'];
 export const FREE_LEVEL = 'A1';
+
+// What free learners (trial ended, not paid) get on the pages with a limit.
+export const FREE_LIMITS = {
+  cardsPerDay: 20,            // flashcard reviews a day
+  mistakeSetsPerDay: 1,       // My mistakes practice sets a day
+  storyLevels: ['A1', 'A2'],  // stories at these levels
+  tenses: ['present'],        // verb drill tenses
+};
 
 export function isFreePage(route, params = []) {
   if (FREE_ROUTES.includes(route)) return true;
   if (route === 'course') return !params[0] || String(params[0]).toUpperCase() === FREE_LEVEL;
+  if (route === 'dele') return params[0] === 'placement';
   return false;
 }
+
+// Free learners' flashcard reviews left today, and whether a story level is free.
+export const cardsLeft = reviewedToday => Math.max(0, FREE_LIMITS.cardsPerDay - (reviewedToday || 0));
+export const storyIsFree = level => FREE_LIMITS.storyLevels.includes(String(level || '').toUpperCase());
 
 // { status: 'admin' | 'paid' | 'pending' | 'trial' | 'expired', until: ms | null, daysLeft }
 export function accessStatus({ now, trialEnd, paidUntil, pendingSince, admin } = {}) {

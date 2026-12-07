@@ -356,3 +356,15 @@ export async function myPayments() {
   if (error) throw error;
   return data || [];
 }
+
+// ---- Weekly leaderboard (supabase/leaderboard.sql) ----------------------------------
+
+export const postWeekPoints = (week, points, name) => rpc('post_week_points', { p_week: week, p_points: points, p_name: name });
+export const weekLeaderboard = week => rpc('week_leaderboard', { p_week: week }).then(d => d || []);
+export const leaveLeaderboard = () => rpc('leave_leaderboard');
+export const removeFromLeaderboard = userId => rpc('remove_from_leaderboard', { p_user: userId });
+
+// ---- Invite a friend (supabase/invites.sql) ------------------------------------------
+
+export const myInvite = () => rpc('my_invite').then(d => (Array.isArray(d) ? d[0] : d) || null);
+export const redeemInvite = code => rpc('redeem_invite', { p_code: code });

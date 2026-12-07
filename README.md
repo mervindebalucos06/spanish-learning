@@ -90,8 +90,18 @@ Everything you do is saved in your browser's `localStorage`.
 - **Privacy page** (`#/privacy`, linked in the footer and on the sign-in page): what is stored on the device and in
   accounts, who can see it, how to delete it, and every outside service the site uses (a test checks none is left out).
 - **Payments**: a 7-day free trial, then ₱99 for 30 days by GCash (`#/pay`, `js/access.js`, `supabase/payments.sql`).
-  `GCASH_QR` in `js/config.js` is the QR picture shown there; an admin approves each payment. A1 lessons and
-  Word of the Day stay free.
+  `GCASH_QR` in `js/config.js` is the QR picture shown there; an admin approves each payment.
+  **Free forever** (after the trial, `FREE_ROUTES` and `FREE_LIMITS` in `js/lib/access.js`): Progress and streaks,
+  the daily challenge, leaderboard, invites, A1 lessons, Word of the Day, Videos, Roadmap, the translator, the DELE
+  placement quiz and reminders; with a daily limit: 20 flashcard reviews, A1–A2 stories, present-tense verb drills
+  and 1 My mistakes set. Free pages show an upgrade card (`js/ui/upgrade.js`) at the limit.
+- **Daily challenge** (`#/challenge`, card on Progress): 5 questions a day, the same for everyone (`js/lib/challenge.js`,
+  seeded by the date from Word of the Day words and the verb engine), with a shareable score ("Hablalia #12 🇪🇸 4/5 🟩🟩🟥🟩🟩").
+- **Weekly leaderboard** (`#/leaderboard`, card on Progress; `supabase/leaderboard.sql`): learners who join appear under a
+  name they choose, ranked by the week's points (`js/lib/points.js`); weeks start on Monday. Admins can remove a name.
+- **Invite a friend** (`#/invite`, card on Progress; `supabase/invites.sql`, run after `payments.sql`): links look like
+  `/?invite=CODE#/invite`; when a new account (first 14 days) signs in with one, both get 7 free days
+  (the inviter for up to 10 friends).
   Set `CONTACT_EMAIL` there too; the privacy page shows it for questions and deletion requests.
 - **Call Center Spanish** for bilingual agents, in neutral Latin American Spanish with *usted*:
   - **Phrases**: 72 phrases grouped by call stage (greeting, verification, hold/transfer, troubleshooting, billing, closing…), each with audio.
