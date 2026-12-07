@@ -8,6 +8,9 @@ import { checkAnswer, CORRECT, WRONG } from '../lib/answer-check.js';
 import { today, daysBetween } from '../lib/dates.js';
 import { playButton, stopAll } from '../ui/play-button.js';
 import { EXAMPLE_EN } from '../../data/example-translations.js';
+import { isLimited } from '../access.js';
+import { cardsLeft, FREE_LIMITS } from '../lib/access.js';
+import { upgradeCard } from '../ui/upgrade.js';
 
 // The card's own English example, or the built-in translation of its example sentence.
 export const exampleEnOf = card => (card.exampleEn || '').trim() || (card.example ? EXAMPLE_EN[card.example.trim()] || '' : '');
@@ -39,7 +42,11 @@ function renderStart(body) {
   const deck = DECK_NAMES[settings.fcDeck] ? settings.fcDeck : 'all';
   const cards = inDeck(store.getCards(), deck);
   const d = today();
-  const queue = buildDeckSession(cards, d, { deck, newLimit: settings.newPerDay, newSeen: store.newCardsByDeck() });
+  const due = buildDeckSession(cards, d, { deck, newLimit: settings.newPerDay, newSeen: store.newCardsByDeck() });
+  // Free plan: a daily number of reviews (the most urgent cards come first in the queue).
+  const limited = isLimited();
+  const left = limited ? cardsLeft(store.getActivity()[d]?.reviews) : Infinity;
+  const queue = due.slice(0, left);
   const counts = boxCounts(cards);
   const newInQueue = queue.filter(isNew).length;
 
@@ -61,6 +68,9 @@ function renderStart(body) {
   if (cards.length === 0) {
     main = emptyState(deck === 'all' ? 'No cards yet' : `No cards in the ${DECK_NAMES[deck]} deck`, 'Add your first card in "My cards".',
       h('a', { class: 'btn primary', href: '#/flashcards/manage' }, 'Add cards'));
+  } else if (due.length > 0 && queue.length === 0) {
+    main = upgradeCard(`You’ve done today’s ${FREE_LIMITS.cardsPerDay} free reviews 🎉`,
+      `Come back tomorrow for ${FREE_LIMITS.cardsPerDay} more, or unlock unlimited reviews. ${due.length} card${due.length === 1 ? ' is' : 's are'} waiting.`);
   } else if (queue.length === 0) {
     const next = nextDueDate(cards);
     const inDays = next ? daysBetween(d, next) : null;
@@ -78,7 +88,9 @@ function renderStart(body) {
       h('div', { class: 'option-row' }, h('span', { class: 'option-label' }, 'Direction'),
         segmented('Direction', [['es-en', 'ES → EN'], ['en-es', 'EN → ES'], ['mixed', 'Mixed']], dir, v => { dir = v; store.updateSettings({ fcDir: v }); })),
       h('button', { class: 'btn primary block', type: 'button', onclick: () => startSession(body, shuffleWithinBoxes(queue), mode, dir) },
-        `Start review (${queue.length})`));
+        `Start review (${queue.length})`),
+      limited && h('p', { class: 'small muted', style: 'margin:0;text-align:center' },
+        `Free plan: ${left} of ${FREE_LIMITS.cardsPerDay} reviews left today. `, h('a', { href: '#/pay' }, 'Unlock unlimited')));
   }
 
   body.append(deckPicker, main, h('div', { class: 'card', style: 'margin-top:1rem' },

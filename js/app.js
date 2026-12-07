@@ -11,6 +11,7 @@ import { pageFor } from './lib/feedback.js';
 import { initPush } from './ui/push.js';
 import { initAccess, isLocked } from './access.js';
 import { renderAccessBar } from './ui/access-bar.js';
+import { initInvites } from './features/invite.js';
 
 // Each feature module exports mount(container, params) and may return a cleanup function.
 const ROUTES = {
@@ -34,6 +35,9 @@ const ROUTES = {
   account: () => import('./features/account.js'),
   admin: () => import('./features/admin.js'),
   pay: () => import('./features/pay.js'),
+  challenge: () => import('./features/challenge.js'),
+  leaderboard: () => import('./features/leaderboard.js'),
+  invite: () => import('./features/invite.js'),
 };
 
 const app = document.getElementById('app');
@@ -118,6 +122,7 @@ window.addEventListener('access-change', e => {
   if (locked !== lastStatus) render(); // just locked or unlocked
   lastStatus = locked;
 });
+initInvites(); // before initCloud, which tidies the address bar
 initAccess();
 initCloud();
 renderFooter(document.getElementById('site-footer'));

@@ -5,6 +5,15 @@ import * as store from '../store.js';
 import * as C from '../lib/course.js';
 import { MASTER, pickForReview } from '../lib/mistakes.js';
 import { makeItem } from './course/items.js';
+import { today } from '../lib/dates.js';
+import { isLimited } from '../access.js';
+import { FREE_LIMITS } from '../lib/access.js';
+import { upgradeCard } from '../ui/upgrade.js';
+
+// Free plan: practice sets started today (record 'mistake-sets' = { date, n }).
+const setsToday = () => { const r = store.getRecord('mistake-sets'); return r.date === today() ? r.n || 0 : 0; };
+const countSet = () => store.setRecord('mistake-sets', { date: today(), n: setsToday() + 1 });
+const setsLeft = () => (isLimited() ? Math.max(0, FREE_LIMITS.mistakeSetsPerDay - setsToday()) : Infinity);
 
 const SET = 10;
 const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
@@ -36,7 +45,11 @@ function overview(body) {
         h('div', { class: 'hero-label' }, 'To review'),
         h('div', { class: 'hero-value' }, list.length),
         h('div', { class: 'hero-unit' }, list.length === 1 ? 'question' : 'questions')),
-      h('button', { class: 'btn', type: 'button', onclick: () => practise(body) }, `Practise ${Math.min(SET, list.length)} now →`)),
+      setsLeft() > 0
+        ? h('button', { class: 'btn', type: 'button', onclick: () => practise(body) }, `Practise ${Math.min(SET, list.length)} now →`)
+        : h('a', { class: 'btn', href: '#/pay' }, 'Unlock more sets')),
+    setsLeft() === 0 && upgradeCard('You’ve done today’s free set 🎉',
+      `Free learners get ${FREE_LIMITS.mistakeSetsPerDay} set of ${SET} a day. Come back tomorrow, or unlock unlimited practice.`),
     h('section', { class: 'card' },
       h('div', { class: 'row spread' },
         h('h2', { style: 'margin:0' }, 'Where they came from'),
@@ -52,6 +65,8 @@ function overview(body) {
 }
 
 function practise(body) {
+  if (setsLeft() <= 0) { overview(body); return; }
+  if (isLimited()) countSet();
   const picked = pickForReview(store.getMistakes(), SET);
   const made = picked.map((m, i) => makeItem(m.item, i + 1));
   const submit = h('button', { class: 'btn primary', type: 'button' }, 'Check answers');
@@ -69,7 +84,7 @@ function practise(body) {
       h('p', {}, mastered ? `¡Muy bien! ${plural(mastered, 'question')} mastered and removed from your list.` : 'Keep going: each question leaves the list after two right answers in a row.'),
       h('p', { class: 'small muted' }, `${plural(after.size, 'question')} left to review.`),
       h('div', { class: 'btn-row', style: 'justify-content:center' },
-        after.size > 0 && h('button', { class: 'btn primary', type: 'button', onclick: () => { practise(body); window.scrollTo(0, 0); } }, 'Another set'),
+        after.size > 0 && setsLeft() > 0 && h('button', { class: 'btn primary', type: 'button', onclick: () => { practise(body); window.scrollTo(0, 0); } }, 'Another set'),
         h('button', { class: 'btn', type: 'button', onclick: () => { overview(body); window.scrollTo(0, 0); } }, 'Back to the list'))));
     out.scrollIntoView({ behavior: 'smooth', block: 'center' });
   });

@@ -22,7 +22,7 @@ export function mount(root) {
     h('div', { class: 'card privacy-summary' },
       h('h2', {}, 'In short'),
       list([
-        'You can try the whole site free for 7 days, with or without an account. After that, A1 lessons and Word of the Day stay free; the rest costs a small GCash payment, and paying needs an account.',
+        'You can try the whole site free for 7 days, with or without an account. After that, the daily essentials stay free forever (progress and streaks, the daily challenge, A1 lessons, Word of the Day, videos, some flashcards, stories and verb practice); the rest costs a small GCash payment, and paying needs an account.',
         'If you sign in, we keep your name, email, profile photo and practice progress so you can use them on any device.',
         'No ads and no tracking cookies. We count page visits anonymously, without cookies. We never sell your information.',
         'You can delete your saved progress yourself, or ask us to delete your account.',
@@ -58,6 +58,12 @@ export function mount(root) {
       p('When you report a payment, we store the GCash reference number, the amount, the name you typed for your GCash account and the date, linked to your account, ',
         'and the date your access ends. The administrator compares this with the payments received in GCash. We never see your GCash PIN or balance. ',
         'GCash (G-Xchange, Inc.) handles the payment itself under its own privacy policy. Payment records are kept for as long as the law requires for business records.')),
+
+    section('Leaderboard and invites',
+      p('The weekly leaderboard is optional. If you join, we store the name you choose for it and your points for each week, linked to your account. ',
+        'Other signed-in learners see only that name and your points, never your email or photo. Leaving the leaderboard deletes your name and points from every week.'),
+      p('If you invite friends, we store your invite code and, for each friend who signs up with it, that they joined through you and when. ',
+        'Your friend can’t see your email, and you can’t see theirs; you see only how many friends joined. The administrator can see who invited whom.')),
 
     section('Reviews',
       p('If you write a review, we store your star rating, your words, the name you chose to show and the date (and your account, if you are signed in). ',

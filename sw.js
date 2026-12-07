@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = 'eadba4a160ce';
+const VERSION = '5869923e2a69';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -188,6 +188,7 @@ const FILES = [
     "./js/features/calls/roleplay.js",
     "./js/features/calls/speaking.js",
     "./js/features/calls/spelling.js",
+    "./js/features/challenge.js",
     "./js/features/course.js",
     "./js/features/course/items.js",
     "./js/features/dashboard.js",
@@ -205,6 +206,8 @@ const FILES = [
     "./js/features/dele/writing.js",
     "./js/features/feedback.js",
     "./js/features/flashcards.js",
+    "./js/features/invite.js",
+    "./js/features/leaderboard.js",
     "./js/features/mistakes.js",
     "./js/features/pay.js",
     "./js/features/privacy.js",
@@ -219,6 +222,7 @@ const FILES = [
     "./js/features/word.js",
     "./js/lib/access.js",
     "./js/lib/answer-check.js",
+    "./js/lib/challenge.js",
     "./js/lib/conjugate.js",
     "./js/lib/content.js",
     "./js/lib/course.js",
@@ -233,6 +237,7 @@ const FILES = [
     "./js/lib/leitner.js",
     "./js/lib/listening.js",
     "./js/lib/mistakes.js",
+    "./js/lib/points.js",
     "./js/lib/politeness.js",
     "./js/lib/push.js",
     "./js/lib/quiz.js",
@@ -259,6 +264,7 @@ const FILES = [
     "./js/ui/speech.js",
     "./js/ui/support.js",
     "./js/ui/theme.js",
+    "./js/ui/upgrade.js",
     "./manifest.webmanifest"
   ];
 

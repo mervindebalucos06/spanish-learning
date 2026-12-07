@@ -6,7 +6,7 @@ import { h } from '../ui/dom.js';
 import * as cloud from '../cloud.js';
 import { getAccess, refreshAccess, paymentsOn } from '../access.js';
 import { GCASH_QR, PRICE_PHP, PAID_DAYS, TRIAL_DAYS } from '../config.js';
-import { checkReference, cleanReference, fmtDay, daysText } from '../lib/access.js';
+import { checkReference, cleanReference, fmtDay, daysText, FREE_LIMITS } from '../lib/access.js';
 import { contactLink } from './privacy.js';
 
 const fmtDate = s => new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
@@ -52,9 +52,22 @@ export function mount(root, params = []) {
 
   const freeCard = () => h('div', { class: 'card stack free-card' },
     h('h2', {}, 'Still free for you'),
+    h('p', { class: 'small muted', style: 'margin:0' }, 'These stay free forever. Your streak and progress keep counting.'),
     h('div', { class: 'row wrap' },
+      h('a', { class: 'btn', href: '#/' }, '◎ Progress & streaks'),
+      h('a', { class: 'btn', href: '#/challenge' }, '🎯 Daily challenge'),
       h('a', { class: 'btn', href: '#/course/a1' }, '✦ A1 lessons'),
-      h('a', { class: 'btn', href: '#/word' }, '☀ Word of the Day')));
+      h('a', { class: 'btn', href: '#/word' }, '☀ Word of the Day'),
+      h('a', { class: 'btn', href: '#/videos' }, '▶ Videos'),
+      h('a', { class: 'btn', href: '#/flashcards' }, `▤ ${FREE_LIMITS.cardsPerDay} flashcards a day`),
+      h('a', { class: 'btn', href: '#/stories' }, `❝ ${FREE_LIMITS.storyLevels.join('–')} stories`),
+      h('a', { class: 'btn', href: '#/verbs' }, '⟳ Present-tense verbs'),
+      h('a', { class: 'btn', href: '#/mistakes' }, '✗ 1 mistakes set a day'),
+      h('a', { class: 'btn', href: '#/roadmap' }, '⌖ Roadmap'),
+      h('a', { class: 'btn', href: '#/dele/placement' }, '✪ Placement quiz'),
+      h('a', { class: 'btn', href: '#/translate' }, '⇄ Translator'),
+      h('a', { class: 'btn', href: '#/leaderboard' }, '🏆 Leaderboard'),
+      h('a', { class: 'btn', href: '#/invite' }, '🎁 Invite friends')));
 
   const planCard = a => h('div', { class: 'card plan-card' },
     h('div', { class: 'plan-price' }, h('b', {}, `₱${PRICE_PHP}`), h('span', {}, ` for ${PAID_DAYS} days`)),

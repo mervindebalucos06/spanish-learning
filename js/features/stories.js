@@ -12,6 +12,10 @@ import { loadCurriculum } from '../lib/content.js';
 import * as C from '../lib/course.js';
 import { STORIES, STORY_LEVELS, findStory, storiesAt, sentencesOf, minutesFor, wordMeaning, recommend, nextStory, WORD_RE } from '../lib/stories.js';
 
+import { isLimited } from '../access.js';
+import { storyIsFree, FREE_LIMITS } from '../lib/access.js';
+import { upgradeCard, lockLabel } from '../ui/upgrade.js';
+
 const RATES = { slow: 0.7, normal: 0.95 };
 const doneIds = () => Object.keys(store.getRecord('stories'));
 const readDoneIds = () => Object.keys(store.getRecord('reading'));
@@ -72,16 +76,20 @@ function storyTile(s, done) {
       h('span', { class: 'story-chips' },
         h('span', { class: 'chip' }, s.level),
         h('span', { class: 'chip' }, `${minutesFor(s)} min`),
-        done && h('span', { class: 'chip primary' }, '✓ Read'))));
+        done && h('span', { class: 'chip primary' }, '✓ Read'),
+        isLimited() && !storyIsFree(s.level) && lockLabel())));
 }
 
-// The level you're working on in the course (falls back to A1).
+// The level you're working on in the course (falls back to A1). On the free plan, at most
+// the highest free story level, so the picks and Listen mode open free stories.
 async function learnerLevel() {
+  let level;
   try {
     const cur = await loadCurriculum();
     const p = store.getCourse();
-    return C.nextLesson(cur, p)?.level.id || C.highestUnlocked(p);
-  } catch { return 'A1'; }
+    level = C.nextLesson(cur, p)?.level.id || C.highestUnlocked(p);
+  } catch { level = 'A1'; }
+  return isLimited() && !storyIsFree(level) ? FREE_LIMITS.storyLevels.at(-1) : level;
 }
 
 // Progress-page card: stories picked for your level.
@@ -173,6 +181,13 @@ const statBox = (value, label) => h('div', { class: 'stat' }, h('b', {}, value),
 // One story
 
 function storyView(root, s, listenMode) {
+  if (isLimited() && !storyIsFree(s.level)) {
+    root.append(
+      h('a', { class: 'btn ghost small', href: '#/stories', style: 'margin-bottom:.5rem' }, '← All stories'),
+      upgradeCard(`“${s.title}” is a ${s.level} story`,
+        `Stories at ${FREE_LIMITS.storyLevels.join(' and ')} are free for everyone. Unlock every level, A1 to C2.`));
+    return null;
+  }
   const settings = store.getSettings();
   const lines = sentencesOf(s);
   let rate = settings.storyRate === 'slow' ? 'slow' : 'normal';

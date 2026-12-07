@@ -17,6 +17,9 @@ import { installBanner } from '../ui/install.js';
 import { inputCard, storiesCard } from './stories.js';
 import { builtBanner, suggestCard } from './feedback.js';
 import { pushPrompt } from '../ui/push.js';
+import { challengeCard } from './challenge.js';
+import { leaderboardCard } from './leaderboard.js';
+import { inviteCard } from './invite.js';
 
 const fmtDay = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
 const initial = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'narrow' });
@@ -67,12 +70,15 @@ export function mount(root) {
     builtBanner(),
     pushPrompt(),
     installBanner(),
+    challengeCard(),
     inputCard(),
     wordOfDayCard(d),
+    leaderboardCard(),
     courseCard(),
     storiesCard(),
     roadmapCard(),
     mistakesCard(),
+    inviteCard(),
     reviewsChart(reviewsSeries(activity, d, 14), d),
     tenseCard(tenseAccuracy(activity)),
     deleCard(store.getSettings().deleLevel),

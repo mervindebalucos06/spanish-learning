@@ -6,6 +6,8 @@ import { fromVerb } from '../lib/mistakes.js';
 import { tenseAccuracy } from '../lib/stats.js';
 import { loadCurriculum } from '../lib/content.js';
 import { tenseStatus } from '../lib/course.js';
+import { isLimited } from '../access.js';
+import { FREE_LIMITS } from '../lib/access.js';
 
 const SETS = [['all', 'All'], ['regular', 'Regular'], ['stem', 'Stem-changing'], ['irregular', 'Irregular']];
 const tenseName = id => TENSES.find(t => t.id === id);
@@ -44,6 +46,9 @@ function renderSetup(body, cur) {
   const s = store.getSettings();
   const acc = tenseAccuracy(store.getActivity());
   const locks = tenseLocks(cur, store.getCourse(), acc, s.vbUnlockAll);
+  // Free plan: only the free tenses (the present) can be drilled.
+  const limited = isLimited();
+  if (limited) for (const t of TENSES) if (!FREE_LIMITS.tenses.includes(t.id)) locks[t.id] = { locked: true, paid: true, where: 'paid plan' };
   const selected = new Set(s.vbTenses.filter(t => tenseName(t) && !locks[t].locked));
   if (!selected.size) selected.add('present');
   let set = s.vbSet, vos = s.vbVosotros, length = s.vbLength;
@@ -56,6 +61,9 @@ function renderSetup(body, cur) {
 
   const tenseChips = h('div', { class: 'row' }, TENSES.map(t => {
     const a = acc[t.id];
+    if (locks[t.id].paid) {
+      return h('a', { class: 'chip-toggle', href: '#/pay', title: 'Part of the paid plan' }, '🔒 ', t.name, h('span', { class: 'muted small' }, ' · paid'));
+    }
     if (locks[t.id].locked) {
       return h('button', { type: 'button', class: 'chip-toggle', disabled: true, title: `Unlocks in the course at ${locks[t.id].where}` },
         '🔒 ', t.name, h('span', { class: 'muted small' }, ` · ${locks[t.id].where}`));
@@ -80,7 +88,10 @@ function renderSetup(body, cur) {
   body.append(h('div', { class: 'card stack' },
     h('div', {}, h('div', { class: 'option-label', style: 'margin-bottom:.5rem' }, 'Tenses'), tenseChips,
       Object.keys(acc).length > 0 && h('p', { class: 'small muted', style: 'margin:.5rem 0 0' }, '% = your accuracy so far (accent slips count as right).'),
-      Object.values(locks).some(l => l.locked)
+      limited
+        ? h('p', { class: 'small muted', style: 'margin:.5rem 0 0' }, 'Free plan: the present tense, with every verb. The conjugation tables stay open for all tenses. ',
+          h('a', { href: '#/pay' }, 'Unlock all 11 tenses'))
+        : Object.values(locks).some(l => l.locked)
         ? h('p', { class: 'small muted', style: 'margin:.5rem 0 0' }, 'Locked tenses open as you reach them in the ', h('a', { href: '#/course' }, 'course'), '. Know them already? ',
           h('button', { type: 'button', class: 'btn ghost small', onclick: () => { store.updateSettings({ vbUnlockAll: true }); body.replaceChildren(); renderSetup(body, cur); } }, 'Unlock all tenses'))
         : s.vbUnlockAll && cur && h('p', { class: 'small muted', style: 'margin:.5rem 0 0' }, 'All tenses unlocked. ',
