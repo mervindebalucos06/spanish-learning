@@ -292,6 +292,62 @@ const REF = {
     subjunctive: 'construya construyas construya construyamos construyáis construyan',
     perfect: 'he construido has construido ha construido hemos construido habéis construido han construido',
   },
+  // ---- Verbs added to reach the 100 most used ------------------------------
+  sacar: {
+    preterite: 'saqué sacaste sacó sacamos sacasteis sacaron',
+    subjunctive: 'saque saques saque saquemos saquéis saquen',
+  },
+  explicar: {
+    preterite: 'expliqué explicaste explicó explicamos explicasteis explicaron',
+    subjunctive: 'explique expliques explique expliquemos expliquéis expliquen',
+  },
+  comenzar: {
+    present: 'comienzo comienzas comienza comenzamos comenzáis comienzan',
+    preterite: 'comencé comenzaste comenzó comenzamos comenzasteis comenzaron',
+    subjunctive: 'comience comiences comience comencemos comencéis comiencen',
+  },
+  perder: {
+    present: 'pierdo pierdes pierde perdemos perdéis pierden',
+    subjunctive: 'pierda pierdas pierda perdamos perdáis pierdan',
+  },
+  contar: {
+    present: 'cuento cuentas cuenta contamos contáis cuentan',
+    subjunctive: 'cuente cuentes cuente contemos contéis cuenten',
+  },
+  mostrar: {
+    present: 'muestro muestras muestra mostramos mostráis muestran',
+    subjunctive: 'muestre muestres muestre mostremos mostréis muestren',
+  },
+  servir: {
+    present: 'sirvo sirves sirve servimos servís sirven',
+    preterite: 'serví serviste sirvió servimos servisteis sirvieron',
+    subjunctive: 'sirva sirvas sirva sirvamos sirváis sirvan',
+  },
+  parecer: {
+    present: 'parezco pareces parece parecemos parecéis parecen',
+    subjunctive: 'parezca parezcas parezca parezcamos parezcáis parezcan',
+  },
+  ofrecer: {
+    present: 'ofrezco ofreces ofrece ofrecemos ofrecéis ofrecen',
+    subjunctive: 'ofrezca ofrezcas ofrezca ofrezcamos ofrezcáis ofrezcan',
+  },
+  conseguir: {
+    present: 'consigo consigues consigue conseguimos conseguís consiguen',
+    preterite: 'conseguí conseguiste consiguió conseguimos conseguisteis consiguieron',
+    subjunctive: 'consiga consigas consiga consigamos consigáis consigan',
+  },
+  mantener: {
+    present: 'mantengo mantienes mantiene mantenemos mantenéis mantienen',
+    preterite: 'mantuve mantuviste mantuvo mantuvimos mantuvisteis mantuvieron',
+    future: 'mantendré mantendrás mantendrá mantendremos mantendréis mantendrán',
+    subjunctive: 'mantenga mantengas mantenga mantengamos mantengáis mantengan',
+  },
+  producir: {
+    present: 'produzco produces produce producimos producís producen',
+    preterite: 'produje produjiste produjo produjimos produjisteis produjeron',
+    subjunctive: 'produzca produzcas produzca produzcamos produzcáis produzcan',
+    imperfectSubjunctive: 'produjera produjeras produjera produjéramos produjerais produjeran',
+  },
 };
 
 // Advanced tenses for verbs that already have reference forms above.
