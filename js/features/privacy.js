@@ -56,7 +56,7 @@ export function mount(root) {
       p('Hablalia is free for the first 7 days. If you are signed in, the trial is linked to your account; without an account, its start date is kept in your browser. ',
         'After the trial, you can pay by GCash for a number of days of access. There are no automatic charges.'),
       p('When you report a payment, we store the GCash reference number, the amount, the name you typed for your GCash account and the date, linked to your account, ',
-        'and the date your access ends. The administrator compares this with the payments received in GCash. We never see your GCash PIN or balance. ',
+        'and the date your access ends. The administrator is notified by email, keeps a private payment log in Google Sheets (see “Other services” below), and compares this with the payments received in GCash. We never see your GCash PIN or balance. ',
         'GCash (G-Xchange, Inc.) handles the payment itself under its own privacy policy. Payment records are kept for as long as the law requires for business records.')),
 
     section('Leaderboard and invites',
@@ -99,6 +99,7 @@ export function mount(root) {
         [h('strong', {}, 'MyMemory'), ' translates what you type in the online translator. Don’t type personal details there; the offline dictionary sends nothing.'],
         [h('strong', {}, 'Your browser’s speech services:'), ' audio uses voices on your device. Speaking practice uses your browser’s speech recognition, which in Chrome and Edge sends your voice to Google or Microsoft to turn it into text. Hablalia never stores recordings.'],
         [h('strong', {}, 'GCash'), ' handles payments, which happen in your GCash app, not on this site. We see what GCash shows a receiver, such as your name and the amount.'],
+        [h('strong', {}, 'Make.com and Google (Gmail and Google Sheets)'), ' tell the administrator when a payment is reported: the reference number, amount, GCash name, date and account code are emailed to the administrator and added to a private payment log.'],
       ].filter(Boolean))),
 
     section('Children',
