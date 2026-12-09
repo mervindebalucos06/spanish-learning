@@ -12,6 +12,7 @@ import { initPush } from './ui/push.js';
 import { initAccess, isLocked } from './access.js';
 import { renderAccessBar } from './ui/access-bar.js';
 import { initInvites } from './features/invite.js';
+import { initMenu, markActive } from './ui/menu.js';
 
 // Each feature module exports mount(container, params) and may return a cleanup function.
 const ROUTES = {
@@ -61,6 +62,7 @@ async function render() {
     a.classList.toggle('active', active);
     if (active) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
+  markActive(name);
 
   renderAccessBar(document.getElementById('access-bar'));
   // After the free trial (and without a payment), most pages show the payment page instead.
@@ -109,6 +111,7 @@ function updateAccountButton() {
 }
 
 initTheme();
+initMenu();
 initInstall();
 initAccentBars(document.body);
 setPreferredVoice(getSettings().voiceURI);

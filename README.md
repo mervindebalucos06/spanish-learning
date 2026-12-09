@@ -7,6 +7,10 @@ Everything you do is saved in your browser's `localStorage`.
 
 ## Features
 
+- **Phone layout**: a five-tab bottom bar (Home, Course, Cards, Stories, More). **More** opens a menu listing every
+  feature with a one-line description (`js/ui/menu.js`, which also feeds the feature tiles on Home). Home starts with
+  your next lesson and due cards, then the daily challenge and Word of the Day, then the feature tiles; the detailed
+  charts are folded under "Detailed stats" on phones. Desktop keeps the left sidebar.
 - **Course**: a structured A1 → C2 path based on the CEFR and the Instituto Cervantes curriculum plan (PCIC).
   Each level has 10 units of 3 lessons. A lesson has seven steps: goals, vocabulary with audio, one grammar point,
   a reading or dialogue (read aloud), practice (multiple choice, gaps, matching, word order), a speaking or writing task
@@ -14,7 +18,7 @@ Everything you do is saved in your browser's `localStorage`.
   level with a 20-question test; 70% on the level test unlocks the next level, and the DELE placement quiz can unlock
   levels too. Finishing a lesson adds its words to a Course flashcard deck, and verb tenses unlock in the drills as the
   course reaches them. A1 to B2 are complete (120 lessons); C1 and C2 are listed as outlines. See CURRICULUM.md.
-- **Learning roadmap** (`#/roadmap`, in the menu (a ⌖ icon in the top bar on phones), on the Course pages, and as a card on Progress): for each level A1 → C2, what you can do by the end
+- **Learning roadmap** (`#/roadmap`, in the menu (the More menu on phones), on the Course pages, and as a card on Progress): for each level A1 → C2, what you can do by the end
   and a checklist of the grammar, vocabulary and speaking/writing topics to learn (`data/roadmap.js`). Each topic links
   to the lesson that teaches it and ticks off as those lessons are finished; C1–C2 topics show as "coming soon".
   It also points to the level's verb tenses, vocabulary themes, readings and DELE practice. A test checks that every
@@ -25,12 +29,12 @@ Everything you do is saved in your browser's `localStorage`.
 - **Installable app**: `manifest.webmanifest` and the icons in `images/icons/` let learners add the site to the home screen
   or desktop. Settings has an "Install the app" card (a button where the browser offers one, steps for iPhone and Android
   otherwise), and Progress shows an Install banner while the browser offers it.
-- **Videos** (`#/videos`, in the menu; a ▶ icon in the top bar on phones): a full-screen feed you swipe up through, like TikTok.
+- **Videos** (`#/videos`, in the menu; under More on phones): a full-screen feed you swipe up through, like TikTok.
   It mixes 29 YouTube Shorts by Spanish teachers and native speakers (`data/videos.js`, played in YouTube's privacy-enhanced
   player, credited and linked to YouTube) with the site's own clips: a word with audio, a grammar or culture tip
   (`data/clips.js`) and quick "what does it mean?" quizzes whose wrong answers go to My mistakes. Only the slide on
   screen has a player. Filters: All / Videos / Words & tips. Offline it shows only the site's own clips.
-- **Stories** (`#/stories`, in the menu; a ❝ icon in the top bar on phones): comprehensible input. 26 graded stories
+- **Stories** (`#/stories`, in the menu; a bottom tab on phones): comprehensible input. 26 graded stories
   (`data/stories-a.js`, `data/stories-b.js`), A1 to C2, each with an English line for every sentence. Tap a word for its
   meaning (story word list `data/story-words.js`, then the site dictionary) and the sentence in English; play reads it
   aloud with the sentence highlighted (slow or normal); "English" shows the translations; a 3-question "¿Lo entendiste?".

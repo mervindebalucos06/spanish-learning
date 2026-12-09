@@ -30,8 +30,8 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#/" aria-label="Hablalia home"><span class="brand-mark" aria-hidden="true">¡</span><span>Hablalia</span></a>
-    <nav class="nav" aria-label="Main">
-      <a href="#/" data-route=""><span class="nav-icon" aria-hidden="true">◎</span><span>Progress</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#/" data-route=""><span class="nav-icon" aria-hidden="true">◎</span><span>Home</span></a>
       <a href="#/course" data-route="course"><span class="nav-icon" aria-hidden="true">✦</span><span>Course</span></a>
       <a href="#/roadmap" data-route="roadmap" class="nav-wide"><span class="nav-icon" aria-hidden="true">⌖</span><span>Roadmap</span></a>
       <a href="#/stories" data-route="stories" class="nav-wide"><span class="nav-icon" aria-hidden="true">❝</span><span>Stories</span></a>
@@ -46,15 +46,22 @@
       <a href="#/feedback" data-route="feedback" class="nav-wide nav-suggest"><span class="nav-icon" aria-hidden="true">✎</span><span>Suggest</span></a>
     </nav>
     <div class="topbar-actions">
-      <a class="icon-btn account-btn" id="account-btn" href="#/account" aria-label="Sign in" title="Sign in" hidden></a>
-      <a class="icon-btn nav-narrow" href="#/stories" aria-label="Stories" title="Stories">❝</a>
-      <a class="icon-btn nav-narrow" href="#/videos" aria-label="Spanish videos" title="Spanish videos">▶</a>
-      <a class="icon-btn nav-narrow" href="#/roadmap" aria-label="Learning roadmap" title="Learning roadmap">⌖</a>
-      <a class="icon-btn" href="#/translate" aria-label="Translate" title="Translate">⇄</a>
+      <a class="topbar-pill" href="#/translate" aria-label="Translate" title="Translate"><span aria-hidden="true">⇄</span><span class="pill-label">Translate</span></a>
       <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"></button>
-      <a class="icon-btn" href="#/settings" aria-label="Settings" title="Settings">⚙</a>
+      <a class="icon-btn desk-only" href="#/settings" aria-label="Settings" title="Settings">⚙</a>
+      <a class="icon-btn account-btn" id="account-btn" href="#/account" aria-label="Sign in" title="Sign in" hidden></a>
     </div>
   </header>
+
+  <!-- Phones and tablets: five big tabs; "More" opens a menu of every feature with a short description. -->
+  <nav class="tabbar" aria-label="Main">
+    <a href="#/" data-route=""><span class="tab-icon" aria-hidden="true">⌂</span><span>Home</span></a>
+    <a href="#/course" data-route="course"><span class="tab-icon" aria-hidden="true">✦</span><span>Course</span></a>
+    <a href="#/flashcards" data-route="flashcards"><span class="tab-icon" aria-hidden="true">▤</span><span>Cards</span></a>
+    <a href="#/stories" data-route="stories"><span class="tab-icon" aria-hidden="true">❝</span><span>Stories</span></a>
+    <button type="button" id="more-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="more-sheet"><span class="tab-icon" aria-hidden="true">☰</span><span>More</span></button>
+  </nav>
+  <dialog class="sheet" id="more-sheet" aria-labelledby="more-title"></dialog>
 
   <div id="access-bar" class="access-bar" hidden></div>
   <main id="app" tabindex="-1"></main>

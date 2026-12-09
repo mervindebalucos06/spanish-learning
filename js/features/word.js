@@ -126,9 +126,9 @@ function imperativeCard(verb) {
   const rows = verbForms(verb).imperative;
   return h('section', { class: 'card', style: 'margin-top:1rem' },
     h('h2', {}, 'Commands (imperative)', h('div', { class: 'muted small', lang: 'es', style: 'font-weight:500' }, 'Imperativo')),
-    h('table', { class: 'data-table grammar-table' },
+    h('div', { class: 'table-wrap' }, h('table', { class: 'data-table grammar-table' },
       h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, ''), h('th', { scope: 'col' }, 'Affirmative'), h('th', { scope: 'col' }, 'Negative'))),
-      h('tbody', {}, rows.map(r => h('tr', {}, h('th', { scope: 'row' }, r.person), h('td', { lang: 'es' }, r.yes), h('td', { lang: 'es' }, r.no))))),
+      h('tbody', {}, rows.map(r => h('tr', {}, h('th', { scope: 'row' }, r.person), h('td', { lang: 'es' }, r.yes), h('td', { lang: 'es' }, r.no)))))),
     h('p', { class: 'muted small', style: 'margin:.5rem 0 0' }, 'Pronouns attach to affirmative commands (', es('dímelo'), ') and go before negative ones (', es('no me lo digas'), ').'));
 }
 
