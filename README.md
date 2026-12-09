@@ -95,6 +95,9 @@ Everything you do is saved in your browser's `localStorage`.
   accounts, who can see it, how to delete it, and every outside service the site uses (a test checks none is left out).
 - **Payments**: a 7-day free trial, then ₱99 for 30 days by GCash (`#/pay`, `js/access.js`, `supabase/payments.sql`).
   `GCASH_QR` in `js/config.js` is the QR picture shown there; an admin approves each payment.
+  **PayPal** for learners outside the Philippines (`supabase/paypal.sql`, run after `payments.sql`): US$4.99 for 30 days,
+  sent to `PAYPAL_EMAIL` (or a `PAYPAL_ME` link); the learner types the PayPal transaction ID and an admin approves it
+  like a GCash payment. Devices set to the Philippines time zone see GCash and ₱ first; everyone else sees PayPal and US$.
   **Free forever** (after the trial, `FREE_ROUTES` and `FREE_LIMITS` in `js/lib/access.js`): Progress and streaks,
   the daily challenge, leaderboard, invites, A1 lessons, Word of the Day, Videos, Roadmap, the translator, the DELE
   placement quiz and reminders; with a daily limit: 20 flashcard reviews, A1–A2 stories, present-tense verb drills

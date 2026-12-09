@@ -4,18 +4,21 @@
 
 import { h } from '../ui/dom.js';
 import * as cloud from '../cloud.js';
-import { getAccess, refreshAccess, paymentsOn } from '../access.js';
-import { GCASH_QR, PRICE_PHP, PAID_DAYS, TRIAL_DAYS } from '../config.js';
-import { checkReference, cleanReference, fmtDay, daysText, FREE_LIMITS } from '../lib/access.js';
+import { getAccess, refreshAccess, paymentsOn, priceText, showUsd } from '../access.js';
+import { GCASH_QR, PRICE_PHP, PRICE_USD, PAYPAL_EMAIL, PAYPAL_ME, PAID_DAYS, TRIAL_DAYS } from '../config.js';
+import { checkReference, cleanReference, checkPaypalId, cleanPaypalId, money, fmtDay, daysText, FREE_LIMITS } from '../lib/access.js';
 import { contactLink } from './privacy.js';
 
 const fmtDate = s => new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
 const fmtTime = s => new Date(s).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
 const STATUS = { pending: 'Being checked', approved: 'Approved ✓', rejected: 'Not approved' };
+const amountOf = p => money(p.amount, p.currency || 'PHP');
+const METHOD = { gcash: 'GCash', paypal: 'PayPal' };
 
 export function mount(root, params = []) {
   const lockedFrom = params[0] === 'locked' ? params[1] : null;
   let mine = null, admin = null, alive = true, payEl = null, payUser = '';
+  let method = PAYPAL_EMAIL && showUsd() ? 'paypal' : 'gcash';
 
   const render = () => {
     if (!alive) return;
@@ -37,12 +40,12 @@ export function mount(root, params = []) {
   };
 
   const head = a => {
-    const title = a.status === 'admin' ? 'GCash payments'
+    const title = a.status === 'admin' ? 'Payments'
       : a.status === 'expired' ? 'Your free trial has ended'
       : a.status === 'paid' ? 'Your Hablalia access'
       : 'Keep learning with Hablalia';
-    const sub = a.status === 'admin' ? 'Check each payment in your GCash app, then approve it.'
-      : a.status === 'expired' ? (lockedFrom != null ? 'To open this page and the rest of Hablalia, continue for just ₱' + PRICE_PHP + ' a month.' : `Continue for just ₱${PRICE_PHP} a month. Your progress is saved and waiting for you.`)
+    const sub = a.status === 'admin' ? 'Check each payment in your GCash or PayPal app, then approve it.'
+      : a.status === 'expired' ? (lockedFrom != null ? `To open this page and the rest of Hablalia, continue for just ${priceText()} a month.` : `Continue for just ${priceText()} a month. Your progress is saved and waiting for you.`)
       : a.status === 'trial' ? `You have ${daysText(a.daysLeft)} left in your free ${TRIAL_DAYS}-day trial. Pay any time: your ${PAID_DAYS} days start when the trial ends.`
       : a.status === 'paid' ? `You have full access until ${fmtDay(a.until)}. Paying again adds ${PAID_DAYS} more days.`
       : a.status === 'pending' ? 'Your payment is being checked. You can keep learning meanwhile.'
@@ -70,13 +73,13 @@ export function mount(root, params = []) {
       h('a', { class: 'btn', href: '#/invite' }, '🎁 Invite friends')));
 
   const planCard = a => h('div', { class: 'card plan-card' },
-    h('div', { class: 'plan-price' }, h('b', {}, `₱${PRICE_PHP}`), h('span', {}, ` for ${PAID_DAYS} days`)),
+    h('div', { class: 'plan-price' }, h('b', {}, method === 'paypal' ? money(PRICE_USD, 'USD') : money(PRICE_PHP, 'PHP')), h('span', {}, ` for ${PAID_DAYS} days`)),
     h('ul', { class: 'plan-list' },
       h('li', {}, 'The full course, A2 → C2 (A1 is always free)'),
       h('li', {}, 'Stories with audio, videos, flashcards and verb drills'),
       h('li', {}, 'Calls, reading and DELE exam practice'),
       h('li', {}, 'Your progress saved on all your devices')),
-    a.status === 'expired' && h('p', { class: 'muted small', style: 'margin:0' }, 'No automatic charges: you pay by GCash only when you choose to.'));
+    a.status === 'expired' && h('p', { class: 'muted small', style: 'margin:0' }, PAYPAL_EMAIL ? 'No automatic charges: you pay by GCash or PayPal only when you choose to.' : 'No automatic charges: you pay by GCash only when you choose to.'));
 
   const signInCard = () => h('div', { class: 'card stack' },
     h('h2', {}, 'Step 1: sign in'),
@@ -85,7 +88,7 @@ export function mount(root, params = []) {
 
   // Kept between redraws so a half-typed reference number isn't lost.
   const cachedPayCard = s => {
-    if (!payEl || payUser !== s.user.id) { payUser = s.user.id; payEl = payCard(s); }
+    if (!payEl || payUser !== s.user.id + method) { payUser = s.user.id + method; payEl = method === 'paypal' ? paypalCard() : payCard(s); }
     return payEl;
   };
 
@@ -120,6 +123,7 @@ export function mount(root, params = []) {
       h('label', { class: 'field' }, h('span', {}, 'Name on your GCash account (helps us find your payment)'), sender),
       h('div', {}, send), note);
     return h('div', { class: 'card stack pay-card' },
+      methodPicker(),
       h('h2', {}, `Step 1: pay ₱${PRICE_PHP} with GCash`),
       h('div', { class: 'pay-grid' },
         GCASH_QR
@@ -136,12 +140,68 @@ export function mount(root, params = []) {
       form);
   };
 
+  // GCash or PayPal: a two-button switch at the top of the payment card.
+  const methodPicker = () => !PAYPAL_EMAIL ? null : h('div', { class: 'segmented pay-methods', role: 'group', 'aria-label': 'How do you want to pay?' },
+    [['gcash', `GCash · ₱${PRICE_PHP}`, 'Philippines'], ['paypal', `PayPal · ${money(PRICE_USD, 'USD')}`, 'Other countries']].map(([id, label, where]) =>
+      h('button', { type: 'button', class: method === id ? 'active' : '', 'aria-pressed': String(method === id),
+        onclick: () => { if (method !== id) { method = id; render(); } } }, label, h('span', { class: 'small muted' }, ` (${where})`))));
+
+  const paypalCard = () => {
+    const usd = money(PRICE_USD, 'USD');
+    const ref = h('input', { type: 'text', autocomplete: 'off', maxlength: 30, placeholder: 'e.g. 8MC585209K746392H', 'data-accents': 'off', 'aria-label': 'PayPal transaction ID' });
+    const sender = h('input', { type: 'text', maxlength: 80, autocomplete: 'email', 'data-accents': 'off', placeholder: 'e.g. ana@example.com', 'aria-label': 'Name or email on your PayPal account' });
+    const note = h('p', { class: 'small', role: 'status', 'aria-live': 'polite' });
+    const send = h('button', { type: 'submit', class: 'btn primary' }, 'I’ve paid: send');
+    const copy = h('button', { type: 'button', class: 'btn small' }, 'Copy');
+    copy.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(PAYPAL_EMAIL); copy.textContent = 'Copied ✓'; } catch { copy.textContent = 'Select and copy it'; }
+    });
+    const onSubmit = async e => {
+      e.preventDefault();
+      const err = checkPaypalId(ref.value);
+      if (err) { note.className = 'small fb-error'; note.textContent = err; ref.focus(); return; }
+      send.disabled = true; send.textContent = 'Sending…';
+      try {
+        await cloud.submitPaypalPayment({ reference: cleanPaypalId(ref.value), sender: sender.value });
+        mine = null;
+        form.replaceChildren(h('h2', {}, '¡Gracias! 💛'),
+          h('p', {}, 'Your payment was sent for checking. It’s usually approved within a day, and you can keep learning meanwhile.'),
+          h('p', { class: 'muted small' }, 'Wrong transaction ID? Contact ', contactLink(), '.'));
+        load();
+        refreshAccess({ force: true });
+      } catch (ex) {
+        console.error(ex);
+        send.disabled = false; send.textContent = 'I’ve paid: send';
+        note.className = 'small fb-error';
+        note.textContent = /already|look right|sign in/i.test(ex.message || '') ? ex.message
+          : /submit_paypal_payment|function/i.test(ex.message || '') ? 'PayPal payments aren’t switched on yet. Please contact us, or pay by GCash.'
+          : 'It couldn’t be sent just now. Please try again in a moment.';
+      }
+    };
+    const form = h('form', { class: 'stack', onsubmit: onSubmit },
+      h('h2', {}, 'Step 2: tell us you paid'),
+      h('label', { class: 'field' }, h('span', {}, 'Transaction ID from your PayPal receipt (17 letters and numbers)'), ref),
+      h('label', { class: 'field' }, h('span', {}, 'Name or email on your PayPal account (helps us find your payment)'), sender),
+      h('div', {}, send), note);
+    return h('div', { class: 'card stack pay-card' },
+      methodPicker(),
+      h('h2', {}, `Step 1: send ${usd} with PayPal`),
+      PAYPAL_ME && h('div', {}, h('a', { class: 'btn primary', href: `https://paypal.me/${encodeURIComponent(PAYPAL_ME)}/${PRICE_USD}USD`, target: '_blank', rel: 'noopener' }, `Pay ${usd} with PayPal ↗`)),
+      h('ol', { class: 'pay-steps' },
+        h('li', {}, 'Open ', h('strong', {}, 'PayPal'), ' (the app or paypal.com) and choose ', h('strong', {}, 'Send'), '.'),
+        h('li', {}, 'Send to ', h('strong', { class: 'pay-email' }, PAYPAL_EMAIL), ' ', copy),
+        h('li', {}, 'Send exactly ', h('strong', {}, usd), ' (US dollars). If PayPal asks what it’s for, choose ', h('strong', {}, 'paying for an item or service'), '.'),
+        h('li', {}, 'Open the payment in PayPal ', h('strong', {}, 'Activity'), ' (or the receipt email), copy the ', h('strong', {}, 'Transaction ID'), ' and send it below.')),
+      h('hr', { class: 'pay-hr' }),
+      form);
+  };
+
   const mineCard = () => {
     const card = h('div', { class: 'card stack' }, h('h2', {}, 'Your payments'));
     if (mine == null) card.append(h('p', { class: 'muted small' }, 'Loading…'));
     else if (!mine.length) card.append(h('p', { class: 'muted' }, 'None yet.'));
     else card.append(h('ul', { class: 'fb-list' }, mine.map(p => h('li', { class: 'row between wrap' },
-      h('span', {}, fmtDate(p.created_at), ' · ₱', p.amount, ' · Ref. ', p.reference),
+      h('span', {}, fmtDate(p.created_at), ' · ', amountOf(p), ' · ', METHOD[p.method] || 'GCash', ' ', p.reference),
       h('span', { class: `chip pay-${p.status}` }, STATUS[p.status] || p.status),
       p.note && h('p', { class: 'small muted', style: 'margin:0;flex-basis:100%' }, p.note)))));
     return card;
@@ -156,11 +216,11 @@ export function mount(root, params = []) {
     const done = admin.filter(p => p.status !== 'pending');
     card.append(
       h('h2', {}, `To check (${pending.length})`),
-      h('p', { class: 'muted small' }, `Open GCash → Inbox / Transactions, find the payment with the same Ref. No. and amount, then Approve (adds ${PAID_DAYS} days). Reject it if you can’t find it.`),
+      h('p', { class: 'muted small' }, `GCash: open Inbox / Transactions. PayPal: open Activity. Find the payment with the same reference or transaction ID and amount, then Approve (adds ${PAID_DAYS} days). Reject it if you can’t find it.`),
       pending.length ? h('ul', { class: 'fb-list' }, pending.map(adminRow)) : h('p', { class: 'muted' }, 'Nothing to check. 🎉'),
       done.length > 0 && h('details', {}, h('summary', {}, `Earlier payments (${done.length})`),
         h('ul', { class: 'fb-list', style: 'margin-top:.6rem' }, done.map(p => h('li', { class: 'small' },
-          fmtTime(p.created_at), ' · ', p.name || p.email, ' · ₱', p.amount, ' · Ref. ', p.reference, ' · ',
+          fmtTime(p.created_at), ' · ', p.name || p.email, ' · ', amountOf(p), ' · ', METHOD[p.method] || 'GCash', ' ', p.reference, ' · ',
           h('strong', {}, STATUS[p.status]), p.note ? ` · ${p.note}` : '')))));
     return card;
   };
@@ -170,7 +230,7 @@ export function mount(root, params = []) {
     const decide = async approve => {
       let note = '';
       if (!approve) {
-        note = prompt('Reason, shown to the learner (optional):', 'We couldn’t find this payment in GCash.');
+        note = prompt('Reason, shown to the learner (optional):', `We couldn’t find this payment in ${METHOD[p.method] || 'GCash'}.`);
         if (note === null) return;
       }
       try {
@@ -183,7 +243,7 @@ export function mount(root, params = []) {
       h('div', { class: 'row between wrap' },
         h('strong', {}, p.name || 'No name', ' ', h('span', { class: 'muted small' }, p.email)),
         h('span', { class: 'muted small' }, fmtTime(p.created_at))),
-      h('div', { class: 'pay-ref' }, 'Ref. No. ', h('strong', {}, p.reference), ` · ₱${p.amount}`, p.sender ? ` · GCash name: ${p.sender}` : ''),
+      h('div', { class: 'pay-ref' }, `${METHOD[p.method] || 'GCash'} `, p.method === 'paypal' ? 'transaction ID ' : 'Ref. No. ', h('strong', {}, p.reference), ` · ${amountOf(p)}`, p.sender ? ` · ${p.method === 'paypal' ? 'PayPal name or email' : 'GCash name'}: ${p.sender}` : ''),
       p.paid_until && h('div', { class: 'small muted' }, 'Currently paid until ', fmtDate(p.paid_until)),
       h('div', { class: 'row wrap' },
         h('button', { type: 'button', class: 'btn small primary', onclick: () => decide(true) }, `Approve (+${PAID_DAYS} days)`),

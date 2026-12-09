@@ -53,5 +53,17 @@ export function checkReference(s) {
   return '';
 }
 
+// PayPal transaction IDs are letters and digits (17 on PayPal receipts), e.g. 8MC585209K746392H.
+export const cleanPaypalId = s => String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+export function checkPaypalId(s) {
+  const r = cleanPaypalId(s);
+  if (!r) return 'Type the transaction ID from your PayPal receipt.';
+  if (r.length < 12 || r.length > 20) return 'That transaction ID doesn’t look right. It’s the 17 letters and numbers on your PayPal receipt.';
+  return '';
+}
+// Learners whose device clock is set to the Philippines see GCash first; everyone else sees PayPal.
+export const inPhilippines = timeZone => timeZone === 'Asia/Manila';
+export const money = (amount, currency) => (currency === 'USD' ? `US$${Number(amount).toFixed(2)}` : `₱${Number(amount)}`);
+
 export const fmtDay = ms => new Date(ms).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
 export const daysText = n => `${n} day${n === 1 ? '' : 's'}`;

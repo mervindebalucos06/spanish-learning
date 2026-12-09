@@ -22,5 +22,13 @@ export const PUSH_PUBLIC_KEY = 'BDLeZ7c9lCaZICqZcjUXO1BwiDpKJPCUHOAwgjVPfIqvTYRw
 // Paid access (supabase/payments.sql): a free trial, then a GCash payment for a number of days.
 // Set PRICE_PHP to 0 to make the whole site free again. TRIAL_DAYS must match payments.sql.
 export const PRICE_PHP = 99;
+
+// PayPal, for learners outside the Philippines (supabase/paypal.sql, run after payments.sql).
+// PAYPAL_EMAIL is the address learners send money to; leave it empty to offer GCash only.
+// PRICE_USD must match the amount in paypal.sql. PAYPAL_ME (optional) is a paypal.me username,
+// which adds a one-tap "Pay with PayPal" button.
+export const PAYPAL_EMAIL = 'mervslawliet@gmail.com';
+export const PAYPAL_ME = '';
+export const PRICE_USD = 4.99;
 export const PAID_DAYS = 30;
 export const TRIAL_DAYS = 7;
