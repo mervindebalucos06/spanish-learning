@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spanish-learning-sigma.vercel.app/sitemap.xml

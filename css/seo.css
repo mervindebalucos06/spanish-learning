@@ -1,0 +1,43 @@
+/* Search pages (spanish-verbs/, dele-exam/): plain articles built by tools/build-seo-pages.js. */
+body.seo { padding: 0; }
+.seo-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  padding: .75rem 1.25rem; background: var(--surface); border-bottom: 1px solid var(--border); }
+.seo-brand { display: flex; align-items: center; gap: .5rem; font-weight: 900; font-size: 1.15rem; color: var(--text); text-decoration: none; }
+.seo-brand img { border-radius: 8px; }
+.seo-top nav { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; font-weight: 700; }
+.seo-top nav a { text-decoration: none; }
+.seo-main { max-width: 860px; margin: 0 auto; padding: 1.25rem 1.25rem 3rem; }
+.seo-crumbs { font-size: .85rem; color: var(--muted); margin-bottom: .75rem; }
+.seo-main h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); margin-bottom: .3rem; }
+.seo-main h2 { margin-top: 2rem; }
+.seo-lead { font-size: 1.1rem; color: var(--muted); }
+.seo-muted { color: var(--muted); }
+.seo-quick { background: var(--primary-soft); border-radius: var(--radius); padding: 1rem 1.25rem; margin: 1rem 0; }
+.seo-quick p { margin: .25rem 0; }
+.seo-tenses { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 1rem; }
+.seo-tense { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1rem; scroll-margin-top: 1rem; }
+.seo-tense h3 { margin: 0 0 .2rem; }
+.seo-tense h3 span { font-weight: 600; color: var(--muted); font-size: .9rem; }
+.seo-where { font-size: .8rem; color: var(--muted); margin: 0 0 .4rem; }
+.seo-main table { width: 100%; border-collapse: collapse; }
+.seo-main th, .seo-main td { text-align: left; padding: .35rem .5rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+.seo-tense th { font-weight: 600; color: var(--muted); width: 45%; }
+.seo-tense td { font-weight: 800; }
+.seo-scroll { overflow-x: auto; }
+.seo-dele thead th { font-size: .85rem; color: var(--muted); }
+.seo-examples li { margin-bottom: .6rem; }
+.seo-tip { background: var(--surface); border-left: 4px solid var(--primary); padding: .6rem .9rem; border-radius: var(--radius-sm); }
+.seo-links { display: flex; flex-wrap: wrap; gap: .4rem .9rem; }
+.seo-verb-list { columns: 3 13rem; padding-left: 1.1rem; }
+.seo-verb-list li { break-inside: avoid; margin-bottom: .25rem; }
+.seo-verb-list a { font-weight: 700; }
+.seo-cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 1rem; }
+.seo-cards li { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; }
+.seo-cards a { display: block; text-decoration: none; font-size: 1.1rem; margin-bottom: .3rem; }
+.seo-cta { margin-top: 2.5rem; padding: 1.5rem; border-radius: var(--radius); background: linear-gradient(135deg, var(--primary-soft), var(--surface) 75%); border: 1px solid var(--border); }
+.seo-cta h2 { margin-top: 0; }
+.seo-cta-links { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0; }
+.seo-btn { display: inline-block; padding: .55rem 1rem; border-radius: 999px; background: var(--primary); color: var(--on-primary); font-weight: 800; text-decoration: none; }
+.seo-btn.ghost { background: var(--surface); color: var(--primary); border: 1px solid var(--border); }
+.seo-top .seo-btn { color: var(--on-primary); }
+.seo-foot { text-align: center; color: var(--muted); font-size: .85rem; padding: 2rem 1rem; border-top: 1px solid var(--border); }

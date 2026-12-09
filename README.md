@@ -91,6 +91,11 @@ Everything you do is saved in your browser's `localStorage`.
   the account when the connection returns. Settings → Offline use shows whether the copy is ready.
   Online translation, signing in and speech recognition still need internet; audio uses voices installed on the device.
   `sw.js` is generated: run `npm run prepare-site` after changing any site file (a test fails if it's out of date).
+- **Search pages** (`spanish-verbs/`, `dele-exam/`, `sitemap.xml`, `robots.txt`): plain HTML pages that search engines can
+  index, since the app's own pages live after the `#`. One page per drill verb (all 11 tenses, what is irregular, examples
+  and phrases from Word of the Day where it has the verb) and per DELE level (tests, timings, pass marks), each linking into
+  the app to practise. Built from the site's data by `tools/build-seo-pages.js` in `npm run prepare-site`; a test fails if they
+  are out of date. Linked from the app's footer; `SITE` in that file is the address used in the sitemap.
 - **Privacy page** (`#/privacy`, linked in the footer and on the sign-in page): what is stored on the device and in
   accounts, who can see it, how to delete it, and every outside service the site uses (a test checks none is left out).
 - **Payments**: a 7-day free trial, then ₱99 for 30 days by GCash (`#/pay`, `js/access.js`, `supabase/payments.sql`).
