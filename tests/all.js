@@ -28,6 +28,7 @@ import './stories.test.js';
 import './feedback.test.js';
 import './access.test.js';
 import './challenge.test.js';
+import './seo.test.js';
 
 export { runAll } from './harness.js';
 

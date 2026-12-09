@@ -1,0 +1,318 @@
+// Writes plain HTML pages that search engines can index, from the site's own data:
+//   spanish-verbs/                 all 100 drill verbs, grouped
+//   spanish-verbs/<verb>/          every tense of one verb, what is irregular, examples
+//   dele-exam/                     the six DELE levels
+//   dele-exam/<level>/             one level's tests, timings and pass marks
+//   sitemap.xml, robots.txt
+// The app itself lives after the "#" in its addresses, which search engines treat as one page;
+// these pages give them something to find, and link into the app to practise.
+// Run after changing verbs, Word of the Day or DELE data: `npm run prepare-site` (a test checks they are up to date).
+
+import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
+import { VERBS, TENSES, PERSONS, conjugate, participle } from '../js/lib/conjugate.js';
+import { WORDS } from '../data/word-of-day.js';
+import { DELE_LEVELS, DELE_CONFIG } from '../data/dele-config.js';
+
+export const SITE = 'https://spanish-learning-sigma.vercel.app';
+const root = new URL('../', import.meta.url);
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+export const verbSlug = inf => inf.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const GROUP = { regular: 'Regular verb', stem: 'Stem-changing verb', irregular: 'Irregular verb' };
+const GROUP_PLURAL = { regular: 'Regular verbs', stem: 'Stem-changing and spelling-change verbs', irregular: 'Irregular verbs' };
+
+// ---- Page shell ------------------------------------------------------------------------------
+
+function page({ path, title, description, h1, lead, body, crumbs }) {
+  const url = SITE + path;
+  const crumbLd = {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + p })),
+  };
+  const depth = path.split('/').filter(Boolean).length;
+  const up = '../'.repeat(depth);
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(description)}">
+  <link rel="canonical" href="${url}">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="${esc(title)}">
+  <meta property="og:description" content="${esc(description)}">
+  <meta property="og:url" content="${url}">
+  <meta name="theme-color" content="#6c47ff">
+  <link rel="icon" href="${up}images/icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="${up}css/base.css">
+  <link rel="stylesheet" href="${up}css/seo.css">
+  <script type="application/ld+json">${JSON.stringify(crumbLd)}</script>
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="seo">
+  <header class="seo-top"><a class="seo-brand" href="${up}"><img src="${up}images/icons/icon-192.png" alt="" width="32" height="32"> Hablalia</a>
+    <nav><a href="${up}spanish-verbs/">Verb tables</a><a href="${up}dele-exam/">DELE exam</a><a class="seo-btn" href="${up}#/course">Start learning free</a></nav></header>
+  <main class="seo-main">
+    <nav class="seo-crumbs" aria-label="Breadcrumb">${crumbs.map(([name, p], i) => i === crumbs.length - 1 ? `<span>${esc(name)}</span>` : `<a href="${up}${p.replace(/^\//, '')}">${esc(name)}</a>`).join(' › ')}</nav>
+    <h1>${h1}</h1>
+    ${lead ? `<p class="seo-lead">${lead}</p>` : ''}
+${body}
+  </main>
+  <footer class="seo-foot"><a href="${up}">Hablalia</a>: learn Spanish step by step, from A1 to B2, with stories, flashcards and DELE practice. · <a href="${up}#/privacy">Privacy</a></footer>
+</body>
+</html>
+`;
+}
+
+const cta = (up, title, text, links) => `    <section class="seo-cta">
+      <h2>${title}</h2>
+      <p>${text}</p>
+      <p class="seo-cta-links">${links.map(([label, href], i) => `<a class="${i ? 'seo-btn ghost' : 'seo-btn'}" href="${up}${href}">${esc(label)}</a>`).join(' ')}</p>
+    </section>`;
+
+// ---- Verbs ------------------------------------------------------------------------------------
+
+// Where the course teaches each tense (content/curriculum.json → "Level · Unit n").
+async function tenseLevels() {
+  const cur = JSON.parse(await readFile(new URL('content/curriculum.json', root), 'utf8'));
+  const out = {};
+  for (const [tense, lessonId] of Object.entries(cur.tenses || {})) {
+    for (const l of cur.levels) l.units.forEach((u, ui) => { if (u.lessons.some(x => x.id === lessonId)) out[tense] = `${l.id} · Unit ${ui + 1}`; });
+  }
+  return out;
+}
+
+// What is irregular about a verb, in plain words, from its data.
+function irregularNotes(v) {
+  if (v.group === 'regular') {
+    const type = v.inf.slice(-2);
+    return [`${cap(v.inf)} is a regular -${type} verb: every form follows the standard -${type} endings${v.part ? `, except the past participle, ${v.part}` : ''}.`];
+  }
+  const notes = [];
+  if (v.full) for (const [t, forms] of Object.entries(v.full)) {
+    const name = TENSES.find(x => x.id === t)?.name.toLowerCase();
+    if (name) notes.push(`The ${name} of ${v.inf} can't be built from the usual rules: ${forms.slice(0, 3).join(', ')}… Learn it as it appears below.`);
+  }
+  if (v.change) notes.push(`Stem change in the present: ${v.change.replace('>', ' → ')} in every form except nosotros and vosotros (${conjugate(v, 'present')[1]}, but ${conjugate(v, 'present')[3]}). The present subjunctive follows the same pattern.`);
+  if (v.yo) notes.push(`Irregular "yo" form in the present: ${v.yo}. The whole present subjunctive is built on it (${conjugate(v, 'subjunctive')[0]}).`);
+  if (v.pret) notes.push(`Irregular preterite stem: ${v.pret}- (${conjugate(v, 'preterite')[0]}, ${conjugate(v, 'preterite')[2]}), with no written accents. The imperfect subjunctive uses it too (${conjugate(v, 'imperfectSubjunctive')[0]}).`);
+  if (v.fut) notes.push(`Irregular stem in the future and conditional: ${v.fut}- (${conjugate(v, 'future')[0]}, ${conjugate(v, 'conditional')[0]}).`);
+  if (v.part) notes.push(`Irregular past participle: ${v.part} (he ${v.part}, había ${v.part}).`);
+  if (!notes.length) notes.push(`${cap(v.inf)} has a spelling change in some forms to keep its sound; the tables below show every form.`);
+  return notes;
+}
+
+function table(v, t, where) {
+  const forms = conjugate(v, t.id);
+  return `      <section class="seo-tense" id="${t.id}">
+        <h3>${esc(t.name)} <span lang="es">· ${esc(t.es)}</span></h3>
+        ${where ? `<p class="seo-where">In the Hablalia course: ${esc(where)}</p>` : ''}
+        <table><tbody>
+${PERSONS.map((p, i) => `          <tr><th scope="row" lang="es">${esc(p)}</th><td lang="es">${esc(forms[i])}</td></tr>`).join('\n')}
+        </tbody></table>
+      </section>`;
+}
+
+function verbPage(v, levels) {
+  const slug = verbSlug(v.inf);
+  const path = `/spanish-verbs/${slug}/`;
+  const up = '../../';
+  const w = WORDS.find(x => x.pos === 'verb' && x.es === v.inf);
+  const pres = conjugate(v, 'present');
+  const pret = conjugate(v, 'preterite');
+  const part = participle(v);
+  const related = VERBS.filter(x => x.group === v.group && x.inf !== v.inf).slice(0, 10);
+  const extras = w ? `
+    <section>
+      <h2>${cap(v.inf)} in sentences</h2>
+      <ul class="seo-examples">
+${w.examples.map(([es, en]) => `        <li><span lang="es">${esc(es)}</span><br><span class="seo-muted">${esc(en)}</span></li>`).join('\n')}
+      </ul>
+      ${w.phrases?.length ? `<h3>Common phrases</h3>
+      <ul>
+${w.phrases.map(([es, en]) => `        <li><strong lang="es">${esc(es)}</strong>: ${esc(en)}</li>`).join('\n')}
+      </ul>` : ''}
+      ${w.tip ? `<p class="seo-tip"><strong>Tip:</strong> ${esc(w.tip)}</p>` : ''}
+      ${w.origin ? `<p class="seo-muted"><strong>Origin:</strong> ${esc(w.origin)}</p>` : ''}
+    </section>` : '';
+  const body = `
+    <div class="seo-quick">
+      <p><strong>Present:</strong> <span lang="es">${pres.map(esc).join(', ')}</span></p>
+      <p><strong>Preterite:</strong> <span lang="es">${pret.map(esc).join(', ')}</span></p>
+      <p><strong>Past participle:</strong> <span lang="es">${esc(part)}</span></p>
+    </div>
+
+    <section>
+      <h2>${v.group === 'regular' ? `Is ${v.inf} regular?` : `What's irregular about ${v.inf}`}</h2>
+${irregularNotes(v).map(n => `      <p>${esc(n)}</p>`).join('\n')}
+    </section>
+
+    <section>
+      <h2>${cap(v.inf)} in all ${TENSES.length} tenses</h2>
+      <p class="seo-muted">Jump to: ${TENSES.map(t => `<a href="#${t.id}">${esc(t.name)}</a>`).join(' · ')}</p>
+      <div class="seo-tenses">
+${TENSES.map(t => table(v, t, levels[t.id])).join('\n')}
+      </div>
+    </section>
+${extras}
+${cta(up, `Practise ${esc(v.inf)} until it's automatic`, `Reading a table is a start. In the Hablalia verb drill you type the forms of ${esc(v.inf)} and 99 other verbs, accents optional, and the ones you get wrong come back until you know them.`,
+    [['Practise this verb free', '#/verbs'], ['Start the Spanish course', '#/course']])}
+
+    <section>
+      <h2>More ${esc(GROUP_PLURAL[v.group].toLowerCase())}</h2>
+      <p class="seo-links">${related.map(x => `<a href="${up}spanish-verbs/${verbSlug(x.inf)}/" lang="es">${esc(x.inf)}</a>`).join(' ')} <a href="${up}spanish-verbs/">All 100 verbs →</a></p>
+    </section>`;
+  return {
+    path,
+    html: page({
+      path,
+      title: `${cap(v.inf)} conjugation: all Spanish tenses${w ? ' with examples' : ''} | Hablalia`,
+      description: `${cap(v.inf)} (${v.en}) conjugated in all ${TENSES.length} Spanish tenses. Present: ${pres.slice(0, 3).join(', ')}… Preterite: ${pret[0]}, ${pret[1]}… Past participle: ${part}. ${GROUP[v.group]}.`,
+      h1: `<span lang="es">${esc(cap(v.inf))}</span> conjugation`,
+      lead: `<span lang="es">${esc(v.inf)}</span> = ${esc(v.en)} · ${GROUP[v.group]}`,
+      body,
+      crumbs: [['Hablalia', '/'], ['Spanish verbs', '/spanish-verbs/'], [v.inf, path]],
+    }),
+  };
+}
+
+function verbHub() {
+  const path = '/spanish-verbs/';
+  const up = '../';
+  const body = ['regular', 'stem', 'irregular'].map(g => `
+    <section>
+      <h2>${GROUP_PLURAL[g]}</h2>
+      <ul class="seo-verb-list">
+${VERBS.filter(v => v.group === g).map(v => `        <li><a href="${verbSlug(v.inf)}/" lang="es">${esc(v.inf)}</a> <span class="seo-muted">${esc(v.en)}</span></li>`).join('\n')}
+      </ul>
+    </section>`).join('\n') + '\n' + cta(up, 'Learn the tenses in order', 'The Hablalia course teaches each tense when you need it, from the present at A1 to the subjunctive at B1, and the verb drill opens each tense as you reach it.', [['Start the course free', '#/course'], ['Go to the verb drill', '#/verbs']]);
+  return {
+    path,
+    html: page({
+      path,
+      title: `Spanish verb conjugation tables: the ${VERBS.length} most used verbs | Hablalia`,
+      description: `Free conjugation tables for the ${VERBS.length} most used Spanish verbs (ser, estar, tener, ir, hacer…) in all ${TENSES.length} tenses, with what makes each irregular verb irregular.`,
+      h1: `Spanish verb conjugation: the ${VERBS.length} most used verbs`,
+      lead: `Every verb below has its own page with all ${TENSES.length} tenses, from the present to the conditional perfect.`,
+      body,
+      crumbs: [['Hablalia', '/'], ['Spanish verbs', path]],
+    }),
+  };
+}
+
+// ---- DELE -------------------------------------------------------------------------------------
+
+const testMinutes = t => t.prep ? `${t.minutes} min (+ ${t.prep} min preparation)` : `${t.minutes} min`;
+
+function delePage(level) {
+  const c = DELE_CONFIG[level];
+  const slug = level.toLowerCase();
+  const path = `/dele-exam/${slug}/`;
+  const up = '../../';
+  const total = c.tests.reduce((s, t) => s + t.minutes + (t.prep || 0), 0);
+  const byId = Object.fromEntries(c.tests.map(t => [t.id, t]));
+  const unsure = c.tests.filter(t => t.verify);
+  const body = `
+    <div class="seo-quick">
+      <p><strong>Level:</strong> ${level} · <span lang="es">${esc(c.name)}</span></p>
+      <p><strong>Tests:</strong> ${c.tests.length} · about ${total} minutes in all</p>
+      <p><strong>To pass:</strong> ${c.groups.map(g => `${Number(g.min)} of ${Number(g.max)} points in ${g.tests.map(id => byId[id]?.name.toLowerCase() || id).join(' + ')}`).join('; ')}</p>
+    </div>
+
+    <section>
+      <h2>What DELE ${level} tests</h2>
+      <p>${esc(c.description)}</p>
+      <div class="seo-scroll"><table class="seo-dele">
+        <thead><tr><th scope="col">Test</th><th scope="col">Time</th><th scope="col">Tasks</th><th scope="col">Points</th></tr></thead>
+        <tbody>
+${c.tests.map(t => `          <tr><th scope="row">${esc(t.name)}<br><span class="seo-muted" lang="es">${esc(t.es)}</span></th><td>${esc(testMinutes(t))}</td><td>${t.tasks}${t.items ? ` (${t.items} questions)` : ''}</td><td>${t.points}</td></tr>`).join('\n')}
+        </tbody>
+      </table></div>
+    </section>
+
+    <section>
+      <h2>How you pass DELE ${level}</h2>
+      <p>The tests are scored in ${c.groups.length} groups, and you need the minimum in every group. A strong score in one group can't make up for a weak one in another.</p>
+      <ul>
+${c.groups.map(g => `        <li><strong>${esc(g.tests.map(id => byId[id]?.name || id).join(' + '))}</strong>: at least ${Number(g.min)} of ${Number(g.max)} points</li>`).join('\n')}
+      </ul>
+      ${unsure.length ? `<p class="seo-muted">Sources disagree on some figures (${esc(unsure.map(t => t.name.toLowerCase()).join(', '))}${unsure.some(t => t.note) ? ': ' + esc(unsure.filter(t => t.note).map(t => t.note).join(' ')) : ''}). Check the official exam guide on the Instituto Cervantes website before your exam.</p>` : ''}
+    </section>
+
+${cta(up, `Free DELE ${level} practice`, `Hablalia has original practice for every DELE ${level} test in the official task formats: auto-scored ${['C1', 'C2'].includes(level) ? 'reading, listening and use-of-language tests' : 'reading and listening'}, timed writing with a word counter and a sample answer, and speaking with a preparation timer and a recorder. The mock exam runs every test against the official times.`,
+    [[`Practise DELE ${level}`, `#/dele/${level}`], ['Take a timed mock exam', `#/dele/${level}/mock`], ['Not sure of your level? Placement quiz', '#/dele/placement']])}
+
+    <section>
+      <h2>Other DELE levels</h2>
+      <p class="seo-links">${DELE_LEVELS.filter(l => l !== level).map(l => `<a href="${up}dele-exam/${l.toLowerCase()}/">DELE ${l}</a>`).join(' ')}</p>
+    </section>`;
+  return {
+    path,
+    html: page({
+      path,
+      title: `DELE ${level} exam: format, timings, pass mark and free practice | Hablalia`,
+      description: `DELE ${level} (${c.name}) explained: ${c.tests.length} tests, about ${total} minutes, what each test asks and the points you need to pass. Free practice tests and a timed mock exam.`,
+      h1: `DELE ${level} exam: format and free practice`,
+      lead: `The Instituto Cervantes Spanish diploma at level ${level} (<span lang="es">${esc(c.name)}</span>).`,
+      body,
+      crumbs: [['Hablalia', '/'], ['DELE exam', '/dele-exam/'], [`DELE ${level}`, path]],
+    }),
+  };
+}
+
+function deleHub() {
+  const path = '/dele-exam/';
+  const up = '../';
+  const body = `
+    <section>
+      <ul class="seo-cards">
+${DELE_LEVELS.map(l => `        <li><a href="${l.toLowerCase()}/"><strong>DELE ${l}</strong> <span lang="es">${esc(DELE_CONFIG[l].name)}</span></a><span class="seo-muted">${esc(DELE_CONFIG[l].description)}</span></li>`).join('\n')}
+      </ul>
+    </section>
+${cta(up, 'Find your DELE level', 'The free placement quiz suggests which DELE level to aim for, then you can practise every test for that level.', [['Take the placement quiz', '#/dele/placement'], ['DELE practice', '#/dele']])}`;
+  return {
+    path,
+    html: page({
+      path,
+      title: 'DELE exam levels A1 to C2: format, pass marks and free practice | Hablalia',
+      description: 'The six DELE Spanish exam levels (A1, A2, B1, B2, C1, C2): what each one tests, how long it takes, the pass marks, and free practice tests with a timed mock exam.',
+      h1: 'DELE Spanish exam: levels A1 to C2',
+      lead: 'The DELE diplomas (Diplomas de Español como Lengua Extranjera) are the official Spanish exams of the Instituto Cervantes. Pick a level to see its format and practise it.',
+      body,
+      crumbs: [['Hablalia', '/'], ['DELE exam', path]],
+    }),
+  };
+}
+
+// ---- All pages ----------------------------------------------------------------------------------
+
+export async function renderSeoPages() {
+  const levels = await tenseLevels();
+  const pages = [verbHub(), ...VERBS.map(v => verbPage(v, levels)), deleHub(), ...DELE_LEVELS.map(delePage)];
+  const files = Object.fromEntries(pages.map(p => [p.path.slice(1) + 'index.html', p.html]));
+  files['sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${['/', ...pages.map(p => p.path)].map(p => `  <url><loc>${SITE}${p}</loc></url>`).join('\n')}
+</urlset>
+`;
+  files['robots.txt'] = `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`;
+  return files;
+}
+
+if (process.argv[1]?.replace(/\\/g, '/').endsWith('tools/build-seo-pages.js')) {
+  const files = await renderSeoPages();
+  await rm(new URL('spanish-verbs/', root), { recursive: true, force: true });
+  await rm(new URL('dele-exam/', root), { recursive: true, force: true });
+  for (const [f, html] of Object.entries(files)) {
+    const url = new URL(f, root);
+    await mkdir(new URL('./', url), { recursive: true });
+    await writeFile(url, html);
+  }
+  console.log(`Wrote ${Object.keys(files).length} search pages and files`);
+}
