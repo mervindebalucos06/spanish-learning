@@ -20,6 +20,7 @@ import { pushPrompt } from '../ui/push.js';
 import { challengeCard } from './challenge.js';
 import { leaderboardCard } from './leaderboard.js';
 import { inviteCard } from './invite.js';
+import { FEATURES, featureTile } from '../ui/menu.js';
 
 const fmtDay = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
 const initial = key => parseKey(key).toLocaleDateString('en-GB', { weekday: 'narrow' });
@@ -45,54 +46,112 @@ export function mount(root) {
   const cardAcc = cardAccuracy(activity);
   const totals = Object.values(activity).reduce((t, x) => ({ quizzes: t.quizzes + (x.quizzes || 0), readings: t.readings + (x.readings || 0) }), { quizzes: 0, readings: 0 });
 
-  root.append(
-    h('div', { class: 'page-head' }, h('h1', {}, '¡Hola! Your progress'), h('p', {}, 'A1 → C2, one day at a time.')),
-
-    h('div', { class: 'card hero' },
-      h('div', {},
-        h('div', { class: 'hero-label' }, 'Daily streak'),
-        h('div', { class: 'hero-value' }, streak.current, h('span', { class: 'hero-unit' }, streak.current === 1 ? ' day' : ' days')),
-        h('div', { class: 'muted small' }, `Best: ${streak.best} ${streak.best === 1 ? 'day' : 'days'}`)),
-      h('div', { class: 'hero-side' },
-        h('p', { class: 'small', style: 'margin:0 0 .6rem' }, activeToday
-          ? '✓ You practised today. ¡Muy bien!'
-          : streak.current > 0 ? 'Practise today to keep your streak going.' : 'Do any exercise today to start a streak.'),
-        dueNow > 0
-          ? h('a', { class: 'btn primary', href: '#/flashcards' }, `Review ${dueNow} card${dueNow === 1 ? '' : 's'}`)
-          : h('a', { class: 'btn', href: '#/verbs' }, 'Practise verbs'))),
-
-    h('div', { class: 'stat-row four', style: 'margin-top:1rem' },
-      stat(dueNow, 'cards due now'),
-      stat(reviewedToday, 'cards reviewed today'),
-      stat(cardAcc.pct == null ? '—' : `${cardAcc.pct}%`, 'flashcard accuracy'),
-      stat(cards.length, 'cards in your deck')),
-
-    builtBanner(),
-    pushPrompt(),
-    installBanner(),
-    challengeCard(),
-    inputCard(),
-    wordOfDayCard(d),
-    leaderboardCard(),
-    courseCard(),
-    storiesCard(),
-    roadmapCard(),
-    mistakesCard(),
-    inviteCard(),
+  // Detailed charts are folded away on phones (one tap opens them) and open on desktop.
+  const details = h('details', { class: 'home-details' },
+    h('summary', { class: 'home-details-summary' },
+      h('span', {}, h('strong', {}, 'Detailed stats'), h('span', { class: 'small muted' }, 'Reviews per day, tenses, DELE, Call Center, Leitner boxes')),
+      h('span', { class: 'home-details-chev', 'aria-hidden': 'true' }, '⌄')),
     reviewsChart(reviewsSeries(activity, d, 14), d),
     tenseCard(tenseAccuracy(activity)),
     deleCard(store.getSettings().deleLevel),
-
     callCenterCard(ccSummary(activity), store.getRecord('roleplay'), cards.filter(c => deckOf(c) === 'callcenter')),
-
     h('div', { class: 'card', style: 'margin-top:1rem' },
       h('h2', {}, 'Leitner boxes'),
       h('div', { class: 'boxes' }, boxCounts(cards).map((n, i) => h('div', { class: 'box' }, h('b', {}, n), h('span', {}, `Box ${i + 1} · ${INTERVALS[i]}d`)))),
       h('div', { class: 'stat-row', style: 'margin-top:.75rem' },
         stat(totals.quizzes, 'theme quizzes taken'),
-        stat(totals.readings, 'passages read'))),
+        stat(totals.readings, 'passages read'))));
+  if (window.matchMedia?.('(min-width: 900px)').matches) details.open = true;
+
+  root.append(
+    h('div', { class: 'page-head home-head' },
+      h('h1', {}, '¡Hola!'),
+      h('p', {}, 'What would you like to practise today?')),
+
+    todayHero({ streak, activeToday, dueNow }),
+    builtBanner(),
+
+    sectionTitle('Today', 'New every day, the same for everyone'),
+    challengeCard(),
+    wordOfDayCard(d),
+
+    sectionTitle('Explore', 'Tap a feature to open it'),
+    featureGrid(),
+
+    pushPrompt(),
+    installBanner(),
+
+    sectionTitle('Your learning', 'Your course, stories and progress'),
+    courseCard(),
+    storiesCard(),
+    inputCard(),
+    mistakesCard(),
+    roadmapCard(),
+    leaderboardCard(),
+    inviteCard(),
+
+    sectionTitle('Your stats', null),
+    h('div', { class: 'stat-row four' },
+      stat(dueNow, 'cards due now'),
+      stat(reviewedToday, 'cards reviewed today'),
+      stat(cardAcc.pct == null ? '—' : `${cardAcc.pct}%`, 'flashcard accuracy'),
+      stat(cards.length, 'cards in your deck')),
+    details,
     suggestCard(),
   );
+}
+
+function sectionTitle(title, sub) {
+  return h('div', { class: 'home-section' }, h('h2', {}, title), sub && h('p', { class: 'small muted' }, sub));
+}
+
+// The first thing on Home: your streak and the one or two things to do next.
+function todayHero({ streak, activeToday, dueNow }) {
+  const next = h('div', { class: 'today-next' }, h('div', { class: 'today-kicker' }, 'Your next lesson'), h('div', { class: 'today-title' }, 'Loading…'));
+  const cta = h('a', { class: 'btn primary block', href: '#/course' }, 'Open the course →');
+  loadCurriculum().then(cur => {
+    const p = store.getCourse();
+    const n = C.nextLesson(cur, p);
+    if (!n) {
+      next.replaceChildren(h('div', { class: 'today-kicker' }, 'Course'), h('div', { class: 'today-title' }, 'Every written lesson is done. ¡Enhorabuena!'));
+      return;
+    }
+    next.replaceChildren(
+      h('div', { class: 'today-kicker' }, `Your next lesson · ${n.level.id} · Unit ${n.unitIndex + 1} · Lesson ${n.lessonIndex + 1}`),
+      h('div', { class: 'today-title', lang: 'es' }, n.lesson.title));
+    cta.href = `#/course/${n.level.id.toLowerCase()}/${n.lesson.id}`;
+    cta.textContent = Object.keys(p.lessons).length ? 'Continue lesson →' : 'Start the course →';
+  }, () => {});
+
+  const days = n => `${n} ${n === 1 ? 'day' : 'days'}`;
+  return h('section', { class: 'card hero today-hero', 'aria-label': 'Today' },
+    h('div', { class: 'today-chips' },
+      h('span', { class: 'today-chip' }, `🔥 ${days(streak.current)} streak`),
+      h('span', { class: 'today-chip soft' }, `Best: ${days(streak.best)}`)),
+    h('p', { class: 'today-msg' }, activeToday
+      ? '✓ You practised today. ¡Muy bien!'
+      : streak.current > 0 ? 'Practise today to keep your streak going.' : 'Do any exercise today to start a streak.'),
+    next,
+    h('div', { class: 'today-actions' },
+      cta,
+      dueNow > 0
+        ? h('a', { class: 'btn block today-secondary', href: '#/flashcards' }, `▤ Review ${dueNow} card${dueNow === 1 ? '' : 's'}`)
+        : h('a', { class: 'btn block today-secondary', href: '#/verbs' }, '⟳ Practise verbs')));
+}
+
+// Feature tiles, most-used first. Phones show the first eight until "Show all" is tapped.
+const HOME_ORDER = ['flashcards', 'verbs', 'stories', 'videos', 'reading', 'vocab', 'dele', 'calls',
+  'course', 'roadmap', 'word', 'challenge', 'mistakes', 'translate', 'leaderboard'];
+function featureGrid() {
+  const list = HOME_ORDER.map(r => FEATURES.find(f => f.route === r)).filter(Boolean);
+  const grid = h('div', { class: 'feature-grid home-features' }, list.map(f => featureTile(f)));
+  const more = h('button', { type: 'button', class: 'btn block home-show-all', 'aria-expanded': 'false' }, `Show all ${list.length} features`);
+  more.addEventListener('click', () => {
+    const open = grid.classList.toggle('show-all');
+    more.setAttribute('aria-expanded', String(open));
+    more.textContent = open ? 'Show fewer' : `Show all ${list.length} features`;
+  });
+  return h('div', {}, grid, more);
 }
 
 // Course progress: filled in once the curriculum index has loaded.
