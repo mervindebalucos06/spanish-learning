@@ -28,7 +28,7 @@ export const PRICE_PHP = 99;
 // PRICE_USD must match the amount in paypal.sql. PAYPAL_ME (optional) is a paypal.me username,
 // which adds a one-tap "Pay with PayPal" button.
 export const PAYPAL_EMAIL = 'mervslawliet@gmail.com';
-export const PAYPAL_ME = '';
+export const PAYPAL_ME = 'MervinDebalucos';
 export const PRICE_USD = 4.99;
 export const PAID_DAYS = 30;
 export const TRIAL_DAYS = 7;
