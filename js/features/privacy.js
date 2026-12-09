@@ -1,7 +1,7 @@
 import { h } from '../ui/dom.js';
 import { CONTACT_EMAIL } from '../config.js';
 
-export const PRIVACY_UPDATED = '7 December 2026';
+export const PRIVACY_UPDATED = '10 December 2026';
 
 const section = (title, ...body) => h('section', { class: 'card stack privacy-section' }, h('h2', {}, title), ...body);
 const p = (...c) => h('p', {}, ...c);
@@ -22,7 +22,7 @@ export function mount(root) {
     h('div', { class: 'card privacy-summary' },
       h('h2', {}, 'In short'),
       list([
-        'You can try the whole site free for 7 days, with or without an account. After that, the daily essentials stay free forever (progress and streaks, the daily challenge, A1 lessons, Word of the Day, videos, some flashcards, stories and verb practice); the rest costs a small GCash payment, and paying needs an account.',
+        'You can try the whole site free for 7 days, with or without an account. After that, the daily essentials stay free forever (progress and streaks, the daily challenge, A1 lessons, Word of the Day, videos, some flashcards, stories and verb practice); the rest costs a small payment by GCash or PayPal, and paying needs an account.',
         'If you sign in, we keep your name, email, profile photo and practice progress so you can use them on any device.',
         'No ads and no tracking cookies. We count page visits anonymously, without cookies. We never sell your information.',
         'You can delete your saved progress yourself, or ask us to delete your account.',
@@ -54,10 +54,10 @@ export function mount(root) {
 
     section('Payments',
       p('Hablalia is free for the first 7 days. If you are signed in, the trial is linked to your account; without an account, its start date is kept in your browser. ',
-        'After the trial, you can pay by GCash for a number of days of access. There are no automatic charges.'),
-      p('When you report a payment, we store the GCash reference number, the amount, the name you typed for your GCash account and the date, linked to your account, ',
-        'and the date your access ends. The administrator is notified by email, keeps a private payment log in Google Sheets (see “Other services” below), and compares this with the payments received in GCash. We never see your GCash PIN or balance. ',
-        'GCash (G-Xchange, Inc.) handles the payment itself under its own privacy policy. Payment records are kept for as long as the law requires for business records.')),
+        'After the trial, you can pay by GCash (in the Philippines) or PayPal for a number of days of access. There are no automatic charges.'),
+      p('When you report a payment, we store the GCash reference number or PayPal transaction ID, the amount, the name or email you typed for your GCash or PayPal account and the date, linked to your account, ',
+        'and the date your access ends. The administrator is notified by email, keeps a private payment log in Google Sheets (see “Other services” below), and compares this with the payments received in GCash or PayPal. We never see your GCash PIN, PayPal password, card details or balance. ',
+        'GCash (G-Xchange, Inc.) and PayPal handle the payment itself under their own privacy policies. Payment records are kept for as long as the law requires for business records.')),
 
     section('Leaderboard and invites',
       p('The weekly leaderboard is optional. If you join, we store the name you choose for it and your points for each week, linked to your account. ',
@@ -99,7 +99,8 @@ export function mount(root) {
         [h('strong', {}, 'MyMemory'), ' translates what you type in the online translator. Don’t type personal details there; the offline dictionary sends nothing.'],
         [h('strong', {}, 'Your browser’s speech services:'), ' audio uses voices on your device. Speaking practice uses your browser’s speech recognition, which in Chrome and Edge sends your voice to Google or Microsoft to turn it into text. Hablalia never stores recordings.'],
         [h('strong', {}, 'GCash'), ' handles payments, which happen in your GCash app, not on this site. We see what GCash shows a receiver, such as your name and the amount.'],
-        [h('strong', {}, 'Make.com and Google (Gmail and Google Sheets)'), ' tell the administrator when a payment is reported: the reference number, amount, GCash name, date and account code are emailed to the administrator and added to a private payment log.'],
+        [h('strong', {}, 'PayPal'), ' handles payments from outside the Philippines, in the PayPal app or website, not on this site. We see what PayPal shows a receiver, such as your name, email address and the amount.'],
+        [h('strong', {}, 'Make.com and Google (Gmail and Google Sheets)'), ' tell the administrator when a payment is reported: the reference number or transaction ID, amount, GCash or PayPal name, date and account code are emailed to the administrator and added to a private payment log.'],
       ].filter(Boolean))),
 
     section('Children',

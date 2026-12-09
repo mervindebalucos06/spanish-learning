@@ -7,13 +7,20 @@
 // If the payments setup hasn't been run in Supabase yet, nobody is locked out.
 
 import * as cloud from './cloud.js';
-import { PRICE_PHP, TRIAL_DAYS } from './config.js';
-import { accessStatus, isLocked as locked } from './lib/access.js';
+import { PRICE_PHP, PRICE_USD, PAYPAL_EMAIL, TRIAL_DAYS } from './config.js';
+import { accessStatus, isLocked as locked, inPhilippines, money } from './lib/access.js';
 
 const CACHE = 'hablalia-access';          // not synced: belongs to this device and account
 const LOCAL_TRIAL = 'hablalia-trial:start';
 const REFRESH_MS = 10 * 60_000;
 
+// The price to show this learner: pesos in the Philippines (or when PayPal is off), dollars elsewhere.
+export const showUsd = () => {
+  let tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch {}
+  return Boolean(PAYPAL_EMAIL) && !inPhilippines(tz);
+};
+export const priceText = () => (showUsd() ? money(PRICE_USD, 'USD') : money(PRICE_PHP, 'PHP'));
 export const paymentsOn = () => Boolean(cloud.enabled && PRICE_PHP > 0);
 
 let state = { status: 'unknown', until: null, daysLeft: null, signedIn: false, toCheck: 0, setup: true };

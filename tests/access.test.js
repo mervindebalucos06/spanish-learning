@@ -1,6 +1,6 @@
 import { group, test, eq, ok } from './harness.js';
-import { accessStatus, isLocked, checkReference, cleanReference, FREE_ROUTES, FREE_LIMITS, cardsLeft, storyIsFree } from '../js/lib/access.js';
-import { PRICE_PHP, PAID_DAYS, TRIAL_DAYS } from '../js/config.js';
+import { accessStatus, isLocked, checkReference, cleanReference, checkPaypalId, cleanPaypalId, inPhilippines, money, FREE_ROUTES, FREE_LIMITS, cardsLeft, storyIsFree } from '../js/lib/access.js';
+import { PRICE_PHP, PRICE_USD, PAYPAL_EMAIL, PAID_DAYS, TRIAL_DAYS } from '../js/config.js';
 
 const isNode = typeof process !== 'undefined' && !!process.versions?.node;
 const DAY = 86_400_000;
@@ -53,6 +53,26 @@ group('paid access', () => {
     ok(checkReference('') !== '');
     ok(checkReference('12345') !== '');
     ok(checkReference('abc') !== '');
+  });
+  test('PayPal transaction IDs', () => {
+    eq(cleanPaypalId(' 8mc5-8520 9k74 6392h '), '8MC585209K746392H');
+    eq(checkPaypalId('8MC585209K746392H'), '');
+    ok(checkPaypalId('') !== '');
+    ok(checkPaypalId('12345') !== '');
+  });
+  test('GCash first in the Philippines, PayPal elsewhere; prices shown in their currency', () => {
+    ok(inPhilippines('Asia/Manila'));
+    ok(!inPhilippines('Europe/Madrid'));
+    eq(money(99, 'PHP'), '₱99');
+    eq(money(4.99, 'USD'), 'US$4.99');
+    eq(money('4.99', 'USD'), 'US$4.99');
+  });
+  test('the PayPal price matches the server setup', async () => {
+    if (!PAYPAL_EMAIL || typeof process === 'undefined') return;
+    const { readFile } = await import('node:fs/promises');
+    const sql = await readFile(new URL('../supabase/paypal.sql', import.meta.url), 'utf8');
+    ok(sql.includes(`values (auth.uid(), ref, ${PRICE_USD}, `), 'PRICE_USD differs from paypal.sql');
+    ok(/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(PAYPAL_EMAIL), 'PAYPAL_EMAIL is not an email address');
   });
   test('price settings are sensible', () => {
     ok(PRICE_PHP >= 0 && PAID_DAYS > 0 && TRIAL_DAYS > 0);
