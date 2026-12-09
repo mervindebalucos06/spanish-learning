@@ -916,3 +916,16 @@ body.feed-open .site-footer { display: none; }
   .access-bar-btn { padding: .4rem .75rem; font-size: .82rem; }
 }
 @media (max-width: 359px) { .access-bar-inner { flex-wrap: wrap; justify-content: center; text-align: center; } }
+
+/* Home: welcome for first-time visitors */
+.welcome { padding: 1.75rem 1.5rem; background: linear-gradient(135deg, var(--primary-soft), var(--surface) 70%); }
+.welcome h1 { font-size: clamp(1.6rem, 4.5vw, 2.4rem); line-height: 1.15; letter-spacing: -.02em; margin: .3rem 0 .75rem; max-width: 22ch; }
+.welcome-eyebrow { margin: 0; font-size: .8rem; font-weight: 800; color: var(--primary); }
+.welcome-sub { max-width: 60ch; margin: 0 0 1.25rem; }
+.welcome-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.welcome-note { margin: .9rem 0 0; }
+.welcome-points { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1rem; margin-top: 1rem; }
+.welcome-point { display: block; margin: 0; color: inherit; text-decoration: none; }
+.welcome-point h2 { font-size: 1.05rem; margin: .3rem 0 .4rem; }
+.welcome-point p:last-child { margin: 0; }
+.welcome-dele { grid-column: 1 / -1; margin: 0; }

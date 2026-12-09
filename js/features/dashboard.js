@@ -63,12 +63,15 @@ export function mount(root) {
         stat(totals.readings, 'passages read'))));
   if (window.matchMedia?.('(min-width: 900px)').matches) details.open = true;
 
+  // First visit (nothing practised yet): a welcome that explains the site. It goes away after any practice.
+  const isNew = !Object.keys(activity).length && !Object.keys(store.getCourse().lessons || {}).length;
+
   root.append(
-    h('div', { class: 'page-head home-head' },
+    isNew ? welcomeHero() : h('div', { class: 'page-head home-head' },
       h('h1', {}, '¡Hola!'),
       h('p', {}, 'What would you like to practise today?')),
 
-    todayHero({ streak, activeToday, dueNow }),
+    isNew ? welcomeBenefits() : todayHero({ streak, activeToday, dueNow }),
     builtBanner(),
 
     sectionTitle('Today', 'New every day, the same for everyone'),
@@ -103,6 +106,45 @@ export function mount(root) {
 
 function sectionTitle(title, sub) {
   return h('div', { class: 'home-section' }, h('h2', {}, title), sub && h('p', { class: 'small muted' }, sub));
+}
+
+// Shown instead of the streak card to someone who hasn't practised yet.
+function welcomeHero() {
+  const start = h('a', { class: 'btn primary', href: '#/course/a1' }, 'Start lesson 1 free →');
+  loadCurriculum().then(cur => {
+    const n = C.nextLesson(cur, store.getCourse());
+    if (n) start.href = `#/course/${n.level.id.toLowerCase()}/${n.lesson.id}`;
+  }, () => {});
+  return h('section', { class: 'card welcome', 'aria-labelledby': 'welcome-title' },
+    h('p', { class: 'welcome-eyebrow' }, 'Spanish course for English speakers'),
+    h('h1', { id: 'welcome-title' }, 'Learn Spanish step by step, from your first ¡Hola! to real conversations'),
+    h('p', { class: 'welcome-sub' }, '120 short lessons take you from complete beginner to upper-intermediate (B2). ',
+      'Each one teaches a few new words and one grammar point, reads a dialogue aloud and checks what you learned.'),
+    h('div', { class: 'welcome-actions' },
+      start,
+      h('a', { class: 'btn', href: '#/dele/placement' }, 'Know some Spanish? Find your level')),
+    h('p', { class: 'small muted welcome-note' }, 'No sign-up needed. Everything is open for 7 days, and the beginner (A1) course stays free.'));
+}
+
+const WELCOME_POINTS = [
+  { icon: '✦', name: 'Course', title: 'Always know what to learn next', href: '#/roadmap',
+    text: 'Lessons follow the Instituto Cervantes curriculum, level by level. Score 70% on a level test and the next level opens.' },
+  { icon: '❝', name: 'Stories', title: 'Read and hear Spanish you can follow', href: '#/stories',
+    text: '26 short stories, read aloud, with the English under every sentence. Tap any word to see what it means.' },
+  { icon: '▤', name: 'Flashcards', title: 'Keep the words you learn', href: '#/flashcards',
+    text: 'Each lesson’s words go into your flashcards, which come back just before you’d forget them. Wrong answers wait in My mistakes until you get them right twice.' },
+  { icon: '⇩', name: 'Works offline', title: 'Practise on the train or a plane', href: '#/settings',
+    text: 'Open the site once and it keeps working without internet. Add it to your home screen and it opens like an app.' },
+];
+
+function welcomeBenefits() {
+  return h('div', { class: 'welcome-points' },
+    WELCOME_POINTS.map(p => h('a', { class: 'card welcome-point', href: p.href },
+      h('p', { class: 'welcome-eyebrow' }, h('span', { 'aria-hidden': 'true' }, p.icon + ' '), p.name),
+      h('h2', {}, p.title),
+      h('p', { class: 'small muted' }, p.text))),
+    h('p', { class: 'small muted welcome-dele' }, 'Taking the DELE exam? ',
+      h('a', { href: '#/dele' }, 'Practice tests and timed mock exams for every level, A1 to C2 →')));
 }
 
 // The first thing on Home: your streak and the one or two things to do next.
