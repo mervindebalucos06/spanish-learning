@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = '8253602ebb2d';
+const VERSION = 'ab8e29b01850';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -142,6 +142,7 @@ const FILES = [
     "./data/callcenter-phrases.js",
     "./data/clips.js",
     "./data/common-words.js",
+    "./data/course-sentences.js",
     "./data/course-vocab.js",
     "./data/dele-config.js",
     "./data/dele-placement.js",
@@ -216,6 +217,7 @@ const FILES = [
     "./js/features/roadmap.js",
     "./js/features/settings.js",
     "./js/features/stories.js",
+    "./js/features/translate-practice.js",
     "./js/features/translate.js",
     "./js/features/verbs.js",
     "./js/features/videos.js",
@@ -252,6 +254,7 @@ const FILES = [
     "./js/lib/stories.js",
     "./js/lib/summary.js",
     "./js/lib/translate.js",
+    "./js/lib/translation-practice.js",
     "./js/lib/word-of-day.js",
     "./js/store.js",
     "./js/ui/accent-bar.js",

@@ -16,6 +16,7 @@ import './voices.test.js';
 import './account.test.js';
 import './course.test.js';
 import './translate.test.js';
+import './translation-practice.test.js';
 import './dictionary.test.js';
 import './offline.test.js';
 import './examples.test.js';

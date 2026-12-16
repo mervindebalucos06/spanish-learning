@@ -4,6 +4,7 @@ import * as store from '../store.js';
 import { createCard } from '../lib/leitner.js';
 import { today } from '../lib/dates.js';
 import { translate, cardFrom, MAX_CHARS } from '../lib/translate.js';
+import { mountPractice } from './translate-practice.js';
 
 const NAMES = { es: 'Spanish', en: 'English' };
 const MODES = [['online', 'Online translation'], ['dict', 'Offline dictionary']];
@@ -12,7 +13,24 @@ const MODES = [['online', 'Online translation'], ['dict', 'Offline dictionary']]
 let dictModule = null;
 const loadDict = () => (dictModule ??= import('../lib/dictionary.js'));
 
-export function mount(root) {
+// Translator and Practice tabs, shown at the top of both views.
+function pageHead(view) {
+  return [
+    h('div', { class: 'page-head' }, h('h1', {}, 'Translate'),
+      h('p', {}, view === 'practice'
+        ? 'Practise translating sentences from the lessons you\'ve learned, both ways.'
+        : 'Spanish ↔ English, for words, phrases and short texts.')),
+    h('div', { class: 'option-row', style: 'margin-bottom:1rem' },
+      segmented('Translate page', [['tool', 'Translator'], ['practice', 'Practice']], view,
+        v => { location.hash = v === 'practice' ? '#/translate/practice' : '#/translate'; })),
+  ];
+}
+
+export function mount(root, params = []) {
+  if (params[0] === 'practice') {
+    root.append(...pageHead('practice'));
+    return mountPractice(root);
+  }
   const settings = store.getSettings();
   let from = settings.trFrom === 'en' ? 'en' : 'es';
   let mode = settings.trMode === 'dict' || !navigator.onLine ? 'dict' : 'online';
@@ -204,7 +222,7 @@ export function mount(root) {
   window.addEventListener('online', onOnline);
 
   root.append(
-    h('div', { class: 'page-head' }, h('h1', {}, 'Translate'), h('p', {}, 'Spanish ↔ English, for words, phrases and short texts.')),
+    ...pageHead('tool'),
     h('div', { class: 'option-row', style: 'margin-bottom:1rem' },
       segmented('Translator', MODES, mode, v => { mode = v; store.updateSettings({ trMode: v }); clearResult(); setMode(); if (input.value.trim()) run(); else input.focus(); })),
     h('div', { class: 'card stack' },

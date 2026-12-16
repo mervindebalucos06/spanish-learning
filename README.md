@@ -85,6 +85,13 @@ Everything you do is saved in your browser's `localStorage`.
   imperfect subjunctive). It ignores missing accents, goes word by word through sentences, links each word to the lesson
   or verb table that teaches it, and is used automatically if the online service can't be reached.
   Lesson vocabulary is collected into `data/course-vocab.js` by `npm run prepare-site` (a test checks it is up to date).
+- **Translation practice** (Translate → Practice, `#/translate/practice`, also a tile in the menu): sets of 10 sentences from
+  the course lessons (1,790 pairs from grammar examples, word-order exercises and vocabulary examples, collected into
+  `data/course-sentences.js` by `npm run prepare-site`). English → Spanish or Spanish → English, typed or with word tiles
+  (plus a few extra words). Sentences come from "Lessons I've finished" or a whole unlocked level (A1 only after the trial).
+  Typed answers are checked word by word (`js/lib/translation-practice.js`): accents and English contractions are forgiven,
+  a near miss shows the model answer with the differing words highlighted, and "I was right" accepts another good
+  translation. Wrong English → Spanish answers go to My mistakes as word-order questions. Each set counts as a quiz for points.
 - **Works offline**: on the first visit a service worker (`sw.js`) saves the whole site on the device (about 1.5 MB:
   every page, lesson, reading, verb table and DELE task). After that the site opens and works without internet.
   Online, files still come from the network first, so updates appear straight away. Progress made offline is saved to

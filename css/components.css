@@ -929,3 +929,17 @@ body.feed-open .site-footer { display: none; }
 .welcome-point h2 { font-size: 1.05rem; margin: .3rem 0 .4rem; }
 .welcome-point p:last-child { margin: 0; }
 .welcome-dele { grid-column: 1 / -1; margin: 0; }
+
+/* Translation practice (Translate → Practice) */
+.tp-progress { height: 6px; background: var(--surface-2); border-radius: 99px; overflow: hidden; margin-bottom: .75rem; }
+.tp-progress-fill { height: 100%; width: 0; background: var(--primary); border-radius: 99px; transition: width .3s ease; }
+.tp-source { display: flex; align-items: center; gap: .75rem; padding: .9rem 1rem; border-radius: 14px; background: var(--surface-2); }
+.tp-source p { margin: 0; font-size: 1.2rem; font-weight: 600; }
+.tp-input { min-height: 70px; }
+.tp-after { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; margin-top: .6rem; color: var(--text); font-weight: 400; }
+.tp-after .play-btn { width: 34px; height: 34px; }
+.tp-miss { background: var(--almost-soft); color: var(--text); border-bottom: 2px solid var(--almost); border-radius: 3px; padding: 0 .1em; }
+.tp-review { margin: 0; padding-left: 1.4rem; display: grid; gap: .6rem; }
+.tp-review li.is-ok::marker { color: var(--ok); }
+.tp-review li.is-bad::marker { color: var(--bad); }
+@media (prefers-reduced-motion: reduce) { .tp-progress-fill { transition: none; } }

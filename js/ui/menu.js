@@ -24,6 +24,7 @@ export const GROUPS = [
       { route: 'verbs', icon: '⟳', tint: '#16a34a', name: 'Verb drills', desc: 'Conjugate the 100 top verbs' },
       { route: 'vocab', icon: '❖', tint: '#2f7cf6', name: 'Themes', desc: 'Vocabulary quizzes by topic' },
       { route: 'challenge', icon: '◉', tint: '#ea580c', name: 'Daily challenge', desc: '5 questions, new every day' },
+      { route: 'translate/practice', icon: '✎', tint: '#7c3aed', name: 'Translation practice', desc: 'Translate sentences from your lessons' },
       { route: 'mistakes', icon: '✗', tint: '#dc2626', name: 'My mistakes', desc: 'Practise what you got wrong' },
       { route: 'calls', icon: '☎', tint: '#0d9488', name: 'Call Center', desc: 'Phone role-plays and spelling' },
     ],

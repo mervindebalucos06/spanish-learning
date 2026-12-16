@@ -183,7 +183,7 @@ function todayHero({ streak, activeToday, dueNow }) {
 
 // Feature tiles, most-used first. Phones show the first eight until "Show all" is tapped.
 const HOME_ORDER = ['flashcards', 'verbs', 'stories', 'videos', 'reading', 'vocab', 'dele', 'calls',
-  'course', 'roadmap', 'word', 'challenge', 'mistakes', 'translate', 'leaderboard'];
+  'course', 'roadmap', 'word', 'challenge', 'mistakes', 'translate/practice', 'translate', 'leaderboard'];
 function featureGrid() {
   const list = HOME_ORDER.map(r => FEATURES.find(f => f.route === r)).filter(Boolean);
   const grid = h('div', { class: 'feature-grid home-features' }, list.map(f => featureTile(f)));
