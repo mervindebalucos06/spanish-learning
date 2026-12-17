@@ -398,21 +398,3 @@ export function builtBanner() {
   window.addEventListener('cloud-change', onCloud);
   return slot;
 }
-
-// Small "got an idea?" card with the latest built suggestion.
-export function suggestCard() {
-  const latest = h('div');
-  if (cloud.enabled) cloud.builtFeatures().then(list => {
-    if (!list.length || !latest.isConnected) return;
-    const b = list[0];
-    latest.replaceChildren(h('p', { class: 'small' }, h('strong', {}, 'Latest from your suggestions: '), b.reply, ' ',
-      safeLink(b.link) && h('a', { href: safeLink(b.link) }, 'Try it →')));
-  }, () => {});
-  return h('div', { class: 'card stack', style: 'margin-top:1rem' },
-    h('h2', {}, '💬 Got an idea for Hablalia?'),
-    h('p', { class: 'muted' }, 'Tell me what you’d like to see: a topic, a feature, or something that isn’t working. Enjoying it? A review helps other learners find it.'),
-    latest,
-    h('div', { class: 'row wrap' },
-      h('a', { class: 'btn', href: '#/feedback' }, 'Suggest a feature'),
-      h('a', { class: 'btn', href: '#/feedback/review' }, '⭐ Write a review')));
-}

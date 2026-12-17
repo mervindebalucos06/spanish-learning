@@ -15,7 +15,7 @@ import { roadmapCard } from './roadmap.js';
 import { mistakesCard } from './mistakes.js';
 import { installBanner } from '../ui/install.js';
 import { inputCard, storiesCard } from './stories.js';
-import { builtBanner, suggestCard } from './feedback.js';
+import { builtBanner } from './feedback.js';
 import { pushPrompt } from '../ui/push.js';
 import { challengeCard } from './challenge.js';
 import { leaderboardCard } from './leaderboard.js';
@@ -100,7 +100,6 @@ export function mount(root) {
       stat(cardAcc.pct == null ? '—' : `${cardAcc.pct}%`, 'flashcard accuracy'),
       stat(cards.length, 'cards in your deck')),
     details,
-    suggestCard(),
   );
 }
 

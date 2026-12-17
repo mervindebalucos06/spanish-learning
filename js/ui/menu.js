@@ -82,7 +82,6 @@ export function initMenu() {
           sheetLink('#/account', '👤', 'Account & sync'),
           sheetLink('#/settings', '⚙', 'Settings'),
           themeBtn,
-          sheetLink('#/feedback', '✎', 'Suggest a feature'),
           sheetLink('#/privacy', '🔒', 'Privacy')))));
 
   openBtn.addEventListener('click', () => {
