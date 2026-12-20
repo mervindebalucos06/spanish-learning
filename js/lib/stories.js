@@ -10,6 +10,7 @@ export const WORD_RE = /[\p{L}]+/gu;
 
 export const findStory = id => STORIES.find(s => s.id === id) || null;
 export const storiesAt = level => STORIES.filter(s => s.level === level);
+export const isEssay = s => s.kind === 'essay';
 export const sentencesOf = s => s.paras.flat();
 export const wordsIn = text => text.match(WORD_RE) || [];
 export const wordCount = s => sentencesOf(s).reduce((n, [es]) => n + wordsIn(es).length, 0);
@@ -68,5 +69,6 @@ export function nextStory(id, done = []) {
   if (!s) return null;
   const i = STORIES.indexOf(s);
   const after = [...STORIES.slice(i + 1), ...STORIES.slice(0, i)];
-  return after.find(x => x.level === s.level && !done.includes(x.id)) || STORIES[i + 1] || null;
+  return after.find(x => x.level === s.level && isEssay(x) === isEssay(s) && !done.includes(x.id))
+    || after.find(x => x.level === s.level && !done.includes(x.id)) || STORIES[i + 1] || null;
 }

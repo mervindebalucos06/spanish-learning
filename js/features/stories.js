@@ -10,7 +10,7 @@ import { today } from '../lib/dates.js';
 import * as I from '../lib/input.js';
 import { loadCurriculum } from '../lib/content.js';
 import * as C from '../lib/course.js';
-import { STORIES, STORY_LEVELS, findStory, storiesAt, sentencesOf, minutesFor, wordMeaning, recommend, nextStory, WORD_RE } from '../lib/stories.js';
+import { STORIES, STORY_LEVELS, findStory, storiesAt, isEssay, sentencesOf, minutesFor, wordMeaning, recommend, nextStory, WORD_RE } from '../lib/stories.js';
 
 import { isLimited } from '../access.js';
 import { storyIsFree, FREE_LIMITS } from '../lib/access.js';
@@ -37,9 +37,18 @@ export function mount(root, params) {
 function indexView(root, level) {
   const done = doneIds();
   const grid = h('div');
-  const draw = f => grid.replaceChildren(...STORY_LEVELS.filter(l => f === 'all' || l === f).map(l => h('section', { style: 'margin-top:1.25rem' },
-    h('h2', { class: 'small muted', style: 'text-transform:uppercase;letter-spacing:.08em' }, `Level ${l}`),
-    h('div', { class: 'story-grid' }, storiesAt(l).map(s => storyTile(s, done.includes(s.id)))))));
+  let kind = 'all';
+  const ofKind = s => kind === 'all' || (kind === 'essay') === isEssay(s);
+  const draw = f => {
+    level = f;
+    const sections = STORY_LEVELS.filter(l => f === 'all' || l === f)
+      .map(l => [l, storiesAt(l).filter(ofKind)]).filter(([, list]) => list.length)
+      .map(([l, list]) => h('section', { style: 'margin-top:1.25rem' },
+        h('h2', { class: 'small muted', style: 'text-transform:uppercase;letter-spacing:.08em' }, `Level ${l}`),
+        h('div', { class: 'story-grid' }, list.map(s => storyTile(s, done.includes(s.id))))));
+    grid.replaceChildren(...(sections.length ? sections
+      : [h('p', { class: 'muted', style: 'margin-top:1.25rem' }, 'No essays at this level yet. Essays start at B1.')]));
+  };
   draw(level);
 
   const recs = h('div', { class: 'card', style: 'margin-top:1rem' }, h('h2', {}, 'Just right for you'), h('p', { class: 'muted small' }, 'Loading…'));
@@ -48,7 +57,7 @@ function indexView(root, level) {
   root.append(
     h('div', { class: 'page-head' },
       h('h1', {}, 'Stories'),
-      h('p', {}, 'Short stories you can understand. Reading and listening to lots of Spanish you mostly follow is how a language sinks in, so don’t worry about every word: tap one if you need it.')),
+      h('p', {}, 'Short stories and essays you can understand. Reading and listening to lots of Spanish you mostly follow is how a language sinks in, so don’t worry about every word: tap one if you need it.')),
     inputCard(),
     recs,
     h('div', { class: 'card row spread', style: 'margin-top:1rem' },
@@ -57,6 +66,8 @@ function indexView(root, level) {
         h('div', { class: 'small muted' }, 'Stories read aloud one after another, text hidden. For the bus, the gym or cooking.')),
       h('button', { class: 'btn primary', type: 'button', onclick: () => startListening() }, 'Start listening')),
     h('div', { style: 'margin-top:1.25rem' },
+      segmented('Type', [['all', 'All'], ['story', 'Stories'], ['essay', 'Essays']], kind, k => { kind = k; draw(level); })),
+    h('div', { style: 'margin-top:.6rem' },
       segmented('Level', [['all', 'All'], ...STORY_LEVELS.map(l => [l, l])], level, f => {
         history.replaceState(null, '', f === 'all' ? '#/stories' : `#/stories/${f.toLowerCase()}`);
         draw(f);
@@ -75,6 +86,7 @@ function storyTile(s, done) {
       h('span', { class: 'small muted' }, s.en),
       h('span', { class: 'story-chips' },
         h('span', { class: 'chip' }, s.level),
+        isEssay(s) && h('span', { class: 'chip' }, 'Essay'),
         h('span', { class: 'chip' }, `${minutesFor(s)} min`),
         done && h('span', { class: 'chip primary' }, '✓ Read'),
         isLimited() && !storyIsFree(s.level) && lockLabel())));
@@ -386,7 +398,7 @@ function storyView(root, s, listenMode) {
       h('span', { class: 'story-pic big', 'aria-hidden': 'true' }, s.pic),
       h('div', {},
         h('h1', { lang: 'es', style: 'margin-bottom:.2rem' }, s.title),
-        h('p', { style: 'margin:0' }, h('span', { class: 'chip primary' }, s.level), ' ', h('span', { class: 'chip' }, `${minutesFor(s)} min`), ' ', h('span', { class: 'muted' }, s.en)))),
+        h('p', { style: 'margin:0' }, h('span', { class: 'chip primary' }, s.level), ' ', isEssay(s) && h('span', { class: 'chip' }, 'Essay'), ' ', h('span', { class: 'chip' }, `${minutesFor(s)} min`), ' ', h('span', { class: 'muted' }, s.en)))),
     listenMode && h('p', { class: 'small muted' }, '🎧 Listen mode: the text is hidden. Tap a line to peek, or “Show text”. The next story starts by itself.'),
     h('div', { class: 'story-player' },
       h('div', { class: 'btn-row' }, prevBtn, playBtn, nextBtn, pos),
