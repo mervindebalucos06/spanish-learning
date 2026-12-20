@@ -34,8 +34,8 @@ Everything you do is saved in your browser's `localStorage`.
   player, credited and linked to YouTube) with the site's own clips: a word with audio, a grammar or culture tip
   (`data/clips.js`) and quick "what does it mean?" quizzes whose wrong answers go to My mistakes. Only the slide on
   screen has a player. Filters: All / Videos / Words & tips. Offline it shows only the site's own clips.
-- **Stories** (`#/stories`, in the menu; a bottom tab on phones): comprehensible input. 26 graded stories and 8 essays
-  (`data/stories-a.js`, `data/stories-b.js`; essays B1 to C2 in `data/essays.js`, with an Essays filter), A1 to C2, each with an English line for every sentence. Tap a word for its
+- **Stories** (`#/stories`, in the menu; a bottom tab on phones): comprehensible input. 26 graded stories and 48 essays
+  (`data/stories-a.js`, `data/stories-b.js`; essays A2 to C2 in `data/essays.js`, `data/essays-a2.js`, `data/essays-b.js` and `data/essays-c.js`, with an Essays filter), A1 to C2, each with an English line for every sentence. Tap a word for its
   meaning (story word list `data/story-words.js`, then the site dictionary) and the sentence in English; play reads it
   aloud with the sentence highlighted (slow or normal); "English" shows the translations; a 3-question "¿Lo entendiste?".
   **Listen mode** (`#/stories/<id>/listen`) blurs the text and plays one story after another. **Just right for you**

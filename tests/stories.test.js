@@ -32,7 +32,7 @@ group('stories: content', () => {
     test(`${s.id}: length fits its level`, () => {
       const n = S.wordCount(s);
       const range = S.isEssay(s)
-        ? { B1: [150, 400], B2: [180, 520], C1: [220, 560], C2: [240, 600] }
+        ? { A2: [100, 300], B1: [150, 400], B2: [180, 520], C1: [220, 560], C2: [240, 600] }
         : { A1: [60, 160], A2: [100, 230], B1: [120, 300], B2: [180, 360], C1: [220, 420], C2: [240, 440] };
       ok(range[s.level], `${s.level} has a length range`);
       const [min, max] = range[s.level];
@@ -61,9 +61,9 @@ group('stories: content', () => {
       }
     }
   });
-  test('essays: at least two at B1, B2 and C1; stories have no kind', () => {
+  test('essays: at least six at every level from A2 to C2; stories have no kind', () => {
     const essays = STORIES.filter(S.isEssay);
-    for (const l of ['B1', 'B2', 'C1']) ok(essays.filter(s => s.level === l).length >= 2, l);
+    for (const l of ['A2', 'B1', 'B2', 'C1', 'C2']) ok(essays.filter(s => s.level === l).length >= 6, l);
     ok(STORIES.filter(s => !S.isEssay(s)).every(s => s.kind === undefined), 'stories have no kind');
     eq(S.nextStory('aprender-un-idioma-de-adulto').id, 'amigas-a-distancia');
   });

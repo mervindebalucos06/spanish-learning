@@ -1,7 +1,12 @@
-// Essays for B1 to C2: short opinion pieces and reflections, in the same format as the stories
+// Essays for A2 to C2: short opinion pieces and reflections, in the same format as the stories
 // (see data/stories.js), marked kind: 'essay'. They show up under Stories, with an Essays filter.
+// The first ones are here; more live in essays-a2.js, essays-b.js (B1, B2) and essays-c.js (C1, C2).
 
-export const ESSAYS = [
+import { ESSAYS_A2 } from './essays-a2.js';
+import { ESSAYS_B } from './essays-b.js';
+import { ESSAYS_C } from './essays-c.js';
+
+const FIRST = [
   // ---------------------------------------------------------------- B1
   {
     id: 'aprender-un-idioma-de-adulto', kind: 'essay', level: 'B1', title: 'Aprender un idioma de adulto', en: 'Learning a language as an adult', pic: '🗣️',
@@ -230,3 +235,5 @@ export const ESSAYS = [
     ],
   },
 ];
+
+export const ESSAYS = [...ESSAYS_A2, ...FIRST, ...ESSAYS_B, ...ESSAYS_C];

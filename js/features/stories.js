@@ -47,7 +47,7 @@ function indexView(root, level) {
         h('h2', { class: 'small muted', style: 'text-transform:uppercase;letter-spacing:.08em' }, `Level ${l}`),
         h('div', { class: 'story-grid' }, list.map(s => storyTile(s, done.includes(s.id))))));
     grid.replaceChildren(...(sections.length ? sections
-      : [h('p', { class: 'muted', style: 'margin-top:1.25rem' }, 'No essays at this level yet. Essays start at B1.')]));
+      : [h('p', { class: 'muted', style: 'margin-top:1.25rem' }, 'No essays at this level yet. Essays start at A2.')]));
   };
   draw(level);
 
