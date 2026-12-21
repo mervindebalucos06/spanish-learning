@@ -280,7 +280,7 @@
           { "id": "c2-u07-l1", "title": "Marcadores discursivos", "en": "Discourse markers" },
           { "id": "c2-u07-l2", "title": "Conectores formales", "en": "Formal connectors" },
           { "id": "c2-u07-l3", "title": "Matizar sin ambigüedad", "en": "Nuance without ambiguity" } ] },
-        { "id": "c2-u08", "title": "Textos jurídicos y administrativos", "summary": "Legal and administrative texts.", "lessons": [
+        { "id": "c2-u08", "ready": true, "title": "Textos jurídicos y administrativos", "summary": "Legal and administrative texts.", "lessons": [
           { "id": "c2-u08-l1", "title": "Contratos", "en": "Contracts" },
           { "id": "c2-u08-l2", "title": "Reclamaciones", "en": "Formal complaints" },
           { "id": "c2-u08-l3", "title": "Lenguaje claro", "en": "Plain language" } ] },

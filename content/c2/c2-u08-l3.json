@@ -1,0 +1,90 @@
+{
+  "id": "c2-u08-l3",
+  "title": "Lenguaje claro",
+  "goals": [
+    "I can apply the principles of plain language to administrative texts",
+    "I can rewrite bureaucratic Spanish into clear Spanish without losing information",
+    "I can explain why clear language matters for citizens' rights"
+  ],
+  "vocab": [
+    { "es": "el lenguaje claro", "en": "plain language", "ex": "El lenguaje claro facilita los trámites." },
+    { "es": "la jerga administrativa", "en": "bureaucratic jargon", "ex": "La jerga administrativa aleja al ciudadano." },
+    { "es": "el trámite", "en": "procedure, formality", "ex": "El trámite se puede hacer por internet." },
+    { "es": "el destinatario", "en": "recipient, intended reader", "ex": "Piensa siempre en el destinatario del texto." },
+    { "es": "redactar", "en": "to draft, to write", "ex": "Hay que redactar la carta de nuevo." },
+    { "es": "comprensible", "en": "understandable", "ex": "El texto debe ser comprensible para todos." },
+    { "es": "simplificar", "en": "to simplify", "ex": "Han simplificado los formularios." },
+    { "es": "la lectura fácil", "en": "easy-read (adapted texts)", "ex": "La ley tiene una versión en lectura fácil." },
+    { "es": "la sede electrónica", "en": "official online portal", "ex": "Puede presentar la solicitud en la sede electrónica." },
+    { "es": "el plazo", "en": "deadline, time limit", "ex": "El plazo termina el 30 de junio." }
+  ],
+  "grammar": {
+    "title": "Principles of plain language",
+    "explanation": [
+      "Plain language (lenguaje claro) means writing so that the intended reader can find, understand and use the information the first time they read it. Spain, Mexico, Chile, Argentina and Colombia have public plain-language initiatives, and the RAE supports them. It is not a simplified or childish register: it is precise, respectful and efficient.",
+      "Key techniques: speak to the reader directly (usted debe… instead of el interesado deberá…); use short sentences, one idea each; prefer active verbs to chains of nouns (Para solicitar la ayuda instead of A efectos de la tramitación de la solicitud de la ayuda); use everyday words (antes de instead of con carácter previo a; si instead of en el supuesto de que); put the most important information first; and organise with headings, numbered steps and lists.",
+      "Avoid typical bureaucratic habits: the gerundio of posteriority (Se reunió la comisión, aprobando el plan → Se reunió la comisión y aprobó el plan), unnecessary passives, el mismo as a pronoun, and archaic formulas. Clear language is not just good style: if citizens cannot understand a document, they cannot exercise their rights or meet their obligations."
+    ],
+    "table": {
+      "head": ["bureaucratic", "plain"],
+      "rows": [
+        ["El interesado deberá aportar…", "Usted debe presentar…"],
+        ["con carácter previo a", "antes de"],
+        ["en el supuesto de que", "si"],
+        ["proceder a la devolución", "devolver"],
+        ["Se procederá a efectuar el pago.", "Le pagaremos."],
+        ["…aprobando el plan (gerund)", "…y aprobó el plan"]
+      ]
+    },
+    "examples": [
+      { "es": "Si no presenta los documentos antes del 30 de junio, perderá la ayuda.", "en": "If you don't submit the documents before 30 June, you will lose the grant." },
+      { "es": "Le devolveremos el dinero en un plazo de diez días.", "en": "We will refund your money within ten days." },
+      { "es": "Puede hacer el trámite en la sede electrónica o en cualquier oficina.", "en": "You can complete the procedure online or at any office." },
+      { "es": "Hemos redactado de nuevo la carta para que sea más comprensible.", "en": "We have rewritten the letter to make it easier to understand." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "La misma carta, dos veces",
+    "body": [
+      "Esta es una notificación real, con algunos datos modificados, que recibió un vecino de una ciudad española: «En relación con el expediente de referencia, y en el supuesto de que el interesado no hubiere procedido a la subsanación de la documentación requerida con carácter previo a la finalización del plazo establecido al efecto, se le tendrá por desistido de su petición, procediéndose al archivo de la misma, previa resolución que deberá ser dictada en los términos previstos en la normativa vigente».",
+      "El vecino tuvo que leerla cuatro veces y, al final, llamó por teléfono al ayuntamiento para preguntar qué tenía que hacer. No era el único: según la propia administración, este tipo de cartas generaba cientos de llamadas cada mes.",
+      "Tras un curso de lenguaje claro, los funcionarios redactaron de nuevo la notificación: «Le falta un documento para completar su solicitud de ayuda al alquiler: el certificado de empadronamiento. Si no nos lo envía antes del 30 de junio, no podremos tramitar su solicitud y la archivaremos. Puede enviarlo de dos formas: en la sede electrónica del ayuntamiento, con su certificado digital, o en cualquier oficina de atención al ciudadano, sin cita previa. Si tiene dudas, llame al 010».",
+      "La segunda versión es más corta y, sin embargo, contiene más información útil: qué documento falta, cuál es la fecha límite, qué pasará si no lo envía y cómo puede hacerlo. Además, se dirige al lector directamente, con usted, en lugar de referirse a un abstracto «interesado». Desaparecen el futuro de subjuntivo («hubiere»), el gerundio («procediéndose») y el pronombre «la misma». Y lo más importante: tras el cambio, las llamadas al ayuntamiento se redujeron a la mitad.",
+      "El lenguaje claro no consiste en simplificar el contenido, sino en respetar el tiempo y los derechos de quien lee."
+    ],
+    "en": [
+      "This is a real notification, with some details changed, received by a resident of a Spanish city: \"With regard to the file referenced, and in the event that the interested party has not rectified the required documentation prior to the end of the period established for that purpose, he shall be deemed to have withdrawn his application, the same being archived, following a decision to be issued under the terms provided for in the regulations in force.\"",
+      "The resident had to read it four times and, in the end, phoned the council to ask what he had to do. He wasn't the only one: according to the council itself, this kind of letter generated hundreds of calls every month.",
+      "After a plain-language course, the civil servants rewrote the notification: \"One document is missing from your application for rent support: your certificate of registration. If you don't send it to us before 30 June, we won't be able to process your application and will close it. You can send it in two ways: on the council's online portal, with your digital certificate, or at any public service office, without an appointment. If you have any questions, call 010.\"",
+      "The second version is shorter and yet contains more useful information: which document is missing, what the deadline is, what will happen if it isn't sent and how to send it. It also addresses the reader directly, as usted, instead of referring to an abstract \"interested party\". The future subjunctive (hubiere), the gerund (procediéndose) and the pronoun la misma disappear. And most importantly: after the change, calls to the council were cut by half.",
+      "Plain language is not about simplifying the content, but about respecting the reader's time and rights."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What happened after the letter was rewritten?", "options": ["calls to the council were cut by half", "the deadline was extended", "the resident lost the grant"], "answer": 0 },
+    { "type": "choice", "q": "Which is the plain-language version of «en el supuesto de que»?", "options": ["si", "con carácter previo", "a efectos de"], "answer": 0 },
+    { "type": "gap", "q": "Si no ___ los documentos antes del 30 de junio, perderá la ayuda. (presentar, usted)", "answer": "presenta" },
+    { "type": "gap", "q": "Puede presentar la solicitud en la sede ___.", "answer": "electrónica" },
+    { "type": "match", "pairs": [["con carácter previo a", "antes de"], ["proceder a la devolución", "devolver"], ["el interesado deberá", "usted debe"], ["en el supuesto de que", "si"]] },
+    { "type": "order", "answer": "El texto debe ser comprensible para todos.", "en": "The text must be understandable for everyone." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Rewrite this notice in plain language (80–130 words), keeping all the information: «Se pone en conocimiento de los usuarios que, con motivo de la realización de obras de mejora en las instalaciones, se procederá al cierre temporal de la piscina municipal durante el periodo comprendido entre el 1 y el 15 de agosto, ambos inclusive, no siendo posible la devolución de los importes abonados en concepto de abono mensual, si bien se procederá a la ampliación de la vigencia de los mismos por un periodo equivalente.»",
+    "checklist": [
+      "I addressed the reader directly",
+      "I used short sentences and active verbs",
+      "I removed the gerund, la misma / los mismos and bureaucratic phrases",
+      "I kept all the information (dates, reason, refund, extension)"
+    ],
+    "model": "Cierre de la piscina municipal del 1 al 15 de agosto. La piscina municipal estará cerrada del 1 al 15 de agosto, los dos días incluidos, porque vamos a hacer obras de mejora. No podemos devolverle el dinero de su abono mensual. Pero, para compensarle, ampliaremos su abono quince días más. Por ejemplo, si su abono terminaba el 31 de agosto, ahora terminará el 15 de septiembre. No tiene que hacer ningún trámite: el cambio se hará de forma automática. Si tiene alguna duda, pregunte en la recepción o llame al 010. Disculpe las molestias."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Plain language means…", "options": ["writing so the reader understands the first time", "removing important information", "writing informally"], "answer": 0 },
+    { "type": "gap", "q": "El ___ termina el 30 de junio. (deadline)", "answer": "plazo" },
+    { "type": "choice", "q": "«Se reunió la comisión, aprobando el plan» should be…", "options": ["Se reunió la comisión y aprobó el plan.", "Se reunió la comisión, aprobado el plan.", "Reuniéndose la comisión, aprobó."], "answer": 0 },
+    { "type": "gap", "q": "La jerga ___ aleja al ciudadano.", "answer": "administrativa" },
+    { "type": "order", "answer": "El trámite se puede hacer por internet.", "en": "The procedure can be done online." }
+  ]
+}

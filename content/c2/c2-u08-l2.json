@@ -1,0 +1,91 @@
+{
+  "id": "c2-u08-l2",
+  "title": "Reclamaciones",
+  "goals": [
+    "I can write a formal complaint with the EXPONE / SOLICITA structure",
+    "I can present facts objectively and make a firm, polite demand",
+    "I can refer to consumer rights and the next steps if the complaint is not resolved"
+  ],
+  "vocab": [
+    { "es": "la reclamación", "en": "complaint, claim", "ex": "Presenté una reclamación por escrito." },
+    { "es": "la hoja de reclamaciones", "en": "official complaint form", "ex": "Pida la hoja de reclamaciones en el establecimiento." },
+    { "es": "el consumidor", "en": "consumer", "ex": "Los derechos del consumidor están protegidos por ley." },
+    { "es": "el desperfecto", "en": "defect, damage", "ex": "El sofá llegó con varios desperfectos." },
+    { "es": "el reembolso", "en": "refund", "ex": "Solicito el reembolso íntegro del importe." },
+    { "es": "la garantía", "en": "guarantee, warranty", "ex": "El aparato está todavía en garantía." },
+    { "es": "el justificante", "en": "proof, receipt", "ex": "Adjunto el justificante de pago." },
+    { "es": "exponer", "en": "to set out, to state", "ex": "A continuación expongo los hechos." },
+    { "es": "por todo lo expuesto", "en": "in view of the above", "ex": "Por todo lo expuesto, solicito una indemnización." },
+    { "es": "emprender acciones legales", "en": "to take legal action", "ex": "Me reservo el derecho a emprender acciones legales." }
+  ],
+  "grammar": {
+    "title": "Writing a formal complaint",
+    "explanation": [
+      "Structure: your details (D./Dña. + name, DNI, address); EXPONE or EXPONGO: the facts, numbered and objective, often each starting with Que (Que con fecha 3 de mayo adquirí…; Que el producto presentaba…); SOLICITA or SOLICITO: exactly what you want (la sustitución del producto, el reembolso íntegro, una indemnización); and the place, date and signature. Addressed to an organisation, the request may begin with A LA ATENCIÓN DE…",
+      "Present facts objectively, with dates, amounts and documents (adjunto copia de la factura), and avoid emotional language. Useful formulas: Habiendo comprobado que…, Pese a mis reiteradas llamadas…, A día de hoy, no he recibido respuesta alguna, Por todo lo expuesto… Requests use the present indicative (Solicito…) or a polite subjunctive (Le ruego que proceda a…, Espero que tengan a bien…).",
+      "Close firmly: mention a deadline (en un plazo de quince días), consumer rights (de acuerdo con la normativa vigente en materia de consumo, la garantía legal es de tres años) and next steps (En caso contrario, me veré obligado a acudir a la Oficina Municipal de Información al Consumidor / me reservo el derecho a emprender acciones legales)."
+    ],
+    "table": {
+      "head": ["part", "useful language"],
+      "rows": [
+        ["facts", "Que con fecha… adquirí… / Que el producto presentaba…"],
+        ["previous attempts", "Pese a mis reiteradas llamadas, a día de hoy no he recibido respuesta."],
+        ["documents", "Adjunto copia de la factura y del justificante de pago."],
+        ["request", "SOLICITO: el reembolso íntegro del importe abonado."],
+        ["deadline and next step", "En caso de no recibir respuesta en quince días, acudiré a…"]
+      ]
+    },
+    "examples": [
+      { "es": "Que con fecha 12 de abril adquirí en su tienda online una lavadora modelo X200.", "en": "That on 12 April I bought an X200 washing machine from your online shop." },
+      { "es": "Pese a mis reiteradas llamadas, a día de hoy no he recibido respuesta alguna.", "en": "Despite my repeated calls, to date I have not received any reply." },
+      { "es": "Le ruego que proceda a la sustitución del aparato a la mayor brevedad.", "en": "I request that you replace the appliance as soon as possible." },
+      { "es": "En caso contrario, me veré obligada a acudir a las autoridades de consumo.", "en": "Otherwise, I shall be obliged to contact the consumer authorities." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Reclamación a una compañía aérea",
+    "body": [
+      "A LA ATENCIÓN DEL SERVICIO DE ATENCIÓN AL CLIENTE DE AEROVÍA, S. A.",
+      "D. Javier Moreno Castillo, con DNI 45678912C y domicilio a efectos de notificaciones en la calle Mayor, 14, 28013 Madrid, ante ustedes comparece y",
+      "EXPONE: Primero. Que con fecha 2 de julio de 2025 tenía reservado el vuelo AV-1425 de Madrid a Lisboa, con salida prevista a las 9:15 horas, según consta en la tarjeta de embarque que se adjunta. Segundo. Que dicho vuelo fue cancelado sin previo aviso cuando los pasajeros nos encontrábamos ya en la puerta de embarque, y que la compañía no ofreció ninguna explicación sobre los motivos de la cancelación. Tercero. Que la compañía me reubicó en un vuelo que salió a las 21:40 horas, es decir, con más de doce horas de retraso respecto al horario inicial, sin facilitarme comida ni bebida durante la espera, tal y como establece la normativa europea. Cuarto. Que, como consecuencia de dicho retraso, perdí la primera noche de hotel en Lisboa, cuyo importe, de 120 euros, no me fue reembolsado, según acredita la factura adjunta. Quinto. Que, pese a haber presentado una reclamación a través de su página web el 5 de julio, a día de hoy no he recibido respuesta alguna.",
+      "Por todo lo expuesto, SOLICITA: Que, de conformidad con el Reglamento (CE) n.º 261/2004, se me abone la compensación de 250 euros que corresponde a los vuelos de menos de 1.500 kilómetros cancelados sin aviso previo, así como el reembolso de los 120 euros de la noche de hotel perdida y de los 18 euros de gastos de comida durante la espera.",
+      "En caso de no recibir una respuesta satisfactoria en un plazo de quince días, me reservo el derecho a acudir a la Agencia Estatal de Seguridad Aérea y a emprender las acciones legales oportunas.",
+      "En Madrid, a 20 de julio de 2025."
+    ],
+    "en": [
+      "FOR THE ATTENTION OF THE CUSTOMER SERVICE DEPARTMENT OF AEROVÍA, S. A.",
+      "Mr Javier Moreno Castillo, ID number 45678912C, with address for correspondence at Calle Mayor 14, 28013 Madrid, hereby appears before you and",
+      "STATES: First. That on 2 July 2025 I was booked on flight AV-1425 from Madrid to Lisbon, scheduled to depart at 9.15, as shown on the attached boarding pass. Second. That the said flight was cancelled without notice when the passengers were already at the boarding gate, and that the company gave no explanation of the reasons for the cancellation. Third. That the company rebooked me on a flight that left at 21.40, that is, more than twelve hours later than scheduled, without providing food or drink during the wait, as required by European regulations. Fourth. That, as a result of the said delay, I lost my first night in a hotel in Lisbon, the cost of which, 120 euros, was not refunded to me, as shown by the attached invoice. Fifth. That, despite having submitted a complaint through your website on 5 July, to date I have received no reply.",
+      "In view of the above, I REQUEST: That, in accordance with Regulation (EC) No 261/2004, I be paid the compensation of 250 euros due for flights of less than 1,500 kilometres cancelled without prior notice, as well as a refund of the 120 euros for the lost hotel night and the 18 euros spent on food during the wait.",
+      "Should I not receive a satisfactory reply within fifteen days, I reserve the right to contact the State Aviation Safety Agency and to take appropriate legal action.",
+      "Madrid, 20 July 2025."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is the total amount Javier claims?", "options": ["388 euros", "250 euros", "120 euros"], "answer": 0 },
+    { "type": "choice", "q": "What will Javier do if he gets no answer in fifteen days?", "options": ["contact the aviation authority and take legal action", "book another flight", "post a review online"], "answer": 0 },
+    { "type": "gap", "q": "Por todo lo ___, solicito una indemnización.", "answer": "expuesto" },
+    { "type": "gap", "q": "Le ruego que ___ a la sustitución del aparato. (proceder, usted)", "answer": "proceda" },
+    { "type": "match", "pairs": [["EXPONE", "the facts"], ["SOLICITA", "the request"], ["Adjunto la factura.", "documents"], ["Me reservo el derecho…", "next steps"]] },
+    { "type": "order", "answer": "Adjunto el justificante de pago.", "en": "I attach the proof of payment." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a formal complaint (180–230 words) to a shop or online retailer about a faulty product that hasn't been replaced or refunded. Use the EXPONE / SOLICITA structure.",
+    "checklist": [
+      "I numbered the facts and started them with Que",
+      "I included dates, amounts and attached documents",
+      "My request is specific (reembolso, sustitución…)",
+      "I gave a deadline and mentioned the next step"
+    ],
+    "model": "A LA ATENCIÓN DEL DEPARTAMENTO DE ATENCIÓN AL CLIENTE DE ELECTROHOGAR, S. L. Dña. Marta Sanz López, con DNI 23456789D y domicilio en la avenida de la Paz, 8, 41001 Sevilla, EXPONE: Primero. Que con fecha 15 de enero de 2025 adquirí en su tienda online un ordenador portátil modelo P15 por un importe de 749 euros, según consta en la factura que se adjunta. Segundo. Que, a las tres semanas de su compra, el aparato dejó de encenderse, por lo que lo envié a su servicio técnico el 10 de febrero. Tercero. Que el 3 de marzo me devolvieron el ordenador supuestamente reparado, pero el mismo fallo volvió a producirse dos días después. Cuarto. Que, pese a mis reiteradas llamadas y correos electrónicos, a día de hoy no he obtenido ninguna solución. Por todo lo expuesto, SOLICITA: Que, de acuerdo con la garantía legal vigente, se proceda al reembolso íntegro del importe abonado o, en su defecto, a la sustitución del aparato por otro nuevo del mismo modelo. En caso de no recibir respuesta en un plazo de quince días, acudiré a la Oficina Municipal de Información al Consumidor. En Sevilla, a 20 de marzo de 2025. Fdo.: Marta Sanz López"
+  },
+  "quiz": [
+    { "type": "choice", "q": "In the EXPONE section, each fact often begins with…", "options": ["Que", "Porque", "Pues"], "answer": 0 },
+    { "type": "gap", "q": "Solicito el ___ íntegro del importe. (refund)", "answer": "reembolso" },
+    { "type": "choice", "q": "Which sentence suits a formal complaint?", "options": ["A día de hoy no he recibido respuesta alguna.", "¡Sois unos estafadores!", "Nadie me hace caso, qué vergüenza."], "answer": 0 },
+    { "type": "gap", "q": "El aparato está todavía en ___.", "answer": "garantía" },
+    { "type": "order", "answer": "Presenté una reclamación por escrito.", "en": "I submitted a complaint in writing." }
+  ]
+}

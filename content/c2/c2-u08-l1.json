@@ -1,0 +1,98 @@
+{
+  "id": "c2-u08-l1",
+  "title": "Contratos",
+  "goals": [
+    "I can understand the structure of a Spanish contract: REUNIDOS, EXPONEN, CLÁUSULAS",
+    "I can recognise legal formulas: en adelante, las partes, de mutuo acuerdo, en prueba de conformidad",
+    "I can understand obligations expressed with the future and deberá + infinitive"
+  ],
+  "vocab": [
+    { "es": "las partes", "en": "the parties", "ex": "Las partes firman el contrato por duplicado." },
+    { "es": "en adelante", "en": "hereinafter", "ex": "Don Luis Pérez, en adelante el arrendador." },
+    { "es": "comprometerse a", "en": "to undertake to", "ex": "La empresa se compromete a entregar el pedido en diez días." },
+    { "es": "rescindir", "en": "to terminate (a contract)", "ex": "Cualquiera de las partes podrá rescindir el contrato." },
+    { "es": "de mutuo acuerdo", "en": "by mutual agreement", "ex": "Rescindieron el contrato de mutuo acuerdo." },
+    { "es": "la vigencia", "en": "term, period of validity", "ex": "El contrato tendrá una vigencia de un año." },
+    { "es": "prorrogar", "en": "to extend, to renew", "ex": "El contrato se prorrogará automáticamente." },
+    { "es": "el arrendador", "en": "landlord, lessor", "ex": "El arrendador entrega las llaves al firmar." },
+    { "es": "la penalización", "en": "penalty", "ex": "El retraso conlleva una penalización del 5 %." },
+    { "es": "en prueba de conformidad", "en": "in witness whereof", "ex": "En prueba de conformidad, firman el presente documento." }
+  ],
+  "grammar": {
+    "title": "The language of contracts",
+    "explanation": [
+      "A Spanish contract usually has fixed sections: the place and date; REUNIDOS (the parties and their details: De una parte, D. Luis Pérez…; de otra, Dña. Ana Gil…), often with en adelante to name them (en adelante, el arrendador); EXPONEN (the background, often introduced with I, II, III and que); CLÁUSULAS or ESTIPULACIONES (the numbered terms); and the closing formula: Y en prueba de conformidad, firman el presente contrato por duplicado y a un solo efecto.",
+      "Obligations are expressed with the future (El arrendatario abonará la renta mensualmente), deberá + infinitive, se compromete a / se obliga a + infinitive, and permissions with podrá. Prohibitions: queda prohibido, no podrá, en ningún caso. Conditions: en caso de que + subjunctive, siempre que, salvo que. Precise reference words are frequent: dicho, el citado, el presente contrato, en su caso (if applicable), a todos los efectos.",
+      "Legal Spanish favours long sentences, nominalisations and the passive. You need to understand it, but modern guidelines recommend clarity: short clauses, one obligation per sentence, and defined terms used consistently. Don't use el mismo / la misma as a pronoun (Una vez leído el contrato, firme el mismo); it is considered poor style – write firme el contrato or fírmelo."
+    ],
+    "table": {
+      "head": ["section or formula", "example"],
+      "rows": [
+        ["REUNIDOS", "De una parte, D. Luis Pérez, en adelante el arrendador…"],
+        ["EXPONEN", "I. Que el arrendador es propietario de la vivienda…"],
+        ["obligation", "El arrendatario abonará la renta antes del día 5."],
+        ["permission", "Cualquiera de las partes podrá rescindir el contrato."],
+        ["condition", "En caso de que se produzcan daños…"],
+        ["closing", "Y en prueba de conformidad, firman por duplicado."]
+      ]
+    },
+    "examples": [
+      { "es": "La duración del contrato será de doce meses a contar desde la fecha de su firma.", "en": "The term of the contract shall be twelve months from the date of signature." },
+      { "es": "El arrendatario se compromete a destinar la vivienda exclusivamente a residencia habitual.", "en": "The tenant undertakes to use the property solely as their main residence." },
+      { "es": "En caso de que cualquiera de las partes desee rescindir el contrato, deberá comunicarlo con treinta días de antelación.", "en": "Should either party wish to terminate the contract, they must give thirty days' notice." },
+      { "es": "Queda prohibido subarrendar la vivienda sin autorización escrita.", "en": "Subletting the property without written permission is prohibited." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Contrato de arrendamiento de vivienda (extracto)",
+    "body": [
+      "En Valencia, a 1 de septiembre de 2025.",
+      "REUNIDOS. De una parte, D. Luis Pérez Soler, mayor de edad, con DNI 12345678A, en adelante el arrendador. De otra parte, Dña. Ana Gil Martín, mayor de edad, con DNI 87654321B, en adelante la arrendataria. Ambas partes se reconocen capacidad legal suficiente para formalizar el presente contrato y, a tal efecto,",
+      "EXPONEN. I. Que el arrendador es propietario de la vivienda situada en la calle Colón, 25, 3.º B, de Valencia. II. Que la arrendataria está interesada en alquilar dicha vivienda para destinarla a su residencia habitual. III. Que ambas partes acuerdan formalizar el presente contrato con arreglo a las siguientes",
+      "CLÁUSULAS. Primera. Duración. El contrato tendrá una vigencia de un año a contar desde la fecha de su firma, y se prorrogará automáticamente por periodos anuales, salvo que la arrendataria manifieste su voluntad de no renovarlo con al menos treinta días de antelación.",
+      "Segunda. Renta. La arrendataria abonará una renta mensual de 850 euros, que deberá ingresarse en la cuenta bancaria del arrendador dentro de los cinco primeros días de cada mes. El retraso en el pago conllevará una penalización del 5 % de la renta mensual.",
+      "Tercera. Fianza. A la firma del presente contrato, la arrendataria entrega la cantidad de 850 euros en concepto de fianza, que le será devuelta al finalizar el contrato, salvo que se aprecien daños en la vivienda.",
+      "Cuarta. Obras y subarriendo. Queda prohibido subarrendar total o parcialmente la vivienda, así como realizar obras sin el consentimiento previo y por escrito del arrendador.",
+      "Quinta. Resolución. El contrato podrá rescindirse de mutuo acuerdo en cualquier momento. En caso de incumplimiento de cualquiera de las cláusulas, la parte perjudicada podrá exigir la resolución del contrato.",
+      "Y en prueba de conformidad, las partes firman el presente contrato por duplicado y a un solo efecto en el lugar y la fecha arriba indicados."
+    ],
+    "en": [
+      "Valencia, 1 September 2025.",
+      "PARTIES. On the one hand, Mr Luis Pérez Soler, of legal age, ID number 12345678A, hereinafter the landlord. On the other hand, Ms Ana Gil Martín, of legal age, ID number 87654321B, hereinafter the tenant. Both parties acknowledge each other's legal capacity to enter into this contract and, to that end,",
+      "STATE. I. That the landlord owns the property located at Calle Colón 25, 3rd floor B, Valencia. II. That the tenant wishes to rent the said property as her main residence. III. That both parties agree to enter into this contract under the following",
+      "CLAUSES. First. Term. The contract shall be valid for one year from the date of signature and shall be renewed automatically for one-year periods, unless the tenant gives at least thirty days' notice of her wish not to renew it.",
+      "Second. Rent. The tenant shall pay a monthly rent of 850 euros, which must be paid into the landlord's bank account within the first five days of each month. Late payment shall entail a penalty of 5% of the monthly rent.",
+      "Third. Deposit. On signing this contract, the tenant pays the sum of 850 euros as a deposit, which shall be returned at the end of the contract unless damage to the property is found.",
+      "Fourth. Works and subletting. Subletting all or part of the property, and carrying out works without the landlord's prior written consent, are prohibited.",
+      "Fifth. Termination. The contract may be terminated by mutual agreement at any time. In the event of breach of any of the clauses, the injured party may demand termination of the contract.",
+      "In witness whereof, the parties sign this contract in duplicate, to a single effect, at the place and on the date indicated above."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What happens if the tenant pays the rent late?", "options": ["she pays a 5% penalty", "the contract ends immediately", "she loses the deposit"], "answer": 0 },
+    { "type": "choice", "q": "When will the deposit not be returned in full?", "options": ["if damage to the flat is found", "if the contract is renewed", "if the tenant pays by bank transfer"], "answer": 0 },
+    { "type": "gap", "q": "La arrendataria ___ una renta mensual de 850 euros. (abonar, future)", "answer": "abonará" },
+    { "type": "gap", "q": "El contrato se ___ automáticamente por periodos anuales. (prorrogar, future)", "answer": "prorrogará" },
+    { "type": "match", "pairs": [["REUNIDOS", "the parties"], ["EXPONEN", "the background"], ["CLÁUSULAS", "the terms"], ["en prueba de conformidad", "closing formula"]] },
+    { "type": "order", "answer": "Las partes firman el contrato por duplicado.", "en": "The parties sign the contract in duplicate." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a short service contract (180–230 words) between a freelance translator or designer and a client. Include REUNIDOS, a brief EXPONEN, at least four clauses (object, price, deadline, termination) and the closing formula.",
+    "checklist": [
+      "I followed the structure REUNIDOS – EXPONEN – CLÁUSULAS – closing",
+      "I used en adelante to define the parties",
+      "I expressed obligations with the future or deberá and permissions with podrá",
+      "I included a condition with en caso de que + subjunctive"
+    ],
+    "model": "En Madrid, a 10 de octubre de 2025. REUNIDOS. De una parte, Dña. Elena Ruiz Ortega, traductora autónoma, en adelante la traductora. De otra parte, la empresa Viajes Sol, S. L., representada por D. Pablo Gómez, en adelante el cliente. EXPONEN. Que el cliente desea encargar la traducción al inglés de su página web y que la traductora dispone de la formación y experiencia necesarias para ello. CLÁUSULAS. Primera. Objeto. La traductora se compromete a traducir del español al inglés los textos de la página web del cliente, con una extensión aproximada de 12.000 palabras. Segunda. Precio. El cliente abonará la cantidad de 1.200 euros, el 50 % a la firma del contrato y el resto a la entrega del trabajo. Tercera. Plazo. La traducción deberá entregarse antes del 15 de noviembre de 2025. En caso de que el cliente modifique los textos una vez iniciado el trabajo, el plazo podrá ampliarse de común acuerdo. Cuarta. Resolución. Cualquiera de las partes podrá rescindir el contrato con un preaviso de siete días; en tal caso, el cliente abonará el trabajo realizado hasta esa fecha. Y en prueba de conformidad, ambas partes firman el presente contrato por duplicado."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Don Luis Pérez, en adelante el arrendador» means…", "options": ["hereinafter called the landlord", "previously the landlord", "the future landlord"], "answer": 0 },
+    { "type": "gap", "q": "Rescindieron el contrato de ___ acuerdo.", "answer": "mutuo" },
+    { "type": "choice", "q": "Which is poor style in a contract?", "options": ["Lea el contrato y firme el mismo.", "Lea el contrato y fírmelo.", "Lea el contrato y firme el contrato."], "answer": 0 },
+    { "type": "gap", "q": "El contrato tendrá una ___ de un año. (term)", "answer": "vigencia" },
+    { "type": "order", "answer": "Cualquiera de las partes podrá rescindir el contrato.", "en": "Either party may terminate the contract." }
+  ]
+}
