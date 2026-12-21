@@ -22,8 +22,8 @@ group('example translations', () => {
     const root = new URL('../content/', import.meta.url);
     const cur = JSON.parse(await readFile(new URL('curriculum.json', root), 'utf8'));
     const missing = [];
-    for (const l of cur.levels.filter(l => l.status === 'full')) {
-      for (const u of l.units) for (const ls of u.lessons) {
+    for (const l of cur.levels.filter(l => l.status === 'full' || l.status === 'partial')) {
+      for (const u of l.units.filter(u => l.status === 'full' || u.ready)) for (const ls of u.lessons) {
         const d = JSON.parse(await readFile(new URL(`${l.id.toLowerCase()}/${ls.id}.json`, root), 'utf8'));
         for (const v of d.vocab) if (!EXAMPLE_EN[v.ex.trim()]) missing.push(`${ls.id}: ${v.ex}`);
       }

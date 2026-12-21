@@ -30,8 +30,9 @@ export async function collectCourseSentences() {
     rows.push([es, en, id]);
   };
   for (const level of cur.levels) {
-    if (level.status !== 'full') continue;
+    if (!['full', 'partial'].includes(level.status)) continue;
     for (const unit of level.units) {
+      if (level.status === 'partial' && !unit.ready) continue;
       for (const lesson of unit.lessons) {
         const file = new URL(`content/${level.id.toLowerCase()}/${lesson.id}.json`, root);
         const data = JSON.parse(await readFile(file, 'utf8'));

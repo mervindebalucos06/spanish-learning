@@ -1,0 +1,89 @@
+{
+  "id": "c1-u01-l3",
+  "title": "Ojalá hubiera…",
+  "goals": [
+    "I can say what I wish had been different: ojalá hubiera…",
+    "I can express regret with arrepentirse de haber…, debería haber… and si al menos…",
+    "I can tell a wish about the present from a wish about the past"
+  ],
+  "vocab": [
+    { "es": "arrepentirse de", "en": "to regret", "ex": "Me arrepiento de no haber estudiado idiomas." },
+    { "es": "ojalá", "en": "I wish, if only", "ex": "Ojalá hubiera aprovechado más el tiempo." },
+    { "es": "aprovechar", "en": "to make the most of", "ex": "Aprovecha estos años, que pasan muy rápido." },
+    { "es": "si al menos", "en": "if only", "ex": "Si al menos me hubieras avisado…" },
+    { "es": "tendría que haber", "en": "I should have", "ex": "Tendría que haber ido al médico antes." },
+    { "es": "a estas alturas", "en": "at this stage", "ex": "A estas alturas, ya no tiene sentido lamentarlo." },
+    { "es": "el remordimiento", "en": "remorse", "ex": "No siento ningún remordimiento." },
+    { "es": "a toro pasado", "en": "with hindsight", "ex": "A toro pasado, todo parece fácil." },
+    { "es": "dejar pasar", "en": "to let slip", "ex": "Dejé pasar una gran oportunidad." },
+    { "es": "sacar una lección", "en": "to learn a lesson", "ex": "De aquel error saqué una lección importante." }
+  ],
+  "grammar": {
+    "title": "Talking about regrets",
+    "explanation": [
+      "Ojalá + pluperfect subjunctive wishes the past had been different: Ojalá hubiera estudiado más = I wish I had studied more. Compare ojalá + imperfect subjunctive, a wish about now: Ojalá tuviera más tiempo = I wish I had more time.",
+      "Other ways to express regret: arrepentirse de + haber + participle (me arrepiento de no haber viajado más); debería haber or tendría que haber + participle = should have (tendría que haber llamado); and si al menos + pluperfect subjunctive = if only (si al menos me lo hubieras dicho…).",
+      "Careful: debería haberlo hecho is a regret (I should have done it), but debía de haberlo hecho is a guess (he must have done it). In conversation, ¡quién lo hubiera dicho! means who would have thought it!"
+    ],
+    "table": {
+      "head": ["a regret about…", "structure", "example"],
+      "rows": [
+        ["the present", "ojalá + imperfect subjunctive", "Ojalá tuviera coche."],
+        ["the past", "ojalá + pluperfect subjunctive", "Ojalá hubiera comprado el coche."],
+        ["something you did", "arrepentirse de haber + participle", "Me arrepiento de haberlo vendido."],
+        ["something you didn't do", "debería haber + participle", "Debería haber ahorrado más."],
+        ["what someone else did", "si al menos + pluperfect subjunctive", "Si al menos me hubieras llamado…"]
+      ]
+    },
+    "examples": [
+      { "es": "Ojalá hubiera aprendido a tocar el piano de pequeño.", "en": "I wish I had learned to play the piano as a child." },
+      { "es": "Me arrepiento de no haber pasado más tiempo con mis abuelos.", "en": "I regret not having spent more time with my grandparents." },
+      { "es": "Tendrías que haberme avisado antes.", "en": "You should have warned me earlier." },
+      { "es": "Si al menos hubiéramos reservado mesa…", "en": "If only we had booked a table…" }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Lo que le diría a mi yo de veinte años",
+    "body": [
+      "Hace poco cumplí cincuenta años y una amiga me preguntó si me arrepentía de algo. Al principio le dije que no, pero esa noche no pude dormir y empecé a hacer una lista.",
+      "Ojalá hubiera aprendido inglés de joven, cuando tenía tiempo y la memoria me funcionaba mejor. Me ofrecieron una beca para estudiar en Irlanda y la dejé pasar porque tenía miedo de estar sola. Hoy sé que tendría que haberme arriesgado.",
+      "También me arrepiento de no haber pasado más tiempo con mi abuelo. Siempre decía que algún día me contaría la historia de la familia, y yo siempre tenía prisa. Si al menos hubiera grabado alguna de nuestras conversaciones…",
+      "Sin embargo, a toro pasado todo parece fácil. A los veinte años no sabía lo que sé ahora, y muchas de mis decisiones tenían sentido en aquel momento. Además, si me hubiera ido a Irlanda, quizás no habría conocido a mi marido ni tendría los hijos que tengo.",
+      "A estas alturas, no quiero vivir con remordimientos. De cada error he sacado una lección. Así que, si pudiera hablar con mi yo de veinte años, solo le diría una cosa: aprovecha el tiempo y no tengas tanto miedo."
+    ],
+    "en": [
+      "I recently turned fifty and a friend asked me if I regretted anything. At first I said no, but that night I couldn't sleep and I started making a list.",
+      "I wish I had learned English when I was young, when I had time and my memory worked better. I was offered a grant to study in Ireland and I let it slip because I was afraid of being alone. Today I know I should have taken the risk.",
+      "I also regret not having spent more time with my grandfather. He always said that one day he would tell me the family's story, and I was always in a hurry. If only I had recorded one of our conversations…",
+      "However, with hindsight everything looks easy. At twenty I didn't know what I know now, and many of my decisions made sense at the time. Besides, if I had gone to Ireland, maybe I wouldn't have met my husband or have the children I have.",
+      "At this stage, I don't want to live with regrets. I have learned a lesson from every mistake. So, if I could talk to my twenty-year-old self, I would tell her just one thing: make the most of your time and don't be so afraid."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why didn't the writer go to Ireland?", "options": ["she was afraid of being alone", "she had no money", "her grandfather was ill"], "answer": 0 },
+    { "type": "choice", "q": "Ojalá ___ más idiomas de joven.", "options": ["hubiera estudiado", "estudiaría", "he estudiado"], "answer": 0 },
+    { "type": "gap", "q": "Me arrepiento de no ___ viajado más. (haber, infinitive)", "answer": "haber" },
+    { "type": "gap", "q": "Si al menos me lo ___ dicho… (haber, tú)", "answer": "hubieras" },
+    { "type": "match", "pairs": [["Ojalá tuviera", "más tiempo ahora."], ["Ojalá hubiera tenido", "más tiempo entonces."], ["Debería haber", "ahorrado más."], ["Me arrepiento de", "haberlo vendido."]] },
+    { "type": "order", "answer": "Ojalá hubiera aprovechado más el tiempo.", "en": "I wish I had made more of my time." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a letter to your twenty-year-old self (180–220 words): what you wish you had done differently, what you don't regret, and one piece of advice.",
+    "checklist": [
+      "I used ojalá + pluperfect subjunctive at least twice",
+      "I used arrepentirse de (no) haber… and debería or tendría que haber…",
+      "I used a type 3 si clause and one mixed condition",
+      "I ended with advice in the imperative"
+    ],
+    "model": "Querida Ana de veinte años: Te escribo desde el futuro con algunos consejos. Ojalá hubieras ahorrado un poco más en lugar de gastarlo todo en ropa, y ojalá hubieras ido al médico cuando empezó aquel dolor de espalda. Tendrías que haber escuchado a papá cuando te dijo que estudiaras algo práctico, aunque, a toro pasado, no me arrepiento de haber estudiado Historia: me encantó. Lo que sí lamento es no haber viajado más. Si hubieras aceptado aquel trabajo en Cebú, habrías conocido otra forma de vivir, y quizás ahora hablarías mejor inglés. Pero no te preocupes: muchas cosas salen bien. Vas a tener amigos maravillosos y un trabajo que te gusta. Así que no tengas tanto miedo, arriésgate y aprovecha cada día. Un abrazo de tu yo de cuarenta."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Ojalá hubiera venido» is a wish about…", "options": ["the past", "the present", "the future"], "answer": 0 },
+    { "type": "gap", "q": "Debería ___ ahorrado más. (haber)", "answer": "haber" },
+    { "type": "choice", "q": "Which means «I should have called»?", "options": ["Tendría que haber llamado.", "Tendré que llamar.", "Tenía que llamado."], "answer": 0 },
+    { "type": "gap", "q": "Ojalá no ___ dejado pasar aquella oportunidad. (haber, yo)", "answer": "hubiera" },
+    { "type": "order", "answer": "Me arrepiento de no haber estudiado idiomas.", "en": "I regret not having studied languages." }
+  ]
+}

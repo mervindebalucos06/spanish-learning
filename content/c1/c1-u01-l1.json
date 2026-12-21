@@ -1,0 +1,87 @@
+{
+  "id": "c1-u01-l1",
+  "title": "El pluscuamperfecto de subjuntivo",
+  "goals": [
+    "I can form the pluperfect subjunctive (hubiera + participle)",
+    "I can react to something that had happened before a past moment: me alegré de que hubieras venido",
+    "I can tell it apart from the pluperfect indicative and the present perfect subjunctive"
+  ],
+  "vocab": [
+    { "es": "me extrañó que", "en": "I was surprised that", "ex": "Me extrañó que no hubiera llamado." },
+    { "es": "lamentar", "en": "to be sorry about", "ex": "Lamenté que no hubieras podido venir." },
+    { "es": "dudar que", "en": "to doubt that", "ex": "Dudaba que lo hubieran terminado a tiempo." },
+    { "es": "en el fondo", "en": "deep down", "ex": "En el fondo, sabía que tenía razón." },
+    { "es": "la sospecha", "en": "suspicion", "ex": "Tenía la sospecha de que alguien había leído la carta." },
+    { "es": "a escondidas", "en": "secretly", "ex": "Lo había hecho a escondidas." },
+    { "es": "el malentendido", "en": "misunderstanding", "ex": "Todo fue un malentendido." },
+    { "es": "echar de menos", "en": "to miss (someone)", "ex": "Te he echado mucho de menos." },
+    { "es": "reconciliarse", "en": "to make up", "ex": "Al final se reconciliaron." },
+    { "es": "el remitente", "en": "sender", "ex": "La carta no tenía remitente." }
+  ],
+  "grammar": {
+    "title": "The pluperfect subjunctive (pretérito pluscuamperfecto de subjuntivo)",
+    "explanation": [
+      "Form: the imperfect subjunctive of haber (hubiera, hubieras, hubiera, hubiéramos, hubierais, hubieran) + past participle: hubiera hablado, hubieras visto. The -se forms (hubiese, hubieses…) mean exactly the same and are common in writing.",
+      "Use it where Spanish needs the subjunctive (emotion, doubt, wishes, judgement) for something that had happened before another past moment: Me alegré de que hubieras venido = I was glad that you had come. Compare it with the present perfect subjunctive, seen from now: Me alegro de que hayas venido = I'm glad that you have come.",
+      "The trigger is usually in a past tense: me sorprendió que, no creía que, era una pena que, sentí que. With a fact and no trigger, use the pluperfect indicative: Sabía que había venido. Pronouns go before hubiera: No creí que lo hubiera dicho."
+    ],
+    "table": {
+      "head": ["person", "haber (imperfect subjunctive)", "+ participle"],
+      "rows": [
+        ["yo", "hubiera", "llegado"],
+        ["tú", "hubieras", "comido"],
+        ["él / ella / usted", "hubiera", "salido"],
+        ["nosotros", "hubiéramos", "hecho"],
+        ["vosotros", "hubierais", "visto"],
+        ["ellos / ustedes", "hubieran", "dicho"]
+      ]
+    },
+    "examples": [
+      { "es": "Me sorprendió que nadie me hubiera avisado.", "en": "I was surprised that nobody had warned me." },
+      { "es": "No creía que hubieras terminado ya.", "en": "I didn't think you had finished already." },
+      { "es": "Fue una pena que no hubiéramos llegado antes.", "en": "It was a shame we hadn't arrived earlier." },
+      { "es": "Sentí mucho que tu abuelo hubiera muerto.", "en": "I was very sorry that your grandfather had died." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "La carta sin remitente",
+    "body": [
+      "Cuando Elena abrió el buzón aquella mañana, encontró un sobre sin remitente. Dentro había una carta escrita a mano por Carmen, su mejor amiga del colegio, con la que no hablaba desde hacía quince años.",
+      "Al principio, a Elena le extrañó que Carmen hubiera conseguido su dirección, porque se había mudado varias veces. Después leyó la carta despacio. Carmen le contaba que por fin se había enterado de la verdad sobre aquella discusión: todo había sido un malentendido. Lamentaba mucho que no la hubiera creído entonces y que hubieran dejado pasar tantos años.",
+      "Elena se quedó un rato en silencio. En el fondo, siempre había tenido la sospecha de que alguien les había mentido, pero nunca había querido llamarla. Le dolía que Carmen hubiera pensado mal de ella, aunque también se sentía culpable: tampoco ella había hecho nada por arreglarlo.",
+      "Esa noche le escribió una respuesta. Le dijo que la había echado de menos, que se alegraba de que por fin hubiera escrito y que no hacía falta pedir perdón. Dos semanas después quedaron en un café del centro. Hablaron durante horas, como si no hubiera pasado el tiempo."
+    ],
+    "en": [
+      "When Elena opened the letterbox that morning, she found an envelope with no sender. Inside was a handwritten letter from Carmen, her best friend from school, whom she hadn't spoken to for fifteen years.",
+      "At first Elena was surprised that Carmen had managed to get her address, because she had moved several times. Then she read the letter slowly. Carmen told her that she had finally found out the truth about that argument: it had all been a misunderstanding. She was very sorry that she hadn't believed her back then and that they had let so many years go by.",
+      "Elena sat in silence for a while. Deep down, she had always suspected that someone had lied to them, but she had never wanted to call her. It hurt her that Carmen had thought badly of her, although she also felt guilty: she hadn't done anything to fix it either.",
+      "That night she wrote a reply. She told her that she had missed her, that she was glad she had finally written and that there was no need to apologise. Two weeks later they met in a café in the centre. They talked for hours, as if no time had gone by."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "How did Elena feel after reading the letter?", "options": ["hurt, but also guilty", "angry and indifferent", "only surprised"], "answer": 0 },
+    { "type": "choice", "q": "Me alegré de que ___ a la fiesta.", "options": ["hubieras venido", "has venido", "habías venido"], "answer": 0 },
+    { "type": "gap", "q": "No creía que ellos ___ terminado tan pronto. (haber)", "answer": "hubieran" },
+    { "type": "gap", "q": "Me extrañó que no me lo hubieras ___. (decir, participle)", "answer": "dicho" },
+    { "type": "match", "pairs": [["Me alegro de que", "hayas venido"], ["Me alegré de que", "hubieras venido"], ["Sé que", "has venido"], ["Sabía que", "habías venido"]] },
+    { "type": "order", "answer": "Me sorprendió que nadie me hubiera avisado.", "en": "I was surprised that nobody had warned me." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "An old friend you lost touch with has written to you. Write your reply (150–200 words): how you felt when the letter arrived, what you had thought at the time, and what you are glad about now.",
+    "checklist": [
+      "I used the pluperfect subjunctive at least four times after a past trigger (me alegré de que, me extrañó que, no creía que…)",
+      "I contrasted it at least once with the pluperfect indicative (sabía que había…)",
+      "I used at least three words from this lesson"
+    ],
+    "model": "Querido Pablo: No te puedes imaginar la sorpresa que me llevé al ver tu carta. Me extrañó que hubieras encontrado mi dirección, porque me he mudado tres veces desde que terminamos la universidad. Durante años pensé que te habías enfadado conmigo por algo que yo había dicho, y nunca me atreví a preguntártelo. Por eso me alegré tanto de que me hubieras escrito tú primero. También sentí mucho que tu padre hubiera estado tan enfermo y que yo no hubiera sabido nada. En el fondo, siempre supe que lo nuestro había sido un malentendido. Te he echado de menos. ¿Quedamos para tomar un café el mes que viene? Un abrazo, Marta"
+  },
+  "quiz": [
+    { "type": "gap", "q": "Fue una pena que no ___ llegado antes. (haber, nosotros)", "answer": "hubiéramos" },
+    { "type": "choice", "q": "Sentí mucho que tu abuelo ___.", "options": ["hubiera muerto", "haya morido", "había muerto que"], "answer": 0 },
+    { "type": "choice", "q": "«No creí que lo hubiera dicho» means…", "options": ["I didn't believe he had said it", "I didn't believe he would say it", "I don't believe he has said it"], "answer": 0 },
+    { "type": "gap", "q": "Dudaba que lo ___ hecho a escondidas. (haber, ellos)", "answer": "hubieran" },
+    { "type": "order", "answer": "Lamenté que no hubieras podido venir.", "en": "I was sorry that you hadn't been able to come." }
+  ]
+}

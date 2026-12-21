@@ -1,0 +1,103 @@
+{
+  "id": "c1-u01-l2",
+  "title": "Condicionales irreales del pasado",
+  "goals": [
+    "I can imagine a different past: si hubiera…, habría…",
+    "I can form the conditional perfect (habría + participle)",
+    "I can mix a past condition with a present result: si hubiera estudiado medicina, ahora sería médico"
+  ],
+  "vocab": [
+    { "es": "de haberlo sabido", "en": "had I known", "ex": "De haberlo sabido, habría venido antes." },
+    { "es": "a tiempo", "en": "in time", "ex": "Si hubiéramos salido antes, habríamos llegado a tiempo." },
+    { "es": "la oportunidad", "en": "opportunity", "ex": "Habría aceptado la oportunidad sin dudarlo." },
+    { "es": "perder el tren", "en": "to miss the train", "ex": "Si no hubiera perdido el tren, no te habría conocido." },
+    { "es": "por casualidad", "en": "by chance", "ex": "Nos conocimos por casualidad." },
+    { "es": "cambiar de rumbo", "en": "to change direction", "ex": "A los treinta años decidió cambiar de rumbo." },
+    { "es": "el destino", "en": "fate", "ex": "¿Crees en el destino?" },
+    { "es": "de lo contrario", "en": "otherwise", "ex": "Menos mal que llevaba paraguas; de lo contrario, me habría mojado." },
+    { "es": "arriesgarse", "en": "to take a risk", "ex": "Si no me hubiera arriesgado, nunca lo habría sabido." },
+    { "es": "la encrucijada", "en": "crossroads", "ex": "Estaba en una encrucijada y tenía que decidir." }
+  ],
+  "grammar": {
+    "title": "Unreal past conditions (si clauses, type 3)",
+    "explanation": [
+      "To imagine a different past, use si + pluperfect subjunctive, then the conditional perfect: Si hubiera estudiado, habría aprobado = If I had studied, I would have passed. The conditional perfect is habría, habrías, habría, habríamos, habríais, habrían + participle. This tense now unlocks in the Verbs drills.",
+      "Mixed conditions join a different past to a different present: Si hubiera estudiado medicina, ahora sería médico (past condition, present result). It also works the other way round: Si hablara alemán, habría conseguido aquel trabajo (present condition, past result).",
+      "Never use the conditional after si. In speech many people also use hubiera in the result: Si lo hubiera sabido, te lo hubiera dicho. A compact, more formal alternative is de + haber + participle: De haberlo sabido, habría venido."
+    ],
+    "table": {
+      "head": ["person", "si + pluperfect subjunctive", "conditional perfect"],
+      "rows": [
+        ["yo", "si hubiera salido antes", "habría llegado"],
+        ["tú", "si hubieras llamado", "te habría ayudado"],
+        ["él / ella / usted", "si hubiera estudiado", "habría aprobado"],
+        ["nosotros", "si hubiéramos sabido", "habríamos venido"],
+        ["vosotros", "si hubierais ahorrado", "habríais viajado"],
+        ["ellos / ustedes", "si hubieran escuchado", "no se habrían perdido"]
+      ]
+    },
+    "examples": [
+      { "es": "Si hubiéramos salido antes, no habríamos perdido el avión.", "en": "If we had left earlier, we wouldn't have missed the plane." },
+      { "es": "Si me hubieras llamado, te habría ayudado.", "en": "If you had called me, I would have helped you." },
+      { "es": "Si no hubiera aceptado aquel trabajo, ahora no viviría en Madrid.", "en": "If I hadn't accepted that job, I wouldn't be living in Madrid now." },
+      { "es": "De haberlo sabido, no habría dicho nada.", "en": "Had I known, I wouldn't have said anything." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "¿Y si no hubieras perdido el tren?",
+    "lines": [
+      { "who": "Lucía", "es": "¿Sabes qué día es hoy? Hoy hace diez años que nos conocimos." },
+      { "who": "Andrés", "es": "¡Diez años ya! Y todo porque perdí el tren aquella mañana." },
+      { "who": "Lucía", "es": "Es verdad. Si no lo hubieras perdido, no habrías esperado el siguiente en el andén." },
+      { "who": "Andrés", "es": "Y si tú no hubieras llevado aquel libro de García Márquez, no te habría dicho nada. Yo lo había leído tres veces." },
+      { "who": "Lucía", "es": "A veces lo pienso. Si me hubiera quedado en Sevilla, como quería mi madre, ahora estaría casada con otro, seguramente." },
+      { "who": "Andrés", "es": "¡Qué horror! Y yo, si no me hubieran ofrecido el trabajo en Madrid, seguiría en el pueblo con mis padres." },
+      { "who": "Lucía", "es": "¿Tú crees en el destino?" },
+      { "who": "Andrés", "es": "No mucho. Nos conocimos por casualidad, pero luego los dos nos arriesgamos. De lo contrario, habría sido solo una conversación en un andén." },
+      { "who": "Lucía", "es": "Tienes razón. De haber sido más tímida, no te habría dado mi número." },
+      { "who": "Andrés", "es": "¿Tímida tú? Si hubieras sido tímida, no me habrías pedido que te invitara a un café." },
+      { "who": "Lucía", "es": "Bueno, alguien tenía que dar el primer paso." },
+      { "who": "Andrés", "es": "Y menos mal que lo diste. Si hubiera dependido de mí, todavía estaríamos en aquel andén." }
+    ],
+    "en": [
+      "Lucía: Do you know what day it is today? It's ten years today since we met.",
+      "Andrés: Ten years already! And all because I missed the train that morning.",
+      "Lucía: That's true. If you hadn't missed it, you wouldn't have waited for the next one on the platform.",
+      "Andrés: And if you hadn't been carrying that García Márquez book, I wouldn't have said anything to you. I had read it three times.",
+      "Lucía: I think about it sometimes. If I had stayed in Seville, as my mother wanted, I'd probably be married to someone else now.",
+      "Andrés: How awful! And if they hadn't offered me the job in Madrid, I'd still be in the village with my parents.",
+      "Lucía: Do you believe in fate?",
+      "Andrés: Not really. We met by chance, but then we both took a risk. Otherwise it would only have been a conversation on a platform.",
+      "Lucía: You're right. If I'd been shyer, I wouldn't have given you my number.",
+      "Andrés: You, shy? If you had been shy, you wouldn't have asked me to buy you a coffee.",
+      "Lucía: Well, someone had to make the first move.",
+      "Andrés: And thank goodness you did. If it had been up to me, we'd still be on that platform."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why did Andrés speak to Lucía on the platform?", "options": ["she was carrying a book he had read", "she asked him the time", "they worked together"], "answer": 0 },
+    { "type": "choice", "q": "Si hubiera tenido tiempo, ___ a verte.", "options": ["habría ido", "había ido", "habré ido"], "answer": 0 },
+    { "type": "gap", "q": "Si me ___ llamado, te habría ayudado. (haber, tú)", "answer": "hubieras" },
+    { "type": "gap", "q": "Si hubiéramos salido antes, no ___ perdido el avión. (haber, nosotros)", "answer": "habríamos" },
+    { "type": "match", "pairs": [["Si hubiera estudiado más,", "habría aprobado."], ["Si hubiera estudiado medicina,", "ahora sería médico."], ["Si hablara alemán,", "habría conseguido el trabajo."], ["De haberlo sabido,", "no habría venido."]] },
+    { "type": "order", "answer": "Si me hubieras llamado, te habría ayudado.", "en": "If you had called me, I would have helped you." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Talk for two minutes about a decision or a chance event that changed your life. Say what would have happened, and how your life would be now, if things had gone differently.",
+    "checklist": [
+      "I used at least four type 3 si clauses (si hubiera…, habría…)",
+      "I used at least one mixed condition (si hubiera…, ahora…)",
+      "I used de + haber + participle at least once"
+    ],
+    "model": "Hace ocho años me ofrecieron un trabajo en Dubái y estuve a punto de decir que no. Si no lo hubiera aceptado, me habría quedado en Manila y seguramente habría seguido en la misma empresa. Allí aprendí inglés de verdad y conocí a gente de todo el mundo. De haberme quedado en casa, nunca habría empezado a estudiar español, porque fue un compañero de Colombia quien me animó. Y si no hubiera empezado a estudiar español, ahora no estaría preparando el DELE. A veces pienso que, si hubiera tenido más miedo, mi vida sería mucho más tranquila, pero también más aburrida."
+  },
+  "quiz": [
+    { "type": "gap", "q": "Si lo ___ sabido, te lo habría dicho. (haber, yo)", "answer": "hubiera" },
+    { "type": "choice", "q": "Si hubieras venido, te ___ mucho.", "options": ["habrías divertido", "hubieras divertía", "has divertido"], "answer": 0 },
+    { "type": "choice", "q": "Which is a mixed condition (different past → different present)?", "options": ["Si hubiera aceptado el trabajo, ahora viviría en Lima.", "Si hubiera aceptado el trabajo, habría vivido en Lima.", "Si acepto el trabajo, viviré en Lima."], "answer": 0 },
+    { "type": "gap", "q": "De ___ sabido, no habría venido. (haber + lo)", "answer": "haberlo" },
+    { "type": "order", "answer": "Si hubiéramos salido antes, habríamos llegado a tiempo.", "en": "If we had left earlier, we would have arrived in time." }
+  ]
+}

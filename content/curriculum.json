@@ -201,11 +201,11 @@
       ]
     },
     {
-      "id": "C1", "name": "Dominio operativo eficaz", "status": "outline",
+      "id": "C1", "name": "Dominio operativo eficaz", "status": "partial",
       "summary": "Express yourself fluently and precisely in social, academic and professional settings.",
       "grammar": "pluperfect subjunctive and si clauses (type 3), advanced subjunctive (concessive, time, purpose, condition), formal vs informal register, idioms, academic and professional writing",
       "units": [
-        { "id": "c1-u01", "title": "Si lo hubiera sabido", "summary": "Pluperfect subjunctive and unreal past conditions.", "lessons": [
+        { "id": "c1-u01", "ready": true, "title": "Si lo hubiera sabido", "summary": "Pluperfect subjunctive and unreal past conditions.", "lessons": [
           { "id": "c1-u01-l1", "title": "El pluscuamperfecto de subjuntivo", "en": "Pluperfect subjunctive" },
           { "id": "c1-u01-l2", "title": "Condicionales irreales del pasado", "en": "Unreal past conditions" },
           { "id": "c1-u01-l3", "title": "Ojalá hubiera…", "en": "Regrets" } ] },

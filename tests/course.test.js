@@ -7,7 +7,7 @@ import { tenseLocks } from '../js/features/verbs.js';
 
 const words = t => (t.match(/[\p{L}]+/gu) || []).length;
 const textOf = t => (t.lines ? t.lines.map(l => l.es).join(' ') : [].concat(t.body).join(' '));
-const TEXT_WORDS = { A1: [35, 130], A2: [70, 200], B1: [110, 280], B2: [140, 330] };
+const TEXT_WORDS = { A1: [35, 130], A2: [70, 200], B1: [110, 280], B2: [140, 330], C1: [170, 380] };
 
 // Shape and answer checks for one gradeable question. Returns a list of problems.
 function itemProblems(q) {
@@ -58,9 +58,14 @@ group('course: curriculum index', () => {
     eq(ids.size, 180);
   });
 
-  test('A1 to B2 are written; C1–C2 are outlines', async () => {
+  test('A1 to B2 are written; C1 is being written unit by unit; C2 is an outline', async () => {
     const cur = await loadCurriculum();
-    eq(cur.levels.map(l => l.status), ['full', 'full', 'full', 'full', 'outline', 'outline']);
+    eq(cur.levels.map(l => l.status), ['full', 'full', 'full', 'full', 'partial', 'outline']);
+    const c1 = C.levelOf(cur, 'C1');
+    ok(c1.units[0].ready, 'C1 unit 1 is ready');
+    ok(!C.canTakeLevelTest(cur, { ...C.emptyProgress(), reviews: Object.fromEntries(c1.units.map(u => [u.id, { best: 100 }])) }, 'C1'), 'no C1 level test until the level is full');
+    eq(C.unitReady(c1, c1.units[0]), true);
+    eq(C.unitReady(C.levelOf(cur, 'C2'), C.levelOf(cur, 'C2').units[0]), false);
   });
 
   test('tense unlocks point at real lessons and real tenses', async () => {
@@ -76,7 +81,7 @@ group('course: lesson content', () => {
   test('every written lesson file is complete and its answers check out', async () => {
     const cur = await loadCurriculum();
     const problems = [];
-    for (const { level, lesson: meta } of C.allLessons(cur).filter(x => x.level.status === 'full')) {
+    for (const { level, lesson: meta } of C.readyLessons(cur)) {
       let L;
       try { L = await loadContent(C.contentPath(meta.id)); } catch (e) { problems.push(`${meta.id}: file missing (${e.message})`); continue; }
       const p = m => problems.push(`${meta.id}: ${m}`);

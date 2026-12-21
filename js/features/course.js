@@ -98,13 +98,18 @@ function levelCard(cur, p, level) {
       needsPay ? h('span', { class: 'chip' }, '🔒 Paid')
         : !unlocked ? h('span', { class: 'chip' }, '🔒 Locked')
         : C.testPassed(p, level.id) ? h('span', { class: 'chip primary' }, '✓ Passed')
-          : level.status === 'outline' ? h('span', { class: 'chip' }, 'Coming soon') : null),
+          : level.status === 'outline' ? h('span', { class: 'chip' }, 'Coming soon')
+          : level.status === 'partial' ? h('span', { class: 'chip' }, 'New lessons') : null),
     h('div', { class: 'theme-name', lang: 'es', style: 'margin-top:.5rem' }, level.name),
     h('p', { class: 'small muted', style: 'margin:.25rem 0 .75rem' }, level.summary),
-    level.status === 'full'
+    level.status === 'partial'
+      ? h('div', { class: 'small muted' }, `${readyUnits(level)} of ${s.units} units ready · ${s.done} lessons done`)
+      : level.status === 'full'
       ? [bar(s.done, s.total), h('div', { class: 'small muted', style: 'margin-top:.35rem' }, `${s.done} / ${s.total} lessons`, s.avg != null ? ` · quiz average ${s.avg}%` : '')]
       : h('div', { class: 'small muted' }, `${s.units} units · ${s.total} lessons planned`));
 }
+
+const readyUnits = level => level.units.filter(u => C.unitReady(level, u)).length;
 
 // ---------------------------------------------------------------------------
 // Level page
@@ -137,6 +142,9 @@ function renderLevel(root, cur, level) {
     level.status === 'outline' && h('div', { class: 'card notice' },
       h('strong', {}, 'Coming soon'),
       h('p', { class: 'small muted', style: 'margin:.35rem 0 0' }, 'This level is planned but its lessons are not written yet. Here is what it will cover.')),
+    level.status === 'partial' && h('div', { class: 'card notice' },
+      h('strong', {}, `Being written: ${readyUnits(level)} of ${level.units.length} units ready`),
+      h('p', { class: 'small muted', style: 'margin:.35rem 0 0' }, 'The units with lessons you can open are ready to study, with their unit reviews. The rest are on the way; the level test opens once the whole level is written.')),
     level.status === 'full' && h('div', { class: 'card', style: 'margin-bottom:1rem' },
       h('div', { class: 'row spread' },
         h('div', {}, h('strong', {}, `${s.done} / ${s.total} lessons done`),
@@ -153,8 +161,7 @@ function renderLevel(root, cur, level) {
 }
 
 function unitCard(level, unit, i, p, unlocked) {
-  const full = level.status === 'full';
-  const open = full && unlocked;
+  const open = C.unitReady(level, unit) && unlocked;
   const review = p.reviews[unit.id]?.best;
   return h('section', { class: 'card' },
     h('div', { class: 'row spread' },
@@ -363,7 +370,7 @@ function lessonResult(lesson, meta, level, cur, s, retry) {
   const unit = all[here].unit;
   const following = all[here + 1];
   const endOfUnit = !following || following.unit !== unit;
-  const nextOpen = following && following.level.status === 'full' && C.isUnlocked(p, following.level.id);
+  const nextOpen = following && C.unitReady(following.level, following.unit) && C.isUnlocked(p, following.level.id);
   return h('div', { class: `card empty stack dele-result${passed ? ' good' : ''}`, style: 'margin-top:1rem' },
     h('h2', {}, `${s.right} / ${s.total}`),
     h('p', {}, passed ? (wasDone ? '¡Muy bien! Lesson still complete.' : '¡Muy bien! Lesson complete.') : `You need ${C.LESSON_PASS} to complete the lesson. Look back at the grammar and try again.`),

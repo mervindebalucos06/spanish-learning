@@ -14,7 +14,7 @@ group('translation practice', () => {
     eq(COURSE_SENTENCES, await collectCourseSentences());
   });
   test('every level from A1 to B2 has plenty of sentences', () => {
-    eq(T.sentenceLevels(all), ['A1', 'A2', 'B1', 'B2']);
+    eq(T.sentenceLevels(all), ['A1', 'A2', 'B1', 'B2', 'C1']); // C1: the units written so far
     for (const l of ['A1', 'A2', 'B1', 'B2']) ok(T.sentencesFor(all, emptyProgress(), l).length >= 200, l);
   });
   test('"learned" means only finished lessons', () => {

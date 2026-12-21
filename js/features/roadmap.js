@@ -78,13 +78,13 @@ function render(root, cur, params) {
           h('div', { class: 'hero-label' }, `${r.level} · ${r.name}`, r.level === current ? ' · you are here' : ''),
           h('div', { style: 'font-size:1.2rem;font-weight:800;margin:.25rem 0' }, r.goal)),
         h('span', { class: 'level-badge' }, r.level)),
-      level.status === 'full'
+      prog.total > 0
         ? h('div', { style: 'margin-top:.75rem' },
           h('div', { class: 'progress', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': prog.total, 'aria-valuenow': prog.done },
             h('div', { style: `width:${prog.total ? (prog.done / prog.total) * 100 : 0}%` })),
-          h('div', { class: 'small muted', style: 'margin-top:.35rem' }, `${prog.done} / ${prog.total} topics learned`))
+          h('div', { class: 'small muted', style: 'margin-top:.35rem' }, `${prog.done} / ${prog.total} topics learned`, level.status === 'partial' ? ` · more ${r.level} lessons are on the way` : ''))
         : h('p', { class: 'small muted', style: 'margin:.6rem 0 0' }, `The ${r.level} lessons are still being written. Here is what the level covers, so you can plan ahead.`),
-      !unlocked && level.status === 'full' && h('p', { class: 'small muted', style: 'margin:.6rem 0 0' },
+      !unlocked && level.status !== 'outline' && h('p', { class: 'small muted', style: 'margin:.6rem 0 0' },
         `🔒 ${r.level} is locked in the course. Pass the level test before it, or `, h('a', { href: '#/dele/placement' }, 'take the placement quiz'), '.')),
     h('section', { class: 'card', style: 'margin-bottom:1rem' },
       h('h2', {}, `By the end of ${r.level} you can…`),

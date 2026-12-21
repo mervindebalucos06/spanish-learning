@@ -83,6 +83,11 @@ export function findUnit(cur, unitId) {
   return null;
 }
 
+// Which lessons have content: every unit of a 'full' level, and the units marked "ready"
+// in a 'partial' level (a level being written unit by unit). 'outline' levels have none yet.
+export const unitReady = (level, unit) => level.status === 'full' || (level.status === 'partial' && !!unit?.ready);
+export const readyLessons = cur => allLessons(cur).filter(x => unitReady(x.level, x.unit));
+
 export const contentPath = lessonId => `${lessonId.slice(0, 2)}/${lessonId}.json`;
 
 export function levelStats(cur, p, levelId) {
@@ -106,7 +111,7 @@ export function canTakeLevelTest(cur, p, levelId) {
 
 // First unfinished lesson with content in an unlocked level, in course order.
 export function nextLesson(cur, p) {
-  return allLessons(cur).find(x => x.level.status === 'full' && isUnlocked(p, x.level.id) && !lessonDone(p, x.lesson.id)) || null;
+  return readyLessons(cur).find(x => isUnlocked(p, x.level.id) && !lessonDone(p, x.lesson.id)) || null;
 }
 
 // Average lesson-quiz score across every lesson taken, as a percentage.

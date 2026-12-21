@@ -1,6 +1,6 @@
 // Progress through the roadmap (data/roadmap.js), worked out from course progress.
 import { ROADMAP, SECTIONS } from '../../data/roadmap.js';
-import { lessonDone, findLesson } from './course.js';
+import { lessonDone, findLesson, unitReady } from './course.js';
 
 export { ROADMAP, SECTIONS };
 
@@ -10,7 +10,7 @@ export const topicsOf = r => SECTIONS.flatMap(([id]) => r[id]);
 // 'soon' (lessons not written yet), 'done', 'started' or 'todo'.
 export function topicStatus(cur, p, topic) {
   const lessons = topic.l.map(id => findLesson(cur, id));
-  if (lessons.some(f => !f || f.level.status !== 'full')) return 'soon';
+  if (lessons.some(f => !f || !unitReady(f.level, f.unit))) return 'soon';
   const done = topic.l.filter(id => lessonDone(p, id)).length;
   return done === topic.l.length ? 'done' : done ? 'started' : 'todo';
 }

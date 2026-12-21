@@ -19,8 +19,8 @@ group('offline', () => {
       'data/course-vocab.js', 'content/curriculum.json', 'content/b2/b2-u10-l3.json']) ok(files.includes(f), 'missing ' + f);
     ok(!files.some(f => /^(tests|tools|supabase)\//.test(f)), 'test and tool files are not shipped');
     const cur = JSON.parse(await (await import('node:fs/promises')).readFile(new URL('../content/curriculum.json', import.meta.url), 'utf8'));
-    for (const l of cur.levels.filter(l => l.status === 'full')) {
-      for (const u of l.units) for (const ls of u.lessons) ok(files.includes(`content/${l.id.toLowerCase()}/${ls.id}.json`), 'missing lesson ' + ls.id);
+    for (const l of cur.levels.filter(l => l.status === 'full' || l.status === 'partial')) {
+      for (const u of l.units.filter(u => l.status === 'full' || u.ready)) for (const ls of u.lessons) ok(files.includes(`content/${l.id.toLowerCase()}/${ls.id}.json`), 'missing lesson ' + ls.id);
     }
   });
   test('every script the site ships is valid JavaScript', async () => {
