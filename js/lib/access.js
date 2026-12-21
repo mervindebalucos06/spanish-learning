@@ -7,7 +7,7 @@ const DAY = 86_400_000;
 // placement quiz stay free too: see isFreePage. Some free pages have a daily limit: FREE_LIMITS.
 export const FREE_ROUTES = ['pay', 'account', 'privacy', 'feedback', 'settings', 'admin', 'word',
   '', 'videos', 'roadmap', 'translate', 'flashcards', 'stories', 'verbs', 'mistakes',
-  'challenge', 'leaderboard', 'invite'];
+  'challenge', 'leaderboard', 'invite', 'speak'];
 export const FREE_LEVEL = 'A1';
 
 // What free learners (trial ended, not paid) get on the pages with a limit.

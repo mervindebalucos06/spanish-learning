@@ -965,3 +965,7 @@ body.feed-open .site-footer { display: none; }
 .mistake-wrong { color: var(--bad); text-decoration: line-through; text-decoration-thickness: 1px; }
 .mistake-wrong > span:first-child { display: inline-block; text-decoration: none; }
 .mistake-right { color: var(--ok); font-weight: 700; }
+
+/* Speak & listen */
+.w-accent { color: var(--almost); text-decoration: underline dotted; text-underline-offset: 3px; font-weight: 600; }
+.dict-hidden { color: var(--muted); letter-spacing: .3em; }

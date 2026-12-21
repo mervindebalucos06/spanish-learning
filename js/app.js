@@ -24,6 +24,7 @@ const ROUTES = {
   stories: () => import('./features/stories.js'),
   flashcards: () => import('./features/flashcards.js'),
   verbs: () => import('./features/verbs.js'),
+  speak: () => import('./features/speak.js'),
   vocab: () => import('./features/vocab.js'),
   reading: () => import('./features/reading.js'),
   calls: () => import('./features/calls.js'),
