@@ -1,0 +1,87 @@
+{
+  "id": "c1-u04-l3",
+  "title": "La comida",
+  "goals": [
+    "I can understand and use common food idioms",
+    "I can use importar un pimiento and similar idioms like gustar",
+    "I can judge when a food idiom is too informal or rude"
+  ],
+  "vocab": [
+    { "es": "ser pan comido", "en": "to be a piece of cake", "ex": "El examen fue pan comido." },
+    { "es": "importar un pimiento", "en": "not to care at all", "ex": "Me importa un pimiento lo que digan." },
+    { "es": "estar en el ajo", "en": "to be in on it", "ex": "Todos estaban en el ajo menos yo." },
+    { "es": "dar calabazas", "en": "to turn someone down", "ex": "Le pidió salir y le dio calabazas." },
+    { "es": "ponerse como un tomate", "en": "to go as red as a beetroot", "ex": "Cuando lo vio, se puso como un tomate." },
+    { "es": "la media naranja", "en": "your other half", "ex": "Creo que he encontrado a mi media naranja." },
+    { "es": "estar como un fideo", "en": "to be very thin", "ex": "Después del viaje estaba como un fideo." },
+    { "es": "ir al grano", "en": "to get to the point", "ex": "No tenemos tiempo, vamos al grano." },
+    { "es": "sacarle jugo a algo", "en": "to make the most of something", "ex": "Hay que sacarle jugo a las vacaciones." },
+    { "es": "contigo pan y cebolla", "en": "love is all we need", "ex": "No tenemos mucho dinero, pero contigo pan y cebolla." }
+  ],
+  "grammar": {
+    "title": "Food idioms and how to use them",
+    "explanation": [
+      "Food idioms are everywhere in everyday Spanish: ser pan comido (to be very easy), ir al grano (to get to the point), sacarle jugo a algo (to make the most of something). As always, conjugate the verb and keep the rest: Fue pan comido / Vamos al grano / Le sacamos mucho jugo al viaje.",
+      "Indifference has a whole family of food idioms: me importa un pimiento, un pepino or un comino all mean I couldn't care less. They work like gustar: Me importa un pimiento; A ellos les importa un comino. They are informal and can sound rude, so avoid them with people you don't know well.",
+      "Love and relationships: tu media naranja (your other half), dar calabazas (to turn someone down), contigo pan y cebolla (love is enough, even without money). Feelings and looks: ponerse como un tomate (to blush), estar como un fideo (to be very thin)."
+    ],
+    "table": {
+      "head": ["idiom", "meaning", "register"],
+      "rows": [
+        ["ser pan comido", "to be very easy", "informal"],
+        ["ir al grano", "to get to the point", "neutral"],
+        ["sacarle jugo a algo", "to make the most of something", "neutral"],
+        ["importar un pimiento", "not to care at all", "informal, can be rude"],
+        ["dar calabazas", "to turn someone down", "informal"],
+        ["la media naranja", "your perfect partner", "informal"]
+      ]
+    },
+    "examples": [
+      { "es": "Pensaba que sería difícil, pero fue pan comido.", "en": "I thought it would be hard, but it was a piece of cake." },
+      { "es": "Te voy a ser sincero y voy a ir al grano.", "en": "I'll be honest with you and get straight to the point." },
+      { "es": "A mi hermano le importa un pimiento la moda.", "en": "My brother couldn't care less about fashion." },
+      { "es": "Cuando le dijeron que había ganado, se puso como un tomate.", "en": "When they told her she had won, she went as red as a beetroot." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Consultorio: «Me dio calabazas»",
+    "body": [
+      "Querida Elena: Te escribo porque no sé qué hacer. Hace un mes le pedí salir a una compañera de trabajo, Sara, y me dio calabazas. Me puse como un tomate delante de todo el equipo y desde entonces no sé cómo mirarla. Lo peor es que creo que mis compañeros estaban en el ajo y sabían que me iba a decir que no. ¿Qué hago? Andrés, 29 años.",
+      "Querido Andrés: Voy a ir al grano: no has hecho nada malo. Pedirle salir a alguien con respeto no es ningún delito, y que te diga que no tampoco es el fin del mundo. A todos nos han dado calabazas alguna vez.",
+      "Sé que ahora no te parece pan comido volver a hablar con ella con normalidad, pero es lo mejor que puedes hacer. Salúdala como siempre, habla de trabajo y, sobre todo, no le des más vueltas. Lo que piensen tus compañeros debería importarte un pimiento: si se ríen de ti, el problema es suyo.",
+      "Y aprovecha este momento para sacarle jugo a tu tiempo libre: apúntate a esa clase de baile que siempre has querido probar, sal con tus amigos y conoce gente nueva. Tu media naranja no tiene por qué estar en la mesa de al lado. Un abrazo, Elena."
+    ],
+    "en": [
+      "Dear Elena: I'm writing because I don't know what to do. A month ago I asked a colleague, Sara, out, and she turned me down. I went as red as a beetroot in front of the whole team and since then I don't know how to look at her. The worst thing is that I think my colleagues were in on it and knew she was going to say no. What should I do? Andrés, 29.",
+      "Dear Andrés: I'll get straight to the point: you haven't done anything wrong. Asking someone out respectfully is no crime, and being told no isn't the end of the world either. We've all been turned down at some point.",
+      "I know that going back to talking to her normally doesn't seem easy right now, but it's the best thing you can do. Say hello as usual, talk about work and, above all, stop dwelling on it. You shouldn't care at all what your colleagues think: if they laugh at you, that's their problem.",
+      "And use this moment to make the most of your free time: sign up for that dance class you've always wanted to try, go out with your friends and meet new people. Your other half doesn't have to be at the next desk. Best wishes, Elena."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does Elena advise Andrés to do about Sara?", "options": ["greet her normally and talk about work", "avoid her completely", "ask her out again"], "answer": 0 },
+    { "type": "choice", "q": "«Fue pan comido» means…", "options": ["it was very easy", "we ate bread", "it was boring"], "answer": 0 },
+    { "type": "gap", "q": "Le pidió salir y ella le dio ___.", "answer": "calabazas" },
+    { "type": "gap", "q": "No tenemos tiempo, vamos al ___.", "answer": "grano" },
+    { "type": "match", "pairs": [["ponerse como un tomate", "to blush"], ["estar en el ajo", "to be in on it"], ["sacarle jugo a algo", "to make the most of it"], ["estar como un fideo", "to be very thin"]] },
+    { "type": "order", "answer": "Me importa un pimiento lo que digan.", "en": "I couldn't care less what they say." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a short letter to an advice column about a problem in love, work or friendship, and then the columnist's reply (180–220 words in total). Use at least five food idioms.",
+    "checklist": [
+      "I used at least five food idioms from the lesson",
+      "I used importar un pimiento or un comino like gustar (me importa, le importa)",
+      "The reply gives advice with commands and softened suggestions"
+    ],
+    "model": "Querida Elena: Mi mejor amiga empezó a salir con mi exnovio y todos nuestros amigos estaban en el ajo menos yo. Cuando me enteré, me puse como un tomate y me fui de la fiesta. Ahora dice que le importa un pimiento lo que yo piense. ¿Qué hago? Laura. — Querida Laura: Voy a ir al grano: tienes derecho a estar dolida. Que tu amiga no te lo contara antes no estuvo bien. Sin embargo, olvidarlo no va a ser pan comido, así que date tiempo. Habla con ella cuando estés tranquila y dile cómo te sentiste. Si de verdad le importa un comino tu amistad, sabrás que no era tan buena amiga. Y mientras tanto, sácale jugo a tu tiempo: viaja, sal, conoce gente. Tu media naranja, y tus nuevas amigas, te están esperando. Un abrazo, Elena."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which idiom would be rude in a business meeting?", "options": ["Me importa un pimiento.", "Vamos al grano.", "Le sacamos jugo al presupuesto."], "answer": 0 },
+    { "type": "gap", "q": "Creo que he encontrado a mi media ___.", "answer": "naranja" },
+    { "type": "choice", "q": "«Todos estaban en el ajo menos yo» means everyone…", "options": ["knew the secret except me", "was cooking except me", "was angry except me"], "answer": 0 },
+    { "type": "gap", "q": "A ellos les ___ un comino. (importar)", "answer": "importa" },
+    { "type": "order", "answer": "Hay que sacarle jugo a las vacaciones.", "en": "You have to make the most of the holidays." }
+  ]
+}

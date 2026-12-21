@@ -1,0 +1,87 @@
+{
+  "id": "c1-u04-l1",
+  "title": "El cuerpo",
+  "goals": [
+    "I can understand and use common idioms with parts of the body",
+    "I can conjugate an idiom and keep its fixed words and pronouns",
+    "I can tell when an idiom is too informal and choose a neutral alternative"
+  ],
+  "vocab": [
+    { "es": "costar un ojo de la cara", "en": "to cost an arm and a leg", "ex": "El piso nos costó un ojo de la cara." },
+    { "es": "no tener pelos en la lengua", "en": "to speak your mind", "ex": "Mi abuela no tiene pelos en la lengua." },
+    { "es": "echar una mano", "en": "to lend a hand", "ex": "¿Me echas una mano con la mudanza?" },
+    { "es": "tomar el pelo", "en": "to pull someone's leg", "ex": "¿Me estás tomando el pelo?" },
+    { "es": "meter la pata", "en": "to put your foot in it", "ex": "Metí la pata al hablar de su ex." },
+    { "es": "estar hasta las narices", "en": "to be fed up", "ex": "Estoy hasta las narices de tanto ruido." },
+    { "es": "ser uña y carne", "en": "to be inseparable", "ex": "Ana y Lucía son uña y carne." },
+    { "es": "hablar por los codos", "en": "to talk nonstop", "ex": "Mi compañero de piso habla por los codos." },
+    { "es": "no pegar ojo", "en": "not to sleep a wink", "ex": "Anoche no pegué ojo." },
+    { "es": "con el corazón en la mano", "en": "with total sincerity", "ex": "Te lo digo con el corazón en la mano." }
+  ],
+  "grammar": {
+    "title": "Idioms with parts of the body",
+    "explanation": [
+      "Idioms (expresiones idiomáticas or modismos) mean more than their words: costar un ojo de la cara is not about eyes but about a high price. Learn them as whole chunks and conjugate only the verb: Me costó un ojo de la cara / Nos va a costar un ojo de la cara.",
+      "Many have a fixed pronoun or preposition: tomarle el pelo a alguien (¿Me estás tomando el pelo?), echarle una mano a alguien, estar hasta las narices de algo. Others are always negative: no pegar ojo, no tener pelos en la lengua.",
+      "Most body idioms are informal or neutral. In a job interview or a formal email, say Fue muy caro rather than Costó un ojo de la cara, and Cometí un error rather than Metí la pata. English often uses a different body part: an arm and a leg, but un ojo de la cara."
+    ],
+    "table": {
+      "head": ["idiom", "word for word", "meaning"],
+      "rows": [
+        ["costar un ojo de la cara", "to cost an eye from your face", "to be very expensive"],
+        ["tomar el pelo", "to take the hair", "to tease, to pull someone's leg"],
+        ["meter la pata", "to put the paw in", "to make a blunder"],
+        ["echar una mano", "to throw a hand", "to help"],
+        ["hablar por los codos", "to talk through your elbows", "to talk nonstop"],
+        ["no pegar ojo", "not to stick an eye", "not to sleep at all"]
+      ]
+    },
+    "examples": [
+      { "es": "Este reloj me costó un ojo de la cara.", "en": "This watch cost me an arm and a leg." },
+      { "es": "No te creo, me estás tomando el pelo.", "en": "I don't believe you, you're pulling my leg." },
+      { "es": "Si necesitas algo, te echo una mano.", "en": "If you need anything, I'll lend you a hand." },
+      { "es": "Con los nervios del examen, no pegué ojo.", "en": "With exam nerves, I didn't sleep a wink." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "La boda de mi prima",
+    "body": [
+      "La boda de mi prima Laura fue el sábado y, como siempre en mi familia, pasó de todo. Para empezar, la noche anterior yo no pegué ojo: me tocaba dar un discurso y estaba muy nervioso.",
+      "El banquete fue en una finca preciosa que, según mi tía, les costó un ojo de la cara. Todos los primos echamos una mano con la decoración, aunque mi primo Javi, que habla por los codos, se pasó la mañana contando chistes en lugar de colgar flores.",
+      "Durante la cena metí la pata hasta el fondo. Le pregunté al novio por su viaje a Roma con su exnovia, sin saber que la madre de Laura no conocía esa historia. Se hizo un silencio terrible. Por suerte, mi abuela, que no tiene pelos en la lengua, dijo en voz alta: «¡Bah! Todos tenemos un pasado», y todo el mundo se echó a reír.",
+      "Al final, mi discurso salió bien. Hablé con el corazón en la mano sobre Laura y su hermana, que siempre han sido uña y carne. Cuando terminé, Javi me dijo que había llorado. Yo pensé que me estaba tomando el pelo, pero tenía los ojos rojos."
+    ],
+    "en": [
+      "My cousin Laura's wedding was on Saturday and, as always in my family, everything happened. To begin with, the night before I didn't sleep a wink: I had to give a speech and I was very nervous.",
+      "The reception was at a beautiful country estate which, according to my aunt, cost them an arm and a leg. All of us cousins lent a hand with the decorations, although my cousin Javi, who talks nonstop, spent the morning telling jokes instead of hanging flowers.",
+      "During dinner I really put my foot in it. I asked the groom about his trip to Rome with his ex-girlfriend, not knowing that Laura's mother had never heard that story. There was a terrible silence. Luckily my grandmother, who always speaks her mind, said out loud: \"Bah! We all have a past,\" and everyone burst out laughing.",
+      "In the end, my speech went well. I spoke from the heart about Laura and her sister, who have always been inseparable. When I finished, Javi told me he had cried. I thought he was pulling my leg, but his eyes were red."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why couldn't the narrator sleep?", "options": ["he had to give a speech", "the estate was noisy", "his cousin was telling jokes"], "answer": 0 },
+    { "type": "choice", "q": "«Metí la pata» means…", "options": ["I made a blunder", "I hurt my foot", "I helped a lot"], "answer": 0 },
+    { "type": "gap", "q": "¿Me ___ una mano con estas cajas? (echar, tú)", "answer": "echas" },
+    { "type": "gap", "q": "No me lo creo, me estás tomando el ___.", "answer": "pelo" },
+    { "type": "match", "pairs": [["costar un ojo de la cara", "ser muy caro"], ["hablar por los codos", "hablar muchísimo"], ["no pegar ojo", "no dormir nada"], ["ser uña y carne", "ser inseparables"]] },
+    { "type": "order", "answer": "Anoche no pegué ojo.", "en": "Last night I didn't sleep a wink." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Tell the story of a family celebration or a disastrous day (150–200 words), using at least five body idioms.",
+    "checklist": [
+      "I used at least five idioms from the lesson, with the verb conjugated",
+      "I used the pronouns correctly (me tomó el pelo, le eché una mano)",
+      "I kept the story informal and personal"
+    ],
+    "model": "El mes pasado organizamos una fiesta sorpresa para los sesenta años de mi padre. Durante semanas todos echamos una mano: mi hermana se encargó de la comida y yo de la música. La noche anterior no pegué ojo, porque tenía miedo de que mi madre, que habla por los codos, se lo contara todo. Y efectivamente, metió la pata: dos días antes le preguntó a mi padre qué camisa se iba a poner «para la fiesta». Por suerte, él pensó que le estaba tomando el pelo. El restaurante nos costó un ojo de la cara, pero valió la pena. Cuando mi padre entró y nos vio a todos, se quedó sin palabras. Después dio un pequeño discurso con el corazón en la mano y nos dijo que éramos lo más importante de su vida. Hasta mi tío, que no tiene pelos en la lengua y siempre critica todo, dijo que había sido la mejor fiesta de la familia."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Someone who «no tiene pelos en la lengua»…", "options": ["says exactly what they think", "is very shy", "talks very quietly"], "answer": 0 },
+    { "type": "gap", "q": "Estoy hasta las ___ de este ruido.", "answer": "narices" },
+    { "type": "choice", "q": "In a formal email, instead of «metí la pata» you would write…", "options": ["cometí un error", "eché una mano", "no pegué ojo"], "answer": 0 },
+    { "type": "gap", "q": "Ana y Lucía son uña y ___.", "answer": "carne" },
+    { "type": "order", "answer": "El piso nos costó un ojo de la cara.", "en": "The flat cost us an arm and a leg." }
+  ]
+}

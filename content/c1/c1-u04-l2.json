@@ -1,0 +1,101 @@
+{
+  "id": "c1-u04-l2",
+  "title": "Los animales",
+  "goals": [
+    "I can understand and use common animal idioms and comparisons",
+    "I can choose ser or estar in idioms (ser un gallina, estar como una cabra)",
+    "I can use one or two sayings (refranes) naturally in conversation"
+  ],
+  "vocab": [
+    { "es": "estar como pez en el agua", "en": "to be in your element", "ex": "En la cocina está como pez en el agua." },
+    { "es": "ser un gallina", "en": "to be a coward", "ex": "No seas gallina y salta." },
+    { "es": "llevarse como el perro y el gato", "en": "to fight like cats and dogs", "ex": "Mis hermanos se llevan como el perro y el gato." },
+    { "es": "matar dos pájaros de un tiro", "en": "to kill two birds with one stone", "ex": "Fui al centro y maté dos pájaros de un tiro." },
+    { "es": "tener memoria de pez", "en": "to have a memory like a sieve", "ex": "Tengo memoria de pez para los nombres." },
+    { "es": "buscarle tres pies al gato", "en": "to overcomplicate things", "ex": "No le busques tres pies al gato." },
+    { "es": "ser la oveja negra", "en": "to be the black sheep", "ex": "Siempre fui la oveja negra de la familia." },
+    { "es": "estar como una cabra", "en": "to be crazy", "ex": "Mi vecino está como una cabra." },
+    { "es": "dar gato por liebre", "en": "to con someone", "ex": "En esa tienda te dan gato por liebre." },
+    { "es": "cuatro gatos", "en": "hardly anyone", "ex": "En la reunión había cuatro gatos." }
+  ],
+  "grammar": {
+    "title": "Animal idioms and comparisons",
+    "explanation": [
+      "Many animal idioms are comparisons with como: estar como pez en el agua (to be in your element), dormir como un lirón (to sleep like a log), estar como una cabra (to be crazy). Watch the verb: estar for states, ser for character. Ser un gallina means to be a coward, and gallina stays feminine even for a man: Juan es un gallina.",
+      "Some are whole sayings (refranes): Perro ladrador, poco mordedor = his bark is worse than his bite; A caballo regalado no le mires el diente = don't look a gift horse in the mouth. Use them sparingly: one well-placed saying sounds natural, five in a row sound like a textbook.",
+      "The animals rarely match English: Spanish kills two birds with one shot (matar dos pájaros de un tiro), fights like a dog and a cat (como el perro y el gato) and has a fish's memory (memoria de pez). In negative commands, remember the subjunctive: No le busques tres pies al gato. No seas gallina."
+    ],
+    "table": {
+      "head": ["Spanish", "English equivalent"],
+      "rows": [
+        ["estar como pez en el agua", "to be in your element"],
+        ["llevarse como el perro y el gato", "to fight like cats and dogs"],
+        ["matar dos pájaros de un tiro", "to kill two birds with one stone"],
+        ["dar gato por liebre", "to sell someone a pup"],
+        ["ser la oveja negra", "to be the black sheep"],
+        ["perro ladrador, poco mordedor", "his bark is worse than his bite"]
+      ]
+    },
+    "examples": [
+      { "es": "Desde el primer día, Marta estuvo como pez en el agua en su nuevo trabajo.", "en": "From day one, Marta was in her element in her new job." },
+      { "es": "Aprovecho el viaje para ver a mis tíos: así mato dos pájaros de un tiro.", "en": "I'll use the trip to see my aunt and uncle: that way I kill two birds with one stone." },
+      { "es": "No te preocupes por el jefe: perro ladrador, poco mordedor.", "en": "Don't worry about the boss: his bark is worse than his bite." },
+      { "es": "Al concierto fueron cuatro gatos.", "en": "Hardly anyone went to the concert." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "La oveja negra",
+    "lines": [
+      { "who": "Pilar", "es": "¿Qué tal la comida con tu familia el domingo?" },
+      { "who": "Tomás", "es": "Uf, como siempre. Mi hermano y mi hermana se llevan como el perro y el gato. Discutieron por la casa del abuelo durante toda la comida." },
+      { "who": "Pilar", "es": "¿Y tú qué hiciste?" },
+      { "who": "Tomás", "es": "Yo, callado. Ya sabes que soy la oveja negra: el único que no es abogado. Mi madre siempre me pregunta cuándo voy a buscar un trabajo serio." },
+      { "who": "Pilar", "es": "¡Pero si aquí estás como pez en el agua! Eres el mejor diseñador del equipo." },
+      { "who": "Tomás", "es": "Eso díselo a ella. Por cierto, ¿has conocido ya a la nueva jefa?" },
+      { "who": "Pilar", "es": "Sí, esta mañana. Parece muy seria y grita un poco, pero creo que perro ladrador, poco mordedor." },
+      { "who": "Tomás", "es": "Ojalá. ¿Y la presentación del viernes? Me han dicho que irá muy poca gente." },
+      { "who": "Pilar", "es": "Cuatro gatos, seguramente. Por eso he pensado en grabarla y mandarla por correo: así matamos dos pájaros de un tiro." },
+      { "who": "Tomás", "es": "Buena idea. Pero no le busquemos tres pies al gato: si el vídeo es largo, nadie lo va a ver." },
+      { "who": "Pilar", "es": "Tranquilo, cinco minutos como máximo. Y si se me olvida, recuérdamelo, que tengo memoria de pez." }
+    ],
+    "en": [
+      "Pilar: How was lunch with your family on Sunday?",
+      "Tomás: Ugh, same as ever. My brother and sister fight like cats and dogs. They argued about our grandfather's house all through lunch.",
+      "Pilar: And what did you do?",
+      "Tomás: I kept quiet. You know I'm the black sheep: the only one who isn't a lawyer. My mother always asks me when I'm going to get a proper job.",
+      "Pilar: But you're in your element here! You're the best designer on the team.",
+      "Tomás: Tell her that. By the way, have you met the new boss yet?",
+      "Pilar: Yes, this morning. She seems very serious and she shouts a bit, but I think her bark is worse than her bite.",
+      "Tomás: I hope so. And Friday's presentation? I've heard very few people are going.",
+      "Pilar: Hardly anyone, probably. That's why I thought of recording it and emailing it: that way we kill two birds with one stone.",
+      "Tomás: Good idea. But let's not overcomplicate it: if the video is long, nobody will watch it.",
+      "Pilar: Don't worry, five minutes at most. And if I forget, remind me, because I've got a memory like a sieve."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why is Tomás «la oveja negra» of his family?", "options": ["he is the only one who isn't a lawyer", "he argued with his brother", "he forgot his mother's birthday"], "answer": 0 },
+    { "type": "choice", "q": "«Al concierto fueron cuatro gatos» means…", "options": ["very few people went", "four cats went", "the concert was cancelled"], "answer": 0 },
+    { "type": "gap", "q": "No ___ gallina y tírate al agua. (ser, tú, negative command)", "answer": "seas" },
+    { "type": "gap", "q": "Así mato dos pájaros de un ___.", "answer": "tiro" },
+    { "type": "match", "pairs": [["estar como pez en el agua", "to be in your element"], ["tener memoria de pez", "to forget everything"], ["dar gato por liebre", "to con someone"], ["estar como una cabra", "to be crazy"]] },
+    { "type": "order", "answer": "Mis hermanos se llevan como el perro y el gato.", "en": "My brothers fight like cats and dogs." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Describe your family or your workplace for about two minutes, using at least five animal idioms and one saying.",
+    "checklist": [
+      "I used at least five animal idioms with the right verb (ser or estar)",
+      "I used one saying, such as perro ladrador, poco mordedor",
+      "I used at least one idiom in a negative command (no seas…, no le busques…)"
+    ],
+    "model": "En mi oficina somos doce, y cada uno es un mundo. Mi jefe grita mucho, pero perro ladrador, poco mordedor: en el fondo es muy buena persona. Mi compañera Ana está como pez en el agua con los clientes; yo, en cambio, soy un poco gallina y prefiero el correo electrónico. Los dos informáticos se llevan como el perro y el gato, pero cuando hay un problema trabajan juntos sin quejarse. Luego está Rafa, que está como una cabra: el año pasado vino a la fiesta de Navidad disfrazado de árbol. Yo siempre le digo a Ana: «No le busques tres pies al gato, que es solo un trabajo»."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Juan es un ___: le dan miedo los aviones.", "options": ["gallina", "gallo", "pollo"], "answer": 0 },
+    { "type": "gap", "q": "No le busques tres pies al ___.", "answer": "gato" },
+    { "type": "choice", "q": "«Perro ladrador, poco mordedor» describes someone who…", "options": ["threatens a lot but does little", "bites without warning", "has a noisy dog"], "answer": 0 },
+    { "type": "gap", "q": "Siempre fui la oveja ___ de la familia.", "answer": "negra" },
+    { "type": "order", "answer": "En la cocina está como pez en el agua.", "en": "In the kitchen she's in her element." }
+  ]
+}

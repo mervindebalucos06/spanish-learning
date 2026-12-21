@@ -217,7 +217,7 @@
           { "id": "c1-u03-l1", "title": "Tú, usted y vos", "en": "Forms of address" },
           { "id": "c1-u03-l2", "title": "Cartas formales e informales", "en": "Formal and informal letters" },
           { "id": "c1-u03-l3", "title": "Suavizar y matizar", "en": "Softening and nuancing" } ] },
-        { "id": "c1-u04", "title": "Expresiones idiomáticas", "summary": "Idioms.", "lessons": [
+        { "id": "c1-u04", "ready": true, "title": "Expresiones idiomáticas", "summary": "Idioms.", "lessons": [
           { "id": "c1-u04-l1", "title": "El cuerpo", "en": "Body idioms" },
           { "id": "c1-u04-l2", "title": "Los animales", "en": "Animal idioms" },
           { "id": "c1-u04-l3", "title": "La comida", "en": "Food idioms" } ] },
