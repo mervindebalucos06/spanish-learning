@@ -213,7 +213,7 @@
           { "id": "c1-u02-l1", "title": "Aunque + indicativo o subjuntivo", "en": "Concession" },
           { "id": "c1-u02-l2", "title": "En cuanto, a fin de que", "en": "Time and purpose" },
           { "id": "c1-u02-l3", "title": "A menos que, con tal de que", "en": "Conditions" } ] },
-        { "id": "c1-u03", "title": "Registro", "summary": "Formal and informal register.", "lessons": [
+        { "id": "c1-u03", "ready": true, "title": "Registro", "summary": "Formal and informal register.", "lessons": [
           { "id": "c1-u03-l1", "title": "Tú, usted y vos", "en": "Forms of address" },
           { "id": "c1-u03-l2", "title": "Cartas formales e informales", "en": "Formal and informal letters" },
           { "id": "c1-u03-l3", "title": "Suavizar y matizar", "en": "Softening and nuancing" } ] },

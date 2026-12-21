@@ -1,0 +1,86 @@
+{
+  "id": "c1-u03-l2",
+  "title": "Cartas formales e informales",
+  "goals": [
+    "I can open and close formal and informal letters and emails correctly",
+    "I can use formal formulas: le escribo en relación con, le adjunto, quedo a la espera de",
+    "I can rewrite an informal message in a formal register"
+  ],
+  "vocab": [
+    { "es": "estimado señor", "en": "Dear Sir", "ex": "Estimado señor López: le escribo en relación con su anuncio." },
+    { "es": "en relación con", "en": "regarding", "ex": "Le escribo en relación con la factura del mes pasado." },
+    { "es": "adjuntar", "en": "to attach", "ex": "Le adjunto mi currículum." },
+    { "es": "quedar a la espera de", "en": "to look forward to", "ex": "Quedo a la espera de su respuesta." },
+    { "es": "atentamente", "en": "yours sincerely", "ex": "Atentamente, María Pérez." },
+    { "es": "agradecer", "en": "to thank for", "ex": "Le agradezco su atención." },
+    { "es": "de antemano", "en": "in advance", "ex": "Gracias de antemano por tu ayuda." },
+    { "es": "la reclamación", "en": "formal complaint", "ex": "Presenté una reclamación por el retraso." },
+    { "es": "el destinatario", "en": "recipient", "ex": "Revisa el nombre del destinatario antes de enviarlo." },
+    { "es": "un abrazo", "en": "best wishes (informal sign-off)", "ex": "Escríbeme pronto. Un abrazo, Luis." }
+  ],
+  "grammar": {
+    "title": "Formal and informal letters",
+    "explanation": [
+      "Openings: formal letters use Estimado señor or Estimada señora + surname, or Estimados señores, followed by a colon, not a comma: Estimada señora Ruiz: Informal ones use Querido or Querida, or simply ¡Hola, Ana! A formal letter keeps usted throughout: le escribo, su pedido, le agradecería.",
+      "Formal formulas: Le escribo para… or en relación con…; Me pongo en contacto con usted para…; Le adjunto…; Le agradecería que + imperfect subjunctive (Le agradecería que me enviara la factura); Quedo a la espera de su respuesta; Atentamente or Un cordial saludo. Informal: Te escribo para contarte…; ¿Qué tal todo?; Un abrazo, Besos, Hasta pronto.",
+      "The conditional and the imperfect make requests more polite: ¿Podría enviarme…?, Quería pedirle…, Le agradecería que… In formal mail avoid abbreviations and emoticons, and organise short paragraphs: purpose, details, request, closing."
+    ],
+    "table": {
+      "head": ["part", "formal", "informal"],
+      "rows": [
+        ["opening", "Estimado señor García:", "¡Hola, Pablo!"],
+        ["purpose", "Le escribo en relación con…", "Te escribo para contarte…"],
+        ["request", "Le agradecería que me enviara…", "¿Me mandas…?"],
+        ["closing line", "Quedo a la espera de su respuesta.", "¡Escríbeme pronto!"],
+        ["sign-off", "Atentamente / Un cordial saludo", "Un abrazo / Besos"]
+      ]
+    },
+    "examples": [
+      { "es": "Le escribo en relación con el pedido número 4521.", "en": "I am writing regarding order number 4521." },
+      { "es": "Le agradecería que me enviara una copia del contrato.", "en": "I would be grateful if you could send me a copy of the contract." },
+      { "es": "Te escribo para contarte que por fin he encontrado trabajo.", "en": "I'm writing to tell you that I've finally found a job." },
+      { "es": "Quedo a la espera de su respuesta. Atentamente, Ana Castro.", "en": "I look forward to your reply. Yours sincerely, Ana Castro." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Dos cartas, el mismo problema",
+    "body": [
+      "Estimados señores: Me pongo en contacto con ustedes en relación con el pedido número 4521, que realicé en su tienda en línea el pasado 3 de marzo. Según la confirmación, el sofá debía llegar en un plazo de diez días; sin embargo, han pasado ya cinco semanas y todavía no lo he recibido.",
+      "He llamado en tres ocasiones al servicio de atención al cliente, pero nadie ha sabido darme una explicación. Les adjunto una copia de la factura y de los correos que he recibido. Les agradecería que me indicaran una fecha de entrega concreta o, en caso contrario, que me devolvieran el importe íntegro. Quedo a la espera de su respuesta. Atentamente, Clara Medina.",
+      "¡Hola, Marta! ¿Qué tal todo por Valencia? Te escribo para contarte la última: ¿te acuerdas del sofá que compré por internet? ¡Pues sigo sin sofá! Llevo cinco semanas sentándome en una silla de la cocina para ver la tele.",
+      "He llamado mil veces y nadie sabe nada, así que hoy les he mandado una reclamación muy seria, con usted y todo. Si no me contestan pronto, les pido que me devuelvan el dinero y me compro uno en una tienda de verdad. Bueno, ya te contaré. ¡Escríbeme pronto! Un abrazo, Clara."
+    ],
+    "en": [
+      "Dear Sir or Madam: I am contacting you regarding order number 4521, which I placed in your online shop on 3 March. According to the confirmation, the sofa was due to arrive within ten days; however, five weeks have now passed and I still have not received it.",
+      "I have called customer service on three occasions, but nobody has been able to give me an explanation. I attach a copy of the invoice and of the emails I have received. I would be grateful if you could give me a specific delivery date or, failing that, refund the full amount. I look forward to your reply. Yours faithfully, Clara Medina.",
+      "Hi Marta! How's everything in Valencia? I'm writing to tell you the latest: remember the sofa I bought online? Well, I still haven't got a sofa! I've spent five weeks sitting on a kitchen chair to watch TV.",
+      "I've called a thousand times and nobody knows anything, so today I sent them a very serious complaint, usted and all. If they don't answer soon, I'll ask for my money back and buy one in a real shop. Anyway, I'll keep you posted. Write soon! Love, Clara."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does Clara ask the shop for?", "options": ["a delivery date or a full refund", "a discount on a new sofa", "a phone call from the manager"], "answer": 0 },
+    { "type": "choice", "q": "Which opening is right for a formal email?", "options": ["Estimada señora Ruiz:", "¡Hola, señora Ruiz!", "Querida Ruiz,"], "answer": 0 },
+    { "type": "gap", "q": "Le ___ que me enviara la factura. (agradecer, conditional)", "answer": "agradecería" },
+    { "type": "gap", "q": "Quedo a la ___ de su respuesta.", "answer": "espera" },
+    { "type": "match", "pairs": [["¡Hola, Pablo!", "Estimado señor García:"], ["¿Me mandas el informe?", "¿Podría enviarme el informe?"], ["Te escribo para contarte…", "Le escribo en relación con…"], ["Un abrazo", "Atentamente"]] },
+    { "type": "order", "answer": "Le adjunto una copia de la factura.", "en": "I am attaching a copy of the invoice." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write two messages about the same problem (an order that never arrived, a noisy neighbour or a cancelled flight): a formal complaint (120–150 words) and an informal message to a friend (60–80 words).",
+    "checklist": [
+      "The formal letter opens with Estimado or Estimada … followed by a colon, and closes with Atentamente or Un cordial saludo",
+      "I used le escribo en relación con, le adjunto and le agradecería que + imperfect subjunctive",
+      "The informal message uses tú, everyday expressions and an informal sign-off"
+    ],
+    "model": "Estimados señores: Me pongo en contacto con ustedes en relación con el vuelo IB3420 de Madrid a Manila del pasado 12 de mayo, que fue cancelado dos horas antes de la salida. En el aeropuerto nadie nos ofreció un hotel ni una alternativa hasta el día siguiente por la noche, por lo que perdí una reunión de trabajo muy importante. Les adjunto la tarjeta de embarque y los recibos del hotel y de las comidas. De acuerdo con la normativa europea, les agradecería que me abonaran la compensación correspondiente y los gastos que tuve. Quedo a la espera de su respuesta. Atentamente, Jorge Santos. — ¡Hola, Bea! ¿Qué tal? Te cuento: me cancelaron el vuelo a Manila y me pasé un día entero en el aeropuerto. ¡Un desastre! Ya he puesto una reclamación, a ver si me devuelven algo. Te llamo cuando llegue. ¡Un abrazo!"
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which sign-off is formal?", "options": ["Un cordial saludo", "Besos", "Hasta luego"], "answer": 0 },
+    { "type": "gap", "q": "Le escribo en relación ___ su anuncio.", "answer": "con" },
+    { "type": "choice", "q": "Le agradecería que me ___ antes del viernes.", "options": ["contestara", "contesta", "contestará"], "answer": 0 },
+    { "type": "gap", "q": "Gracias de ___ por su atención.", "answer": "antemano" },
+    { "type": "order", "answer": "Me pongo en contacto con usted para pedir información.", "en": "I am contacting you to request information." }
+  ]
+}

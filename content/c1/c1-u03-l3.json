@@ -1,0 +1,102 @@
+{
+  "id": "c1-u03-l3",
+  "title": "Suavizar y matizar",
+  "goals": [
+    "I can soften requests, criticism and disagreement",
+    "I can use the conditional, the imperfect and ¿te importaría…? to sound polite",
+    "I can nuance an opinion with hasta cierto punto, en cierto modo and no es que + subjunctive"
+  ],
+  "vocab": [
+    { "es": "hasta cierto punto", "en": "to some extent", "ex": "Hasta cierto punto, tienes razón." },
+    { "es": "en cierto modo", "en": "in a way", "ex": "En cierto modo, fue culpa de todos." },
+    { "es": "no es que", "en": "it's not that", "ex": "No es que no me guste, es que estoy cansado." },
+    { "es": "a lo mejor", "en": "maybe", "ex": "A lo mejor podríamos cambiar la fecha." },
+    { "es": "importar", "en": "to mind", "ex": "¿Te importaría cerrar la ventana?" },
+    { "es": "matizar", "en": "to qualify (what you said)", "ex": "Me gustaría matizar lo que he dicho antes." },
+    { "es": "la sugerencia", "en": "suggestion", "ex": "Gracias por la sugerencia." },
+    { "es": "plantear", "en": "to raise (an issue)", "ex": "Quería plantear un pequeño problema." },
+    { "es": "dar la razón", "en": "to agree with someone", "ex": "En eso te doy la razón." },
+    { "es": "el punto de vista", "en": "point of view", "ex": "Respeto tu punto de vista." }
+  ],
+  "grammar": {
+    "title": "Softening and nuancing",
+    "explanation": [
+      "Requests: the conditional and the imperfect sound softer than the present: ¿Podrías ayudarme? / Quería pedirte un favor. ¿Te importaría + infinitive? asks someone to do something; ¿Te importaría que + imperfect subjunctive? asks for permission: ¿Te importaría que abriera la ventana? Me gustaría and querría are softer than quiero.",
+      "Criticism and disagreement: add hedges (un poco, quizás, a lo mejor, hasta cierto punto, en cierto modo), ask a question instead of making a statement (¿No crees que sería mejor…?), and agree before you disagree: Tienes razón en parte, pero… / Entiendo lo que dices; sin embargo…",
+      "No es que + subjunctive politely rejects one reason and introduces the real one: No es que no quiera ir, es que tengo mucho trabajo. In the past, use the imperfect subjunctive: No es que no me gustara, es que era muy caro."
+    ],
+    "table": {
+      "head": ["direct", "softer"],
+      "rows": [
+        ["Quiero hablar contigo.", "Quería hablar contigo un momento."],
+        ["Ayúdame.", "¿Podrías ayudarme?"],
+        ["Cierra la ventana.", "¿Te importaría cerrar la ventana?"],
+        ["Tu informe está mal.", "El informe está un poco incompleto, ¿no crees?"],
+        ["No estoy de acuerdo.", "Hasta cierto punto tienes razón, pero…"],
+        ["No quiero ir.", "No es que no quiera ir, es que estoy agotado."]
+      ]
+    },
+    "examples": [
+      { "es": "¿Te importaría que lo habláramos mañana?", "en": "Would you mind if we talked about it tomorrow?" },
+      { "es": "Quizás sería mejor esperar un poco.", "en": "Perhaps it would be better to wait a little." },
+      { "es": "Entiendo tu punto de vista; sin embargo, creo que hay otra opción.", "en": "I understand your point of view; however, I think there is another option." },
+      { "es": "No es que no me fíe de ti, es que prefiero comprobarlo.", "en": "It's not that I don't trust you; I'd just rather check." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Un informe demasiado largo",
+    "lines": [
+      { "who": "Inés", "es": "Daniel, ¿tienes un momento? Quería comentarte una cosa sobre el informe." },
+      { "who": "Daniel", "es": "Claro, dime. ¿Hay algún problema con los números?" },
+      { "who": "Inés", "es": "Primero, gracias por el esfuerzo. Se nota que has trabajado mucho y los números están bien. Lo que pasa es que lo veo un poco largo para la reunión del jueves." },
+      { "who": "Daniel", "es": "¿Demasiado largo? Pensaba que necesitábamos todos los datos." },
+      { "who": "Inés", "es": "Hasta cierto punto, sí. No es que los datos no sean importantes, es que el cliente solo va a tener diez minutos. ¿No crees que sería mejor poner los detalles en un anexo?" },
+      { "who": "Daniel", "es": "Bueno, en eso te doy la razón. ¿Algo más?" },
+      { "who": "Inés", "es": "Una pequeña sugerencia: a lo mejor podrías empezar con las conclusiones. Así el cliente ve enseguida lo importante." },
+      { "who": "Daniel", "es": "Me parece bien, aunque querría matizar una cosa. Si quitamos la parte de los costes, el cliente podría pensar que escondemos algo." },
+      { "who": "Inés", "es": "Tienes toda la razón, no lo había pensado. Déjala, pero en forma de tabla, ¿te parece?" },
+      { "who": "Daniel", "es": "Perfecto. ¿Te importaría revisarlo otra vez el miércoles?" },
+      { "who": "Inés", "es": "En absoluto. Mándamelo cuando lo tengas y lo vemos juntos con calma." }
+    ],
+    "en": [
+      "Inés: Daniel, have you got a moment? I wanted to mention something about the report.",
+      "Daniel: Of course, go ahead. Is there a problem with the figures?",
+      "Inés: First of all, thanks for the effort. It's clear you've worked hard, and the figures are fine. The thing is, I find it a bit long for Thursday's meeting.",
+      "Daniel: Too long? I thought we needed all the data.",
+      "Inés: To some extent, yes. It's not that the data isn't important; it's that the client will only have ten minutes. Don't you think it would be better to put the details in an appendix?",
+      "Daniel: Well, I agree with you on that. Anything else?",
+      "Inés: One small suggestion: maybe you could start with the conclusions. That way the client sees the important part straight away.",
+      "Daniel: Sounds good, although I'd like to qualify one thing. If we remove the costs section, the client might think we're hiding something.",
+      "Inés: You're absolutely right, I hadn't thought of that. Keep it, but as a table, OK?",
+      "Daniel: Perfect. Would you mind looking at it again on Wednesday?",
+      "Inés: Not at all. Send it to me when it's ready and we'll go through it together calmly."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is Inés's main criticism of the report?", "options": ["it is too long for the meeting", "it has no data", "it was finished late"], "answer": 0 },
+    { "type": "choice", "q": "Which request is the most polite?", "options": ["¿Te importaría cerrar la puerta?", "Cierra la puerta.", "Quiero que cierres la puerta."], "answer": 0 },
+    { "type": "gap", "q": "No es que no ___ ir, es que estoy agotado. (querer, yo)", "answer": "quiera" },
+    { "type": "gap", "q": "¿Te importaría que ___ la ventana? (abrir, yo, imperfect subjunctive)", "answer": "abriera" },
+    { "type": "match", "pairs": [["Quiero hablar contigo.", "Quería hablar contigo un momento."], ["Ayúdame.", "¿Podrías ayudarme?"], ["No estoy de acuerdo.", "Hasta cierto punto tienes razón, pero…"], ["Tu informe está mal.", "El informe está un poco incompleto."]] },
+    { "type": "order", "answer": "Quizás sería mejor esperar un poco.", "en": "Perhaps it would be better to wait a little." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Role-play: give feedback to a colleague or a friend on something they have done (a presentation, a meal, a holiday plan). Politely ask for two changes and accept one of their objections.",
+    "checklist": [
+      "I softened at least two requests (podrías, te importaría, quería)",
+      "I used hedges: un poco, quizás, a lo mejor, hasta cierto punto",
+      "I used no es que + subjunctive",
+      "I agreed before disagreeing (tienes razón en parte, pero…)"
+    ],
+    "model": "Oye, Marcos, quería comentarte una cosa sobre la presentación de mañana. Me ha gustado mucho, de verdad, se nota que le has dedicado tiempo. Lo único es que la veo un poco larga. No es que la información no sea interesante, es que solo tenemos quince minutos. ¿Te importaría quitar un par de diapositivas del principio? Y a lo mejor podrías terminar con un ejemplo real, para que el público se acuerde mejor. — ¿Que el ejemplo es demasiado personal? Bueno, hasta cierto punto tienes razón. Entonces busca otro, pero yo no lo quitaría del todo."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«No es que no me guste, es que…» introduces…", "options": ["the real reason, politely", "a strong criticism", "a request"], "answer": 0 },
+    { "type": "gap", "q": "___ pedirte un favor. (querer, imperfect)", "answer": "Quería" },
+    { "type": "choice", "q": "¿Te importaría ___ mañana?", "options": ["venir", "que vienes", "vienes"], "answer": 0 },
+    { "type": "gap", "q": "Hasta cierto ___, tienes razón.", "answer": "punto" },
+    { "type": "order", "answer": "En eso te doy la razón.", "en": "I agree with you on that." }
+  ]
+}

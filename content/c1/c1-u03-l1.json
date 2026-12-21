@@ -1,0 +1,86 @@
+{
+  "id": "c1-u03-l1",
+  "title": "Tú, usted y vos",
+  "goals": [
+    "I can choose between tú and usted in different situations and countries",
+    "I can recognise and use voseo forms: vos tenés, vos sos, vení",
+    "I can use vosotros and ustedes correctly in Spain and in Latin America"
+  ],
+  "vocab": [
+    { "es": "tutear", "en": "to address someone as tú", "ex": "En mi empresa todos nos tuteamos." },
+    { "es": "tratar de usted", "en": "to address someone as usted", "ex": "A mi suegra la trato de usted." },
+    { "es": "el voseo", "en": "using vos instead of tú", "ex": "El voseo es habitual en Argentina y Uruguay." },
+    { "es": "el trato", "en": "way of addressing someone", "ex": "En España el trato es más informal que en Colombia." },
+    { "es": "la cercanía", "en": "closeness", "ex": "Tutear a alguien muestra cercanía." },
+    { "es": "marcar distancia", "en": "to keep your distance", "ex": "Con el usted marcamos distancia y respeto." },
+    { "es": "dirigirse a", "en": "to address (someone)", "ex": "¿Cómo debo dirigirme al director?" },
+    { "es": "la confianza", "en": "familiarity, trust", "ex": "Puedes tutearme, hay confianza." },
+    { "es": "la falta de respeto", "en": "lack of respect", "ex": "En algunos países, tutear a un mayor es una falta de respeto." },
+    { "es": "el desconocido", "en": "stranger", "ex": "A un desconocido se le suele tratar de usted." }
+  ],
+  "grammar": {
+    "title": "Tú, usted, vos and the plural forms",
+    "explanation": [
+      "Usted and ustedes take third-person verbs (usted tiene, ustedes tienen) and the pronouns lo, la, le, se and the possessive su. Tú is for friends, family, children and, in Spain, most people your own age. Usted shows distance or respect: older people, customers, officials and many first meetings, especially in Latin America.",
+      "In the plural, Spain uses vosotros for informal situations (vosotros tenéis) and ustedes for formal ones. In Latin America and the Canary Islands, ustedes is used for both: ¿Ustedes quieren café? sounds perfectly friendly there.",
+      "Vos replaces tú in Argentina, Uruguay, Paraguay and much of Central America. In the present, the stress falls on the last syllable: vos hablás, tenés, vivís, and sos for ser. The imperative drops the -d of the vosotros form: hablá, comé, vení, decime. The pronoun is still te and the possessive tu: Vos te llamás Lucas, ¿no?"
+    ],
+    "table": {
+      "head": ["", "tú", "vos", "usted"],
+      "rows": [
+        ["hablar", "hablas", "hablás", "habla"],
+        ["tener", "tienes", "tenés", "tiene"],
+        ["ser", "eres", "sos", "es"],
+        ["venir (command)", "ven", "vení", "venga"],
+        ["decir + me (command)", "dime", "decime", "dígame"]
+      ]
+    },
+    "examples": [
+      { "es": "Perdone, ¿podría decirme dónde está la estación?", "en": "Excuse me, could you tell me where the station is?" },
+      { "es": "¿Me puedes pasar la sal?", "en": "Can you pass me the salt?" },
+      { "es": "Vos sos de Rosario, ¿no?", "en": "You're from Rosario, aren't you?" },
+      { "es": "¿Ustedes ya conocen Bogotá?", "en": "Have you all been to Bogotá before?" }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "¿Tú o usted? Depende de dónde estés",
+    "body": [
+      "Pocas decisiones causan tantas dudas a quien aprende español como elegir entre tú y usted. La respuesta corta es: depende del país, de la edad y de la situación.",
+      "En España, el tuteo se ha extendido muchísimo en las últimas décadas. Es normal tutear a los compañeros de trabajo, a los dependientes de una tienda e incluso, a veces, al jefe. El usted se reserva para las personas mayores, para las situaciones muy formales o para marcar distancia con un desconocido.",
+      "En muchos países de América Latina, en cambio, el usted es más frecuente. En Colombia o en Costa Rica hay quien trata de usted a sus hijos o a su pareja, y no por frialdad, sino por cariño. En Argentina y Uruguay, por su parte, el tú casi no se oye: allí se usa el voseo, con formas como vos tenés o vos sos.",
+      "¿Y qué hacer si no estamos seguros? Lo más prudente es empezar con usted y esperar. Si la otra persona nos dice «puedes tutearme» o «tratame de vos», ya sabemos que hay confianza. Al revés es más arriesgado: tutear a quien espera un usted puede parecer una falta de respeto."
+    ],
+    "en": [
+      "Few decisions cause Spanish learners as much doubt as choosing between tú and usted. The short answer is: it depends on the country, on age and on the situation.",
+      "In Spain, using tú has spread enormously in recent decades. It's normal to use tú with colleagues, shop assistants and even, sometimes, the boss. Usted is kept for older people, very formal situations or to keep your distance from a stranger.",
+      "In many Latin American countries, on the other hand, usted is more common. In Colombia or Costa Rica some people call their children or their partner usted, not out of coldness but out of affection. In Argentina and Uruguay, meanwhile, tú is hardly heard: they use vos, with forms such as vos tenés or vos sos.",
+      "And what should you do if you're not sure? The safest thing is to start with usted and wait. If the other person says \"you can call me tú\" or \"call me vos\", you know you're on familiar terms. The other way round is riskier: using tú with someone who expects usted can seem disrespectful."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "According to the text, what is the safest option when you are not sure?", "options": ["start with usted and wait", "always use tú", "use vos"], "answer": 0 },
+    { "type": "choice", "q": "You meet your friend's grandmother in Bogotá. You say:", "options": ["¿Cómo está usted?", "¿Cómo estás?", "¿Cómo estáis?"], "answer": 0 },
+    { "type": "gap", "q": "Vos ___ de Buenos Aires, ¿verdad? (ser)", "answer": "sos" },
+    { "type": "gap", "q": "Perdone, ¿___ decirme la hora? (poder, usted, conditional)", "answer": "podría" },
+    { "type": "match", "pairs": [["tú tienes", "vos tenés"], ["tú eres", "vos sos"], ["ven (tú)", "vení (vos)"], ["vosotros tenéis", "ustedes tienen"]] },
+    { "type": "order", "answer": "En mi empresa todos nos tuteamos.", "en": "At my company we all call each other tú." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Act out three short conversations: asking a stranger for directions, greeting a new colleague in Madrid, and chatting with a friend from Argentina. Choose usted, tú or vos for each one.",
+    "checklist": [
+      "I used usted forms with the stranger (verb, le or lo, su)",
+      "I used tú with the colleague",
+      "I used at least three vos forms (sos, tenés, vení…)"
+    ],
+    "model": "Perdone, señora, ¿me podría decir dónde está la parada del autobús? Muchas gracias, es usted muy amable. — ¡Hola! Tú eres Carlos, ¿verdad? Yo soy Ana, trabajo en el departamento de marketing. ¿Quieres un café? — ¡Che, Martín! ¿Cómo andás? ¿Vos sabés que el sábado hay un asado en casa de Lucía? Vení conmigo, que va a estar buenísimo. Decime si podés y te paso a buscar."
+  },
+  "quiz": [
+    { "type": "choice", "q": "In Mexico, a friendly «you» to a group of friends is…", "options": ["ustedes", "vosotros", "vos"], "answer": 0 },
+    { "type": "gap", "q": "Señor Gómez, ¿___ usted un café? (querer)", "answer": "quiere" },
+    { "type": "choice", "q": "«Vení acá» is…", "options": ["an informal command with vos", "a formal command", "a past tense form"], "answer": 0 },
+    { "type": "gap", "q": "Tú ___ mucho, pero vos hablás más. (hablar)", "answer": "hablas" },
+    { "type": "order", "answer": "Puedes tutearme, hay confianza.", "en": "You can call me tú, we know each other well." }
+  ]
+}
