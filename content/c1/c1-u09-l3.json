@@ -1,0 +1,87 @@
+{
+  "id": "c1-u09-l3",
+  "title": "Políticas públicas",
+  "goals": [
+    "I can describe and evaluate public policies: measures, aims and effects",
+    "I can express purpose with para que, con el fin de que, con el objetivo de + subjunctive or infinitive",
+    "I can make formal proposals and demands: el Gobierno debería, se exige que, urge que"
+  ],
+  "vocab": [
+    { "es": "la medida", "en": "measure", "ex": "El Gobierno ha aprobado nuevas medidas." },
+    { "es": "aprobar una ley", "en": "to pass a law", "ex": "El Parlamento aprobó la ley por mayoría." },
+    { "es": "los presupuestos", "en": "budget", "ex": "Los presupuestos incluyen más dinero para sanidad." },
+    { "es": "la subvención", "en": "subsidy, grant", "ex": "Las empresas reciben subvenciones para contratar jóvenes." },
+    { "es": "el impuesto", "en": "tax", "ex": "Han subido los impuestos sobre el tabaco." },
+    { "es": "con el fin de", "en": "in order to", "ex": "Se creó el programa con el fin de reducir el paro." },
+    { "es": "poner en marcha", "en": "to launch, to implement", "ex": "El ayuntamiento puso en marcha un plan de vivienda." },
+    { "es": "la ciudadanía", "en": "citizens, the public", "ex": "La ciudadanía exige transparencia." },
+    { "es": "urgir", "en": "to be urgent", "ex": "Urge que se tomen medidas." },
+    { "es": "el gasto público", "en": "public spending", "ex": "El gasto público en educación ha aumentado." }
+  ],
+  "grammar": {
+    "title": "Purpose and formal proposals",
+    "explanation": [
+      "Purpose: para, con el fin de, con el objetivo de, con vistas a + infinitive when the subject is the same (El Gobierno subirá el impuesto con el fin de reducir el consumo). Para que, con el fin de que, a fin de que, con el objetivo de que + subjunctive when the subject changes (El Gobierno ofrece ayudas para que los jóvenes puedan alquilar). After a past verb, use the imperfect subjunctive: Se creó para que los parados encontraran trabajo.",
+      "Formal proposals and demands: el Gobierno debería / tendría que + infinitive; es necesario, urge, se exige, se pide, se propone que + subjunctive (Urge que se aprueben los presupuestos). Note the passive se: se exige que se garantice…",
+      "Evaluating policies: la medida ha tenido un efecto positivo / ha resultado ineficaz; ha contribuido a + infinitive; ha permitido + infinitive (ha permitido reducir el paro); a pesar de + noun; según sus críticos / sus defensores."
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["con el fin de + infinitive", "Se subirá el impuesto con el fin de reducir el consumo."],
+        ["para que + subjunctive", "Se dan ayudas para que los jóvenes puedan alquilar."],
+        ["con el objetivo de que + subjunctive", "…con el objetivo de que nadie quede excluido."],
+        ["urge / se exige que + subjunctive", "Urge que se tomen medidas."],
+        ["ha permitido + infinitive", "La ley ha permitido reducir los accidentes."]
+      ]
+    },
+    "examples": [
+      { "es": "El ayuntamiento ha cerrado el centro al tráfico con el fin de reducir la contaminación.", "en": "The council has closed the centre to traffic in order to reduce pollution." },
+      { "es": "Se ofrecen becas para que nadie abandone los estudios por falta de dinero.", "en": "Grants are offered so that nobody drops out of education for lack of money." },
+      { "es": "Urge que se apruebe una ley de vivienda.", "en": "A housing law urgently needs to be passed." },
+      { "es": "La medida ha permitido reducir los accidentes un 30 %.", "en": "The measure has made it possible to cut accidents by 30%." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Treinta kilómetros por hora",
+    "body": [
+      "En 2019, Pontevedra, una ciudad gallega de 80.000 habitantes, se hizo famosa en todo el mundo. Veinte años antes, su ayuntamiento había puesto en marcha un plan radical: cerró el centro histórico a los coches, limitó la velocidad a 30 kilómetros por hora en toda la ciudad y eliminó los semáforos y los aparcamientos en superficie. El objetivo era devolver las calles a los peatones.",
+      "Al principio, la medida fue muy polémica. Muchos comerciantes temían que los clientes dejaran de venir si no podían aparcar en la puerta, y una parte de la ciudadanía protestó. Sin embargo, los resultados han convencido incluso a los más escépticos. El plan ha permitido reducir el tráfico en el centro más de un 90 % y, desde hace años, prácticamente no se registran muertes por atropello. Además, el centro, que antes perdía habitantes, ha recuperado población, y los comercios no han desaparecido.",
+      "Ahora bien, sus críticos señalan que el modelo no es fácil de exportar. Pontevedra es una ciudad pequeña y compacta, en la que casi todo está a menos de veinte minutos a pie. En las grandes ciudades, en cambio, millones de personas dependen del coche para ir a trabajar, de modo que una medida así exigiría primero un transporte público mucho más eficaz.",
+      "Aun así, el ejemplo ha inspirado a otras ciudades. Desde 2021, el límite de 30 kilómetros por hora es obligatorio en la mayoría de las calles urbanas de España, con el fin de reducir los accidentes y el ruido. Los expertos coinciden en que el cambio de velocidad es solo un primer paso: urge que las ciudades se diseñen para que caminar, ir en bicicleta y usar el transporte público sean opciones más cómodas que el coche."
+    ],
+    "en": [
+      "In 2019, Pontevedra, a Galician city of 80,000 inhabitants, became famous all over the world. Twenty years earlier, its council had launched a radical plan: it closed the historic centre to cars, limited the speed to 30 kilometres per hour throughout the city and removed traffic lights and street parking. The aim was to give the streets back to pedestrians.",
+      "At first, the measure was very controversial. Many shopkeepers feared that customers would stop coming if they couldn't park outside, and some residents protested. However, the results have convinced even the most sceptical. The plan has cut traffic in the centre by more than 90%, and for years there have been practically no deaths from pedestrians being hit by vehicles. In addition, the centre, which used to be losing residents, has regained population, and the shops have not disappeared.",
+      "That said, critics point out that the model is not easy to export. Pontevedra is a small, compact city where almost everything is less than twenty minutes' walk away. In large cities, by contrast, millions of people depend on the car to get to work, so a measure like this would first require much more efficient public transport.",
+      "Even so, the example has inspired other cities. Since 2021, the 30 km/h limit has been compulsory on most urban streets in Spain, in order to reduce accidents and noise. Experts agree that the change in speed is only a first step: cities urgently need to be designed so that walking, cycling and using public transport are more convenient options than the car."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why do critics say the model is hard to export?", "options": ["large cities depend more on cars", "it was too expensive", "it caused more accidents"], "answer": 0 },
+    { "type": "choice", "q": "What did shopkeepers fear at first?", "options": ["that customers would stop coming", "that taxes would rise", "that tourists would leave"], "answer": 0 },
+    { "type": "gap", "q": "Se ofrecen becas para que nadie ___ los estudios. (abandonar)", "answer": "abandone" },
+    { "type": "gap", "q": "Urge que se ___ medidas. (tomar)", "answer": "tomen" },
+    { "type": "match", "pairs": [["la medida", "measure"], ["el impuesto", "tax"], ["la subvención", "subsidy"], ["los presupuestos", "budget"]] },
+    { "type": "order", "answer": "El ayuntamiento puso en marcha un plan de vivienda.", "en": "The council launched a housing plan." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a formal proposal (180–220 words) to your local council about a problem in your area: traffic, housing, green spaces, youth unemployment… Explain the problem, propose two measures and their purpose, and say what effect you expect.",
+    "checklist": [
+      "I proposed at least two measures (el ayuntamiento debería, se propone que…)",
+      "I explained their purpose with con el fin de + infinitive and para que + subjunctive",
+      "I used urge or es necesario que + subjunctive",
+      "I described the expected effect (permitiría, contribuiría a…)"
+    ],
+    "model": "Señores concejales: Me dirijo a ustedes en nombre de la asociación juvenil del barrio con el fin de proponer medidas contra el desempleo juvenil. En nuestro barrio, uno de cada tres jóvenes menores de 25 años no tiene trabajo, y muchos han abandonado los estudios. Urge que el ayuntamiento actúe. En primer lugar, proponemos que se cree un centro de formación profesional con cursos gratuitos de electricidad, informática y hostelería, para que los jóvenes adquieran competencias demandadas por las empresas de la zona. En segundo lugar, el ayuntamiento debería ofrecer subvenciones a los comercios del barrio que contraten a jóvenes en prácticas, con el objetivo de que puedan conseguir su primera experiencia laboral. Estas medidas no supondrían un gran gasto público y permitirían reducir el paro juvenil a medio plazo. Además, contribuirían a mejorar la convivencia en el barrio. Quedamos a su disposición para presentarles el proyecto en detalle. Atentamente, Asociación Juvenil La Plaza."
+  },
+  "quiz": [
+    { "type": "choice", "q": "El Gobierno ofrece ayudas para que los jóvenes ___ alquilar.", "options": ["puedan", "pueden", "poder"], "answer": 0 },
+    { "type": "gap", "q": "El Parlamento ___ la ley por mayoría. (aprobar, preterite)", "answer": "aprobó" },
+    { "type": "choice", "q": "Se creó el plan para que los parados ___ trabajo.", "options": ["encontraran", "encuentran", "encontrarán"], "answer": 0 },
+    { "type": "gap", "q": "La medida ha ___ reducir los accidentes.", "answer": "permitido" },
+    { "type": "order", "answer": "La ciudadanía exige transparencia.", "en": "The public demands transparency." }
+  ]
+}

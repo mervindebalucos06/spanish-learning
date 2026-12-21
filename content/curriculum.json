@@ -237,7 +237,7 @@
           { "id": "c1-u08-l1", "title": "Divulgación científica", "en": "Popular science" },
           { "id": "c1-u08-l2", "title": "Hábitos y bienestar", "en": "Habits and wellbeing" },
           { "id": "c1-u08-l3", "title": "Ética e innovación", "en": "Ethics and innovation" } ] },
-        { "id": "c1-u09", "title": "Economía y sociedad", "summary": "Economy and society.", "lessons": [
+        { "id": "c1-u09", "ready": true, "title": "Economía y sociedad", "summary": "Economy and society.", "lessons": [
           { "id": "c1-u09-l1", "title": "Consumo", "en": "Consumption" },
           { "id": "c1-u09-l2", "title": "Desigualdad", "en": "Inequality" },
           { "id": "c1-u09-l3", "title": "Políticas públicas", "en": "Public policy" } ] },

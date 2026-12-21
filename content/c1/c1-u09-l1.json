@@ -1,0 +1,90 @@
+{
+  "id": "c1-u09-l1",
+  "title": "Consumo",
+  "goals": [
+    "I can discuss consumer habits, advertising and sustainable consumption",
+    "I can express cause and consequence formally: debido a, a raíz de, de modo que, así que",
+    "I can use relative clauses with lo que, lo cual and cuyo"
+  ],
+  "vocab": [
+    { "es": "el consumismo", "en": "consumerism", "ex": "El consumismo genera muchos residuos." },
+    { "es": "la obsolescencia programada", "en": "planned obsolescence", "ex": "La obsolescencia programada acorta la vida de los aparatos." },
+    { "es": "de segunda mano", "en": "second-hand", "ex": "Compro casi toda mi ropa de segunda mano." },
+    { "es": "el impulso", "en": "impulse", "ex": "Fue una compra por impulso." },
+    { "es": "darse un capricho", "en": "to treat yourself", "ex": "De vez en cuando me doy un capricho." },
+    { "es": "debido a", "en": "due to", "ex": "Los precios subieron debido a la inflación." },
+    { "es": "a raíz de", "en": "as a result of", "ex": "A raíz de la crisis, la gente ahorra más." },
+    { "es": "el poder adquisitivo", "en": "purchasing power", "ex": "Los jóvenes han perdido poder adquisitivo." },
+    { "es": "la publicidad", "en": "advertising", "ex": "La publicidad nos crea necesidades." },
+    { "es": "la marca", "en": "brand", "ex": "No me importa la marca, sino la calidad." }
+  ],
+  "grammar": {
+    "title": "Cause, consequence and relative clauses",
+    "explanation": [
+      "Cause: debido a, a causa de, a raíz de, por culpa de (negative) + noun; ya que, puesto que, dado que, como (at the start of the sentence) + indicative: Dado que los precios suben, la gente consume menos / Como no tenía dinero, no lo compré. Not because…, but because: no porque + subjunctive, sino porque + indicative.",
+      "Consequence: así que, de modo que, de manera que, por lo tanto, por consiguiente + indicative (Era barato, así que lo compré). Tan + adjective + que / tanto + noun + que: Había tanta gente que nos fuimos. Remember de modo que + subjunctive expresses purpose instead (so that).",
+      "Relative clauses: lo que and lo cual refer back to a whole idea (Compra mucho por internet, lo cual genera muchos envíos). Cuyo, cuya, cuyos, cuyas means whose and agrees with the thing owned, not the owner: una empresa cuyos productos duran años."
+    ],
+    "table": {
+      "head": ["function", "examples"],
+      "rows": [
+        ["cause + noun", "debido a, a causa de, a raíz de, por culpa de"],
+        ["cause + clause", "ya que, puesto que, dado que, como"],
+        ["consequence", "así que, de modo que, por lo tanto, por consiguiente"],
+        ["intensity + result", "tan barato que… / tantas cosas que…"],
+        ["whole idea", "…, lo cual / lo que…"],
+        ["possession", "cuyo, cuya, cuyos, cuyas"]
+      ]
+    },
+    "examples": [
+      { "es": "A raíz de la pandemia, aumentaron las compras por internet.", "en": "As a result of the pandemic, online shopping increased." },
+      { "es": "Compramos más de lo que necesitamos, lo cual genera muchos residuos.", "en": "We buy more than we need, which creates a lot of waste." },
+      { "es": "Es una marca cuyos productos duran años.", "en": "It's a brand whose products last for years." },
+      { "es": "No lo compré porque fuera barato, sino porque lo necesitaba.", "en": "I didn't buy it because it was cheap, but because I needed it." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Comprar menos, vivir mejor",
+    "body": [
+      "Cada español compra de media unas 34 prendas de ropa al año, de las cuales muchas apenas se usan. Debido a la llamada moda rápida, la ropa se ha vuelto tan barata que se compra casi por impulso y se tira con la misma facilidad. Lo mismo ocurre con los teléfonos móviles, cuya vida media no supera los tres años.",
+      "Frente a este modelo, cada vez más personas apuestan por un consumo responsable. A raíz de la crisis económica y de la preocupación por el medio ambiente, han crecido los mercados de segunda mano, las tiendas de reparación y las plataformas para alquilar o intercambiar objetos. Según una encuesta reciente, el 60 % de los jóvenes ha comprado algo de segunda mano en el último año, lo cual era impensable hace solo una década.",
+      "Sin embargo, no todo el mundo cambia sus hábitos por convicción. Muchos lo hacen no porque les preocupe el planeta, sino porque han perdido poder adquisitivo. Dado que los sueldos apenas han subido y los alquileres no paran de crecer, comprar menos se ha convertido en una necesidad.",
+      "Los expertos señalan, además, una paradoja: la publicidad del consumo sostenible también puede fomentar el consumismo. Hay marcas cuyas campañas invitan a comprar ropa «ecológica» nueva cada temporada, de modo que el mensaje de fondo sigue siendo el mismo.",
+      "Quizá la pregunta clave no sea qué compramos, sino cuánto. Antes de darse un capricho, conviene preguntarse: ¿lo necesito de verdad? ¿Lo usaré dentro de un año?"
+    ],
+    "en": [
+      "On average, each person in Spain buys about 34 items of clothing a year, many of which are hardly worn. Because of so-called fast fashion, clothes have become so cheap that they are bought almost on impulse and thrown away just as easily. The same happens with mobile phones, whose average lifespan is no more than three years.",
+      "In contrast to this model, more and more people are choosing responsible consumption. As a result of the economic crisis and concern for the environment, second-hand markets, repair shops and platforms for renting or swapping items have grown. According to a recent survey, 60% of young people have bought something second-hand in the past year, which was unthinkable only a decade ago.",
+      "However, not everyone changes their habits out of conviction. Many do so not because they care about the planet but because they have lost purchasing power. Since wages have barely risen and rents keep going up, buying less has become a necessity.",
+      "Experts also point out a paradox: advertising for sustainable consumption can also encourage consumerism. Some brands' campaigns invite people to buy new \"eco-friendly\" clothes every season, so the underlying message remains the same.",
+      "Perhaps the key question is not what we buy, but how much. Before treating yourself, it's worth asking: do I really need it? Will I use it a year from now?"
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "According to the text, why do many people buy less?", "options": ["they have lost purchasing power", "they hate shopping", "shops have closed"], "answer": 0 },
+    { "type": "choice", "q": "What paradox do experts point out?", "options": ["eco-friendly advertising can still encourage consumerism", "second-hand clothes are expensive", "young people buy more phones"], "answer": 0 },
+    { "type": "gap", "q": "Es una marca ___ productos duran años.", "answer": "cuyos" },
+    { "type": "gap", "q": "No lo compré porque ___ barato, sino porque lo necesitaba. (ser)", "answer": "fuera" },
+    { "type": "match", "pairs": [["debido a", "due to"], ["a raíz de", "as a result of"], ["así que", "so"], ["dado que", "given that"]] },
+    { "type": "order", "answer": "Fue una compra por impulso.", "en": "It was an impulse buy." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a paragraph (160–200 words) about your consumer habits and how they have changed. Explain the causes and the consequences.",
+    "checklist": [
+      "I used at least two cause expressions (debido a, a raíz de, dado que, como…)",
+      "I used at least two consequence expressions (así que, de modo que, por lo tanto…)",
+      "I used lo cual or lo que to refer to a whole idea",
+      "I used cuyo, cuya, cuyos or cuyas once"
+    ],
+    "model": "Hace unos años compraba ropa casi todas las semanas, sobre todo por internet. Era tan fácil y tan barato que no pensaba en lo que hacía. Todo cambió a raíz de una mudanza: al hacer las cajas descubrí que tenía más de veinte camisetas que no me ponía nunca, lo cual me hizo reflexionar. Desde entonces intento comprar menos y mejor. Dado que los precios no paran de subir, también ahorro bastante dinero. Ahora compro muchas cosas de segunda mano y prefiero las marcas cuyos productos se pueden reparar. Por supuesto, a veces me doy un capricho, pero antes espero una semana: si sigo queriéndolo, lo compro; si no, lo olvido. Como resultado, tengo menos cosas, pero las uso más, de modo que me siento más satisfecho. No lo hago solo porque sea más barato, sino porque he descubierto que no necesito tanto para vivir bien."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Había ___ gente que nos fuimos.", "options": ["tanta", "tan", "tanto que"], "answer": 0 },
+    { "type": "gap", "q": "A ___ de la crisis, la gente ahorra más.", "answer": "raíz" },
+    { "type": "choice", "q": "Compra mucho por internet, ___ genera muchos envíos.", "options": ["lo cual", "el cual", "cuyo"], "answer": 0 },
+    { "type": "gap", "q": "Los jóvenes han perdido poder ___.", "answer": "adquisitivo" },
+    { "type": "order", "answer": "La publicidad nos crea necesidades.", "en": "Advertising creates needs in us." }
+  ]
+}

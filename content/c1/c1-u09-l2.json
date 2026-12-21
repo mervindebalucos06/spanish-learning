@@ -1,0 +1,90 @@
+{
+  "id": "c1-u09-l2",
+  "title": "Desigualdad",
+  "goals": [
+    "I can discuss social and economic inequality with precise vocabulary",
+    "I can describe trends and compare data: cada vez más, cuanto más… más, la brecha se ha ampliado",
+    "I can express necessity and protest with es injusto que, es inadmisible que + subjunctive"
+  ],
+  "vocab": [
+    { "es": "la desigualdad", "en": "inequality", "ex": "La desigualdad ha aumentado en la última década." },
+    { "es": "la brecha", "en": "gap", "ex": "La brecha salarial entre hombres y mujeres persiste." },
+    { "es": "la pobreza", "en": "poverty", "ex": "Uno de cada cinco niños vive en la pobreza." },
+    { "es": "la renta", "en": "income", "ex": "La renta media ha bajado." },
+    { "es": "la riqueza", "en": "wealth", "ex": "La riqueza está muy concentrada." },
+    { "es": "la exclusión social", "en": "social exclusion", "ex": "El desempleo puede llevar a la exclusión social." },
+    { "es": "la igualdad de oportunidades", "en": "equal opportunities", "ex": "La educación pública garantiza la igualdad de oportunidades." },
+    { "es": "ampliarse", "en": "to widen", "ex": "La brecha se ha ampliado en los últimos años." },
+    { "es": "estar en riesgo de", "en": "to be at risk of", "ex": "Muchas familias están en riesgo de pobreza." },
+    { "es": "inadmisible", "en": "unacceptable", "ex": "Es inadmisible que haya niños sin comer." }
+  ],
+  "grammar": {
+    "title": "Trends, proportions and protest",
+    "explanation": [
+      "Trends: cada vez más / menos + noun or adjective (cada vez más desigual), ir + gerund for gradual change (La brecha se va ampliando), no dejar de + infinitive (Los precios no dejan de subir), seguir + gerund. Cuanto más… más / menos links two changes: Cuanto más ganas, más ahorras. With nouns, cuanto agrees: cuantos más recursos, cuanta más riqueza.",
+      "Proportions and comparisons: uno de cada cinco, el doble / el triple que, la mitad de, el 1 % más rico, mientras que, frente a. Superlatives with de: el país más desigual de Europa. Comparing amounts: más de + number (más de un millón), más que + other element (gana más que su jefe).",
+      "Protest and value judgement + subjunctive: es injusto que, es inadmisible que, es intolerable que, no es normal que, es una vergüenza que (Es inadmisible que una persona con trabajo sea pobre). After a past verb, use the imperfect subjunctive: Era injusto que cobraran menos."
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["cada vez más / menos", "La sociedad es cada vez más desigual."],
+        ["ir + gerund", "La brecha se va ampliando."],
+        ["cuanto más… más", "Cuanto más estudias, más oportunidades tienes."],
+        ["uno de cada…", "Uno de cada cinco niños vive en la pobreza."],
+        ["el doble / la mitad", "Gana el doble que hace diez años."],
+        ["es injusto que + subjunctive", "Es injusto que cobren menos por el mismo trabajo."]
+      ]
+    },
+    "examples": [
+      { "es": "La desigualdad no deja de crecer.", "en": "Inequality keeps on growing." },
+      { "es": "Cuantos más recursos tiene una familia, más oportunidades tienen sus hijos.", "en": "The more resources a family has, the more opportunities its children have." },
+      { "es": "El 10 % más rico posee la mitad de la riqueza.", "en": "The richest 10% own half the wealth." },
+      { "es": "Es inadmisible que una persona con trabajo sea pobre.", "en": "It's unacceptable that a person with a job should be poor." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "El código postal que decide tu futuro",
+    "body": [
+      "En muchas ciudades basta con cruzar una avenida para cambiar de mundo. En Madrid, por ejemplo, la esperanza de vida en los barrios más ricos supera en casi diez años a la de los barrios más pobres, aunque estén a solo unos kilómetros de distancia. Los expertos lo resumen con una frase inquietante: el código postal predice la salud mejor que los genes.",
+      "La desigualdad no se limita a la renta. Uno de cada tres niños que crecen en barrios con pocos recursos abandona los estudios antes de terminar la secundaria, frente a uno de cada diez en los barrios acomodados. Y cuanto menos estudia una persona, más probabilidades tiene de acabar en un trabajo precario, de modo que la pobreza se va heredando de generación en generación.",
+      "Los datos muestran, además, que la brecha se ha ampliado en la última década. Mientras que los salarios más bajos apenas han subido, el precio de la vivienda casi se ha duplicado. Como consecuencia, cada vez más trabajadores están en riesgo de pobreza, un fenómeno que hace unos años era excepcional.",
+      "Para la socióloga Elena Prado, la clave está en la igualdad de oportunidades. «Es injusto que el futuro de un niño dependa del barrio en el que ha nacido», afirma. Prado propone invertir más en las escuelas públicas de las zonas desfavorecidas, ampliar las becas y garantizar el acceso a una vivienda digna.",
+      "Otros economistas recuerdan que, en comparación con otros países, el sistema público de salud y de educación sigue reduciendo mucho la desigualdad. El debate, por tanto, no es si existe el problema, sino cómo afrontarlo."
+    ],
+    "en": [
+      "In many cities, all it takes to change worlds is to cross an avenue. In Madrid, for example, life expectancy in the richest neighbourhoods is almost ten years higher than in the poorest, even though they are only a few kilometres apart. Experts sum it up with a disturbing phrase: your postcode predicts your health better than your genes.",
+      "Inequality isn't limited to income. One in three children who grow up in low-income neighbourhoods drop out of school before finishing secondary education, compared with one in ten in well-off areas. And the less education a person has, the more likely they are to end up in insecure work, so poverty is gradually passed down from generation to generation.",
+      "The data also show that the gap has widened over the last decade. While the lowest wages have barely risen, the price of housing has almost doubled. As a result, more and more workers are at risk of poverty, something that was exceptional a few years ago.",
+      "For the sociologist Elena Prado, the key lies in equal opportunities. \"It's unfair that a child's future should depend on the neighbourhood they were born in,\" she says. Prado proposes investing more in state schools in deprived areas, extending grants and guaranteeing access to decent housing.",
+      "Other economists point out that, compared with other countries, the public health and education systems still greatly reduce inequality. The debate, therefore, is not whether the problem exists, but how to tackle it."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does «el código postal predice la salud mejor que los genes» mean?", "options": ["where you live strongly affects your health", "postcodes are genetic", "health doesn't depend on money"], "answer": 0 },
+    { "type": "choice", "q": "What does Elena Prado propose?", "options": ["investing in state schools in deprived areas", "lowering taxes for the rich", "closing public schools"], "answer": 0 },
+    { "type": "gap", "q": "Es injusto que el futuro de un niño ___ del barrio. (depender)", "answer": "dependa" },
+    { "type": "gap", "q": "Cuanto menos estudia una persona, ___ probabilidades tiene de un trabajo precario.", "answer": "más" },
+    { "type": "match", "pairs": [["la brecha", "gap"], ["la renta", "income"], ["la riqueza", "wealth"], ["la pobreza", "poverty"]] },
+    { "type": "order", "answer": "La brecha se ha ampliado en los últimos años.", "en": "The gap has widened in recent years." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a paragraph (170–210 words) about one form of inequality in your country or city: income, housing, education, gender or access to technology. Use data (real or approximate) and give your opinion.",
+    "checklist": [
+      "I described a trend (cada vez más, ir + gerund, no dejar de…)",
+      "I used proportions or comparisons (uno de cada…, el doble, frente a…)",
+      "I used cuanto más… más",
+      "I gave my opinion with es injusto que or es inadmisible que + subjunctive"
+    ],
+    "model": "Una de las desigualdades más visibles en mi ciudad es el acceso a la vivienda. En los últimos diez años, el precio del alquiler casi se ha duplicado, mientras que los sueldos apenas han subido un 10 %. Como consecuencia, cada vez más jóvenes tienen que vivir con sus padres hasta los treinta años o compartir piso con desconocidos. Según los datos oficiales, uno de cada tres inquilinos dedica más del 40 % de sus ingresos al alquiler, frente al 30 % que se considera razonable. El problema se va agravando, porque cuanto más suben los precios, más difícil resulta ahorrar para comprar una casa. Así, quienes ya tienen una vivienda se enriquecen y quienes no la tienen se empobrecen. A mi juicio, es inadmisible que una persona con un trabajo a tiempo completo no pueda pagar un piso. Es necesario que las administraciones construyan vivienda pública y que se limiten los pisos turísticos en los barrios más afectados."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Cuantos ___ recursos tiene una familia, más oportunidades tienen sus hijos.", "options": ["más", "mucho", "tantos"], "answer": 0 },
+    { "type": "gap", "q": "La desigualdad no ___ de crecer. (dejar)", "answer": "deja" },
+    { "type": "choice", "q": "Era injusto que ___ menos por el mismo trabajo.", "options": ["cobraran", "cobran", "cobren"], "answer": 0 },
+    { "type": "gap", "q": "Muchas familias están en ___ de pobreza.", "answer": "riesgo" },
+    { "type": "order", "answer": "La riqueza está muy concentrada.", "en": "Wealth is highly concentrated." }
+  ]
+}
