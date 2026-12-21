@@ -1,0 +1,88 @@
+{
+  "id": "c2-u04-l2",
+  "title": "Jerga juvenil",
+  "goals": [
+    "I can understand common youth slang from Spain and Latin America",
+    "I can recognise how slang is formed: shortening (finde, peli), suffixes (postureo) and anglicisms (crush, random)",
+    "I can judge when slang is appropriate and when it could sound forced or rude"
+  ],
+  "vocab": [
+    { "es": "guay", "en": "cool (Spain)", "ex": "Tu chaqueta es muy guay." },
+    { "es": "molar", "en": "to be cool, to like (Spain)", "ex": "Me mola mucho este grupo." },
+    { "es": "flipar", "en": "to be amazed (Spain)", "ex": "Flipé con el final de la serie." },
+    { "es": "el finde", "en": "weekend", "ex": "¿Qué haces este finde?" },
+    { "es": "el postureo", "en": "showing off, posing", "ex": "Eso de subir fotos del desayuno es puro postureo." },
+    { "es": "rayarse", "en": "to overthink, to get stressed (Spain)", "ex": "No te rayes, que no es para tanto." },
+    { "es": "la pasta", "en": "money (Spain)", "ex": "Ese móvil cuesta una pasta." },
+    { "es": "chido", "en": "cool (Mexico)", "ex": "¡Qué chido está tu cuarto!" },
+    { "es": "bacán", "en": "cool (Chile, Peru, Colombia)", "ex": "El concierto estuvo bacán." },
+    { "es": "el curro", "en": "job, work (Spain)", "ex": "Hoy salgo tarde del curro." }
+  ],
+  "grammar": {
+    "title": "How slang works",
+    "explanation": [
+      "Shortening (acortamiento) is everywhere in informal Spanish: el finde (fin de semana), la peli, el cole, el insti, la uni, el profe, la tele, el boli, el móvil (teléfono móvil), porfa (por favor). Suffixes create new nouns: -eo (el postureo, el cachondeo, el vacile), -ata (el bocata from bocadillo, el cubata), -ota / -ote for intensity.",
+      "Intensifiers vary by country: mazo and muy muy in Spain (Mola mazo), re- in Argentina and Uruguay (re bueno, re lindo), bien in Mexico (está bien padre). Anglicisms are common among young people everywhere, often with Spanish grammar: el crush, random, el cringe, stalkear, hacer spoiler, shippear. Address words also change: tío / tía (Spain), güey (Mexico), parce (Colombia), boludo (Argentina, between friends only).",
+      "Slang ages fast and changes from city to city. Some words are fine among friends but vulgar or offensive in other contexts or countries, so a learner should understand much more than they use. Using a lot of slang with people you don't know, or with older speakers, can sound forced or disrespectful. A few well-chosen words (guay, el finde, ¡qué chido!) are usually safer than many."
+    ],
+    "table": {
+      "head": ["country", "cool / great", "friend, mate"],
+      "rows": [
+        ["España", "guay, mola, brutal", "tío, tía"],
+        ["México", "chido, padre", "güey, carnal"],
+        ["Argentina", "copado, re bueno", "che, boludo (close friends)"],
+        ["Chile", "bacán", "compadre, hermano"],
+        ["Colombia", "chévere, bacano", "parce, parcero"]
+      ]
+    },
+    "examples": [
+      { "es": "Tía, flipé con la peli de anoche, ¡mola mazo!", "en": "Girl, I was blown away by last night's film, it's amazing! (Spain)" },
+      { "es": "¿Qué onda, güey? ¿Vamos al cine el finde?", "en": "What's up, mate? Shall we go to the cinema at the weekend? (Mexico)" },
+      { "es": "No te rayes, seguro que te contesta.", "en": "Don't stress, I'm sure he'll reply." },
+      { "es": "La fiesta estuvo re buena, che.", "en": "The party was really good, mate. (Argentina)" }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Diccionario para padres desconcertados",
+    "body": [
+      "Una revista de educación publicó hace poco un artículo con un título llamativo: «Diccionario para padres que no entienden a sus hijos». Su autora, una profesora de secundaria madrileña, explica que cada generación crea su propio vocabulario y que el de hoy cambia más rápido que nunca, entre otras cosas, por las redes sociales.",
+      "Algunas palabras resisten el paso del tiempo. Guay, molar o flipar ya las usaban los padres de los adolescentes actuales cuando tenían su edad, y en algunos casos hasta los abuelos. Lo mismo ocurre con los acortamientos: el cole, la peli, el finde o el profe son tan habituales que casi han dejado de ser jerga.",
+      "Otras, en cambio, son recientes y suelen venir del inglés. Un adolescente puede decir que alguien es su crush (la persona que le gusta), que un vídeo le da cringe (vergüenza ajena) o que ha hecho algo random (al azar, sin motivo). El postureo, por su parte, describe la costumbre de mostrar en las redes una vida más interesante de lo que es en realidad.",
+      "La autora advierte, además, de que la jerga cambia según el país. Un adolescente mexicano dirá que algo está chido, uno chileno que está bacán y uno argentino que está re copado. Y algunas palabras que entre amigos son cariñosas, como güey en México o boludo en Argentina, pueden resultar muy ofensivas si las usa un desconocido.",
+      "Su consejo final para los padres es sencillo: no intenten hablar como sus hijos. «Nada les da más cringe», escribe, «que oír a su padre decir que algo mola mazo». Es mejor preguntar, con curiosidad y sin juzgar. Al fin y al cabo, dentro de unos años, esas mismas palabras sonarán tan antiguas como hoy nos suena guateque."
+    ],
+    "en": [
+      "An education magazine recently published an article with an eye-catching title: \"A dictionary for parents who don't understand their children\". Its author, a secondary school teacher from Madrid, explains that each generation creates its own vocabulary and that today's is changing faster than ever, partly because of social media.",
+      "Some words stand the test of time. Guay, molar and flipar were already used by today's teenagers' parents when they were their age, and in some cases even by their grandparents. The same goes for shortenings: el cole, la peli, el finde and el profe are so common that they have almost stopped being slang.",
+      "Others, however, are recent and tend to come from English. A teenager might say that someone is their crush (the person they fancy), that a video gives them cringe (second-hand embarrassment) or that they did something random (by chance, for no reason). Postureo, for its part, describes the habit of showing a more interesting life on social media than the real one.",
+      "The author also warns that slang changes from country to country. A Mexican teenager will say something is chido, a Chilean one that it's bacán and an Argentinian one that it's re copado. And some words that are affectionate between friends, like güey in Mexico or boludo in Argentina, can be very offensive if used by a stranger.",
+      "Her final advice to parents is simple: don't try to talk like your children. \"Nothing makes them cringe more,\" she writes, \"than hearing their dad say something mola mazo.\" It's better to ask, with curiosity and without judging. After all, in a few years those same words will sound as old-fashioned as guateque (a 1960s word for a house party) sounds to us today."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is the author's advice to parents?", "options": ["ask with curiosity instead of copying the slang", "learn as much slang as possible", "forbid slang at home"], "answer": 0 },
+    { "type": "choice", "q": "What does «postureo» describe?", "options": ["showing a more interesting life online than the real one", "good posture", "a type of party"], "answer": 0 },
+    { "type": "gap", "q": "No te ___, que no es para tanto. (rayarse, tú, negative command)", "answer": "rayes" },
+    { "type": "gap", "q": "¿Qué haces este ___? (weekend)", "answer": "finde" },
+    { "type": "match", "pairs": [["chido", "México"], ["bacán", "Chile"], ["guay", "España"], ["re copado", "Argentina"]] },
+    { "type": "order", "answer": "Me mola mucho este grupo.", "en": "I really like this band." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write two versions of the same message (60–90 words each): one to a close friend in informal Spanish with some slang, and one to your manager about the same plan (for example, cancelling plans for the weekend because of a work trip).",
+    "checklist": [
+      "The informal version uses at least four slang words or shortenings",
+      "The formal version uses no slang",
+      "Both versions give the same information"
+    ],
+    "model": "A una amiga: ¡Tía! Mil perdones, pero este finde no puedo ir a la quedada. Me han mandado del curro a Valencia el viernes y no vuelvo hasta el domingo por la noche. Me rayé un montón porque me hacía mazo ilusión ver la peli con vosotros. ¿Lo dejamos para el siguiente? Os invito a unas cañas para compensar, que este viaje me lo pagan, jaja. — A la jefa: Buenos días, Marta: Le confirmo que podré viajar a Valencia este fin de semana. Saldré el viernes por la mañana y regresaré el domingo por la noche. Tenía otros planes, pero ya los he cambiado sin problema. Si necesita que prepare algún documento antes del viaje, no dude en decírmelo. Un saludo, Laura."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which word is a shortening?", "options": ["la peli", "el postureo", "chido"], "answer": 0 },
+    { "type": "gap", "q": "Ese móvil cuesta una ___. (a lot of money, Spain)", "answer": "pasta" },
+    { "type": "choice", "q": "Why should learners be careful with words like güey or boludo?", "options": ["they can be offensive from a stranger", "they are grammatically wrong", "nobody uses them"], "answer": 0 },
+    { "type": "gap", "q": "Hoy salgo tarde del ___. (work, Spain)", "answer": "curro" },
+    { "type": "order", "answer": "Flipé con el final de la serie.", "en": "I was blown away by the end of the series." }
+  ]
+}

@@ -264,7 +264,7 @@
           { "id": "c2-u03-l1", "title": "España y América", "en": "Spain and Latin America" },
           { "id": "c2-u03-l2", "title": "El voseo", "en": "Voseo" },
           { "id": "c2-u03-l3", "title": "Caribe, Andes y Río de la Plata", "en": "Regional features" } ] },
-        { "id": "c2-u04", "title": "Lengua coloquial", "summary": "Colloquial Spanish.", "lessons": [
+        { "id": "c2-u04", "ready": true, "title": "Lengua coloquial", "summary": "Colloquial Spanish.", "lessons": [
           { "id": "c2-u04-l1", "title": "Muletillas y marcadores", "en": "Fillers and markers" },
           { "id": "c2-u04-l2", "title": "Jerga juvenil", "en": "Youth slang" },
           { "id": "c2-u04-l3", "title": "Ironía y atenuación", "en": "Irony and hedging" } ] },

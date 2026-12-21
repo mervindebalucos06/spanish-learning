@@ -1,0 +1,303 @@
+{
+  "id": "c2-u04-l1",
+  "title": "Muletillas y marcadores",
+  "goals": [
+    "I can understand and use conversational markers: bueno, pues, o sea, vamos, a ver, oye, venga",
+    "I can use markers to start, hesitate, reformulate, check understanding and close a topic",
+    "I can recognise when a filler is overused (en plan, tipo) and sounds careless"
+  ],
+  "vocab": [
+    {
+      "es": "la muletilla",
+      "en": "filler word, verbal crutch",
+      "ex": "«En plan» se ha convertido en una muletilla."
+    },
+    {
+      "es": "o sea",
+      "en": "I mean, that is",
+      "ex": "No viene, o sea, que tenemos que hacerlo nosotros."
+    },
+    {
+      "es": "vamos",
+      "en": "I mean, basically",
+      "ex": "Es carísimo, vamos, que no lo compro."
+    },
+    {
+      "es": "a ver",
+      "en": "let's see, right",
+      "ex": "A ver, explícame qué ha pasado."
+    },
+    {
+      "es": "oye",
+      "en": "hey, listen",
+      "ex": "Oye, ¿tienes un momento?"
+    },
+    {
+      "es": "venga",
+      "en": "come on / OK then (Spain)",
+      "ex": "Venga, nos vemos mañana."
+    },
+    {
+      "es": "total que",
+      "en": "so anyway, in the end",
+      "ex": "Total que perdimos el tren."
+    },
+    {
+      "es": "en plan",
+      "en": "like, kind of (informal)",
+      "ex": "Estaba en plan enfadado, ¿sabes?"
+    },
+    {
+      "es": "es que",
+      "en": "the thing is",
+      "ex": "Es que no he tenido tiempo."
+    },
+    {
+      "es": "hombre",
+      "en": "well, come on (to soften)",
+      "ex": "Hombre, tampoco es para tanto."
+    }
+  ],
+  "grammar": {
+    "title": "Conversational markers",
+    "explanation": [
+      "Markers organise speech and show attitude. To start or take the turn: bueno, pues, oye, mira, a ver. To hesitate or gain time: bueno…, pues…, este… (Lat. Am.), eh… To justify or excuse yourself: es que (Es que no he podido). To reformulate or clarify: o sea, es decir, vamos, digamos (Es caro, vamos, que no lo vale). To tell a story and move forward: total que, resulta que, y nada, que…",
+      "To check understanding or seek agreement: ¿sabes?, ¿vale?, ¿no?, ¿me explico?, ¿entiendes? (Lat. Am. also ¿viste?, ¿cachái?). To agree or close: vale, venga, de acuerdo, bueno pues nada. To soften disagreement: hombre / mujer, (Hombre, no exageres), bueno, en fin. Vamos and venga have lost their literal meaning (let's go, come) in these uses.",
+      "Natural speakers use markers constantly, and a text without them sounds stiff in conversation. But some fillers, such as en plan, tipo, o sea or ¿sabes?, sound careless if repeated in every sentence, and they are inappropriate in formal speech. At C2, you should understand them all, use a variety, and switch them off in a job interview or presentation."
+    ],
+    "table": {
+      "head": [
+        "function",
+        "markers"
+      ],
+      "rows": [
+        [
+          "start, take the turn",
+          "bueno, pues, oye, mira, a ver"
+        ],
+        [
+          "excuse, justify",
+          "es que…"
+        ],
+        [
+          "reformulate",
+          "o sea, es decir, vamos, digamos"
+        ],
+        [
+          "move a story on",
+          "total que, resulta que, y nada"
+        ],
+        [
+          "check, seek agreement",
+          "¿sabes?, ¿vale?, ¿no?, ¿me explico?"
+        ],
+        [
+          "agree, close",
+          "vale, venga, bueno pues nada"
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "es": "Bueno, pues nada, ya te contaré cómo me ha ido.",
+        "en": "Well, anyway, I'll let you know how it went."
+      },
+      {
+        "es": "Resulta que el jefe no sabía nada, total que tuvimos que repetirlo todo.",
+        "en": "It turns out the boss didn't know anything, so in the end we had to do it all again."
+      },
+      {
+        "es": "Hombre, no es que esté mal, pero podría estar mejor.",
+        "en": "Well, it's not that it's bad, but it could be better."
+      },
+      {
+        "es": "Es que no me has dejado terminar, ¿sabes?",
+        "en": "The thing is, you didn't let me finish, you know?"
+      }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "¿Qué tal la entrevista?",
+    "lines": [
+      {
+        "who": "Sara",
+        "es": "¡Oye, Dani! ¿Qué tal la entrevista? Cuéntame."
+      },
+      {
+        "who": "Dani",
+        "es": "Uf, pues… a ver, no sé ni por dónde empezar. Resulta que llegué tarde."
+      },
+      {
+        "who": "Sara",
+        "es": "¿Tarde? ¿Cómo que tarde? Si saliste de casa con una hora de margen."
+      },
+      {
+        "who": "Dani",
+        "es": "Ya, ya, es que el metro se paró en un túnel veinte minutos. Total que llegué corriendo, sudando, en plan desastre, ¿sabes?"
+      },
+      {
+        "who": "Sara",
+        "es": "Vaya. ¿Y qué te dijeron?"
+      },
+      {
+        "who": "Dani",
+        "es": "Bueno, la entrevistadora fue muy amable, o sea, me dijo que no pasaba nada, que le había pasado a más gente."
+      },
+      {
+        "who": "Sara",
+        "es": "Hombre, pues eso ya es algo. ¿Y las preguntas?"
+      },
+      {
+        "who": "Dani",
+        "es": "Mira, las preguntas técnicas, bien. Vamos, que las tenía preparadísimas. Pero luego me preguntó por mis defectos y me quedé en blanco."
+      },
+      {
+        "who": "Sara",
+        "es": "Normal, esa pregunta es horrible. ¿Qué le contestaste?"
+      },
+      {
+        "who": "Dani",
+        "es": "Pues que soy demasiado perfeccionista. O sea, lo típico. Seguro que lo ha oído mil veces."
+      },
+      {
+        "who": "Sara",
+        "es": "Bueno, tampoco es para tanto. ¿Te dijeron cuándo te llaman?"
+      },
+      {
+        "who": "Dani",
+        "es": "Que la semana que viene, como muy tarde. Y nada, aquí estoy, comiéndome las uñas y mirando el móvil cada cinco minutos."
+      },
+      {
+        "who": "Sara",
+        "es": "Venga, no te agobies, que seguro que ha ido mejor de lo que crees. ¿Nos tomamos algo y desconectas un rato?"
+      },
+      {
+        "who": "Dani",
+        "es": "Vale, venga, pero invitas tú, ¿eh? Que yo estoy en paro."
+      }
+    ],
+    "en": [
+      "Sara: Hey, Dani! How did the interview go? Tell me.",
+      "Dani: Ugh, well… right, I don't even know where to start. It turns out I arrived late.",
+      "Sara: Late? What do you mean, late? You left home with an hour to spare.",
+      "Dani: I know, I know, the thing is the metro stopped in a tunnel for twenty minutes. So in the end I arrived running, sweating, like a total mess, you know?",
+      "Sara: Oh dear. And what did they say?",
+      "Dani: Well, the interviewer was very nice, I mean, she said it was fine, that it had happened to other people.",
+      "Sara: Well, that's something at least. And the questions?",
+      "Dani: Look, the technical questions went fine. I mean, I'd prepared them really well. But then she asked about my weaknesses and my mind went blank.",
+      "Sara: Of course, that question is awful. What did you answer?",
+      "Dani: That I'm too much of a perfectionist. I mean, the usual. I bet she's heard it a thousand times.",
+      "Sara: Well, it's not that big a deal. Did they say when they'll call you?",
+      "Dani: Next week, at the latest. And so, here I am, biting my nails and checking my phone every five minutes.",
+      "Sara: Come on, don't stress, I'm sure it went better than you think. Shall we get a drink so you can switch off for a while?",
+      "Dani: OK, fine, but you're paying, all right? I'm unemployed."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "q": "Why did Dani arrive late?",
+      "options": [
+        "the metro stopped in a tunnel",
+        "he left home late",
+        "he got lost"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "In «Vamos, que las tenía preparadísimas», vamos means…",
+      "options": [
+        "I mean",
+        "let's go",
+        "we go"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "gap",
+      "q": "___ que no he tenido tiempo. (the thing is)",
+      "answer": "Es"
+    },
+    {
+      "type": "gap",
+      "q": "___ que perdimos el tren. (so anyway)",
+      "answer": "Total"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "o sea",
+          "to reformulate"
+        ],
+        [
+          "es que",
+          "to justify"
+        ],
+        [
+          "¿sabes?",
+          "to check"
+        ],
+        [
+          "venga",
+          "to close"
+        ]
+      ]
+    },
+    {
+      "type": "order",
+      "answer": "Oye, ¿tienes un momento?",
+      "en": "Hey, have you got a moment?"
+    }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Tell a friend, in an informal style, about something that went wrong recently (a trip, an exam, a date…). Speak for about two minutes and use conversational markers naturally.",
+    "checklist": [
+      "I used markers to start and move the story on (bueno, resulta que, total que…)",
+      "I used at least one marker to justify and one to reformulate (es que, o sea, vamos)",
+      "I checked my listener was following (¿sabes?, ¿no?)",
+      "I didn't repeat the same filler in every sentence"
+    ],
+    "model": "Bueno, ¿te he contado lo del viaje a Lisboa? Pues resulta que el vuelo salía a las siete de la mañana, así que puse tres alarmas. Y nada, ninguna sonó. O sea, sonaron, pero yo no las oí, porque es que el día anterior me había acostado tardísimo. Total que me desperté a las seis menos cuarto, cogí un taxi y llegué al aeropuerto justo cuando cerraban la puerta de embarque. Imagínate la escena, ¿no? Yo corriendo con la maleta, sin peinar, vamos, un drama. Y la azafata, muy tranquila, me dice: «Lo siento, ya está cerrado». Hombre, por un minuto, ¿sabes? Al final tuve que comprar otro billete para la tarde. Así que, bueno, la próxima vez me acuesto pronto, eso seguro."
+  },
+  "quiz": [
+    {
+      "type": "choice",
+      "q": "Which marker would you avoid in a job interview?",
+      "options": [
+        "en plan",
+        "en primer lugar",
+        "por ejemplo"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "gap",
+      "q": "A ___, explícame qué ha pasado.",
+      "answer": "ver"
+    },
+    {
+      "type": "choice",
+      "q": "«Hombre, tampoco es para tanto» is used to…",
+      "options": [
+        "soften disagreement",
+        "address a man formally",
+        "start a story"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "gap",
+      "q": "No viene, o ___, que tenemos que hacerlo nosotros.",
+      "answer": "sea"
+    },
+    {
+      "type": "order",
+      "answer": "Venga, nos vemos mañana.",
+      "en": "OK then, see you tomorrow."
+    }
+  ]
+}

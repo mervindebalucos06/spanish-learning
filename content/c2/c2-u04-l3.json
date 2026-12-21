@@ -1,0 +1,302 @@
+{
+  "id": "c2-u04-l3",
+  "title": "Ironía y atenuación",
+  "goals": [
+    "I can recognise irony: ¡Qué bien!, ¡Menudo…!, ¡Lo que faltaba!, ¡No me digas!",
+    "I can soften criticism and requests with understatement: no es precisamente, más bien, digamos que, un poquito",
+    "I can interpret what a speaker really means from tone and context"
+  ],
+  "vocab": [
+    {
+      "es": "la ironía",
+      "en": "irony",
+      "ex": "Lo dijo con mucha ironía."
+    },
+    {
+      "es": "la atenuación",
+      "en": "softening, hedging",
+      "ex": "La atenuación es clave en la cortesía española."
+    },
+    {
+      "es": "el eufemismo",
+      "en": "euphemism",
+      "ex": "«Persona mayor» es un eufemismo de «viejo»."
+    },
+    {
+      "es": "menudo",
+      "en": "what a (ironic or emphatic)",
+      "ex": "¡Menudo día llevo!"
+    },
+    {
+      "es": "lo que faltaba",
+      "en": "that's all I needed",
+      "ex": "¿Ahora llueve? ¡Lo que faltaba!"
+    },
+    {
+      "es": "no es precisamente",
+      "en": "it isn't exactly",
+      "ex": "No es precisamente barato."
+    },
+    {
+      "es": "más bien",
+      "en": "rather",
+      "ex": "No es tímido; más bien es reservado."
+    },
+    {
+      "es": "digamos que",
+      "en": "let's just say that",
+      "ex": "Digamos que no fue la mejor cena de mi vida."
+    },
+    {
+      "es": "dejar mucho que desear",
+      "en": "to leave a lot to be desired",
+      "ex": "El servicio deja mucho que desear."
+    },
+    {
+      "es": "el tono",
+      "en": "tone",
+      "ex": "Por el tono, supe que estaba molesta."
+    }
+  ],
+  "grammar": {
+    "title": "Irony and understatement",
+    "explanation": [
+      "Irony says the opposite of what is meant, and context and intonation reveal it: ¡Qué bien! / ¡Genial! / ¡Estupendo! when something bad happens; ¡Menudo / Vaya + noun! (¡Menudo regalo! ¡Vaya día!), which can be ironic or simply emphatic; ¡Lo que faltaba! (that's all I needed); ¡No me digas! or ¡Qué sorpresa! for something obvious; ¡Pues sí que…! (¡Pues sí que has madrugado! said at noon). Exaggerated politeness can also be ironic: ¿Me hace el favor de dejarme pasar, si no es mucha molestia?",
+      "Understatement (atenuación) softens criticism and protects relationships, and it is very common in Spanish politeness. Litotes denies the opposite: no está mal (it's good), no es precisamente barato (it's expensive), no es ninguna tontería (it's important). Other softeners: un poco / un poquito, algo (algo caro), más bien, digamos que, no sé, un tanto, dejar que desear. Diminutives also soften: ¿Me esperas un momentito?",
+      "Requests and complaints are softened with the conditional and the imperfect: ¿Podrías…? / Quería pedirte… / Me gustaría comentarte algo, and with impersonal forms that avoid blaming: Se ha roto el vaso instead of Has roto el vaso. Understanding these signals is essential at C2: Digamos que no es su mejor obra often means it's quite bad."
+    ],
+    "table": {
+      "head": [
+        "what is said",
+        "what is meant"
+      ],
+      "rows": [
+        [
+          "¡Qué bien! (when the bus leaves without you)",
+          "This is terrible."
+        ],
+        [
+          "¡Lo que faltaba!",
+          "This makes things even worse."
+        ],
+        [
+          "No está nada mal.",
+          "It's good."
+        ],
+        [
+          "No es precisamente barato.",
+          "It's expensive."
+        ],
+        [
+          "Digamos que no fue la mejor cena.",
+          "The dinner was bad."
+        ],
+        [
+          "El servicio deja que desear.",
+          "The service is poor."
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "es": "¡Genial, se ha ido la luz justo ahora!",
+        "en": "Great, the power's gone off right now! (ironic)"
+      },
+      {
+        "es": "Su último libro no es precisamente una obra maestra.",
+        "en": "Her latest book isn't exactly a masterpiece."
+      },
+      {
+        "es": "Es un poquito caro para lo que es, ¿no?",
+        "en": "It's a bit expensive for what it is, isn't it?"
+      },
+      {
+        "es": "Digamos que la reunión no salió como esperábamos.",
+        "en": "Let's just say the meeting didn't go as we expected."
+      }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "La cena en casa de los suegros",
+    "lines": [
+      {
+        "who": "Andrea",
+        "es": "¿Qué tal ayer la cena con mis padres? Sé sincero."
+      },
+      {
+        "who": "Marcos",
+        "es": "Bueno… digamos que ha habido cenas más relajadas en la historia de la humanidad."
+      },
+      {
+        "who": "Andrea",
+        "es": "Ya. Lo de que llegáramos cuarenta minutos tarde no ayudó, ¿verdad?"
+      },
+      {
+        "who": "Marcos",
+        "es": "Tu padre abrió la puerta y dijo: «¡Hombre, pero qué puntuales!». Menudo recibimiento."
+      },
+      {
+        "who": "Andrea",
+        "es": "Es su forma de bromear. ¿Y la comida? Mi madre se pasó toda la tarde cocinando."
+      },
+      {
+        "who": "Marcos",
+        "es": "La comida estaba muy rica. Bueno, el pescado estaba un poquito salado, pero vamos, nada grave."
+      },
+      {
+        "who": "Andrea",
+        "es": "¿Un poquito? Yo bebí tres vasos de agua seguidos."
+      },
+      {
+        "who": "Marcos",
+        "es": "Vale, no era precisamente el punto de sal ideal. Pero el postre no estaba nada mal."
+      },
+      {
+        "who": "Andrea",
+        "es": "Eso sí. ¿Y cuando mi padre empezó a hablar de política?"
+      },
+      {
+        "who": "Marcos",
+        "es": "Ah, sí, ese momento fue estupendo. Me encanta que me expliquen durante una hora por qué todo lo que pienso está mal."
+      },
+      {
+        "who": "Andrea",
+        "es": "Ya, perdona. Tiene unas opiniones un tanto… intensas."
+      },
+      {
+        "who": "Marcos",
+        "es": "Más bien inamovibles. Y justo cuando creía que había terminado, se puso a llover y no teníamos paraguas. ¡Lo que faltaba!"
+      },
+      {
+        "who": "Andrea",
+        "es": "Bueno, pero en serio, ¿crees que les has caído bien?"
+      },
+      {
+        "who": "Marcos",
+        "es": "Al despedirnos, tu madre me dio un táper con lo que sobró del postre. Para mí, eso es muy buena señal. Y tu padre, al final, me dijo que volviera pronto."
+      }
+    ],
+    "en": [
+      "Andrea: How was dinner with my parents yesterday? Be honest.",
+      "Marcos: Well… let's just say there have been more relaxing dinners in the history of humankind.",
+      "Andrea: I know. Arriving forty minutes late didn't help, did it?",
+      "Marcos: Your dad opened the door and said: \"Well, well, how punctual!\" What a welcome.",
+      "Andrea: That's his way of joking. And the food? My mum spent the whole afternoon cooking.",
+      "Marcos: The food was delicious. Well, the fish was a tiny bit salty, but I mean, nothing serious.",
+      "Andrea: A tiny bit? I drank three glasses of water in a row.",
+      "Marcos: OK, it wasn't exactly perfectly seasoned. But the dessert wasn't bad at all.",
+      "Andrea: That's true. And when my dad started talking about politics?",
+      "Marcos: Oh yes, that moment was wonderful. I love having someone explain to me for an hour why everything I think is wrong.",
+      "Andrea: I know, sorry. He has somewhat… intense opinions.",
+      "Marcos: Unshakeable, more like. And just when I thought it was over, it started raining and we didn't have an umbrella. That was all I needed!",
+      "Andrea: OK, but seriously, do you think they liked you?",
+      "Marcos: When we said goodbye, your mum gave me a tub with the leftover dessert. For me, that is a very good sign. And in the end your dad told me to come back soon."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "q": "What does Marcos really mean by «ese momento fue estupendo»?",
+      "options": [
+        "it was unpleasant",
+        "it was wonderful",
+        "it was funny"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "Why does Marcos think the evening ended well?",
+      "options": [
+        "Andrea's mother gave him leftover dessert",
+        "Andrea's father agreed with him",
+        "the rain stopped"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "gap",
+      "q": "No era ___ el punto de sal ideal. (exactly)",
+      "answer": "precisamente"
+    },
+    {
+      "type": "gap",
+      "q": "¿Ahora llueve? ¡Lo que ___!",
+      "answer": "faltaba"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "No está nada mal.",
+          "It's good."
+        ],
+        [
+          "No es precisamente barato.",
+          "It's expensive."
+        ],
+        [
+          "¡Qué puntuales!",
+          "You're late."
+        ],
+        [
+          "Deja mucho que desear.",
+          "It's poor."
+        ]
+      ]
+    },
+    {
+      "type": "order",
+      "answer": "Digamos que no fue la mejor cena de mi vida.",
+      "en": "Let's just say it wasn't the best dinner of my life."
+    }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a polite but honest online review (120–160 words) of a hotel, restaurant or shop that was disappointing. Soften your criticism with understatement, and include one ironic comment.",
+    "checklist": [
+      "I used at least three softeners (no es precisamente, un poco, digamos que, deja que desear…)",
+      "I used one ironic expression that the reader can recognise from context",
+      "I also mentioned something positive"
+    ],
+    "model": "Pasamos dos noches en este hotel y digamos que la experiencia fue un tanto irregular. La ubicación es estupenda, a cinco minutos de la playa, y el personal de recepción fue muy amable. Sin embargo, la habitación no era precisamente amplia: para abrir la maleta había que sacarla al pasillo. Las fotos de la web, por cierto, deben de ser de otro hotel, porque las vistas al mar que prometían eran, más bien, vistas al aparcamiento. El desayuno estaba bien, aunque la variedad dejaba un poco que desear para el precio. Y la wifi, eso sí, funcionaba de maravilla: dos minutos de conexión cada media hora. En resumen, no es un mal sitio para una noche, pero no volveríamos por lo que cuesta."
+  },
+  "quiz": [
+    {
+      "type": "choice",
+      "q": "«No es ninguna tontería» means…",
+      "options": [
+        "it's important",
+        "it's silly",
+        "it's not true"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "gap",
+      "q": "¡___ día llevo! (what a, ironic)",
+      "answer": "Menudo"
+    },
+    {
+      "type": "choice",
+      "q": "Which sentence softens a criticism?",
+      "options": [
+        "Es un poquito caro para lo que es.",
+        "Es carísimo, un robo.",
+        "Es caro y punto."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "gap",
+      "q": "No es tímido; más ___ es reservado.",
+      "answer": "bien"
+    },
+    {
+      "type": "order",
+      "answer": "El servicio deja mucho que desear.",
+      "en": "The service leaves a lot to be desired."
+    }
+  ]
+}
