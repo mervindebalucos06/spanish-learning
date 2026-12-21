@@ -1,0 +1,90 @@
+{
+  "id": "c2-u01-l3",
+  "title": "Orden y ritmo de la frase",
+  "goals": [
+    "I can move information to the start of a sentence for emphasis, with clitic doubling: Ese libro lo leí ayer",
+    "I can use cleft sentences to focus: Fue Ana quien lo dijo / Lo que necesitamos es tiempo",
+    "I can vary sentence length and order to give a text rhythm"
+  ],
+  "vocab": [
+    { "es": "anteponer", "en": "to place before", "ex": "Conviene anteponer la información conocida." },
+    { "es": "posponer", "en": "to place after, to postpone", "ex": "El sujeto se pospone a menudo en español." },
+    { "es": "el énfasis", "en": "emphasis", "ex": "El orden de las palabras marca el énfasis." },
+    { "es": "el ritmo", "en": "rhythm", "ex": "El texto tiene un ritmo muy ágil." },
+    { "es": "la cadencia", "en": "cadence", "ex": "Sus frases tienen una cadencia musical." },
+    { "es": "la oración subordinada", "en": "subordinate clause", "ex": "Evita encadenar demasiadas oraciones subordinadas." },
+    { "es": "la enumeración", "en": "list, enumeration", "ex": "La enumeración de tres elementos suena equilibrada." },
+    { "es": "recalcar", "en": "to stress", "ex": "Quiero recalcar este punto." },
+    { "es": "farragoso", "en": "convoluted, long-winded", "ex": "El párrafo resulta farragoso." },
+    { "es": "contundente", "en": "forceful, compelling", "ex": "Terminó con una frase breve y contundente." }
+  ],
+  "grammar": {
+    "title": "Word order, focus and rhythm",
+    "explanation": [
+      "Spanish word order is flexible and carries meaning. Known information (the topic) tends to come first and new information at the end, which is why the subject is often placed after the verb: Ayer llegó el nuevo director. When a direct or indirect object is moved to the front, it must be repeated with a clitic pronoun: Ese libro lo leí el verano pasado / A tu hermana no la he visto. Without the pronoun, fronting sounds contrastive or emphatic: ¡Mentiras dice, no verdades!",
+      "Cleft sentences focus one element: ser + element + relative (Fue Ana quien lo propuso / Es en Sevilla donde nació / Fue entonces cuando lo comprendí) or lo que / el que + verb + ser (Lo que necesitamos es tiempo / Lo que me preocupa es su silencio). Make the relative match: quien for people, donde for places, cuando for time, como for manner.",
+      "Rhythm comes from variety. Alternate long sentences with short ones; a short sentence after a long one is contundente. Place the heaviest element at the end (end weight). Lists of three feel complete (claro, breve y preciso). Avoid farragoso paragraphs with chains of que and subordinate clauses: split them, or nominalise part of the information."
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["subject after the verb", "Ayer llegó el nuevo director."],
+        ["fronted object + clitic", "Esa carta la escribí yo."],
+        ["cleft with quien", "Fue Ana quien lo propuso."],
+        ["cleft with cuando / donde", "Fue entonces cuando lo comprendí."],
+        ["lo que… es", "Lo que necesitamos es tiempo."],
+        ["short final sentence", "…tras meses de negociación, el acuerdo fracasó. Nadie cedió."]
+      ]
+    },
+    "examples": [
+      { "es": "Esa decisión la tomó el consejo, no yo.", "en": "That decision was made by the board, not by me." },
+      { "es": "Lo que me sorprende es su falta de interés.", "en": "What surprises me is his lack of interest." },
+      { "es": "Fue en 1992 cuando la ciudad cambió para siempre.", "en": "It was in 1992 that the city changed for ever." },
+      { "es": "A los vecinos nadie les preguntó su opinión.", "en": "Nobody asked the residents for their opinion." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Reescribir un párrafo",
+    "body": [
+      "Una editora recibe este párrafo de un joven autor: «El proyecto, que había sido presentado por el equipo de investigación que dirigía la profesora Molina, que llevaba años estudiando el tema, fue rechazado por el comité, que consideró que no era viable económicamente, lo que provocó que el equipo, que estaba muy ilusionado, tuviera que buscar financiación en el extranjero, donde finalmente la consiguió».",
+      "La frase es gramaticalmente correcta, pero agotadora. Contiene seis oraciones de relativo encadenadas, y cuando el lector llega al final ya ha olvidado el principio. La editora propone esta versión: «La profesora Molina llevaba años estudiando el tema. Su equipo presentó un proyecto ambicioso, pero el comité lo rechazó por considerarlo inviable económicamente. Fue un golpe duro para unos investigadores muy ilusionados. Lo que hicieron entonces fue buscar financiación en el extranjero. Y la consiguieron».",
+      "¿Qué ha cambiado? En primer lugar, la información se reparte en varias frases de longitud diferente. En segundo lugar, cada frase empieza por algo que el lector ya conoce y termina con información nueva: el proyecto se presenta y, a continuación, lo rechaza el comité, con el pronombre lo recuperando lo ya dicho. En tercer lugar, dos estructuras enfáticas destacan los momentos clave: «Fue un golpe duro» y «Lo que hicieron entonces fue…».",
+      "Por último, el párrafo termina con una frase de solo tres palabras. Tras la tensión de las frases anteriores, ese final breve funciona como un pequeño triunfo. Es lo que los escritores llaman ritmo: no depende solo de lo que se dice, sino del orden en que se dice y del espacio que se le da a cada idea.",
+      "El autor aceptó los cambios. Lo que más le sorprendió, confesó después, fue que el texto no había perdido ninguna información."
+    ],
+    "en": [
+      "An editor receives this paragraph from a young author: \"The project, which had been presented by the research team led by Professor Molina, who had been studying the subject for years, was rejected by the committee, which considered that it was not economically viable, which meant that the team, which had been very excited, had to look for funding abroad, where they finally got it.\"",
+      "The sentence is grammatically correct, but exhausting. It contains six chained relative clauses, and by the time the reader reaches the end they have forgotten the beginning. The editor proposes this version: \"Professor Molina had been studying the subject for years. Her team presented an ambitious project, but the committee rejected it as economically unviable. It was a hard blow for a group of very enthusiastic researchers. What they did then was look for funding abroad. And they got it.\"",
+      "What has changed? Firstly, the information is spread over several sentences of different lengths. Secondly, each sentence begins with something the reader already knows and ends with new information: the project is presented and then the committee rejects it, with the pronoun \"it\" picking up what has already been said. Thirdly, two emphatic structures highlight the key moments: \"It was a hard blow\" and \"What they did then was…\".",
+      "Finally, the paragraph ends with a sentence of just three words in Spanish. After the tension of the previous sentences, that short ending works like a small triumph. This is what writers call rhythm: it depends not only on what is said, but on the order in which it is said and the space given to each idea.",
+      "The author accepted the changes. What surprised him most, he admitted later, was that the text hadn't lost any information."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What was the main problem with the original paragraph?", "options": ["too many chained relative clauses", "grammar mistakes", "missing information"], "answer": 0 },
+    { "type": "choice", "q": "Which sentence correctly fronts the object?", "options": ["Esa carta la escribí yo.", "Esa carta escribí la yo.", "Esa carta le escribí yo."], "answer": 0 },
+    { "type": "gap", "q": "Fue Ana ___ lo propuso.", "answer": "quien" },
+    { "type": "gap", "q": "Fue en 1992 ___ la ciudad cambió para siempre.", "answer": "cuando" },
+    { "type": "match", "pairs": [["Fue en Sevilla…", "donde"], ["Fue mi madre…", "quien"], ["Fue entonces…", "cuando"], ["Fue así…", "como"]] },
+    { "type": "order", "answer": "Lo que necesitamos es tiempo.", "en": "What we need is time." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Rewrite this long sentence as a well-paced paragraph (90–130 words): «La empresa, que había crecido mucho en los últimos años gracias a un producto que se vendía en todo el mundo, decidió trasladar su sede a Madrid, lo que no gustó a los empleados, que vivían en Bilbao y que no querían mudarse, por lo que muchos dimitieron, lo que obligó a la empresa a contratar a personal nuevo.»",
+    "checklist": [
+      "I split the information into sentences of different lengths",
+      "I used at least one cleft sentence (fue… quien / lo que… es)",
+      "I fronted an object with a clitic pronoun at least once",
+      "I ended with a short, forceful sentence"
+    ],
+    "model": "La empresa había crecido mucho en los últimos años. Su producto estrella se vendía en todo el mundo, y la dirección decidió que había llegado el momento de trasladar la sede a Madrid. A los empleados, sin embargo, nadie les consultó. La mayoría vivía en Bilbao, tenía allí a su familia y no quería mudarse. Lo que ocurrió después era previsible: decenas de trabajadores presentaron su dimisión. Fue entonces cuando la empresa comprendió el error. Tuvo que contratar y formar a una plantilla casi nueva en pocos meses. El traslado salió caro."
+  },
+  "quiz": [
+    { "type": "choice", "q": "A tu hermana no ___ he visto.", "options": ["la", "le", "lo que"], "answer": 0 },
+    { "type": "gap", "q": "Lo que me sorprende ___ su falta de interés.", "answer": "es" },
+    { "type": "choice", "q": "Why does Spanish often put the subject after the verb (Ayer llegó el director)?", "options": ["new information tends to go at the end", "it is a grammar rule with no exceptions", "it is more informal"], "answer": 0 },
+    { "type": "gap", "q": "El párrafo resulta ___. (convoluted)", "answer": "farragoso" },
+    { "type": "order", "answer": "Quiero recalcar este punto.", "en": "I want to stress this point." }
+  ]
+}

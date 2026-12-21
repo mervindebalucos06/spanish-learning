@@ -1,0 +1,87 @@
+{
+  "id": "c2-u01-l1",
+  "title": "Precisión léxica",
+  "goals": [
+    "I can replace all-purpose words (hacer, poner, tener, decir, cosa, haber) with precise ones",
+    "I can use formal verbs such as formular, desempeñar, suscitar, conllevar and subsanar",
+    "I can choose collocations that sound natural in formal Spanish"
+  ],
+  "vocab": [
+    { "es": "formular", "en": "to put forward, to formulate", "ex": "La periodista formuló una pregunta incómoda." },
+    { "es": "desempeñar", "en": "to perform, to play (a role)", "ex": "Desempeña un papel clave en la empresa." },
+    { "es": "suscitar", "en": "to provoke, to arouse", "ex": "La propuesta suscitó una gran polémica." },
+    { "es": "conllevar", "en": "to entail", "ex": "El cambio conlleva ciertos riesgos." },
+    { "es": "acarrear", "en": "to bring about (something negative)", "ex": "Esa decisión acarreó graves consecuencias." },
+    { "es": "subsanar", "en": "to rectify", "ex": "Hay que subsanar los errores del informe." },
+    { "es": "plantear", "en": "to raise (a question or problem)", "ex": "El estudio plantea varias dudas." },
+    { "es": "el ámbito", "en": "field, sphere", "ex": "Es un experto en el ámbito de la salud." },
+    { "es": "la índole", "en": "nature, kind", "ex": "Son problemas de índole económica." },
+    { "es": "ostentar", "en": "to hold (a title or post)", "ex": "Ostenta el cargo de directora desde 2020." }
+  ],
+  "grammar": {
+    "title": "From all-purpose words to precise ones",
+    "explanation": [
+      "Verbos comodín (hacer, poner, tener, decir, dar, haber) are correct but vague. At C2, replace them with the verb that collocates naturally: hacer una pregunta → formular una pregunta; hacer un trabajo → realizar or llevar a cabo; poner un ejemplo → aducir or ilustrar con un ejemplo; tener un cargo → ostentar or ocupar; tener consecuencias → acarrear or conllevar; decir una opinión → expresar or manifestar.",
+      "The noun cosa should almost disappear from formal writing. Choose aspecto, asunto, cuestión, elemento, factor, hecho or medida according to the meaning: Hay varias cosas que mejorar → Hay varios aspectos que mejorar. Likewise, hay can often become existir, darse, registrarse or producirse: Hubo muchos accidentes → Se registraron numerosos accidentes.",
+      "Precision also means distinguishing near-synonyms: acarrear and conllevar both mean to entail, but acarrear usually carries negative consequences; suscitar is used for reactions (polémica, interés, dudas); plantear for problems or questions; subsanar for errors or defects. Learn words with their partners: desempeñar una función, suscitar interés, subsanar una deficiencia."
+    ],
+    "table": {
+      "head": ["vague", "precise"],
+      "rows": [
+        ["hacer una pregunta", "formular una pregunta"],
+        ["tener un papel importante", "desempeñar un papel importante"],
+        ["dar problemas", "plantear or acarrear problemas"],
+        ["arreglar un error", "subsanar un error"],
+        ["hay muchas cosas que…", "existen numerosos aspectos que…"],
+        ["decir que no está de acuerdo", "manifestar su desacuerdo"]
+      ]
+    },
+    "examples": [
+      { "es": "La medida suscitó el rechazo de los sindicatos.", "en": "The measure provoked opposition from the unions." },
+      { "es": "Varios diputados formularon preguntas sobre el presupuesto.", "en": "Several MPs put questions about the budget." },
+      { "es": "La falta de agua acarrea problemas de índole sanitaria.", "en": "The lack of water brings about health problems." },
+      { "es": "Se registraron numerosos incidentes durante la jornada.", "en": "Numerous incidents were recorded during the day." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Dos versiones del mismo informe",
+    "body": [
+      "Una consultora pidió a dos empleados que resumieran la misma reunión para la dirección. El primero escribió lo siguiente: «En la reunión se dijeron muchas cosas. El director hizo varias preguntas sobre el proyecto, porque hay cosas que no están claras. Tener un retraso de tres meses puede dar muchos problemas. Marta, que tiene el puesto de jefa de equipo, dijo que hay que arreglar los errores del presupuesto. La cosa del personal también dio mucha polémica».",
+      "La segunda versión decía así: «Durante la reunión se abordaron diversas cuestiones. El director formuló varias preguntas acerca del proyecto, dado que ciertos aspectos del calendario no están definidos. Un retraso de tres meses podría acarrear consecuencias de índole económica y contractual. Marta Gil, que ostenta el cargo de jefa de equipo, manifestó la necesidad de subsanar los errores detectados en el presupuesto. Por último, la reorganización del personal suscitó un intenso debate».",
+      "Ambos textos transmiten exactamente la misma información y ninguno contiene errores gramaticales. Sin embargo, la dirección eligió el segundo sin dudarlo. ¿Por qué? En primer lugar, porque cada verbo expresa una acción concreta: no es lo mismo decir que manifestar, ni hacer que formular. En segundo lugar, porque desaparecen las palabras vacías, como cosa, que obligan al lector a adivinar de qué se habla. Y, finalmente, porque las combinaciones elegidas, como subsanar errores o suscitar un debate, son las que un lector culto espera encontrar.",
+      "La precisión léxica no consiste en utilizar palabras raras, sino en encontrar la palabra exacta. Un texto preciso es, paradójicamente, más fácil de leer, porque el lector no tiene que hacer ningún esfuerzo para entenderlo. O, dicho con más precisión, no tiene que realizar ningún esfuerzo."
+    ],
+    "en": [
+      "A consultancy asked two employees to summarise the same meeting for management. The first wrote the following: \"A lot of things were said in the meeting. The director asked several questions about the project, because there are things that aren't clear. Having a three-month delay can cause a lot of problems. Marta, who has the post of team leader, said that the budget errors have to be fixed. The staff thing also caused a lot of controversy.\"",
+      "The second version read: \"Various issues were addressed during the meeting. The director put several questions about the project, given that certain aspects of the timetable have not been defined. A three-month delay could bring about economic and contractual consequences. Marta Gil, who holds the post of team leader, stated the need to rectify the errors found in the budget. Finally, the reorganisation of staff gave rise to an intense debate.\"",
+      "Both texts convey exactly the same information and neither contains grammatical errors. However, management chose the second without hesitation. Why? Firstly, because each verb expresses a specific action: saying is not the same as stating, nor is doing the same as formulating. Secondly, because empty words such as \"thing\", which force the reader to guess what is being talked about, disappear. And finally, because the combinations chosen, such as rectifying errors or giving rise to a debate, are the ones an educated reader expects to find.",
+      "Lexical precision is not about using rare words but about finding the exact word. A precise text is, paradoxically, easier to read, because the reader doesn't have to make any effort to understand it. Or, to put it more precisely, they don't have to expend any effort."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why did management choose the second version?", "options": ["its words are more precise", "it contained more information", "the first had grammar mistakes"], "answer": 0 },
+    { "type": "choice", "q": "Which verb best completes «___ una pregunta» in formal writing?", "options": ["formular", "hacer", "dar"], "answer": 0 },
+    { "type": "gap", "q": "Hay que ___ los errores del presupuesto. (to rectify)", "answer": "subsanar" },
+    { "type": "gap", "q": "La reorganización ___ un intenso debate. (suscitar, preterite)", "answer": "suscitó" },
+    { "type": "match", "pairs": [["desempeñar", "una función"], ["suscitar", "interés"], ["subsanar", "una deficiencia"], ["ostentar", "un cargo"]] },
+    { "type": "order", "answer": "El cambio conlleva ciertos riesgos.", "en": "The change entails certain risks." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Rewrite this paragraph in precise, formal Spanish (about 100–130 words): «En el ayuntamiento dijeron que van a hacer un parque nuevo. Hay mucha gente que dice que es una buena cosa, pero otros dicen que va a dar problemas de tráfico. El alcalde tiene el puesto desde hace dos años y dijo que van a arreglar las cosas que no funcionan del proyecto.»",
+    "checklist": [
+      "I replaced every hacer, decir, tener, dar and cosa",
+      "I used at least four verbs from this lesson",
+      "I used natural collocations (suscitar críticas, subsanar deficiencias…)"
+    ],
+    "model": "El ayuntamiento ha anunciado la construcción de un nuevo parque en el barrio. Numerosos vecinos consideran que se trata de una iniciativa positiva, ya que el distrito carece de zonas verdes. No obstante, la propuesta también ha suscitado críticas: algunos residentes temen que las obras acarreen problemas de tráfico durante varios meses. El alcalde, que ostenta el cargo desde hace dos años, manifestó ayer su compromiso de subsanar las deficiencias detectadas en el proyecto antes de que comiencen las obras. Asimismo, señaló que se celebrarán reuniones informativas para que los vecinos puedan formular sus preguntas y plantear posibles mejoras."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which word best replaces «cosa» in «La cosa del personal fue polémica»?", "options": ["la cuestión", "la índole", "el ámbito"], "answer": 0 },
+    { "type": "gap", "q": "Esa decisión ___ graves consecuencias. (acarrear, preterite)", "answer": "acarreó" },
+    { "type": "choice", "q": "«Desempeña un papel clave» means…", "options": ["she plays a key role", "she unpacks a key paper", "she holds a key"], "answer": 0 },
+    { "type": "gap", "q": "Son problemas de ___ económica.", "answer": "índole" },
+    { "type": "order", "answer": "El estudio plantea varias dudas.", "en": "The study raises several doubts." }
+  ]
+}

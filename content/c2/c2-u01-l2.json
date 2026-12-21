@@ -1,0 +1,88 @@
+{
+  "id": "c2-u01-l2",
+  "title": "Nominalización",
+  "goals": [
+    "I can turn verbs and clauses into noun phrases: cuando se aprobó la ley → tras la aprobación de la ley",
+    "I can use nominalisation to make formal texts more concise",
+    "I can recognise when too much nominalisation makes a text heavy"
+  ],
+  "vocab": [
+    { "es": "la aprobación", "en": "approval, passing", "ex": "Tras la aprobación de la ley, bajaron los precios." },
+    { "es": "la puesta en marcha", "en": "launch, implementation", "ex": "La puesta en marcha del servicio se retrasó." },
+    { "es": "el descenso", "en": "fall, drop", "ex": "Se ha producido un descenso del paro." },
+    { "es": "la toma de decisiones", "en": "decision-making", "ex": "La toma de decisiones debe ser transparente." },
+    { "es": "la implantación", "en": "introduction, rollout", "ex": "La implantación del teletrabajo fue rápida." },
+    { "es": "la supresión", "en": "abolition, removal", "ex": "Los vecinos piden la supresión del peaje." },
+    { "es": "el auge", "en": "boom, rise", "ex": "El auge del comercio electrónico ha cambiado las ciudades." },
+    { "es": "la merma", "en": "reduction, loss", "ex": "La sequía provocó una merma de las cosechas." },
+    { "es": "la entrada en vigor", "en": "coming into force", "ex": "La entrada en vigor de la norma será en enero." },
+    { "es": "el incumplimiento", "en": "breach, failure to comply", "ex": "El incumplimiento del contrato conlleva una multa." }
+  ],
+  "grammar": {
+    "title": "Nominalisation",
+    "explanation": [
+      "Nominalisation turns a verb (or adjective) into a noun so that a whole clause becomes a noun phrase: cuando se aprobó la ley → tras la aprobación de la ley; porque los precios subieron → debido a la subida de los precios; si no se cumple el contrato → en caso de incumplimiento del contrato. It is typical of journalism, academic and administrative Spanish.",
+      "Common endings: -ción / -sión (aprobar → aprobación, suprimir → supresión), -miento (cumplir → cumplimiento), -o / -a (descender → descenso, subir → subida), -dad / -ez (escaso → escasez, eficaz → eficacia). The subject or object of the original verb usually follows with de: el gobierno decidió → la decisión del gobierno; reducir los costes → la reducción de los costes. Prepositions such as tras, ante, pese a, con vistas a and debido a introduce the noun phrase.",
+      "Use it with care. Nominalisation makes a text concise and impersonal, but too many nouns in a row (la mejora de la gestión de la recogida de residuos) make it heavy and abstract. At C2, combine both: nominalise the background information and keep a clear, active verb for the main idea."
+    ],
+    "table": {
+      "head": ["clause", "nominalised"],
+      "rows": [
+        ["cuando se aprobó la ley", "tras la aprobación de la ley"],
+        ["porque subieron los precios", "debido a la subida de los precios"],
+        ["aunque el paro ha bajado", "pese al descenso del paro"],
+        ["si no se cumple el contrato", "en caso de incumplimiento del contrato"],
+        ["para que el servicio empiece en marzo", "con vistas a la puesta en marcha del servicio en marzo"]
+      ]
+    },
+    "examples": [
+      { "es": "Tras la entrada en vigor de la ley, el número de accidentes se redujo.", "en": "After the law came into force, the number of accidents fell." },
+      { "es": "Pese al descenso del paro, los salarios siguen estancados.", "en": "Despite the fall in unemployment, wages remain stagnant." },
+      { "es": "Los vecinos exigen la supresión del peaje.", "en": "Residents are demanding that the toll be abolished." },
+      { "es": "El auge del turismo ha encarecido la vivienda.", "en": "The tourism boom has made housing more expensive." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "La noticia, en dos estilos",
+    "body": [
+      "Compare estas dos maneras de contar la misma noticia. La primera es la que usaríamos al hablar: «Cuando el ayuntamiento aprobó que se suprimiera el tráfico en el centro, los comerciantes protestaron porque temían que bajaran las ventas. Pero desde que se puso en marcha la medida, las ventas han subido un 8 %, aunque el número de visitantes ha bajado un poco».",
+      "La segunda es la que encontraríamos en un periódico: «La aprobación municipal de la supresión del tráfico en el centro desató, en su momento, las protestas de los comerciantes, ante el temor a un descenso de las ventas. Sin embargo, desde la puesta en marcha de la medida, la facturación ha experimentado un incremento del 8 %, pese a una ligera merma en el número de visitantes».",
+      "La segunda versión es más breve en ideas y más densa en información. Los verbos conjugados se han convertido en sustantivos: aprobó pasa a ser la aprobación; se suprimiera, la supresión; se puso en marcha, la puesta en marcha. Al mismo tiempo, las conjunciones (cuando, porque, aunque) dejan paso a preposiciones y locuciones: ante el temor a, desde, pese a. El resultado es un texto impersonal, objetivo y económico, que es justo lo que se espera de la prensa.",
+      "Ahora bien, la nominalización tiene un precio. Si se abusa de ella, el texto se vuelve abstracto y difícil de seguir, como en esta frase real de un documento oficial: «La mejora de la eficacia de la gestión de la recogida selectiva de residuos requiere la implantación de medidas de concienciación». Cinco sustantivos encadenados con de antes de llegar al verbo. Mucho más claro sería: «Para recoger mejor los residuos, hay que concienciar a los ciudadanos».",
+      "El buen redactor, por tanto, no elige un estilo para siempre, sino que alterna ambos según el lector y el propósito del texto."
+    ],
+    "en": [
+      "Compare these two ways of reporting the same news. The first is the one we would use when speaking: \"When the council approved banning traffic in the centre, shopkeepers protested because they were afraid sales would fall. But since the measure was introduced, sales have gone up by 8%, although the number of visitors has fallen slightly.\"",
+      "The second is the one we would find in a newspaper: \"The council's approval of the ban on traffic in the centre sparked protests from shopkeepers at the time, amid fears of a fall in sales. However, since the measure was introduced, turnover has seen an increase of 8%, despite a slight drop in the number of visitors.\"",
+      "The second version is shorter in ideas and denser in information. The conjugated verbs have become nouns: \"approved\" becomes \"the approval\"; \"banning\", \"the ban\"; \"was introduced\", \"the introduction\". At the same time, conjunctions (when, because, although) give way to prepositions and set phrases: amid fears of, since, despite. The result is an impersonal, objective and economical text, which is exactly what is expected of the press.",
+      "That said, nominalisation comes at a price. If it is overused, the text becomes abstract and hard to follow, as in this real sentence from an official document: \"The improvement of the effectiveness of the management of the selective collection of waste requires the introduction of awareness measures.\" Five nouns chained together with \"of\" before you reach the verb. Much clearer would be: \"To collect waste better, we need to raise people's awareness.\"",
+      "A good writer, therefore, doesn't choose one style for ever, but alternates between both depending on the reader and the purpose of the text."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is the risk of too much nominalisation, according to the text?", "options": ["the text becomes abstract and hard to follow", "the text becomes too informal", "the text has grammar mistakes"], "answer": 0 },
+    { "type": "choice", "q": "Which is the nominalised version of «porque subieron los precios»?", "options": ["debido a la subida de los precios", "porque la subida de los precios", "subiendo los precios"], "answer": 0 },
+    { "type": "gap", "q": "Tras la ___ de la ley, bajaron los precios. (aprobar)", "answer": "aprobación" },
+    { "type": "gap", "q": "Pese al ___ del paro, los salarios siguen estancados. (descender)", "answer": "descenso" },
+    { "type": "match", "pairs": [["suprimir", "la supresión"], ["cumplir", "el cumplimiento"], ["implantar", "la implantación"], ["mermar", "la merma"]] },
+    { "type": "order", "answer": "La toma de decisiones debe ser transparente.", "en": "Decision-making must be transparent." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Turn this spoken account into a short news item (100–140 words) using nominalisation: «Cuando el gobierno decidió que iba a subir el precio del tabaco, muchos fumadores dijeron que iban a dejarlo. Desde que la medida empezó a aplicarse, se vende un 12 % menos de tabaco, aunque ha aumentado el contrabando. Los médicos quieren que se prohíba fumar en las terrazas.»",
+    "checklist": [
+      "I nominalised at least four verbs",
+      "I used prepositions such as tras, desde, pese a or ante",
+      "I kept at least one clear active verb for the main idea"
+    ],
+    "model": "La decisión del Gobierno de subir el precio del tabaco ha tenido efectos inmediatos. Tras el anuncio de la medida, numerosos fumadores manifestaron su intención de abandonar el hábito, y los datos parecen darles la razón: desde la entrada en vigor del nuevo precio, la venta de tabaco ha registrado un descenso del 12 %. Pese a este resultado positivo, las autoridades alertan del aumento del contrabando en las zonas fronterizas. Por su parte, las asociaciones médicas reclaman un paso más: la prohibición de fumar en las terrazas de bares y restaurantes, con vistas a la protección de los no fumadores."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«En caso de incumplimiento del contrato» is a nominalised form of…", "options": ["si no se cumple el contrato", "cuando se firma el contrato", "aunque se cumpla el contrato"], "answer": 0 },
+    { "type": "gap", "q": "La ___ en vigor de la norma será en enero.", "answer": "entrada" },
+    { "type": "choice", "q": "El ___ del comercio electrónico ha cambiado las ciudades.", "options": ["auge", "augurio", "agudo"], "answer": 0 },
+    { "type": "gap", "q": "Los vecinos piden la ___ del peaje. (suprimir)", "answer": "supresión" },
+    { "type": "order", "answer": "La puesta en marcha del servicio se retrasó.", "en": "The launch of the service was delayed." }
+  ]
+}

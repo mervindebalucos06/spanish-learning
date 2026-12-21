@@ -53,7 +53,8 @@ group('roadmap', () => {
     eq(topicStatus(cur, progressWith(['a1-u07-l1']), topic), 'started');
     eq(topicStatus(cur, progressWith(['a1-u07-l1', 'a1-u07-l2']), topic), 'done');
     eq(topicLesson(cur, progressWith(['a1-u07-l1']), topic).lesson.id, 'a1-u07-l2', 'links to the lesson still to do');
-    eq(topicStatus(cur, progressWith([]), { t: 'c', l: ['c2-u01-l1'] }), 'soon', 'outline levels are coming soon');
+    eq(topicStatus(cur, progressWith([]), { t: 'c', l: ['c2-u10-l1'] }), 'soon', 'units not written yet are coming soon');
+    eq(topicStatus(cur, progressWith([]), { t: 'c', l: ['c2-u01-l1'] }), 'todo', 'written units of a partial level can be studied');
     eq(topicStatus(cur, progressWith([]), { t: 'c', l: ['c1-u10-l1'] }), 'todo', 'C1 lessons can be studied');
   });
 
@@ -64,7 +65,7 @@ group('roadmap', () => {
     eq(levelProgress(cur, progressWith([]), a1).done, 0);
     const full = levelProgress(cur, progressWith(all), a1);
     eq(full.done, full.total);
-    eq(levelProgress(cur, progressWith([]), ROADMAP[5]).total, 0, 'C2 has nothing to study yet');
+    ok(levelProgress(cur, progressWith([]), ROADMAP[5]).total > 0, 'C2 topics with written lessons count');
   });
 
   test('opens at the level you are working on', async () => {

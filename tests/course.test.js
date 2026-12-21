@@ -7,7 +7,7 @@ import { tenseLocks } from '../js/features/verbs.js';
 
 const words = t => (t.match(/[\p{L}]+/gu) || []).length;
 const textOf = t => (t.lines ? t.lines.map(l => l.es).join(' ') : [].concat(t.body).join(' '));
-const TEXT_WORDS = { A1: [35, 130], A2: [70, 200], B1: [110, 280], B2: [140, 330], C1: [170, 380] };
+const TEXT_WORDS = { A1: [35, 130], A2: [70, 200], B1: [110, 280], B2: [140, 330], C1: [170, 380], C2: [200, 420] };
 
 // Shape and answer checks for one gradeable question. Returns a list of problems.
 function itemProblems(q) {
@@ -58,13 +58,15 @@ group('course: curriculum index', () => {
     eq(ids.size, 180);
   });
 
-  test('A1 to C1 are written; C2 is an outline', async () => {
+  test('A1 to C1 are written; C2 is being written unit by unit', async () => {
     const cur = await loadCurriculum();
-    eq(cur.levels.map(l => l.status), ['full', 'full', 'full', 'full', 'full', 'outline']);
+    eq(cur.levels.map(l => l.status), ['full', 'full', 'full', 'full', 'full', 'partial']);
+    const c2 = C.levelOf(cur, 'C2');
+    ok(c2.units[0].ready, 'C2 unit 1 is ready');
+    ok(!C.canTakeLevelTest(cur, { ...C.emptyProgress(), reviews: Object.fromEntries(c2.units.map(u => [u.id, { best: 100 }])) }, 'C2'), 'no C2 level test until the level is full');
     const c1 = C.levelOf(cur, 'C1');
     ok(C.canTakeLevelTest(cur, { ...C.emptyProgress(), reviews: Object.fromEntries(c1.units.map(u => [u.id, { best: 100 }])) }, 'C1'), 'C1 level test opens once every review is passed');
     eq(C.unitReady(c1, c1.units[9]), true);
-    eq(C.unitReady(C.levelOf(cur, 'C2'), C.levelOf(cur, 'C2').units[0]), false);
   });
 
   test('a partial level (written unit by unit) opens only its ready units', () => {
@@ -158,7 +160,7 @@ group('course: progress and unlocking', () => {
     ok(!C.canTakeLevelTest(cur, p, 'A1'));
     p = C.recordReview(p, 'a1-u10', 70, D);
     ok(C.canTakeLevelTest(cur, p, 'A1'));
-    ok(!C.canTakeLevelTest(cur, C.unlockUpTo(p, 'C2'), 'C2'), 'outline levels have no test');
+    ok(!C.canTakeLevelTest(cur, C.unlockUpTo(p, 'C2'), 'C2'), 'levels still being written have no test');
   });
   test('next lesson skips finished lessons and locked or unwritten levels', async () => {
     const cur = await loadCurriculum();

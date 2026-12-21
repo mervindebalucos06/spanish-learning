@@ -248,11 +248,11 @@
       ]
     },
     {
-      "id": "C2", "name": "Maestría", "status": "outline",
+      "id": "C2", "name": "Maestría", "status": "partial",
       "summary": "Master style, nuance and the varieties of Spanish, from literary to colloquial.",
       "grammar": "style and nuance, regional varieties, literary and colloquial Spanish, precise expression",
       "units": [
-        { "id": "c2-u01", "title": "Estilo", "summary": "Style.", "lessons": [
+        { "id": "c2-u01", "ready": true, "title": "Estilo", "summary": "Style.", "lessons": [
           { "id": "c2-u01-l1", "title": "Precisión léxica", "en": "Lexical precision" },
           { "id": "c2-u01-l2", "title": "Nominalización", "en": "Nominalisation" },
           { "id": "c2-u01-l3", "title": "Orden y ritmo de la frase", "en": "Word order and rhythm" } ] },
