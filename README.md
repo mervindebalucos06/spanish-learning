@@ -88,7 +88,7 @@ Everything you do is saved in your browser's `localStorage`.
 - **Translation practice** (Translate → Practice, `#/translate/practice`, also a tile in the menu): sets of 10 sentences from
   the course lessons (1,790 pairs from grammar examples, word-order exercises and vocabulary examples, collected into
   `data/course-sentences.js` by `npm run prepare-site`). English → Spanish or Spanish → English, typed or with word tiles
-  (plus a few extra words). Sentences come from "Lessons I've finished" or a whole unlocked level (A1 only after the trial).
+  (plus a few extra words). Sentences come from "Lessons I've finished" or a whole unlocked level (A1 and A2 only after the trial).
   Typed answers are checked word by word (`js/lib/translation-practice.js`): accents and English contractions are forgiven,
   a near miss shows the model answer with the differing words highlighted, and "I was right" accepts another good
   translation. Wrong English → Spanish answers go to My mistakes as word-order questions. Each set counts as a quiz for points.

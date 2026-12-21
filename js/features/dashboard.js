@@ -122,7 +122,7 @@ function welcomeHero() {
     h('div', { class: 'welcome-actions' },
       start,
       h('a', { class: 'btn', href: '#/dele/placement' }, 'Know some Spanish? Find your level')),
-    h('p', { class: 'small muted welcome-note' }, 'No sign-up needed. Everything is open for 7 days, and the beginner (A1) course stays free.'));
+    h('p', { class: 'small muted welcome-note' }, 'No sign-up needed. Everything is open for 7 days, and the beginner course (A1 and A2) stays free.'));
 }
 
 const WELCOME_POINTS = [

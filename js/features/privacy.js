@@ -22,7 +22,7 @@ export function mount(root) {
     h('div', { class: 'card privacy-summary' },
       h('h2', {}, 'In short'),
       list([
-        'You can try the whole site free for 7 days, with or without an account. After that, the daily essentials stay free forever (progress and streaks, the daily challenge, A1 lessons, Word of the Day, videos, some flashcards, stories and verb practice); the rest costs a small payment by GCash or PayPal, and paying needs an account.',
+        'You can try the whole site free for 7 days, with or without an account. After that, the daily essentials stay free forever (progress and streaks, the daily challenge, A1 and A2 lessons, Word of the Day, videos, some flashcards, stories and verb practice); the rest costs a small payment by GCash or PayPal, and paying needs an account.',
         'If you sign in, we keep your name, email, profile photo and practice progress so you can use them on any device.',
         'No ads and no tracking cookies. We count page visits anonymously, without cookies. We never sell your information.',
         'You can delete your saved progress yourself, or ask us to delete your account.',

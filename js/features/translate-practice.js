@@ -10,7 +10,7 @@ import { normalizeProgress, isUnlocked, allLessons } from '../lib/course.js';
 import { fromCourse } from '../lib/mistakes.js';
 import { loadCurriculum } from '../lib/content.js';
 import { isLimited } from '../access.js';
-import { FREE_LEVEL } from '../lib/access.js';
+import { FREE_LEVELS, isFreeLevel } from '../lib/access.js';
 
 const DIRS = [['en', 'English → Spanish'], ['es', 'Spanish → English']];
 const STYLES = [['type', 'Type it'], ['tiles', 'Word tiles']];
@@ -53,11 +53,11 @@ function setup(ctx) {
   let style = settings.tpStyle === 'tiles' ? 'tiles' : 'type';
 
   const learnedCount = T.sentencesFor(all, progress, 'learned').length;
-  const levelOpen = l => !(limited && l !== FREE_LEVEL) && isUnlocked(progress, l);
+  const levelOpen = l => !(limited && !isFreeLevel(l)) && isUnlocked(progress, l);
   const levels = T.sentenceLevels(all);
   let scope = settings.tpScope;
   const scopeOk = s => (s === 'learned' ? learnedCount >= 1 && !limited : levels.includes(s) && levelOpen(s));
-  if (!scopeOk(scope)) scope = limited ? FREE_LEVEL : T.defaultScope(all, progress);
+  if (!scopeOk(scope)) scope = limited ? [...FREE_LEVELS].reverse().find(scopeOk) || 'A1' : T.defaultScope(all, progress);
   if (!scopeOk(scope)) scope = 'A1';
 
   const select = h('select', { class: 'dele-select', id: 'tp-scope', 'aria-label': 'Sentences from' },
@@ -87,7 +87,7 @@ function setup(ctx) {
       !learnedCount && h('p', { class: 'small muted', style: 'margin:0' },
         'Tip: once you finish lessons in the ', h('a', { href: '#/course' }, 'Course'), ', you can practise just the sentences from those lessons.'),
       limited && h('p', { class: 'small muted', style: 'margin:0' },
-        `On the free plan, practice uses ${FREE_LEVEL} sentences. `, h('a', { href: '#/pay' }, 'Unlock every level'), '.'),
+        `On the free plan, practice uses ${FREE_LEVELS.join(' and ')} sentences. `, h('a', { href: '#/pay' }, 'Unlock every level'), '.'),
       h('div', { class: 'row' }, start)));
 }
 

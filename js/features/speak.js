@@ -14,7 +14,7 @@ import * as T from '../lib/translation-practice.js';
 import { normalizeProgress, isUnlocked } from '../lib/course.js';
 import { SET_COUNT, topSet, setLabel } from '../../data/top-verbs.js';
 import { isLimited } from '../access.js';
-import { FREE_LEVEL } from '../lib/access.js';
+import { FREE_LEVELS, isFreeLevel } from '../lib/access.js';
 
 export const SET_SIZE = 10;
 export const MAX_CHARS = 90; // long sentences are hard to say or hold in your head: keep them short
@@ -67,7 +67,7 @@ export function mount(root, params) {
 function setup(body, view, wanted, course) {
   const progress = normalizeProgress(store.getCourse());
   const limited = isLimited();
-  const levelOpen = l => !(limited && l !== FREE_LEVEL) && isUnlocked(progress, l);
+  const levelOpen = l => !(limited && !isFreeLevel(l)) && isUnlocked(progress, l);
   const hasLearned = T.sentencesFor(course, progress, 'learned').length > 0;
   const scopes = [ // [id, label, open, why closed]
     ...TOP_SCOPES,
@@ -98,7 +98,7 @@ function setup(body, view, wanted, course) {
 
   body.replaceChildren(h('div', { class: 'card stack' },
     h('div', { class: 'option-row' }, h('span', { class: 'option-label' }, 'Sentences'), select),
-    limited && h('p', { class: 'small muted', style: 'margin:0' }, `On the free plan: the top verbs and ${FREE_LEVEL}. `, h('a', { href: '#/pay' }, 'Unlock every level'), '.'),
+    limited && h('p', { class: 'small muted', style: 'margin:0' }, `On the free plan: the top verbs, ${FREE_LEVELS.join(' and ')}. `, h('a', { href: '#/pay' }, 'Unlock every level'), '.'),
     view === 'pronounce'
       ? h('ol', { class: 'small muted', style: 'margin:0;padding-left:1.2rem' },
         h('li', {}, 'Press ▶ to hear the sentence (🐢 plays it slowly).'),

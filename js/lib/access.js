@@ -3,12 +3,13 @@
 const DAY = 86_400_000;
 
 // Pages that stay open when the trial or payment has run out: the daily habit is free,
-// going deeper is paid. The A1 part of the course (and the course overview) and the DELE
+// going deeper is paid. The A1 and A2 parts of the course (and the course overview) and the DELE
 // placement quiz stay free too: see isFreePage. Some free pages have a daily limit: FREE_LIMITS.
 export const FREE_ROUTES = ['pay', 'account', 'privacy', 'feedback', 'settings', 'admin', 'word',
   '', 'videos', 'roadmap', 'translate', 'flashcards', 'stories', 'verbs', 'mistakes',
   'challenge', 'leaderboard', 'invite', 'speak'];
-export const FREE_LEVEL = 'A1';
+export const FREE_LEVELS = ['A1', 'A2'];
+export const isFreeLevel = level => FREE_LEVELS.includes(String(level || '').toUpperCase());
 
 // What free learners (trial ended, not paid) get on the pages with a limit.
 export const FREE_LIMITS = {
@@ -20,7 +21,7 @@ export const FREE_LIMITS = {
 
 export function isFreePage(route, params = []) {
   if (FREE_ROUTES.includes(route)) return true;
-  if (route === 'course') return !params[0] || String(params[0]).toUpperCase() === FREE_LEVEL;
+  if (route === 'course') return !params[0] || isFreeLevel(params[0]);
   if (route === 'dele') return params[0] === 'placement';
   return false;
 }
