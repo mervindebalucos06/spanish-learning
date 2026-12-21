@@ -1,0 +1,91 @@
+{
+  "id": "c2-u07-l1",
+  "title": "Marcadores discursivos",
+  "goals": [
+    "I can distinguish close discourse markers: de hecho / en realidad, es decir / mejor dicho, incluso / es más / encima",
+    "I can use markers to reformulate, reinforce, correct and add arguments precisely",
+    "I can punctuate discourse markers correctly"
+  ],
+  "vocab": [
+    { "es": "de hecho", "en": "in fact (confirms and reinforces)", "ex": "Es muy popular; de hecho, ya no quedan entradas." },
+    { "es": "en realidad", "en": "actually (corrects an impression)", "ex": "Parece fácil, pero en realidad es muy complejo." },
+    { "es": "mejor dicho", "en": "or rather", "ex": "Llegaré a las ocho, mejor dicho, a las ocho y media." },
+    { "es": "es más", "en": "what's more", "ex": "No me molesta; es más, me encanta." },
+    { "es": "encima", "en": "on top of that (negative)", "ex": "Llegó tarde y encima sin disculparse." },
+    { "es": "al menos", "en": "at least", "ex": "Perdimos, pero al menos jugamos bien." },
+    { "es": "en cualquier caso", "en": "in any case", "ex": "En cualquier caso, la decisión es tuya." },
+    { "es": "en efecto", "en": "indeed", "ex": "En efecto, los datos confirman la hipótesis." },
+    { "es": "en el fondo", "en": "deep down, essentially", "ex": "En el fondo, todos queremos lo mismo." },
+    { "es": "por lo demás", "en": "apart from that, otherwise", "ex": "El hotel era caro; por lo demás, todo perfecto." }
+  ],
+  "grammar": {
+    "title": "Choosing the right discourse marker",
+    "explanation": [
+      "Reinforcing and correcting: de hecho confirms and strengthens what was just said with evidence (Es popular; de hecho, se ha agotado). En realidad corrects a false impression (Parece fácil, pero en realidad es difícil). En efecto confirms something previously suggested (Sospechaban que había fraude y, en efecto, lo había). En el fondo points to the essential truth beneath appearances.",
+      "Reformulating: es decir and o sea explain the same idea in other words; mejor dicho corrects yourself (tres, mejor dicho, cuatro); en otras palabras simplifies; en cualquier caso, de todos modos and de todas formas close a discussion and keep only what matters. Adding with scale: incluso introduces the strongest element of a series; es más adds a stronger argument as a new sentence; encima adds something negative, often with annoyance; al menos and por lo menos limit or console.",
+      "Punctuation: markers that open a sentence are followed by a comma (De hecho, …); in the middle they go between commas (La medida, en efecto, ha funcionado); after a semicolon or full stop they start a new segment (…caro; por lo demás, todo bien). Incluso and encima can go without commas inside the sentence: Incluso los expertos se equivocaron."
+    ],
+    "table": {
+      "head": ["marker", "function"],
+      "rows": [
+        ["de hecho", "confirms with evidence"],
+        ["en realidad", "corrects an impression"],
+        ["en efecto", "confirms what was expected"],
+        ["mejor dicho", "self-correction"],
+        ["es más", "adds a stronger argument"],
+        ["encima", "adds a negative element"],
+        ["en cualquier caso", "keeps what matters, closes"]
+      ]
+    },
+    "examples": [
+      { "es": "No es un mal candidato; de hecho, es el mejor preparado.", "en": "He isn't a bad candidate; in fact, he's the best qualified." },
+      { "es": "Todos creen que es tímida, pero en realidad es muy extrovertida.", "en": "Everyone thinks she's shy, but actually she's very outgoing." },
+      { "es": "El tren se retrasó dos horas y, encima, no funcionaba la calefacción.", "en": "The train was two hours late and, on top of that, the heating wasn't working." },
+      { "es": "No estoy de acuerdo; es más, creo que es un error grave.", "en": "I don't agree; what's more, I think it's a serious mistake." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Las palabras pequeñas que lo cambian todo",
+    "body": [
+      "Los marcadores discursivos son palabras y expresiones que no añaden contenido nuevo, pero que indican al lector cómo debe interpretar lo que viene a continuación. Son, por así decirlo, las señales de tráfico del texto. Y, como ocurre con las señales, un error puede llevarnos en la dirección equivocada.",
+      "Veamos un ejemplo. Compare estas dos frases: «El restaurante parece caro; de hecho, lo es» y «El restaurante parece caro; en realidad, no lo es». En la primera, de hecho confirma la impresión inicial y la refuerza. En la segunda, en realidad la corrige: la apariencia engaña. Muchos estudiantes, e incluso algunos hablantes nativos, usan ambos marcadores como si fueran sinónimos, lo que puede confundir al lector.",
+      "Algo parecido sucede con los marcadores que añaden información. Incluso, es más y encima sirven para sumar un argumento, pero no son intercambiables. Incluso señala el elemento más sorprendente de una serie: «Vinieron todos, incluso mi abuela». Es más introduce un argumento más fuerte que el anterior: «No me molesta; es más, me alegra». Encima, en cambio, añade algo negativo y suele expresar irritación: «Me cobró de más y, encima, se enfadó».",
+      "Los reformuladores también tienen matices. Es decir aclara una idea con otras palabras; mejor dicho corrige lo que acabamos de afirmar; en cualquier caso, por último, deja de lado lo anterior para quedarse con lo esencial: «Puede que llueva o puede que no; en cualquier caso, llevaremos paraguas».",
+      "Dominar estos matices es una de las características que distinguen un nivel C2. Un texto con los marcadores adecuados se lee con fluidez, casi sin esfuerzo; uno con marcadores mal elegidos obliga al lector a detenerse y preguntarse qué ha querido decir el autor. En el fondo, escribir bien consiste, en gran medida, en no hacer trabajar al lector más de lo necesario."
+    ],
+    "en": [
+      "Discourse markers are words and expressions that add no new content but tell the reader how to interpret what comes next. They are, so to speak, the road signs of a text. And, as with road signs, a mistake can send us in the wrong direction.",
+      "Let's look at an example. Compare these two sentences: \"The restaurant looks expensive; in fact, it is\" and \"The restaurant looks expensive; actually, it isn't\". In the first, de hecho confirms the initial impression and reinforces it. In the second, en realidad corrects it: appearances are deceptive. Many learners, and even some native speakers, use both markers as if they were synonyms, which can confuse the reader.",
+      "Something similar happens with markers that add information. Incluso, es más and encima are all used to add an argument, but they are not interchangeable. Incluso marks the most surprising element in a series: \"Everyone came, even my grandmother.\" Es más introduces a stronger argument than the previous one: \"It doesn't bother me; what's more, it makes me happy.\" Encima, by contrast, adds something negative and usually expresses irritation: \"He overcharged me and, on top of that, he got angry.\"",
+      "Reformulating markers also have nuances. Es decir clarifies an idea in other words; mejor dicho corrects what we've just said; en cualquier caso, finally, sets aside what came before to keep only what is essential: \"It may rain or it may not; in any case, we'll take an umbrella.\"",
+      "Mastering these nuances is one of the features that distinguish C2 level. A text with the right markers reads fluently, almost effortlessly; one with badly chosen markers forces the reader to stop and wonder what the author meant. Deep down, writing well is largely about not making the reader work harder than necessary."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "«El restaurante parece caro; ___, no lo es.»", "options": ["en realidad", "de hecho", "en efecto"], "answer": 0 },
+    { "type": "choice", "q": "Which marker adds something negative, often with irritation?", "options": ["encima", "es más", "incluso"], "answer": 0 },
+    { "type": "gap", "q": "Llegaré a las ocho, mejor ___, a las ocho y media.", "answer": "dicho" },
+    { "type": "gap", "q": "Perdimos, pero al ___ jugamos bien.", "answer": "menos" },
+    { "type": "match", "pairs": [["de hecho", "confirms with evidence"], ["en realidad", "corrects an impression"], ["es más", "adds a stronger argument"], ["en cualquier caso", "keeps what matters"]] },
+    { "type": "order", "answer": "En el fondo, todos queremos lo mismo.", "en": "Deep down, we all want the same thing." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a paragraph (150–190 words) giving your opinion on a city, a book or a recent decision. Use at least six different discourse markers from this lesson, with correct punctuation.",
+    "checklist": [
+      "I used de hecho and en realidad with their correct functions",
+      "I used at least one of es más, incluso or encima",
+      "I used a reformulator (es decir, mejor dicho) and a closing marker (en cualquier caso, por lo demás)",
+      "I punctuated every marker correctly"
+    ],
+    "model": "Mucha gente piensa que Bilbao es una ciudad gris e industrial. En realidad, es una de las ciudades más transformadas de Europa en las últimas décadas. De hecho, se habla del «efecto Guggenheim» para describir cómo un solo museo puede cambiar la imagen de toda una ciudad. Lo que más me sorprendió en mi visita fue la ría: antes estaba llena de astilleros abandonados; hoy es un paseo verde por el que pasean familias, corredores e incluso turistas en barca. Es cierto que llueve con frecuencia; es más, en los tres días que estuve no vi el sol ni una sola vez. Y, encima, el hotel era bastante caro. Por lo demás, todo fue perfecto: la gente fue amabilísima y la comida, mejor dicho, los pintxos, superaron todas mis expectativas. En cualquier caso, volveré, aunque la próxima vez llevaré un buen paraguas. En el fondo, la lluvia también forma parte de su encanto."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Sospechaban que había un error y, ___, lo había.»", "options": ["en efecto", "en realidad", "encima"], "answer": 0 },
+    { "type": "gap", "q": "No me molesta; es ___, me encanta.", "answer": "más" },
+    { "type": "choice", "q": "Where do commas go with a marker in the middle of a sentence?", "options": ["before and after it", "only after it", "no commas"], "answer": 0 },
+    { "type": "gap", "q": "El hotel era caro; por lo ___, todo perfecto.", "answer": "demás" },
+    { "type": "order", "answer": "En efecto, los datos confirman la hipótesis.", "en": "Indeed, the data confirm the hypothesis." }
+  ]
+}

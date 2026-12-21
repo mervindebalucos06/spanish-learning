@@ -276,7 +276,7 @@
           { "id": "c2-u06-l1", "title": "Juegos de palabras", "en": "Wordplay" },
           { "id": "c2-u06-l2", "title": "Refranes", "en": "Proverbs" },
           { "id": "c2-u06-l3", "title": "El humor según el país", "en": "Humour across countries" } ] },
-        { "id": "c2-u07", "title": "Expresión precisa", "summary": "Precise expression.", "lessons": [
+        { "id": "c2-u07", "ready": true, "title": "Expresión precisa", "summary": "Precise expression.", "lessons": [
           { "id": "c2-u07-l1", "title": "Marcadores discursivos", "en": "Discourse markers" },
           { "id": "c2-u07-l2", "title": "Conectores formales", "en": "Formal connectors" },
           { "id": "c2-u07-l3", "title": "Matizar sin ambigüedad", "en": "Nuance without ambiguity" } ] },

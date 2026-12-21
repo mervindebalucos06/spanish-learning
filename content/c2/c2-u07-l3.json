@@ -1,0 +1,88 @@
+{
+  "id": "c2-u07-l3",
+  "title": "Matizar sin ambigüedad",
+  "goals": [
+    "I can spot and fix ambiguity: unclear su, misplaced modifiers, the position of solo",
+    "I can qualify a statement precisely: en la mayoría de los casos, en torno a, como mínimo, apenas",
+    "I can be nuanced without being vague"
+  ],
+  "vocab": [
+    { "es": "ambiguo", "en": "ambiguous", "ex": "La frase es ambigua y admite dos lecturas." },
+    { "es": "la ambigüedad", "en": "ambiguity", "ex": "Hay que evitar la ambigüedad en los contratos." },
+    { "es": "inequívoco", "en": "unequivocal, unmistakable", "ex": "Dio una respuesta clara e inequívoca." },
+    { "es": "precisar", "en": "to specify, to clarify", "ex": "Conviene precisar a qué nos referimos." },
+    { "es": "apenas", "en": "barely, hardly", "ex": "Apenas el 5 % respondió a la encuesta." },
+    { "es": "en torno a", "en": "around, approximately", "ex": "Asistieron en torno a doscientas personas." },
+    { "es": "como mínimo", "en": "at least, at a minimum", "ex": "Se necesitan como mínimo tres semanas." },
+    { "es": "salvo excepciones", "en": "with a few exceptions", "ex": "Salvo excepciones, las tiendas cierran a las ocho." },
+    { "es": "prácticamente", "en": "practically, virtually", "ex": "El problema está prácticamente resuelto." },
+    { "es": "la lectura", "en": "reading, interpretation", "ex": "Esa frase tiene otra lectura." }
+  ],
+  "grammar": {
+    "title": "Nuance without ambiguity",
+    "explanation": [
+      "Common sources of ambiguity: the possessive su can mean his, her, its, your or their (Juan habló con Ana sobre su proyecto – whose project?). Fix it with de él / de ella, the name, or by restructuring: sobre el proyecto de ella. Modifiers in the wrong place: Vendo mesa para señora de madera → Vendo mesa de madera para señora. Pronouns with two possible antecedents: El ministro recibió al embajador cuando llegó (who arrived?).",
+      "The position of solo (and también, incluso) changes meaning: Solo Ana estudia los lunes (nobody else) / Ana solo estudia los lunes (on no other day) / Ana estudia solo los lunes (same as before, more emphatic on lunes). Place it just before the element it affects. Commas also change meaning: Los estudiantes, que aprobaron, recibieron el diploma (all passed) vs Los estudiantes que aprobaron recibieron el diploma (only those who passed).",
+      "Nuance should be precise, not vague. Instead of siempre, nunca or todo el mundo, quantify: en la mayoría de los casos, salvo excepciones, en torno a, como mínimo, apenas (barely), prácticamente, una minoría significativa. Instead of vague hedges (más o menos, un poco, cosas así), say what is uncertain and why: según los datos disponibles, a falta de estudios más amplios, al menos en el caso de…"
+    ],
+    "table": {
+      "head": ["ambiguous or vague", "precise"],
+      "rows": [
+        ["Juan habló con Ana de su proyecto.", "Juan habló con Ana del proyecto de ella."],
+        ["Vendo mesa para señora de madera.", "Vendo mesa de madera para señora."],
+        ["Todo el mundo usa el móvil.", "Prácticamente toda la población usa el móvil."],
+        ["Vinieron más o menos muchos.", "Vinieron en torno a doscientas personas."],
+        ["Nunca funciona.", "Salvo excepciones, no ha funcionado."]
+      ]
+    },
+    "examples": [
+      { "es": "El director habló con la profesora sobre el futuro de ella en el centro.", "en": "The headteacher talked to the teacher about her future at the school." },
+      { "es": "Apenas un tercio de los encuestados conocía la ley.", "en": "Barely a third of those surveyed knew about the law." },
+      { "es": "Según los datos disponibles, el efecto es positivo en la mayoría de los casos.", "en": "According to the available data, the effect is positive in most cases." },
+      { "es": "Solo los socios pueden usar la piscina los domingos.", "en": "Only members can use the pool on Sundays." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Una coma de 2.000 euros",
+    "body": [
+      "En 2019, una empresa de transportes y uno de sus antiguos conductores acabaron ante un juez por culpa de una coma. El contrato establecía que el conductor cobraría un complemento «por desplazamientos al extranjero y trabajos nocturnos los fines de semana». Él entendía que tenía derecho al complemento por cualquier viaje al extranjero y, además, por los trabajos nocturnos de fin de semana. La empresa, en cambio, sostenía que el complemento solo se pagaba cuando ambas cosas coincidían: viajes al extranjero realizados de noche y en fin de semana.",
+      "El juez dio la razón al trabajador. Su argumento fue sencillo: cuando un contrato es ambiguo, la ambigüedad no puede perjudicar a la parte que no lo redactó. La empresa tuvo que pagar algo más de 2.000 euros en complementos atrasados. Una simple coma o, mejor dicho, la ausencia de una formulación precisa, había salido muy cara.",
+      "Casos como este muestran que la precisión no es una obsesión de profesores de lengua, sino una necesidad práctica. La ambigüedad aparece donde menos se espera: en un posesivo (¿su proyecto es el de él o el de ella?), en un adverbio mal colocado o en una oración de relativo con o sin comas.",
+      "Ahora bien, precisión no significa rigidez. Un buen texto argumentativo debe matizar: rara vez algo ocurre siempre, ni todos piensan lo mismo. La clave está en matizar con exactitud. Frente a expresiones vagas como «más o menos» o «muchas personas», el redactor experto prefiere fórmulas que acotan el alcance de lo que dice: «en torno al 60 %», «en la mayoría de los casos estudiados», «salvo excepciones», «según los datos disponibles».",
+      "En definitiva, se trata de decir exactamente lo que uno quiere decir, ni más ni menos. Y, en el caso de los contratos, revisar dos veces cada coma."
+    ],
+    "en": [
+      "In 2019, a transport company and one of its former drivers ended up in court because of a comma. The contract stated that the driver would be paid a bonus \"for trips abroad and night work at weekends\". He understood that he was entitled to the bonus for any trip abroad and, in addition, for night work at weekends. The company, on the other hand, argued that the bonus was only paid when both coincided: trips abroad made at night and at the weekend.",
+      "The judge ruled in favour of the worker. His reasoning was simple: when a contract is ambiguous, the ambiguity cannot be held against the party that did not draw it up. The company had to pay just over 2,000 euros in back pay. A simple comma or, rather, the lack of a precise wording, had turned out to be very expensive.",
+      "Cases like this show that precision isn't an obsession of language teachers but a practical necessity. Ambiguity appears where you least expect it: in a possessive (is su proyecto his or hers?), in a misplaced adverb or in a relative clause with or without commas.",
+      "That said, precision doesn't mean rigidity. A good argumentative text must qualify its claims: something rarely happens always, and not everyone thinks the same. The key is to qualify accurately. Instead of vague expressions like \"more or less\" or \"lots of people\", the expert writer prefers phrases that define the scope of what they say: \"around 60%\", \"in most of the cases studied\", \"with a few exceptions\", \"according to the available data\".",
+      "In short, it's about saying exactly what you mean, no more and no less. And, in the case of contracts, checking every comma twice."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why did the judge rule in favour of the driver?", "options": ["ambiguity cannot harm the party that didn't write the contract", "the company admitted its mistake", "the driver had worked abroad every weekend"], "answer": 0 },
+    { "type": "choice", "q": "Which sentence is unambiguous?", "options": ["Juan habló con Ana del proyecto de ella.", "Juan habló con Ana de su proyecto.", "Juan habló de su proyecto con su amiga."], "answer": 0 },
+    { "type": "gap", "q": "___ un tercio de los encuestados conocía la ley. (barely)", "answer": "Apenas" },
+    { "type": "gap", "q": "Asistieron en ___ a doscientas personas.", "answer": "torno" },
+    { "type": "match", "pairs": [["Solo Ana estudia los lunes.", "nobody else studies on Mondays"], ["Ana solo estudia los lunes.", "Ana studies on no other day"], ["Los alumnos, que aprobaron…", "all the students passed"], ["Los alumnos que aprobaron…", "only some students passed"]] },
+    { "type": "order", "answer": "Hay que evitar la ambigüedad en los contratos.", "en": "Ambiguity must be avoided in contracts." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Rewrite these sentences to remove the ambiguity or vagueness, then write a short paragraph (100–130 words) about a social trend using precise qualifiers. 1) «María le dijo a su hermana que su novio la había llamado.» 2) «Todo el mundo odia los lunes.» 3) «Se venden zapatos para niños de piel.»",
+    "checklist": [
+      "I rewrote all three sentences without ambiguity",
+      "In my paragraph I used at least three precise qualifiers (en torno a, apenas, en la mayoría de los casos…)",
+      "I avoided vague words like más o menos, cosas, todo el mundo"
+    ],
+    "model": "1) María le dijo a su hermana que el novio de esta la había llamado. 2) Una gran parte de los trabajadores dice que los lunes son su día menos favorito. 3) Se venden zapatos de piel para niños. — Según una encuesta reciente, en torno al 70 % de los jóvenes españoles de entre 18 y 25 años consulta las noticias principalmente a través de las redes sociales, mientras que apenas un 10 % lee la prensa en papel. En la mayoría de los casos, se trata de vídeos breves o titulares que no llegan a abrir. Ahora bien, esto no significa necesariamente que estén peor informados: una minoría significativa contrasta la información en varias fuentes. A falta de estudios más amplios, conviene, por tanto, ser prudentes antes de extraer conclusiones generales."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Vendo mesa para señora de madera» is ambiguous because…", "options": ["de madera seems to describe the lady", "mesa is feminine", "vendo is informal"], "answer": 0 },
+    { "type": "gap", "q": "Se necesitan como ___ tres semanas.", "answer": "mínimo" },
+    { "type": "choice", "q": "A precise alternative to «todo el mundo» is…", "options": ["la gran mayoría de los encuestados", "mucha gente más o menos", "todos y cada uno"], "answer": 0 },
+    { "type": "gap", "q": "Conviene ___ a qué nos referimos. (to specify)", "answer": "precisar" },
+    { "type": "order", "answer": "Dio una respuesta clara e inequívoca.", "en": "She gave a clear and unequivocal answer." }
+  ]
+}

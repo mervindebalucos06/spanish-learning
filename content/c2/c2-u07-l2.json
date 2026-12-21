@@ -1,0 +1,92 @@
+{
+  "id": "c2-u07-l2",
+  "title": "Conectores formales",
+  "goals": [
+    "I can use formal connectors of cause, consequence and condition: habida cuenta de que, toda vez que, por ende, salvo que",
+    "I can use formal contrast and concession: ahora bien, con todo, si bien, aun cuando",
+    "I can raise the register of a text by choosing the right connectors"
+  ],
+  "vocab": [
+    { "es": "habida cuenta de", "en": "bearing in mind, given", "ex": "Habida cuenta de la situación, se aplaza la reunión." },
+    { "es": "toda vez que", "en": "given that, since (formal)", "ex": "Se desestima el recurso, toda vez que se presentó fuera de plazo." },
+    { "es": "por ende", "en": "therefore, hence (formal)", "ex": "Los costes han subido y, por ende, también los precios." },
+    { "es": "ahora bien", "en": "that said, however", "ex": "La idea es buena; ahora bien, es muy cara." },
+    { "es": "con todo", "en": "nevertheless, even so", "ex": "Con todo, el balance es positivo." },
+    { "es": "en virtud de", "en": "by virtue of, under", "ex": "En virtud de este acuerdo, ambas partes se comprometen." },
+    { "es": "en la medida en que", "en": "insofar as, to the extent that", "ex": "Le ayudaremos en la medida en que sea posible." },
+    { "es": "así pues", "en": "so, thus", "ex": "Así pues, queda aprobada la propuesta." },
+    { "es": "salvo que", "en": "unless", "ex": "La reunión será el lunes, salvo que se indique lo contrario." },
+    { "es": "aun cuando", "en": "even if, even though", "ex": "Aun cuando llueva, se celebrará el acto." }
+  ],
+  "grammar": {
+    "title": "Formal connectors",
+    "explanation": [
+      "Cause (formal): habida cuenta de que, dado que, puesto que, toda vez que, en vista de que + indicative; habida cuenta de, en virtud de, a tenor de + noun. Consequence: por consiguiente, por ende (very formal), así pues, de ahí que (+ subjunctive), en consecuencia. Purpose: con objeto de / a fin de + infinitive; con objeto de que / a fin de que + subjunctive.",
+      "Contrast and concession: no obstante, sin embargo, ahora bien (introduces an important objection), con todo / aun así (even so); si bien + indicative (although, accepting a fact); aun cuando + indicative (fact) or subjunctive (hypothesis): Aun cuando llueva, se celebrará. Condition: salvo que, a menos que, a no ser que + subjunctive (unless); siempre que, siempre y cuando + subjunctive (provided that); en la medida en que (insofar as) + indicative or subjunctive.",
+      "Register: in conversation we say porque, así que, pero, aunque and si; in formal writing these are perfectly correct, but varying them with formal connectors raises the register and avoids repetition. Don't overdo it: a text full of habida cuenta de and por ende sounds pompous. Choose one or two per paragraph, and make sure the logical relation is right."
+    ],
+    "table": {
+      "head": ["everyday", "formal alternatives"],
+      "rows": [
+        ["porque", "dado que, toda vez que, habida cuenta de que"],
+        ["así que", "por consiguiente, por ende, así pues"],
+        ["pero", "no obstante, ahora bien, con todo"],
+        ["aunque", "si bien, aun cuando"],
+        ["si no", "salvo que, a menos que (+ subjunctive)"],
+        ["para", "con objeto de, a fin de"]
+      ]
+    },
+    "examples": [
+      { "es": "Habida cuenta de que el plazo ha vencido, no se admitirán más solicitudes.", "en": "Given that the deadline has passed, no further applications will be accepted." },
+      { "es": "El proyecto es viable; ahora bien, requiere una inversión considerable.", "en": "The project is viable; that said, it requires considerable investment." },
+      { "es": "La oferta será válida siempre y cuando se mantengan las condiciones actuales.", "en": "The offer will be valid provided that current conditions remain the same." },
+      { "es": "Si bien los resultados son positivos, conviene ser prudentes.", "en": "Although the results are positive, caution is advisable." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Resolución sobre el horario de la biblioteca",
+    "body": [
+      "El Consejo de la Facultad de Letras, reunido en sesión ordinaria el 14 de marzo, ha examinado la solicitud presentada por la asociación de estudiantes para ampliar el horario de la biblioteca durante el periodo de exámenes.",
+      "Habida cuenta de que la demanda de puestos de lectura supera en un 40 % la capacidad actual en los meses de mayo y junio, y toda vez que numerosos estudiantes residen en pisos compartidos que no reúnen condiciones adecuadas para el estudio, el Consejo considera justificada la petición. Asimismo, cabe señalar que varias universidades de nuestro entorno ofrecen ya este servicio con resultados satisfactorios.",
+      "Ahora bien, la ampliación supone un coste adicional en personal y seguridad que no estaba previsto en el presupuesto del presente curso. Por consiguiente, no resulta posible mantener la biblioteca abierta las veinticuatro horas, como solicitaba inicialmente la asociación.",
+      "Con todo, y con objeto de atender en la medida de lo posible las necesidades del alumnado, el Consejo acuerda lo siguiente: en primer lugar, la sala principal permanecerá abierta hasta las dos de la madrugada entre el 15 de mayo y el 30 de junio; en segundo lugar, se habilitarán dos aulas adicionales como salas de estudio durante los fines de semana.",
+      "Esta medida tendrá carácter experimental y se evaluará al finalizar el periodo de exámenes, a fin de decidir si se mantiene en cursos posteriores. Si bien el horario podrá modificarse en función de la afluencia, no se reducirá salvo que el número de usuarios sea inferior a cincuenta durante tres noches consecutivas.",
+      "Así pues, se aprueba parcialmente la solicitud en los términos expuestos."
+    ],
+    "en": [
+      "The Board of the Faculty of Arts, meeting in ordinary session on 14 March, has examined the request submitted by the student union to extend the library's opening hours during the exam period.",
+      "Given that demand for study places exceeds current capacity by 40% in May and June, and since many students live in shared flats that are not suitable for studying, the Board considers the request justified. It should also be noted that several universities in our region already offer this service with satisfactory results.",
+      "That said, the extension involves an additional cost in staff and security which was not foreseen in this year's budget. Consequently, it is not possible to keep the library open twenty-four hours a day, as the union originally requested.",
+      "Nevertheless, and in order to meet students' needs as far as possible, the Board agrees the following: firstly, the main reading room will remain open until two in the morning between 15 May and 30 June; secondly, two additional classrooms will be made available as study rooms at weekends.",
+      "This measure will be experimental and will be assessed at the end of the exam period in order to decide whether to keep it in future years. Although the opening hours may be changed depending on attendance, they will not be reduced unless the number of users falls below fifty for three consecutive nights.",
+      "The request is therefore partially approved on the terms set out above."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why can't the library open 24 hours?", "options": ["the extra cost wasn't in the budget", "students don't want it", "other universities don't do it"], "answer": 0 },
+    { "type": "choice", "q": "Which connector introduces an important objection?", "options": ["ahora bien", "así pues", "habida cuenta de que"], "answer": 0 },
+    { "type": "gap", "q": "No se reducirá salvo que el número de usuarios ___ inferior a cincuenta. (ser)", "answer": "sea" },
+    { "type": "gap", "q": "Los costes han subido y, por ___, también los precios.", "answer": "ende" },
+    { "type": "match", "pairs": [["porque", "toda vez que"], ["así que", "por consiguiente"], ["pero", "no obstante"], ["para", "a fin de"]] },
+    { "type": "order", "answer": "Con todo, el balance es positivo.", "en": "Nevertheless, the overall result is positive." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a formal reply (170–220 words) from a company or institution to a request from the public (for example, more cycle lanes, longer opening hours, or a refund). Accept part of the request and reject the rest.",
+    "checklist": [
+      "I used at least one formal connector of cause and one of consequence",
+      "I used ahora bien or con todo to introduce a limitation",
+      "I used salvo que, siempre que or aun cuando with the right mood",
+      "The register is formal throughout"
+    ],
+    "model": "Estimada Sra. Ortega: En relación con su escrito del pasado 3 de abril, en el que solicita la devolución íntegra del importe de su abono anual, le comunicamos lo siguiente. Habida cuenta de que las obras de renovación de la piscina han obligado a cerrar la instalación durante dos meses, y toda vez que dicho cierre no se anunció con la antelación debida, consideramos justificada su reclamación. Ahora bien, el resto de los servicios del centro, como el gimnasio y las clases colectivas, han permanecido abiertos con normalidad durante todo ese periodo. Por consiguiente, no resulta procedente la devolución íntegra del abono. Con todo, y a fin de compensar las molestias ocasionadas, hemos decidido reembolsarle la parte proporcional correspondiente a los dos meses de cierre, así como ofrecerle un mes adicional gratuito. El reembolso se realizará en la misma cuenta en la que se efectuó el pago, salvo que nos indique otra en un plazo de diez días. Lamentamos sinceramente los inconvenientes y quedamos a su disposición para cualquier aclaración. Atentamente, Dirección del Centro Deportivo Municipal"
+  },
+  "quiz": [
+    { "type": "choice", "q": "Aun cuando ___, se celebrará el acto. (hypothetical)", "options": ["llueva", "llueve", "lloverá"], "answer": 0 },
+    { "type": "gap", "q": "___ cuenta de la situación, se aplaza la reunión.", "answer": "Habida" },
+    { "type": "choice", "q": "The formal equivalent of «porque» in a legal text:", "options": ["toda vez que", "encima", "o sea"], "answer": 0 },
+    { "type": "gap", "q": "La oferta será válida siempre y cuando se ___ las condiciones. (mantener)", "answer": "mantengan" },
+    { "type": "order", "answer": "Así pues, queda aprobada la propuesta.", "en": "So the proposal is approved." }
+  ]
+}
