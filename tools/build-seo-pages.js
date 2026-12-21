@@ -1,5 +1,5 @@
 // Writes plain HTML pages that search engines can index, from the site's own data:
-//   spanish-verbs/                 all 100 drill verbs, grouped
+//   spanish-verbs/                 every drill verb, grouped
 //   spanish-verbs/<verb>/          every tense of one verb, what is irregular, examples
 //   dele-exam/                     the six DELE levels
 //   dele-exam/<level>/             one level's tests, timings and pass marks
@@ -161,12 +161,12 @@ ${TENSES.map(t => table(v, t, levels[t.id])).join('\n')}
       </div>
     </section>
 ${extras}
-${cta(up, `Practise ${esc(v.inf)} until it's automatic`, `Reading a table is a start. In the Hablalia verb drill you type the forms of ${esc(v.inf)} and 99 other verbs, accents optional, and the ones you get wrong come back until you know them.`,
+${cta(up, `Practise ${esc(v.inf)} until it's automatic`, `Reading a table is a start. In the Hablalia verb drill you type the forms of ${esc(v.inf)} and ${VERBS.length - 1} other verbs, accents optional, and the ones you get wrong come back until you know them.`,
     [['Practise this verb free', '#/verbs'], ['Start the Spanish course', '#/course']])}
 
     <section>
       <h2>More ${esc(GROUP_PLURAL[v.group].toLowerCase())}</h2>
-      <p class="seo-links">${related.map(x => `<a href="${up}spanish-verbs/${verbSlug(x.inf)}/" lang="es">${esc(x.inf)}</a>`).join(' ')} <a href="${up}spanish-verbs/">All 100 verbs →</a></p>
+      <p class="seo-links">${related.map(x => `<a href="${up}spanish-verbs/${verbSlug(x.inf)}/" lang="es">${esc(x.inf)}</a>`).join(' ')} <a href="${up}spanish-verbs/">All ${VERBS.length} verbs →</a></p>
     </section>`;
   return {
     path,
