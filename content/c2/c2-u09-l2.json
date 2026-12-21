@@ -1,0 +1,89 @@
+{
+  "id": "c2-u09-l2",
+  "title": "El editorial",
+  "goals": [
+    "I can recognise the features of an editorial: unsigned, institutional voice, clear position",
+    "I can follow its structure: fact, analysis, position and demand",
+    "I can use the language of institutional opinion: es hora de que, resulta inaceptable que, instar, exigir"
+  ],
+  "vocab": [
+    { "es": "el editorial", "en": "editorial (opinion of the newspaper)", "ex": "El editorial de hoy critica al Gobierno." },
+    { "es": "la línea editorial", "en": "editorial line, stance", "ex": "La línea editorial del diario es progresista." },
+    { "es": "posicionarse", "en": "to take a stance", "ex": "El periódico se ha posicionado a favor de la reforma." },
+    { "es": "instar", "en": "to urge", "ex": "Instamos a las autoridades a actuar." },
+    { "es": "exigir responsabilidades", "en": "to demand accountability", "ex": "Los vecinos exigen responsabilidades por el accidente." },
+    { "es": "es hora de que", "en": "it's time that", "ex": "Es hora de que se tomen medidas." },
+    { "es": "la opinión pública", "en": "public opinion", "ex": "La opinión pública está dividida." },
+    { "es": "inaceptable", "en": "unacceptable", "ex": "Resulta inaceptable que no haya respuesta." },
+    { "es": "el medio de comunicación", "en": "media outlet", "ex": "Varios medios de comunicación publicaron la noticia." },
+    { "es": "la cabecera", "en": "masthead, newspaper title", "ex": "Es una de las cabeceras más antiguas del país." }
+  ],
+  "grammar": {
+    "title": "The editorial",
+    "explanation": [
+      "An editorial expresses the opinion of the newspaper itself, not of an individual, so it is unsigned. Note the gender: el editorial is the opinion piece; la editorial is a publishing house. The voice is institutional: impersonal structures (resulta evidente, cabe preguntarse) or the editorial nosotros (este periódico considera / defendemos). It is more formal and less playful than a column.",
+      "Typical structure: 1) the news fact that motivates it (La reciente subida de los alquileres…); 2) analysis of causes and consequences, often with data; 3) the newspaper's position, clearly stated (Este diario considera que…); 4) a demand or call to action addressed to those responsible (Instamos al Gobierno a… / Es hora de que…).",
+      "Language: evaluative expressions + subjunctive (resulta inaceptable que, es inadmisible que, es urgente que, es hora de que + subjunctive: Es hora de que el Parlamento actúe), verbs of demand (instar a + infinitive, exigir, reclamar, urgir), and certainty (no cabe duda de que, resulta evidente que + indicative). Rhetorical questions appear, but with a serious tone: ¿Cuántas tragedias más hacen falta?"
+    ],
+    "table": {
+      "head": ["part", "useful language"],
+      "rows": [
+        ["the fact", "La reciente decisión de… ha provocado…"],
+        ["analysis", "Los datos muestran que… / Cabe recordar que…"],
+        ["position", "Este periódico considera que… / Defendemos…"],
+        ["criticism", "Resulta inaceptable que + subjunctive"],
+        ["demand", "Instamos a… a + infinitive / Es hora de que + subjunctive"]
+      ]
+    },
+    "examples": [
+      { "es": "Resulta inaceptable que miles de familias sigan sin agua potable.", "en": "It is unacceptable that thousands of families still have no drinking water." },
+      { "es": "Este periódico ha defendido siempre la independencia judicial.", "en": "This newspaper has always defended judicial independence." },
+      { "es": "Instamos al Gobierno a presentar un plan antes del verano.", "en": "We urge the government to present a plan before the summer." },
+      { "es": "Es hora de que los partidos dejen a un lado sus diferencias.", "en": "It is time for the parties to set aside their differences." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Editorial: El agua no puede esperar",
+    "body": [
+      "Por tercer verano consecutivo, decenas de municipios del sur del país sufren restricciones en el suministro de agua potable. Los embalses de la cuenca se encuentran al 18 % de su capacidad, el nivel más bajo desde que existen registros, y los meteorólogos advierten de que las lluvias del próximo otoño difícilmente compensarán el déficit acumulado.",
+      "No cabe duda de que la sequía responde, en buena medida, al cambio climático, que hace más frecuentes y prolongados los periodos sin lluvia. Pero sería un error, y una excusa demasiado cómoda, atribuir toda la responsabilidad al clima. Los datos muestran que casi el 25 % del agua se pierde en tuberías anticuadas antes de llegar a los grifos, que el regadío consume cerca del 80 % de los recursos disponibles y que la construcción de nuevas desaladoras, anunciada hace más de una década, sigue paralizada por disputas entre administraciones.",
+      "Este periódico considera que la situación exige una respuesta inmediata y coordinada. Resulta inaceptable que, en pleno siglo XXI, haya familias que deban abastecerse con camiones cisterna mientras los responsables políticos se acusan mutuamente de la falta de inversiones. La gestión del agua no puede depender del calendario electoral ni de la rivalidad entre el Gobierno central y los autonómicos.",
+      "Por ello, instamos a todas las administraciones a firmar un pacto nacional del agua que garantice, al menos, tres objetivos: la renovación de las redes de distribución, la modernización del regadío y la puesta en marcha de las infraestructuras ya aprobadas. Es hora de que los partidos dejen a un lado sus diferencias y asuman que se trata de una cuestión de Estado.",
+      "¿Cuántos veranos más hacen falta para entenderlo? El agua no puede esperar."
+    ],
+    "en": [
+      "For the third summer in a row, dozens of towns in the south of the country are suffering restrictions on their drinking water supply. The basin's reservoirs are at 18% of capacity, the lowest level since records began, and meteorologists warn that next autumn's rain will hardly make up for the accumulated shortfall.",
+      "There is no doubt that the drought is largely due to climate change, which makes dry periods more frequent and longer. But it would be a mistake, and too convenient an excuse, to blame the climate for everything. The data show that almost 25% of water is lost in outdated pipes before it reaches the tap, that irrigation consumes around 80% of available resources and that the construction of new desalination plants, announced more than a decade ago, is still stalled by disputes between administrations.",
+      "This newspaper believes the situation demands an immediate, coordinated response. It is unacceptable that, in the twenty-first century, there are families who must rely on water tankers while politicians blame each other for the lack of investment. Water management cannot depend on the electoral calendar or on the rivalry between central and regional governments.",
+      "We therefore urge all administrations to sign a national water pact guaranteeing at least three goals: renewing distribution networks, modernising irrigation and launching the infrastructure that has already been approved. It is time for the parties to set aside their differences and accept that this is a matter of state.",
+      "How many more summers will it take to understand this? Water cannot wait."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "According to the editorial, why is it wrong to blame only the climate?", "options": ["water is lost in old pipes and plans are stalled", "it has rained a lot", "the data are unreliable"], "answer": 0 },
+    { "type": "choice", "q": "What does the newspaper demand?", "options": ["a national water pact", "new elections", "a ban on irrigation"], "answer": 0 },
+    { "type": "gap", "q": "Es hora de que los partidos ___ a un lado sus diferencias. (dejar)", "answer": "dejen" },
+    { "type": "gap", "q": "___ a las autoridades a actuar. (instar, nosotros)", "answer": "Instamos" },
+    { "type": "match", "pairs": [["el editorial", "newspaper's opinion"], ["la editorial", "publishing house"], ["la línea editorial", "newspaper's stance"], ["la cabecera", "newspaper title"]] },
+    { "type": "order", "answer": "La opinión pública está dividida.", "en": "Public opinion is divided." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write an editorial (220–280 words) for a local or national newspaper about a current problem (housing, public transport, pollution, mental health services…). Follow the structure fact – analysis – position – demand.",
+    "checklist": [
+      "I used an institutional voice (este periódico, defendemos, impersonal forms)",
+      "I included data in the analysis",
+      "I used resulta inaceptable que or es hora de que + subjunctive",
+      "I ended with a clear demand to those responsible"
+    ],
+    "model": "Editorial: Un transporte a la altura de la ciudad. El ayuntamiento anunció ayer una nueva subida del 15 % en el precio del billete de autobús, la segunda en dos años. La medida, justificada por el aumento de los costes energéticos, llega en el peor momento posible para miles de trabajadores que dependen del transporte público para llegar a su empleo. Los datos no dejan lugar a dudas. Según la propia empresa municipal, la frecuencia de paso en los barrios periféricos ha empeorado un 20 % desde 2022, mientras que el número de usuarios ha crecido un 12 %. Cabe recordar, además, que la ciudad incumple desde hace años los límites europeos de contaminación, por lo que cada viajero que abandona el autobús por el coche agrava un problema de salud pública. Este periódico considera que encarecer un servicio que empeora es un error. Resulta inaceptable que se pida un mayor esfuerzo a los ciudadanos sin ofrecerles nada a cambio. Un transporte público asequible y eficaz no es un lujo, sino una herramienta imprescindible para la igualdad y para la lucha contra la contaminación. Por ello, instamos al ayuntamiento a congelar las tarifas hasta que se recupere la frecuencia anterior y a presentar, antes de fin de año, un plan para mejorar las líneas de los barrios más alejados. Es hora de que el transporte público se trate como lo que es: un servicio esencial."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Who is the author of an editorial?", "options": ["the newspaper as an institution", "a named columnist", "a reader"], "answer": 0 },
+    { "type": "gap", "q": "Resulta inaceptable que no ___ respuesta. (haber)", "answer": "haya" },
+    { "type": "choice", "q": "«La editorial» means…", "options": ["a publishing house", "an editorial", "the editor"], "answer": 0 },
+    { "type": "gap", "q": "Los vecinos exigen ___ por el accidente. (accountability)", "answer": "responsabilidades" },
+    { "type": "order", "answer": "El editorial de hoy critica al Gobierno.", "en": "Today's editorial criticises the government." }
+  ]
+}

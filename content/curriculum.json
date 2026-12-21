@@ -284,7 +284,7 @@
           { "id": "c2-u08-l1", "title": "Contratos", "en": "Contracts" },
           { "id": "c2-u08-l2", "title": "Reclamaciones", "en": "Formal complaints" },
           { "id": "c2-u08-l3", "title": "Lenguaje claro", "en": "Plain language" } ] },
-        { "id": "c2-u09", "title": "Periodismo y opinión", "summary": "Journalism and opinion.", "lessons": [
+        { "id": "c2-u09", "ready": true, "title": "Periodismo y opinión", "summary": "Journalism and opinion.", "lessons": [
           { "id": "c2-u09-l1", "title": "La columna", "en": "The column" },
           { "id": "c2-u09-l2", "title": "El editorial", "en": "The editorial" },
           { "id": "c2-u09-l3", "title": "Réplica y contrarréplica", "en": "Reply and rejoinder" } ] },

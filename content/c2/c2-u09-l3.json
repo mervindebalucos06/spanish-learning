@@ -1,0 +1,84 @@
+{
+  "id": "c2-u09-l3",
+  "title": "Réplica y contrarréplica",
+  "goals": [
+    "I can write a reply to an opinion piece: refer to it precisely, disagree respectfully and argue",
+    "I can write a rejoinder: acknowledge, correct misreadings and reaffirm my position",
+    "I can use the formulas of public debate: lamento discrepar, nada más lejos de mi intención, me reafirmo en"
+  ],
+  "vocab": [
+    { "es": "la réplica", "en": "reply, response", "ex": "El autor publicó una réplica al día siguiente." },
+    { "es": "la contrarréplica", "en": "rejoinder, counter-reply", "ex": "La contrarréplica fue aún más dura." },
+    { "es": "la carta al director", "en": "letter to the editor", "ex": "Envié una carta al director del periódico." },
+    { "es": "discrepar", "en": "to disagree", "ex": "Lamento discrepar de su análisis." },
+    { "es": "rebatir", "en": "to refute, to counter", "ex": "Intentó rebatir todos mis argumentos." },
+    { "es": "tergiversar", "en": "to distort, to twist", "ex": "Usted ha tergiversado mis palabras." },
+    { "es": "reafirmarse en", "en": "to stand by, to reaffirm", "ex": "Me reafirmo en lo que dije." },
+    { "es": "nada más lejos", "en": "nothing could be further (from)", "ex": "Nada más lejos de mi intención que ofender." },
+    { "es": "hacer un flaco favor", "en": "to do a disservice", "ex": "Generalizar hace un flaco favor al debate." },
+    { "es": "el aludido", "en": "the person referred to", "ex": "El aludido respondió con una carta." }
+  ],
+  "grammar": {
+    "title": "Reply and rejoinder",
+    "explanation": [
+      "A reply (réplica) responds to a published text. Open by identifying it precisely (En relación con el artículo «…», publicado el pasado 3 de mayo…), summarise the author's position fairly (El señor Ruiz sostiene que…), then disagree respectfully (Lamento discrepar / Me permito señalar que / No comparto…), give counterarguments with evidence, and close with your own conclusion. Concede where appropriate: Comparto con el autor que…, pero…",
+      "A rejoinder (contrarréplica) answers the reply. Thank or acknowledge (Agradezco a la señora Vidal su réplica / Celebro que…), correct any misreading (En ningún momento afirmé que… / Nada más lejos de mi intención que + infinitive or que + subjunctive), answer the main points and reaffirm your position (Me reafirmo en lo dicho / Sigo pensando que…). Note: en ningún momento + indicative is a strong denial.",
+      "Tone matters more than anything: criticise ideas, not people. Avoid sarcasm and insults; firm courtesy is more persuasive. Useful formulas: Con todo el respeto…, Me temo que el autor confunde…, Flaco favor le hace al debate quien…, Lejos de + infinitive… (Lejos de resolver el problema, lo agrava), Que yo sepa… (as far as I know), Sea como fuere…"
+    ],
+    "table": {
+      "head": ["move", "useful language"],
+      "rows": [
+        ["identify the text", "En relación con el artículo «…», publicado el…"],
+        ["summarise fairly", "El autor sostiene que…"],
+        ["disagree respectfully", "Lamento discrepar. / Me permito señalar que…"],
+        ["acknowledge (rejoinder)", "Agradezco su réplica. / Celebro que…"],
+        ["correct a misreading", "En ningún momento afirmé que… / Nada más lejos de mi intención."],
+        ["reaffirm", "Me reafirmo en lo dicho."]
+      ]
+    },
+    "examples": [
+      { "es": "En relación con la columna «Elogio del aburrimiento», publicada el pasado domingo, me permito discrepar.", "en": "Regarding the column \"In Praise of Boredom\", published last Sunday, I beg to differ." },
+      { "es": "En ningún momento afirmé que la tecnología fuera perjudicial.", "en": "At no point did I claim that technology was harmful." },
+      { "es": "Lejos de aislarnos, el móvil nos permite mantener el contacto.", "en": "Far from isolating us, phones allow us to stay in touch." },
+      { "es": "Agradezco a la señora Vidal su réplica, aunque me temo que no me ha leído con atención.", "en": "I thank Ms Vidal for her reply, although I'm afraid she hasn't read me carefully." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Cartas al director: el debate del aburrimiento",
+    "body": [
+      "RÉPLICA. En relación con la columna «Elogio del aburrimiento», publicada el pasado domingo, me permito discrepar de su autor. El señor Navas sostiene que el móvil nos ha robado los momentos de calma y que estamos criando a una generación incapaz de esperar. Comparto con él que el uso excesivo de las pantallas puede ser perjudicial. Sin embargo, su visión me parece injusta con los jóvenes y, sobre todo, nostálgica de un pasado que no fue tan idílico. Las esperas en el médico no eran momentos fértiles para la mayoría de la gente, sino simplemente tiempo perdido. Lejos de vaciar nuestra mente, el móvil nos permite hoy leer un libro en el metro, aprender un idioma o hablar con un familiar que vive lejos. Generalizar a partir de lo que uno ve en un vagón le hace un flaco favor a un debate tan importante. Laura Vidal. Madrid.",
+      "CONTRARRÉPLICA. Agradezco a la señora Vidal su carta, y celebro que mi columna haya provocado un debate tan necesario. Me temo, no obstante, que me atribuye ideas que no defendí. En ningún momento afirmé que la tecnología fuera perjudicial en sí misma ni que los jóvenes tuvieran la culpa de nada. De hecho, reconocía expresamente que el móvil sirve para leer, aprender o comunicarse, y nada más lejos de mi intención que idealizar las salas de espera de los años ochenta. Mi argumento era más modesto: que hemos perdido la costumbre de no hacer nada, y que esa pérdida tiene un coste. En eso me reafirmo. Que podamos leer a Cervantes en el metro es una maravilla; que no seamos capaces de pasar cinco minutos sin mirar la pantalla, no tanto. Quizá, después de todo, la señora Vidal y yo estemos más de acuerdo de lo que parece. Andrés Navas."
+    ],
+    "en": [
+      "REPLY. Regarding the column \"In Praise of Boredom\", published last Sunday, I beg to differ with its author. Mr Navas maintains that phones have stolen our moments of calm and that we are raising a generation unable to wait. I agree with him that excessive screen use can be harmful. However, his view seems unfair to young people and, above all, nostalgic for a past that wasn't so idyllic. Waiting at the doctor's was not a fertile moment for most people, but simply wasted time. Far from emptying our minds, today phones allow us to read a book on the metro, learn a language or talk to a relative who lives far away. Generalising from what you see in one carriage does a disservice to such an important debate. Laura Vidal. Madrid.",
+      "REJOINDER. I thank Ms Vidal for her letter, and I'm glad my column has prompted such a necessary debate. I'm afraid, however, that she attributes to me ideas I did not defend. At no point did I claim that technology was harmful in itself or that young people were to blame for anything. In fact, I expressly acknowledged that phones are useful for reading, learning or communicating, and nothing could be further from my intention than idealising 1980s waiting rooms. My argument was more modest: that we have lost the habit of doing nothing, and that this loss comes at a cost. On that I stand by what I said. Being able to read Cervantes on the metro is wonderful; being unable to spend five minutes without looking at a screen, less so. Perhaps, after all, Ms Vidal and I agree more than it seems. Andrés Navas."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does Laura Vidal criticise in the column?", "options": ["it is unfair to young people and nostalgic", "it is too short", "it praises phones too much"], "answer": 0 },
+    { "type": "choice", "q": "How does Andrés Navas end his rejoinder?", "options": ["suggesting they agree more than it seems", "insulting Laura Vidal", "withdrawing his column"], "answer": 0 },
+    { "type": "gap", "q": "En ningún momento afirmé que la tecnología ___ perjudicial. (ser)", "answer": "fuera" },
+    { "type": "gap", "q": "Me ___ en lo que dije. (reafirmarse, yo)", "answer": "reafirmo" },
+    { "type": "match", "pairs": [["discrepar", "to disagree"], ["rebatir", "to refute"], ["tergiversar", "to distort"], ["reafirmarse", "to stand by"]] },
+    { "type": "order", "answer": "Lamento discrepar de su análisis.", "en": "I'm sorry to disagree with your analysis." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a reply (150–190 words) to the column you wrote in lesson 1 of this unit, or to any opinion piece, and then a short rejoinder (100–140 words) from the original author.",
+    "checklist": [
+      "The reply identifies the text, summarises it fairly and disagrees respectfully",
+      "The rejoinder acknowledges the reply and corrects a misreading",
+      "I used lejos de, en ningún momento, nada más lejos or me reafirmo",
+      "Both texts criticise ideas, not people"
+    ],
+    "model": "RÉPLICA. En relación con la columna «Contra las reuniones», publicada el pasado lunes, me permito discrepar de su autora. La señora Prieto sostiene que las reuniones son, en su mayoría, una pérdida de tiempo y que deberían sustituirse por correos electrónicos. Comparto con ella que muchas reuniones están mal organizadas. Sin embargo, me temo que confunde el problema con su síntoma. Lejos de ser inútiles, las reuniones bien preparadas permiten resolver en media hora lo que por correo exigiría decenas de mensajes y malentendidos. Además, en equipos que trabajan a distancia, son a menudo el único momento de contacto humano. Culpar a las reuniones de la mala gestión hace un flaco favor a quienes intentamos mejorarla. Raúl Esteban. Zaragoza. — CONTRARRÉPLICA. Agradezco al señor Esteban su carta. En ningún momento propuse abolir las reuniones; de hecho, pedía tres medidas sencillas para mejorarlas. Nada más lejos de mi intención que negar su valor cuando están bien preparadas. Me reafirmo, eso sí, en la idea central: celebramos demasiadas, y muchas no deberían convocarse. Celebro, en cualquier caso, que coincidamos en lo esencial. Marta Prieto."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which opening is appropriate for a reply?", "options": ["En relación con el artículo publicado el pasado 3 de mayo…", "¡Qué artículo tan ridículo!", "Hola, te escribo porque…"], "answer": 0 },
+    { "type": "gap", "q": "Usted ha ___ mis palabras. (tergiversar)", "answer": "tergiversado" },
+    { "type": "choice", "q": "«Nada más lejos de mi intención que ofender» means…", "options": ["I didn't mean to offend at all", "I wanted to offend from far away", "I intend to offend later"], "answer": 0 },
+    { "type": "gap", "q": "Generalizar hace un ___ favor al debate.", "answer": "flaco" },
+    { "type": "order", "answer": "El autor publicó una réplica al día siguiente.", "en": "The author published a reply the next day." }
+  ]
+}

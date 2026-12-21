@@ -1,0 +1,92 @@
+{
+  "id": "c2-u09-l1",
+  "title": "La columna",
+  "goals": [
+    "I can recognise the features of an opinion column: personal voice, hook, argument and punchline",
+    "I can use stylistic resources of columnists: rhetorical questions, irony, short sentences, direct address",
+    "I can write a short column with a clear personal stance"
+  ],
+  "vocab": [
+    { "es": "el columnista", "en": "columnist", "ex": "Es columnista de un diario nacional." },
+    { "es": "el artículo de opinión", "en": "opinion piece", "ex": "Escribe un artículo de opinión cada domingo." },
+    { "es": "el gancho", "en": "hook", "ex": "El primer párrafo debe tener gancho." },
+    { "es": "el remate", "en": "punchline, ending", "ex": "El remate de la columna es brillante." },
+    { "es": "la pregunta retórica", "en": "rhetorical question", "ex": "Termina con una pregunta retórica." },
+    { "es": "mordaz", "en": "biting, scathing", "ex": "Tiene un estilo mordaz e irónico." },
+    { "es": "polémico", "en": "controversial", "ex": "Su última columna fue muy polémica." },
+    { "es": "la firma", "en": "byline, writer", "ex": "Es una de las firmas más leídas del periódico." },
+    { "es": "reivindicar", "en": "to stand up for, to champion", "ex": "La autora reivindica el derecho a desconectar." },
+    { "es": "el elogio", "en": "praise, eulogy", "ex": "Escribió un elogio de la lentitud." }
+  ],
+  "grammar": {
+    "title": "The opinion column",
+    "explanation": [
+      "A column is a signed opinion piece in which the author speaks in their own voice. Unlike a news report, it is openly subjective: the columnist uses the first person, shares anecdotes and takes a stance. Typical structure: a hook (an anecdote, a striking fact or a provocative statement), the development of the argument with examples, and a remate (a memorable ending: a twist, a short sentence, an ironic comment or a return to the opening).",
+      "Common resources: rhetorical questions (¿De verdad necesitamos estar localizables a todas horas?), irony (Qué gran avance, poder trabajar desde la playa), direct address to the reader (Haga usted la prueba), the inclusive nosotros (Nos hemos acostumbrado a…), lists of three, deliberate short sentences after long ones, and cultural references. Titles are often witty: Elogio de…, Contra…, Breve manual para…",
+      "Grammar that supports a personal stance: confieso que, reconozco que, me temo que + indicative; no creo que + subjunctive; lo que me inquieta es que + subjunctive; ojalá + subjunctive; future of probability (Alguien dirá que exagero). Columns can be light or serious, but they always need a clear point of view: a column that says «it depends» rarely works."
+    ],
+    "table": {
+      "head": ["resource", "example"],
+      "rows": [
+        ["hook: anecdote", "El otro día, en el metro, conté a once personas mirando el móvil."],
+        ["rhetorical question", "¿En qué momento decidimos que aburrirse era un fracaso?"],
+        ["irony", "Qué gran avance, poder contestar correos de trabajo en la playa."],
+        ["direct address", "Haga usted la prueba: deje el móvil en casa una tarde."],
+        ["anticipating criticism", "Alguien dirá que exagero. Puede ser."],
+        ["short punchline", "Me aburrí. Fue maravilloso."]
+      ]
+    },
+    "examples": [
+      { "es": "Confieso que llevo años sin aburrirme, y no lo digo con orgullo.", "en": "I confess I haven't been bored in years, and I don't say it with pride." },
+      { "es": "¿En qué momento decidimos que no hacer nada era perder el tiempo?", "en": "At what point did we decide that doing nothing was a waste of time?" },
+      { "es": "Alguien dirá que exagero. Probablemente tenga razón.", "en": "Someone will say I'm exaggerating. They're probably right." },
+      { "es": "Lo que me inquieta es que los niños ya no sepan esperar.", "en": "What worries me is that children no longer know how to wait." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Elogio del aburrimiento",
+    "body": [
+      "El otro día, en el metro, hice un experimento. Conté a las personas que viajaban en mi vagón sin mirar una pantalla. Había veintitrés pasajeros. Una señora mayor dormía. Un niño miraba por la ventana, aunque íbamos bajo tierra. Los otros veintiuno, y confieso que yo también, deslizábamos el dedo por el móvil con la mirada perdida de quien no busca nada en particular.",
+      "¿En qué momento decidimos que aburrirse era un fracaso? Hasta hace poco, el aburrimiento formaba parte de la vida: las esperas en el médico, los viajes largos en coche, las tardes de verano en las que no había nada que hacer. Eran ratos incómodos, sí, pero también fértiles. En ellos se nos ocurrían ideas, recordábamos cosas olvidadas o, simplemente, mirábamos a nuestro alrededor.",
+      "Hoy hemos eliminado esos huecos. Cada minuto libre se rellena con un vídeo, un mensaje o una noticia que olvidaremos antes de llegar a la siguiente estación. Qué gran avance: nunca hemos tenido tanta información y nunca hemos tenido tan poco tiempo para pensar en ella.",
+      "Los psicólogos llevan años advirtiéndolo. Varios estudios sugieren que el aburrimiento estimula la creatividad, porque obliga al cerebro a buscar estímulos dentro de sí mismo. Lo que me inquieta es que estemos criando a una generación que no sabe qué hacer con cinco minutos vacíos, y que confunde la calma con la ansiedad.",
+      "Alguien dirá que exagero, que el móvil también sirve para leer, aprender idiomas o hablar con los que están lejos. Es cierto. No propongo tirarlo al río. Propongo algo mucho más modesto: dejarlo en el bolsillo de vez en cuando y ver qué pasa.",
+      "Haga usted la prueba. Yo la hice ayer, en la sala de espera del dentista. Durante veinte minutos no hice absolutamente nada. Miré las plantas de plástico, leí los carteles, pensé en mi abuela. Me aburrí. Fue maravilloso."
+    ],
+    "en": [
+      "The other day, on the metro, I did an experiment. I counted the people in my carriage who weren't looking at a screen. There were twenty-three passengers. An elderly lady was asleep. A child was looking out of the window, even though we were underground. The other twenty-one, and I confess myself included, were swiping our phones with the vacant gaze of someone who isn't looking for anything in particular.",
+      "At what point did we decide that being bored was a failure? Until recently, boredom was part of life: waiting at the doctor's, long car journeys, summer afternoons with nothing to do. They were uncomfortable moments, yes, but also fertile ones. In them we had ideas, remembered forgotten things or simply looked around us.",
+      "Today we have eliminated those gaps. Every free minute is filled with a video, a message or a piece of news we will forget before reaching the next station. What progress: we have never had so much information and we have never had so little time to think about it.",
+      "Psychologists have been warning about this for years. Several studies suggest that boredom stimulates creativity, because it forces the brain to look for stimulation within itself. What worries me is that we are raising a generation that doesn't know what to do with five empty minutes and confuses calm with anxiety.",
+      "Someone will say I'm exaggerating, that phones are also good for reading, learning languages or talking to people far away. That's true. I'm not suggesting we throw them in the river. I'm proposing something much more modest: leaving them in our pocket now and then and seeing what happens.",
+      "Try it yourself. I did yesterday, in the dentist's waiting room. For twenty minutes I did absolutely nothing. I looked at the plastic plants, read the posters, thought about my grandmother. I was bored. It was wonderful."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does the columnist propose?", "options": ["leaving the phone in your pocket now and then", "throwing phones away", "banning phones on the metro"], "answer": 0 },
+    { "type": "choice", "q": "«Qué gran avance» in the third paragraph is…", "options": ["ironic", "sincere praise", "a question"], "answer": 0 },
+    { "type": "gap", "q": "Lo que me inquieta es que ___ criando a una generación impaciente. (estar, nosotros)", "answer": "estemos" },
+    { "type": "gap", "q": "El primer párrafo debe tener ___. (hook)", "answer": "gancho" },
+    { "type": "match", "pairs": [["the metro experiment", "hook"], ["¿En qué momento decidimos…?", "rhetorical question"], ["Alguien dirá que exagero.", "anticipating criticism"], ["Me aburrí. Fue maravilloso.", "punchline"]] },
+    { "type": "order", "answer": "Tiene un estilo mordaz e irónico.", "en": "She has a biting, ironic style." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a column (250–320 words) with a witty title, such as «Elogio de la siesta», «Contra las reuniones» or a topic you care about.",
+    "checklist": [
+      "I started with a hook (anecdote, fact or provocation)",
+      "I used at least one rhetorical question, one ironic comment and direct address to the reader",
+      "I anticipated a criticism (alguien dirá que…)",
+      "I ended with a short, memorable remate"
+    ],
+    "model": "Contra las reuniones. La semana pasada asistí a una reunión de dos horas cuyo único acuerdo fue convocar otra reunión. No es una broma. Salimos de la sala con la agenda del próximo martes y la sensación de haber vivido una escena de Kafka con café de máquina. ¿Cuándo se convirtió reunirse en sinónimo de trabajar? En muchas empresas, el éxito de un empleado parece medirse por el número de horas que pasa sentado alrededor de una mesa, asintiendo con gesto grave mientras alguien comparte pantalla. Qué productividad la nuestra: hemos perfeccionado el arte de hablar de lo que haremos en lugar de hacerlo. Los datos no ayudan. Según varios estudios, los directivos dedican más de la mitad de su jornada a reuniones, y la mayoría reconoce que muchas de ellas son inútiles. Lo que me inquieta es que lo sepamos y sigamos haciéndolo, como quien conoce el final de una película mala y vuelve a verla cada semana. Alguien dirá que exagero, que sin reuniones no hay coordinación. Es cierto. No pido abolirlas. Pido tres cosas sencillas: un orden del día, una hora de finalización y el valor de cancelarlas cuando un correo electrónico sería suficiente. Haga usted la prueba. La próxima vez que reciba una convocatoria, pregúntese si su presencia es imprescindible. Si la respuesta es no, quédese en su mesa y trabaje. Le aseguro que nadie lo notará. O, mejor dicho, sí: lo notarán sus resultados."
+  },
+  "quiz": [
+    { "type": "choice", "q": "What distinguishes a column from a news report?", "options": ["it is signed and openly subjective", "it is always shorter", "it never uses the first person"], "answer": 0 },
+    { "type": "gap", "q": "El ___ de la columna es brillante. (punchline)", "answer": "remate" },
+    { "type": "choice", "q": "«Haga usted la prueba» is an example of…", "options": ["direct address to the reader", "irony", "a rhetorical question"], "answer": 0 },
+    { "type": "gap", "q": "La autora ___ el derecho a desconectar. (reivindicar)", "answer": "reivindica" },
+    { "type": "order", "answer": "Escribió un elogio de la lentitud.", "en": "She wrote a piece in praise of slowness." }
+  ]
+}
