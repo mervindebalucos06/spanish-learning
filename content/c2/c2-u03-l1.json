@@ -1,0 +1,89 @@
+{
+  "id": "c2-u03-l1",
+  "title": "España y América",
+  "goals": [
+    "I can describe the main differences between European and Latin American Spanish",
+    "I can recognise differences in pronunciation (seseo, distinción), pronouns (vosotros, ustedes) and vocabulary",
+    "I can adapt my Spanish to my audience without treating any variety as more correct"
+  ],
+  "vocab": [
+    { "es": "el seseo", "en": "pronouncing z and soft c as s", "ex": "El seseo es general en América y en Canarias." },
+    { "es": "la distinción", "en": "distinguishing s from z", "ex": "En el centro de España se hace la distinción entre casa y caza." },
+    { "es": "la variante", "en": "variety, variant", "ex": "Todas las variantes del español son correctas." },
+    { "es": "la norma culta", "en": "educated standard", "ex": "Cada país tiene su propia norma culta." },
+    { "es": "manejar", "en": "to drive (Lat. Am.)", "ex": "En México se dice manejar, no conducir." },
+    { "es": "la computadora", "en": "computer (Lat. Am.)", "ex": "Dejé la computadora en la oficina." },
+    { "es": "el celular", "en": "mobile phone (Lat. Am.)", "ex": "Llámame al celular." },
+    { "es": "el jugo", "en": "juice (Lat. Am.)", "ex": "Un jugo de naranja, por favor." },
+    { "es": "el leísmo", "en": "using le for a male person as direct object", "ex": "El leísmo es frecuente en el centro de España." },
+    { "es": "la comprensión mutua", "en": "mutual understanding", "ex": "Las diferencias no impiden la comprensión mutua." }
+  ],
+  "grammar": {
+    "title": "Spain and Latin America: main differences",
+    "explanation": [
+      "Pronunciation: most of Spain distinguishes s from z and soft c (casa ≠ caza), while Latin America, the Canary Islands and much of Andalusia use seseo (both sound like s). Yeísmo (ll and y pronounced the same) is now general almost everywhere. In the south of Spain and the Caribbean, final s is often aspirated or dropped.",
+      "Grammar: Latin America uses ustedes for both formal and informal you plural; vosotros is used only in Spain. Latin America prefers the preterite where much of Spain uses the perfect for recent past (Hoy me levanté temprano vs Hoy me he levantado temprano). In central Spain, le is often used for a male person as a direct object (leísmo: A Juan le vi ayer), accepted by the RAE for people; Latin America generally uses lo (Lo vi ayer).",
+      "Vocabulary differs mainly in everyday objects: coche / carro or auto, ordenador / computadora, móvil / celular, zumo / jugo, conducir / manejar, gafas / lentes or anteojos, piso / departamento or apartamento. Some words are neutral in one place and vulgar in another (coger, for example, is vulgar in parts of Latin America), so it pays to know your audience. There is no single correct Spanish: each country has its own educated standard, and they are mutually intelligible."
+    ],
+    "table": {
+      "head": ["Spain", "Latin America (common)"],
+      "rows": [
+        ["vosotros tenéis", "ustedes tienen"],
+        ["Hoy he comido paella.", "Hoy comí paella."],
+        ["el coche, conducir", "el carro or el auto, manejar"],
+        ["el ordenador, el móvil", "la computadora, el celular"],
+        ["el zumo, las gafas", "el jugo, los lentes or anteojos"],
+        ["A Juan le vi ayer.", "A Juan lo vi ayer."]
+      ]
+    },
+    "examples": [
+      { "es": "¿Vosotros venís a la fiesta? / ¿Ustedes vienen a la fiesta?", "en": "Are you (plural) coming to the party?" },
+      { "es": "Esta mañana perdí el celular en el subte.", "en": "This morning I lost my phone on the underground (Buenos Aires)." },
+      { "es": "En Canarias se habla con seseo y se usa ustedes en lugar de vosotros.", "en": "In the Canary Islands people use seseo and say ustedes instead of vosotros." },
+      { "es": "Las diferencias léxicas rara vez impiden la comprensión mutua.", "en": "Differences in vocabulary rarely prevent mutual understanding." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Un idioma, muchas voces",
+    "body": [
+      "El español es la lengua materna de casi 500 millones de personas repartidas en una veintena de países. Es lógico, por tanto, que no se hable igual en Madrid que en Bogotá, en Sevilla que en Ciudad de México. Lo sorprendente, en realidad, es lo contrario: que un chileno y un andaluz puedan entenderse sin dificultad después de cinco siglos de separación.",
+      "Las diferencias más evidentes están en la pronunciación. Un mexicano dice «la casa» y «la caza» exactamente igual, mientras que un hablante de Valladolid pronuncia la segunda con una zeta que recuerda al sonido inglés de think. Este fenómeno, llamado seseo, no es un error ni una simplificación: es la norma en América, en Canarias y en buena parte de Andalucía, es decir, en más del 90 % de los hispanohablantes.",
+      "También hay diferencias gramaticales. En toda América, ustedes sirve tanto para tratar de forma cortés a un grupo como para hablar con amigos; el vosotros solo se usa en España. Además, para hablar de lo que ha ocurrido hoy, un argentino dice «hoy comí tarde», y un madrileño, «hoy he comido tarde».",
+      "Pero donde más se nota la variedad es en el vocabulario cotidiano. El mismo vehículo es un coche en España, un carro en Colombia y un auto en Argentina, y el mismo aparato es un móvil, un celular o un teléfono. Hay casos que pueden provocar más de un malentendido: un verbo tan inocente en España como coger tiene un sentido vulgar en varios países americanos.",
+      "Para los estudiantes, la conclusión es tranquilizadora. Conviene elegir una variedad como modelo, ser coherente y, sobre todo, aprender a reconocer las demás. Porque, como suelen decir los lingüistas, el español no tiene un centro, sino muchos."
+    ],
+    "en": [
+      "Spanish is the mother tongue of almost 500 million people spread across some twenty countries. It's only logical, then, that it isn't spoken the same way in Madrid as in Bogotá, or in Seville as in Mexico City. What's surprising, in fact, is the opposite: that a Chilean and an Andalusian can understand each other without difficulty after five centuries of separation.",
+      "The most obvious differences are in pronunciation. A Mexican says \"la casa\" (the house) and \"la caza\" (hunting) exactly the same way, whereas a speaker from Valladolid pronounces the second with a z that sounds like the English th in think. This phenomenon, called seseo, is neither a mistake nor a simplification: it's the norm in Latin America, the Canary Islands and much of Andalusia, that is, for more than 90% of Spanish speakers.",
+      "There are also grammatical differences. Throughout Latin America, ustedes is used both to address a group politely and to talk to friends; vosotros is only used in Spain. In addition, to talk about what has happened today, an Argentinian says \"hoy comí tarde\" and someone from Madrid says \"hoy he comido tarde\" (I ate late today).",
+      "But where the variety is most noticeable is in everyday vocabulary. The same vehicle is a coche in Spain, a carro in Colombia and an auto in Argentina, and the same device is a móvil, a celular or a teléfono. Some cases can cause more than one misunderstanding: a verb as innocent in Spain as coger (to take) has a vulgar meaning in several Latin American countries.",
+      "For students, the conclusion is reassuring. It's a good idea to choose one variety as a model, be consistent and, above all, learn to recognise the others. Because, as linguists often say, Spanish doesn't have one centre, but many."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What percentage of Spanish speakers use seseo, according to the text?", "options": ["more than 90%", "about half", "less than 10%"], "answer": 0 },
+    { "type": "choice", "q": "What advice does the text give students?", "options": ["choose one variety as a model and learn to recognise the others", "only learn the Spanish of Spain", "mix all varieties"], "answer": 0 },
+    { "type": "gap", "q": "En América, ___ sirve para hablar con amigos y con desconocidos.", "answer": "ustedes" },
+    { "type": "gap", "q": "En México se dice ___, no conducir.", "answer": "manejar" },
+    { "type": "match", "pairs": [["el ordenador", "la computadora"], ["el móvil", "el celular"], ["el zumo", "el jugo"], ["el coche", "el carro"]] },
+    { "type": "order", "answer": "Todas las variantes del español son correctas.", "en": "All varieties of Spanish are correct." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Explain to a friend who is starting to learn Spanish which variety you have chosen as your model and why, and give at least four examples of differences they will hear between Spain and Latin America.",
+    "checklist": [
+      "I explained my choice of variety",
+      "I mentioned a difference in pronunciation, in pronouns and in vocabulary",
+      "I stressed that all varieties are correct and mutually intelligible"
+    ],
+    "model": "Yo he elegido como modelo el español de México, porque trabajo con clientes mexicanos y porque es la variedad con más hablantes. Eso significa que uso el seseo, digo ustedes en lugar de vosotros y prefiero el pretérito: «hoy desayuné temprano». Pero también he aprendido a reconocer el español de España. Si vas a Madrid, oirás la zeta, como en «gracias», y la gente te dirá «¿vosotros qué queréis?». Además, el vocabulario cambia: en España conducen un coche y miran el móvil, mientras que en México manejan un carro y miran el celular. Lo importante es que no hay una variedad mejor que otra. Elige una, sé coherente y no te preocupes: un mexicano y un español se entienden perfectamente."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which form is used only in Spain?", "options": ["vosotros", "ustedes", "usted"], "answer": 0 },
+    { "type": "gap", "q": "El ___ es general en América y en Canarias.", "answer": "seseo" },
+    { "type": "choice", "q": "A Latin American speaker would usually say…", "options": ["Hoy comí tarde.", "Hoy he comido tarde.", "Hoy comía tarde."], "answer": 0 },
+    { "type": "gap", "q": "Cada país tiene su propia norma ___.", "answer": "culta" },
+    { "type": "order", "answer": "Llámame al celular.", "en": "Call me on my mobile." }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "c2-u03-l2",
+  "title": "El voseo",
+  "goals": [
+    "I can recognise and use the main forms of voseo: vos sos, tenés, querés, vení, decime",
+    "I can identify where voseo is used and its social value in each region",
+    "I can understand a conversation between speakers from the Río de la Plata"
+  ],
+  "vocab": [
+    { "es": "vos", "en": "you (informal singular, voseo)", "ex": "¿Vos sos de Rosario?" },
+    { "es": "sos", "en": "you are (voseo)", "ex": "Sos muy amable, gracias." },
+    { "es": "tenés", "en": "you have (voseo)", "ex": "¿Tenés tiempo mañana?" },
+    { "es": "querés", "en": "you want (voseo)", "ex": "¿Querés un mate?" },
+    { "es": "che", "en": "hey, mate (Río de la Plata)", "ex": "Che, ¿vamos al cine?" },
+    { "es": "el tuteo", "en": "using tú", "ex": "En España predomina el tuteo." },
+    { "es": "el ustedeo", "en": "using usted with friends and family", "ex": "En algunas zonas de Colombia existe el ustedeo." },
+    { "es": "rioplatense", "en": "from the Río de la Plata", "ex": "El español rioplatense tiene una entonación muy marcada." },
+    { "es": "porteño", "en": "from Buenos Aires", "ex": "Es un taxista porteño muy charlatán." },
+    { "es": "la tonada", "en": "regional accent, lilt", "ex": "Se le nota la tonada cordobesa." }
+  ],
+  "grammar": {
+    "title": "Voseo",
+    "explanation": [
+      "Voseo is the use of vos instead of tú for informal you. It is the standard in Argentina, Uruguay and Paraguay, and very common in Central America (Costa Rica, Nicaragua, Honduras, El Salvador, Guatemala), as well as in parts of Colombia, Venezuela, Bolivia and Chile. In Argentina it appears in all registers, including advertising, literature and politics; in other countries it can be more informal or regional.",
+      "Present indicative (Río de la Plata): stress moves to the ending and there is no stem change: vos hablás, comés, vivís, tenés, querés, podés, sos (ser). Imperative: drop the -r of the infinitive and stress the vowel: hablá, comé, vení, decí, mirá; with pronouns, decime, contame, sentate. Present subjunctive is usually the tú form (Quiero que vengas), though hablés, vengás also appear, especially in negative commands (no te preocupés).",
+      "Pronouns: subject and after prepositions use vos (vos sabés, para vos, con vos – never contigo); the object and reflexive pronoun stays te (Te quiero, ¿Te acordás?) and the possessive stays tu (tu casa). Chilean voseo is different and more informal: ¿Cómo estái? ¿Querís? ¿Sabís? Plural is always ustedes."
+    ],
+    "table": {
+      "head": ["tú", "vos (Río de la Plata)"],
+      "rows": [
+        ["tú eres", "vos sos"],
+        ["tú tienes, quieres, puedes", "vos tenés, querés, podés"],
+        ["ven, di, mira", "vení, decí, mirá"],
+        ["dime, siéntate", "decime, sentate"],
+        ["contigo, para ti", "con vos, para vos"],
+        ["¿Te acuerdas?", "¿Te acordás?"]
+      ]
+    },
+    "examples": [
+      { "es": "¿Vos sabés dónde queda la parada del colectivo?", "en": "Do you know where the bus stop is? (Buenos Aires)" },
+      { "es": "Vení, sentate acá y contame qué pasó.", "en": "Come, sit down here and tell me what happened." },
+      { "es": "Esto es para vos, por tu cumpleaños.", "en": "This is for you, for your birthday." },
+      { "es": "No te preocupés, che, ya lo arreglamos.", "en": "Don't worry, mate, we'll sort it out." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Primer día en Buenos Aires",
+    "lines": [
+      { "who": "Lucas", "es": "¡Hola! Vos sos Emma, ¿no? La amiga de Martina. Bienvenida a Buenos Aires. ¿Qué tal el viaje?" },
+      { "who": "Emma", "es": "Largo, pero bien. Perdona, ¿tú eres Lucas? Martina me habló mucho de ti." },
+      { "who": "Lucas", "es": "Sí, soy yo. Y acá no hace falta que me hables de tú, eh. Hablá como quieras, pero te vas a cansar de escuchar vos." },
+      { "who": "Emma", "es": "Ya me di cuenta en el aeropuerto. El taxista me preguntó «¿Vos sos española?» y tardé un segundo en entenderlo." },
+      { "who": "Lucas", "es": "Es fácil, mirá: en vez de «tú tienes» decimos «vos tenés»; en vez de «ven», «vení». ¿Tenés hambre? Te invito a comer algo." },
+      { "who": "Emma", "es": "Sí, me muero de hambre. ¿Qué me recomiendas… perdón, qué me recomendás?" },
+      { "who": "Lucas", "es": "¡Muy bien! Aprendés rápido. Tenés que probar las empanadas y, de postre, algo con dulce de leche. Después, si querés, tomamos unos mates en la plaza." },
+      { "who": "Emma", "es": "Perfecto. Oye, otra cosa: ¿aquí también decís «coger el autobús»?" },
+      { "who": "Lucas", "es": "Uy, no, ¡ni se te ocurra! Acá eso suena muy mal. Decí «tomar el colectivo». Y no te preocupés, a todos los españoles les pasa lo mismo el primer día." },
+      { "who": "Emma", "es": "Qué vergüenza. Menos mal que me lo dices… que me lo decís antes de pedir indicaciones a nadie." },
+      { "who": "Lucas", "es": "Tranquila, que para eso estoy. Dale, vamos, que acá cerca hay un bodegón buenísimo. Contame de tu viaje mientras caminamos." }
+    ],
+    "en": [
+      "Lucas: Hi! You're Emma, right? Martina's friend. Welcome to Buenos Aires. How was the journey?",
+      "Emma: Long, but fine. Sorry, are you Lucas? Martina's told me a lot about you.",
+      "Lucas: Yes, that's me. And here you don't need to use tú with me, you know. Speak however you like, but you're going to get tired of hearing vos.",
+      "Emma: I noticed at the airport. The taxi driver asked me \"¿Vos sos española?\" and it took me a second to understand.",
+      "Lucas: It's easy, look: instead of \"tú tienes\" we say \"vos tenés\"; instead of \"ven\", \"vení\". Are you hungry? I'll treat you to something to eat.",
+      "Emma: Yes, I'm starving. What do you recommend… sorry, what do you (vos) recommend?",
+      "Lucas: Very good! You learn fast. You have to try the empanadas and, for dessert, something with dulce de leche. Afterwards, if you like, we can have some mate in the square.",
+      "Emma: Perfect. Listen, another thing: do you also say \"coger el autobús\" here?",
+      "Lucas: Oh, no, don't even think about it! Here that sounds really rude. Say \"tomar el colectivo\". And don't worry, the same thing happens to every Spaniard on their first day.",
+      "Emma: How embarrassing. Thank goodness you're telling me before I ask anyone for directions.",
+      "Lucas: Don't worry, that's what I'm here for. Come on, let's go, there's a great old-style restaurant near here. Tell me about your trip while we walk."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why does Lucas warn Emma about «coger el autobús»?", "options": ["coger sounds vulgar in Argentina", "buses don't exist in Buenos Aires", "it's too formal"], "answer": 0 },
+    { "type": "choice", "q": "What is the vos form of «ven»?", "options": ["vení", "venís", "vengas"], "answer": 0 },
+    { "type": "gap", "q": "¿Vos ___ española? (ser)", "answer": "sos" },
+    { "type": "gap", "q": "Esto es para ___, por tu cumpleaños.", "answer": "vos" },
+    { "type": "match", "pairs": [["tú tienes", "vos tenés"], ["tú puedes", "vos podés"], ["dime", "decime"], ["siéntate", "sentate"]] },
+    { "type": "order", "answer": "Che, ¿vamos al cine?", "en": "Hey, shall we go to the cinema?" }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a WhatsApp message (100–140 words) from a person in Buenos Aires to a friend, inviting them to dinner and giving instructions to get there. Use voseo throughout.",
+    "checklist": [
+      "I used at least five voseo present forms (sos, tenés, querés…)",
+      "I used at least three voseo imperatives (vení, tomá, avisame…)",
+      "I used para vos or con vos, and kept te and tu correctly"
+    ],
+    "model": "¡Hola, Sofi! ¿Cómo andás? ¿Tenés planes para el sábado? Hacemos una cena en casa con los chicos de la facu y me encantaría que vinieras. Si querés, traé algo de postre, pero no hace falta. Para llegar, tomá el subte, la línea D, y bajate en la estación Palermo. Después caminá dos cuadras por Santa Fe y doblá a la derecha. Mi edificio es el que tiene una puerta verde. Cuando estés abajo, avisame y te abro. Ah, y si venís con tu novio, decime antes así compro más empanadas. ¿Vos podés llegar a las nueve? Contestame cuando puedas. ¡Un beso grande, nos vemos!"
+  },
+  "quiz": [
+    { "type": "choice", "q": "In voseo, «contigo» becomes…", "options": ["con vos", "convos", "contivos"], "answer": 0 },
+    { "type": "gap", "q": "¿___ un mate? (querer, vos)", "answer": "Querés" },
+    { "type": "choice", "q": "Which pronoun stays the same in voseo?", "options": ["te (¿Te acordás?)", "ti (para ti)", "tú (tú sabés)"], "answer": 0 },
+    { "type": "gap", "q": "Vení, sentate acá y ___ qué pasó. (contar, vos imperative + me)", "answer": "contame" },
+    { "type": "order", "answer": "Sos muy amable, gracias.", "en": "You're very kind, thank you." }
+  ]
+}

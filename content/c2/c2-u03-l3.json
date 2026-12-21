@@ -1,0 +1,87 @@
+{
+  "id": "c2-u03-l3",
+  "title": "Caribe, Andes y Río de la Plata",
+  "goals": [
+    "I can recognise the main features of Caribbean, Andean and River Plate Spanish",
+    "I can understand typical words and expressions from each region",
+    "I can describe a variety of Spanish using linguistic terms: aspiración, yeísmo, entonación"
+  ],
+  "vocab": [
+    { "es": "el rasgo", "en": "feature", "ex": "La aspiración de la ese es un rasgo caribeño." },
+    { "es": "la aspiración", "en": "aspiration (of a sound)", "ex": "Por la aspiración, «los amigos» suena «loh amigoh»." },
+    { "es": "el yeísmo", "en": "pronouncing ll and y the same", "ex": "El yeísmo está muy extendido." },
+    { "es": "la entonación", "en": "intonation", "ex": "La entonación porteña recuerda al italiano." },
+    { "es": "el lunfardo", "en": "Buenos Aires slang", "ex": "Muchas palabras del lunfardo vienen del italiano." },
+    { "es": "el laburo", "en": "job, work (Arg., Ur.)", "ex": "Mañana tengo mucho laburo." },
+    { "es": "el pibe", "en": "kid, lad (Arg., Ur.)", "ex": "Ese pibe juega muy bien al fútbol." },
+    { "es": "nomás", "en": "just (Lat. Am.)", "ex": "Pase nomás, la puerta está abierta." },
+    { "es": "chévere", "en": "great, cool (Caribbean, Venezuela)", "ex": "La fiesta estuvo chévere." },
+    { "es": "la guagua", "en": "bus (Caribbean) / baby (Andes)", "ex": "En Cuba la guagua llega tarde." }
+  ],
+  "grammar": {
+    "title": "Three regional varieties",
+    "explanation": [
+      "Caribbean Spanish (Cuba, Puerto Rico, the Dominican Republic, coastal Venezuela and Colombia): final s is aspirated or lost (los amigos → loh amigoh), r and l can merge at the end of a syllable (puerta → puelta, in Puerto Rico), and the d between vowels weakens (cansado → cansao). In questions, the subject pronoun often comes before the verb: ¿Qué tú quieres? ¿Dónde tú vives? Typical words: chévere, la guagua (bus), el chamo (Venezuela), ahorita.",
+      "Andean Spanish (highlands of Peru, Bolivia, Ecuador and southern Colombia): consonants are strong and vowels weak, so s is clearly pronounced; rr is often assibilated (sounds like zh). Speakers use many diminutives and courtesy markers (¿Me pasa la salcita, por favor?), nomás for softening (Siéntese nomás), and influence from Quechua and Aymara (la guagua = baby, el choclo = corn).",
+      "River Plate Spanish (Buenos Aires, Montevideo): voseo, an intonation influenced by Italian immigrants, and sheísmo: ll and y sound like sh (yo → sho, calle → cashe). Lunfardo, the slang of Buenos Aires, gives words like laburo (work), pibe (kid), mina (woman), morfar (to eat) and quilombo (mess). None of these features is an error: each belongs to an educated standard used by millions."
+    ],
+    "table": {
+      "head": ["variety", "typical features"],
+      "rows": [
+        ["Caribe", "loh amigoh, ¿qué tú quieres?, cansao, chévere, guagua"],
+        ["Andes", "clear s, diminutives, nomás, choclo, guagua (baby)"],
+        ["Río de la Plata", "vos, sho (yo), Italian intonation, laburo, pibe"]
+      ]
+    },
+    "examples": [
+      { "es": "¿Qué tú vas a hacer mañana?", "en": "What are you going to do tomorrow? (Caribbean)" },
+      { "es": "Espérame un ratito nomás, ya vengo.", "en": "Wait for me just a little moment, I'll be right there. (Andean)" },
+      { "es": "Che, ¡qué quilombo hay en el centro hoy!", "en": "Hey, what a mess there is in the centre today! (River Plate)" },
+      { "es": "La entonación es el rasgo que antes reconoce un oyente.", "en": "Intonation is the feature a listener recognises first." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Tres voces en un aeropuerto",
+    "body": [
+      "En la sala de espera del aeropuerto de Panamá, punto de conexión de medio continente, una lingüista se entretiene adivinando de dónde son los pasajeros. Le basta con escucharlos un par de minutos.",
+      "A su izquierda, dos hombres conversan animadamente: «¿Y qué tú vas a hacer cuando llegues? Yo me voy pa' la playa con loh muchachoh, que eso está chévere». La ese que se convierte en una suave hache, la preposición recortada y el pronombre antes del verbo en la pregunta no dejan lugar a dudas: son caribeños, probablemente dominicanos o puertorriqueños.",
+      "Detrás de ella, una señora habla por teléfono en un tono pausado, pronunciando cada consonante con claridad: «Sí, mamita, ya estoy esperando nomás. Dile a la guagua que su abuelita le lleva un regalito». Los diminutivos, el nomás que suaviza la frase y la palabra guagua, que en los Andes significa bebé y no autobús, indican que viene de la sierra, quizá de Ecuador o de Bolivia.",
+      "Por último, frente a la puerta de embarque, un grupo de jóvenes discute con una entonación cantarina, casi italiana: «¡Qué quilombo, che! El vuelo sale tarde y mañana tengo que ir al laburo. Shamalo a tu viejo y decile que nos busque». Vos, laburo, el sonido sh en lugar de ll y esa música inconfundible: son del Río de la Plata.",
+      "La lingüista sonríe. Ninguno de ellos habla mejor ni peor que los demás. Todos hablan español, cada uno a su manera, y si se sentaran juntos podrían conversar durante horas. Esa es, quizá, la mayor riqueza de una lengua que se extiende desde la Patagonia hasta el Caribe: la unidad dentro de la diversidad."
+    ],
+    "en": [
+      "In the waiting lounge of Panama airport, a connecting point for half a continent, a linguist passes the time guessing where the passengers are from. She only needs to listen to them for a couple of minutes.",
+      "On her left, two men are chatting animatedly: \"And what you gonna do when you get there? I'm off to the beach with the guys, that's gonna be great.\" The s that turns into a soft h, the clipped preposition and the pronoun before the verb in the question leave no room for doubt: they are Caribbean, probably Dominican or Puerto Rican.",
+      "Behind her, a woman is talking on the phone in a calm tone, pronouncing every consonant clearly: \"Yes, dear, I'm just waiting now. Tell the baby that granny is bringing a little present.\" The diminutives, the nomás softening the sentence and the word guagua, which in the Andes means baby rather than bus, show that she comes from the highlands, perhaps from Ecuador or Bolivia.",
+      "Finally, in front of the departure gate, a group of young people are arguing with a sing-song, almost Italian intonation: \"What a mess, mate! The flight's late and tomorrow I've got to go to work. Call your old man and tell him to pick us up.\" Vos, laburo, the sh sound instead of ll and that unmistakable music: they're from the River Plate.",
+      "The linguist smiles. None of them speaks better or worse than the others. They all speak Spanish, each in their own way, and if they sat together they could talk for hours. That is perhaps the greatest richness of a language that stretches from Patagonia to the Caribbean: unity within diversity."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does «guagua» mean in the woman's phone call?", "options": ["baby", "bus", "grandmother"], "answer": 0 },
+    { "type": "choice", "q": "Which feature identifies the first two men as Caribbean?", "options": ["the aspirated s and the pronoun before the verb", "the use of vos", "the clear pronunciation of every consonant"], "answer": 0 },
+    { "type": "gap", "q": "Mañana tengo mucho ___. (work, River Plate)", "answer": "laburo" },
+    { "type": "gap", "q": "Pase ___, la puerta está abierta. (just, Andean)", "answer": "nomás" },
+    { "type": "match", "pairs": [["chévere", "Caribe"], ["nomás", "Andes"], ["laburo", "Río de la Plata"], ["¿Qué tú quieres?", "Caribbean question"]] },
+    { "type": "order", "answer": "La fiesta estuvo chévere.", "en": "The party was great." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Describe a variety of Spanish you have heard (in a film, a song, a series or a trip) in 160–200 words. Mention at least three features of pronunciation, grammar or vocabulary, using the terms from this lesson.",
+    "checklist": [
+      "I named the variety and where I heard it",
+      "I described at least three features with linguistic terms (aspiración, entonación, voseo…)",
+      "I gave examples of words or expressions",
+      "I avoided judging the variety as better or worse"
+    ],
+    "model": "Hace poco vi una serie argentina ambientada en Buenos Aires, y al principio me costó seguir los diálogos. Lo primero que me llamó la atención fue la entonación: los personajes hablan con una melodía muy marcada, que sube y baja como en italiano, algo que se explica por la enorme inmigración italiana que recibió el país. El segundo rasgo es el sheísmo: palabras como «yo», «calle» o «lluvia» se pronuncian con un sonido parecido a la sh inglesa, de modo que «yo me llamo» suena «sho me shamo». Además, todos los personajes usan el voseo: «vos sabés», «tenés razón», «vení acá». Por último, aprendí varias palabras del lunfardo, como «laburo», que significa trabajo, «pibe», que significa chico, y «quilombo», que se usa para hablar de un lío o de una situación caótica. Después de tres o cuatro episodios ya me había acostumbrado, y ahora reconozco este acento en cuanto lo oigo. Me parece una variedad expresiva y muy musical."
+  },
+  "quiz": [
+    { "type": "choice", "q": "In Buenos Aires, «yo» often sounds like…", "options": ["sho", "jo", "io"], "answer": 0 },
+    { "type": "gap", "q": "Muchas palabras del ___ vienen del italiano.", "answer": "lunfardo" },
+    { "type": "choice", "q": "«¿Qué tú quieres?» is typical of…", "options": ["the Caribbean", "the Andes", "Madrid"], "answer": 0 },
+    { "type": "gap", "q": "Ese ___ juega muy bien al fútbol. (kid, River Plate)", "answer": "pibe" },
+    { "type": "order", "answer": "La entonación porteña recuerda al italiano.", "en": "The Buenos Aires intonation is reminiscent of Italian." }
+  ]
+}

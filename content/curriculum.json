@@ -260,7 +260,7 @@
           { "id": "c2-u02-l1", "title": "Indicativo o subjuntivo: cambios de sentido", "en": "Mood and meaning" },
           { "id": "c2-u02-l2", "title": "El hecho de que…", "en": "The fact that…" },
           { "id": "c2-u02-l3", "title": "El futuro de subjuntivo en textos legales", "en": "The future subjunctive in legal texts" } ] },
-        { "id": "c2-u03", "title": "Variedades del español", "summary": "Regional varieties.", "lessons": [
+        { "id": "c2-u03", "ready": true, "title": "Variedades del español", "summary": "Regional varieties.", "lessons": [
           { "id": "c2-u03-l1", "title": "España y América", "en": "Spain and Latin America" },
           { "id": "c2-u03-l2", "title": "El voseo", "en": "Voseo" },
           { "id": "c2-u03-l3", "title": "Caribe, Andes y Río de la Plata", "en": "Regional features" } ] },
