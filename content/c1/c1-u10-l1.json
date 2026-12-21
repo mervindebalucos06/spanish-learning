@@ -1,0 +1,90 @@
+{
+  "id": "c1-u10-l1",
+  "title": "La crítica",
+  "goals": [
+    "I can write a review of a film, book, exhibition or play",
+    "I can use precise evaluative adjectives and adverbs instead of bueno and malo",
+    "I can balance praise and criticism: si bien, lo que más destaca es, peca de"
+  ],
+  "vocab": [
+    { "es": "la reseña", "en": "review", "ex": "Escribió una reseña muy positiva de la novela." },
+    { "es": "el argumento", "en": "plot", "ex": "El argumento es sencillo pero eficaz." },
+    { "es": "el reparto", "en": "cast", "ex": "El reparto está formado por actores desconocidos." },
+    { "es": "la puesta en escena", "en": "staging", "ex": "La puesta en escena es muy original." },
+    { "es": "conmovedor", "en": "moving", "ex": "El final es profundamente conmovedor." },
+    { "es": "previsible", "en": "predictable", "ex": "La trama resulta algo previsible." },
+    { "es": "magistral", "en": "masterly", "ex": "La actriz ofrece una interpretación magistral." },
+    { "es": "pecar de", "en": "to be too", "ex": "La película peca de lenta." },
+    { "es": "imprescindible", "en": "essential, a must", "ex": "Es una lectura imprescindible." },
+    { "es": "la obra maestra", "en": "masterpiece", "ex": "Para muchos, es su obra maestra." }
+  ],
+  "grammar": {
+    "title": "Writing a review",
+    "explanation": [
+      "A review usually has four parts: a hook and basic information (title, author or director, year, genre), a short summary without spoilers (La novela narra la historia de… / La película se centra en…), an assessment of strengths and weaknesses, and a final recommendation (Una obra imprescindible para… / Solo para incondicionales del género).",
+      "Replace bueno and malo with precise words. Positive: conmovedor, brillante, magistral, sugerente, impecable, inolvidable. Negative: previsible, plano (flat), pretencioso, irregular, lento, decepcionante. Intensify or soften with adverbs: profundamente conmovedor, sumamente original, algo previsible, un tanto irregular. Pecar de + adjective means to be too: peca de larga.",
+      "Balance praise and criticism with concessive structures: Si bien el guion es irregular, la interpretación es magistral / Lo que más destaca es… / Su principal acierto es… / Su punto débil es… / A pesar de algunos altibajos… Present-tense narration is normal in summaries: El protagonista vuelve a su pueblo y descubre…"
+    ],
+    "table": {
+      "head": ["part", "useful language"],
+      "rows": [
+        ["information", "…es la tercera novela de… / dirigida por…"],
+        ["summary", "La obra narra / se centra en / gira en torno a…"],
+        ["strengths", "Lo que más destaca es… / Su principal acierto es…"],
+        ["weaknesses", "Su punto débil es… / Peca de… / resulta algo previsible"],
+        ["balance", "Si bien…, … / A pesar de algunos altibajos…"],
+        ["recommendation", "Una obra imprescindible para… / Muy recomendable."]
+      ]
+    },
+    "examples": [
+      { "es": "La novela gira en torno a una familia que lo pierde todo durante la guerra.", "en": "The novel revolves around a family that loses everything during the war." },
+      { "es": "Lo que más destaca es la fotografía, de una belleza deslumbrante.", "en": "What stands out most is the photography, which is dazzlingly beautiful." },
+      { "es": "Si bien el final resulta algo previsible, la película mantiene el interés.", "en": "Although the ending is somewhat predictable, the film holds your interest." },
+      { "es": "Peca de larga, pero merece la pena.", "en": "It's too long, but it's worth it." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Reseña: «La casa del faro»",
+    "body": [
+      "Tras el éxito de su primera película, la directora asturiana Inés Valdés vuelve con «La casa del faro», un drama íntimo que confirma su talento para contar grandes historias a través de pequeños gestos.",
+      "La película se centra en Marta, una pianista de sesenta años que regresa al pueblo costero donde creció para vender la casa de su madre, recién fallecida. Lo que iba a ser un fin de semana de trámites se convierte en un viaje al pasado, cuando encuentra unas cartas que revelan un secreto familiar que nadie le había contado.",
+      "Lo que más destaca es, sin duda, la interpretación de Carmen Ruiz, que ofrece un trabajo magistral. Con apenas unas palabras, y a veces solo con la mirada, transmite décadas de silencio y resentimiento. La fotografía, por su parte, sabe sacar partido del paisaje del Cantábrico: el mar, la niebla y la luz del faro acaban convirtiéndose en un personaje más.",
+      "No obstante, la película no está exenta de defectos. Si bien la primera hora es impecable, el guion peca de explicativo en el tramo final, cuando un largo diálogo aclara lo que el espectador ya había intuido. Algunos personajes secundarios, además, resultan algo planos y apenas tienen función en la historia.",
+      "A pesar de estos altibajos, «La casa del faro» es una película profundamente conmovedora sobre la memoria, el perdón y las cosas que nunca nos atrevemos a decir. Muy recomendable para quienes disfrutan del cine pausado y de los dramas familiares; quienes busquen acción, en cambio, probablemente la encontrarán lenta."
+    ],
+    "en": [
+      "After the success of her first film, Asturian director Inés Valdés returns with \"La casa del faro\", an intimate drama that confirms her talent for telling big stories through small gestures.",
+      "The film centres on Marta, a sixty-year-old pianist who returns to the coastal village where she grew up to sell her recently deceased mother's house. What was supposed to be a weekend of paperwork turns into a journey into the past when she finds some letters that reveal a family secret nobody had told her.",
+      "What stands out most is undoubtedly Carmen Ruiz's performance, which is masterly. With barely a few words, and sometimes just a look, she conveys decades of silence and resentment. The photography, for its part, makes the most of the Cantabrian landscape: the sea, the mist and the light of the lighthouse end up becoming another character.",
+      "However, the film is not without its flaws. Although the first hour is flawless, the script is too explanatory in the final stretch, when a long dialogue spells out what the viewer had already guessed. Some of the secondary characters are also rather flat and serve almost no purpose in the story.",
+      "Despite these ups and downs, \"La casa del faro\" is a deeply moving film about memory, forgiveness and the things we never dare to say. Highly recommended for those who enjoy slow-paced cinema and family dramas; those looking for action, on the other hand, will probably find it slow."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is the film's main weakness, according to the review?", "options": ["the final stretch explains too much", "the acting is poor", "the photography is dull"], "answer": 0 },
+    { "type": "choice", "q": "Who would probably NOT enjoy the film?", "options": ["people looking for action", "fans of family dramas", "fans of slow-paced cinema"], "answer": 0 },
+    { "type": "gap", "q": "El guion ___ de explicativo en el tramo final. (pecar)", "answer": "peca" },
+    { "type": "gap", "q": "Si ___ el final es previsible, la película mantiene el interés.", "answer": "bien" },
+    { "type": "match", "pairs": [["magistral", "masterly"], ["previsible", "predictable"], ["conmovedor", "moving"], ["plano", "flat"]] },
+    { "type": "order", "answer": "Es una lectura imprescindible.", "en": "It's essential reading." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a review (200–250 words) of a film, series, book, album or exhibition you have enjoyed or disliked recently.",
+    "checklist": [
+      "I gave basic information and a short summary without spoilers",
+      "I used at least four precise evaluative adjectives (not bueno or malo)",
+      "I balanced praise and criticism with si bien, a pesar de or peca de",
+      "I ended with a recommendation that says who it is for"
+    ],
+    "model": "«Patria», la serie basada en la novela de Fernando Aramburu, es uno de los dramas más ambiciosos de los últimos años. La historia gira en torno a dos familias de un pueblo vasco, amigas íntimas hasta que el terrorismo las separa: el marido de una es asesinado y el hijo de la otra forma parte de la banda. A lo largo de ocho episodios, la serie salta entre distintas épocas para mostrar cómo la violencia destruye la convivencia. Lo que más destaca es el reparto, en especial las dos actrices protagonistas, que ofrecen interpretaciones sobrecogedoras. Su principal acierto es no caer en el maniqueísmo: todos los personajes tienen matices y ninguno es completamente bueno o malo. Si bien los saltos temporales pueden resultar algo confusos al principio, pronto se entiende su función. Quizá peca de lenta en algunos capítulos centrales, pero el último episodio es profundamente conmovedor. En definitiva, una serie imprescindible para comprender una etapa reciente de la historia de España y, sobre todo, para reflexionar sobre el perdón. Muy recomendable, aunque no apta para quienes busquen entretenimiento ligero."
+  },
+  "quiz": [
+    { "type": "choice", "q": "A more precise word for «muy buena» in a review:", "options": ["magistral", "bastante", "normal"], "answer": 0 },
+    { "type": "gap", "q": "La película ___ de lenta, pero merece la pena. (pecar)", "answer": "peca" },
+    { "type": "choice", "q": "«La novela gira en torno a una familia» means…", "options": ["the novel revolves around a family", "the novel travels with a family", "the novel turns against a family"], "answer": 0 },
+    { "type": "gap", "q": "Para muchos, es su obra ___.", "answer": "maestra" },
+    { "type": "order", "answer": "El argumento es sencillo pero eficaz.", "en": "The plot is simple but effective." }
+  ]
+}

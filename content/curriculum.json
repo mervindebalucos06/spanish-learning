@@ -201,43 +201,43 @@
       ]
     },
     {
-      "id": "C1", "name": "Dominio operativo eficaz", "status": "partial",
+      "id": "C1", "name": "Dominio operativo eficaz", "status": "full",
       "summary": "Express yourself fluently and precisely in social, academic and professional settings.",
       "grammar": "pluperfect subjunctive and si clauses (type 3), advanced subjunctive (concessive, time, purpose, condition), formal vs informal register, idioms, academic and professional writing",
       "units": [
-        { "id": "c1-u01", "ready": true, "title": "Si lo hubiera sabido", "summary": "Pluperfect subjunctive and unreal past conditions.", "lessons": [
+        { "id": "c1-u01", "title": "Si lo hubiera sabido", "summary": "Pluperfect subjunctive and unreal past conditions.", "lessons": [
           { "id": "c1-u01-l1", "title": "El pluscuamperfecto de subjuntivo", "en": "Pluperfect subjunctive" },
           { "id": "c1-u01-l2", "title": "Condicionales irreales del pasado", "en": "Unreal past conditions" },
           { "id": "c1-u01-l3", "title": "Ojalá hubiera…", "en": "Regrets" } ] },
-        { "id": "c1-u02", "ready": true, "title": "Subjuntivo avanzado", "summary": "Concessive, time, purpose and condition clauses.", "lessons": [
+        { "id": "c1-u02", "title": "Subjuntivo avanzado", "summary": "Concessive, time, purpose and condition clauses.", "lessons": [
           { "id": "c1-u02-l1", "title": "Aunque + indicativo o subjuntivo", "en": "Concession" },
           { "id": "c1-u02-l2", "title": "En cuanto, a fin de que", "en": "Time and purpose" },
           { "id": "c1-u02-l3", "title": "A menos que, con tal de que", "en": "Conditions" } ] },
-        { "id": "c1-u03", "ready": true, "title": "Registro", "summary": "Formal and informal register.", "lessons": [
+        { "id": "c1-u03", "title": "Registro", "summary": "Formal and informal register.", "lessons": [
           { "id": "c1-u03-l1", "title": "Tú, usted y vos", "en": "Forms of address" },
           { "id": "c1-u03-l2", "title": "Cartas formales e informales", "en": "Formal and informal letters" },
           { "id": "c1-u03-l3", "title": "Suavizar y matizar", "en": "Softening and nuancing" } ] },
-        { "id": "c1-u04", "ready": true, "title": "Expresiones idiomáticas", "summary": "Idioms.", "lessons": [
+        { "id": "c1-u04", "title": "Expresiones idiomáticas", "summary": "Idioms.", "lessons": [
           { "id": "c1-u04-l1", "title": "El cuerpo", "en": "Body idioms" },
           { "id": "c1-u04-l2", "title": "Los animales", "en": "Animal idioms" },
           { "id": "c1-u04-l3", "title": "La comida", "en": "Food idioms" } ] },
-        { "id": "c1-u05", "ready": true, "title": "Escritura académica", "summary": "Academic writing.", "lessons": [
+        { "id": "c1-u05", "title": "Escritura académica", "summary": "Academic writing.", "lessons": [
           { "id": "c1-u05-l1", "title": "Estructura del ensayo", "en": "Essay structure" },
           { "id": "c1-u05-l2", "title": "Citar y parafrasear", "en": "Quoting and paraphrasing" },
           { "id": "c1-u05-l3", "title": "Conclusiones sólidas", "en": "Strong conclusions" } ] },
-        { "id": "c1-u06", "ready": true, "title": "El mundo profesional", "summary": "Professional communication.", "lessons": [
+        { "id": "c1-u06", "title": "El mundo profesional", "summary": "Professional communication.", "lessons": [
           { "id": "c1-u06-l1", "title": "El informe", "en": "Reports" },
           { "id": "c1-u06-l2", "title": "Reuniones y negociación", "en": "Meetings and negotiation" },
           { "id": "c1-u06-l3", "title": "Presentaciones", "en": "Presentations" } ] },
-        { "id": "c1-u07", "ready": true, "title": "Debatir", "summary": "Debating.", "lessons": [
+        { "id": "c1-u07", "title": "Debatir", "summary": "Debating.", "lessons": [
           { "id": "c1-u07-l1", "title": "Conceder y refutar", "en": "Conceding and refuting" },
           { "id": "c1-u07-l2", "title": "Opiniones matizadas", "en": "Nuanced opinions" },
           { "id": "c1-u07-l3", "title": "Moderar un debate", "en": "Chairing a debate" } ] },
-        { "id": "c1-u08", "ready": true, "title": "Ciencia y salud", "summary": "Science and health.", "lessons": [
+        { "id": "c1-u08", "title": "Ciencia y salud", "summary": "Science and health.", "lessons": [
           { "id": "c1-u08-l1", "title": "Divulgación científica", "en": "Popular science" },
           { "id": "c1-u08-l2", "title": "Hábitos y bienestar", "en": "Habits and wellbeing" },
           { "id": "c1-u08-l3", "title": "Ética e innovación", "en": "Ethics and innovation" } ] },
-        { "id": "c1-u09", "ready": true, "title": "Economía y sociedad", "summary": "Economy and society.", "lessons": [
+        { "id": "c1-u09", "title": "Economía y sociedad", "summary": "Economy and society.", "lessons": [
           { "id": "c1-u09-l1", "title": "Consumo", "en": "Consumption" },
           { "id": "c1-u09-l2", "title": "Desigualdad", "en": "Inequality" },
           { "id": "c1-u09-l3", "title": "Políticas públicas", "en": "Public policy" } ] },

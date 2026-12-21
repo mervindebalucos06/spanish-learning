@@ -1,0 +1,87 @@
+{
+  "id": "c1-u10-l2",
+  "title": "Movimientos artísticos",
+  "goals": [
+    "I can describe key Spanish and Latin American art movements and artists",
+    "I can describe a painting: composition, colour, technique and meaning",
+    "I can narrate art history with the historic present and the passive"
+  ],
+  "vocab": [
+    { "es": "el cuadro", "en": "painting", "ex": "El cuadro está en el Museo del Prado." },
+    { "es": "el lienzo", "en": "canvas", "ex": "Pintó el lienzo en solo un mes." },
+    { "es": "el autorretrato", "en": "self-portrait", "ex": "Frida Kahlo pintó muchos autorretratos." },
+    { "es": "el primer plano", "en": "foreground", "ex": "En primer plano aparece una mujer." },
+    { "es": "el fondo", "en": "background", "ex": "Al fondo se ve un paisaje." },
+    { "es": "la pincelada", "en": "brushstroke", "ex": "Sus pinceladas son rápidas y sueltas." },
+    { "es": "el surrealismo", "en": "surrealism", "ex": "Dalí es el gran nombre del surrealismo." },
+    { "es": "la vanguardia", "en": "avant-garde", "ex": "Picasso fue un pionero de las vanguardias." },
+    { "es": "retratar", "en": "to portray", "ex": "Goya retrató los horrores de la guerra." },
+    { "es": "plasmar", "en": "to capture, to depict", "ex": "El pintor supo plasmar la luz del Mediterráneo." }
+  ],
+  "grammar": {
+    "title": "Describing art and narrating art history",
+    "explanation": [
+      "Describing a painting: location (en primer plano, en el centro, al fondo, a la izquierda), what appears (aparece, se ve, destaca), colour and light (predominan los tonos ocres, la luz procede de…), technique (pinceladas sueltas, trazo firme, óleo sobre lienzo) and meaning (simboliza, representa, transmite, refleja, evoca).",
+      "The historic present makes the past vivid and is very common in art history and biographies: En 1937, Picasso pinta el Guernica tras el bombardeo de la ciudad. Combine it with the passive: El cuadro fue encargado por el Gobierno de la República / se expuso por primera vez en París.",
+      "Main movements: el Siglo de Oro (Velázquez, El Greco), Goya and the beginnings of modern art, el modernismo (Gaudí), las vanguardias: el cubismo (Picasso, Juan Gris), el surrealismo (Dalí, Miró, Remedios Varo) and el muralismo mexicano (Diego Rivera, Orozco). Adjectives of movements are lowercase in Spanish: el arte barroco, un pintor surrealista."
+    ],
+    "table": {
+      "head": ["aspect", "useful language"],
+      "rows": [
+        ["position", "en primer plano / en el centro / al fondo / a la derecha"],
+        ["what appears", "aparece… / se ve… / destaca…"],
+        ["colour and light", "predominan los tonos… / la luz procede de…"],
+        ["technique", "pinceladas sueltas / óleo sobre lienzo / trazo firme"],
+        ["meaning", "simboliza / representa / transmite / evoca"]
+      ]
+    },
+    "examples": [
+      { "es": "En primer plano aparece una madre con su hijo muerto en brazos.", "en": "In the foreground there is a mother with her dead child in her arms." },
+      { "es": "Predominan los tonos grises, que transmiten angustia.", "en": "Grey tones dominate, conveying anguish." },
+      { "es": "En 1937, Picasso pinta el Guernica en apenas un mes.", "en": "In 1937, Picasso paints Guernica in barely a month." },
+      { "es": "El cuadro fue expuesto por primera vez en la Exposición Internacional de París.", "en": "The painting was first exhibited at the Paris International Exhibition." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Guernica: un grito contra la guerra",
+    "body": [
+      "El 26 de abril de 1937, en plena guerra civil española, la aviación alemana, aliada del general Franco, bombardea la villa vasca de Guernica. El ataque dura más de tres horas y destruye gran parte de la población. Pablo Picasso, que vive en París, lee la noticia en los periódicos y decide cambiar por completo el cuadro que el Gobierno de la República le había encargado para la Exposición Internacional.",
+      "En poco más de un mes, Picasso pinta un enorme lienzo de casi ocho metros de ancho. El cuadro fue expuesto en el pabellón español de la Exposición y, al principio, desconcertó a muchos visitantes, que esperaban una obra más realista.",
+      "En el Guernica no se ven aviones ni bombas. Predominan el blanco, el negro y los grises, como en una fotografía de periódico, y las figuras están fragmentadas, con la técnica del cubismo. A la izquierda, una madre grita con su hijo muerto en brazos; en el centro, un caballo herido relincha de dolor; en el suelo yace un soldado con una espada rota. Sobre la escena, una bombilla en forma de ojo parece iluminarlo todo. El toro, a la izquierda, se ha interpretado como un símbolo de la brutalidad o de España, aunque Picasso nunca quiso explicar su significado.",
+      "Por voluntad del pintor, el cuadro no viajó a España hasta 1981, cuando el país ya era una democracia. Hoy se encuentra en el Museo Reina Sofía de Madrid, y se ha convertido en uno de los símbolos universales contra la guerra. Una copia en tapiz cuelga, de hecho, en la sede de las Naciones Unidas en Nueva York."
+    ],
+    "en": [
+      "On 26 April 1937, in the middle of the Spanish Civil War, the German air force, allied with General Franco, bombs the Basque town of Guernica. The attack lasts more than three hours and destroys much of the town. Pablo Picasso, who is living in Paris, reads the news in the papers and decides to completely change the painting that the government of the Republic had commissioned from him for the International Exhibition.",
+      "In little more than a month, Picasso paints a huge canvas almost eight metres wide. The painting was exhibited in the Spanish pavilion at the Exhibition and at first puzzled many visitors, who were expecting a more realistic work.",
+      "In Guernica there are no planes or bombs. White, black and greys dominate, as in a newspaper photograph, and the figures are fragmented, in the cubist manner. On the left, a mother screams with her dead child in her arms; in the centre, a wounded horse whinnies in pain; on the ground lies a soldier with a broken sword. Above the scene, a light bulb shaped like an eye seems to light up everything. The bull, on the left, has been interpreted as a symbol of brutality or of Spain, although Picasso never wanted to explain its meaning.",
+      "At the painter's wish, the painting did not travel to Spain until 1981, when the country was already a democracy. Today it is in the Reina Sofía Museum in Madrid, and it has become one of the universal symbols against war. A tapestry copy, in fact, hangs at the United Nations headquarters in New York."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why did the painting not travel to Spain until 1981?", "options": ["Picasso wanted it to wait for democracy", "it was too big to move", "it had been sold to the UN"], "answer": 0 },
+    { "type": "choice", "q": "Which colours dominate the painting?", "options": ["white, black and greys", "bright reds and yellows", "blues and greens"], "answer": 0 },
+    { "type": "gap", "q": "El cuadro fue ___ en el pabellón español. (exponer)", "answer": "expuesto" },
+    { "type": "gap", "q": "En primer ___ aparece una madre con su hijo.", "answer": "plano" },
+    { "type": "match", "pairs": [["Velázquez", "Siglo de Oro"], ["Dalí", "surrealismo"], ["Diego Rivera", "muralismo"], ["Gaudí", "modernismo"]] },
+    { "type": "order", "answer": "Goya retrató los horrores de la guerra.", "en": "Goya portrayed the horrors of war." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Choose a painting by a Spanish or Latin American artist (for example Las meninas, a Frida Kahlo self-portrait or a Remedios Varo work). Describe it for two minutes: context, what appears, colour and technique, and what it means to you.",
+    "checklist": [
+      "I gave the historical context using the historic present",
+      "I described positions (en primer plano, al fondo…) and colours",
+      "I used at least two verbs of meaning (simboliza, transmite, evoca…)",
+      "I gave a personal reaction"
+    ],
+    "model": "He elegido «Las dos Fridas», que Frida Kahlo pinta en 1939, poco después de divorciarse de Diego Rivera. En el cuadro aparecen dos Fridas sentadas una junto a la otra, cogidas de la mano. La de la izquierda lleva un vestido blanco de estilo europeo, mientras que la de la derecha viste ropa tradicional mexicana. Sus corazones están al descubierto y unidos por una vena. Al fondo, el cielo está cubierto de nubes grises y tormentosas, que transmiten inquietud. Se suele interpretar como un autorretrato de su doble identidad, europea y mexicana, y también como una expresión del dolor por la separación: la Frida que Diego amaba y la que él rechazó. A mí me impresiona la serenidad de los rostros frente a la violencia de la sangre. Es un cuadro que evoca, a la vez, soledad y fuerza."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Al fondo se ve un paisaje» means…", "options": ["in the background you can see a landscape", "deep down there is a landscape", "at the end there is a landscape"], "answer": 0 },
+    { "type": "gap", "q": "Frida Kahlo pintó muchos ___.", "answer": "autorretratos" },
+    { "type": "choice", "q": "In 1937, Picasso ___ el Guernica. (historic present)", "options": ["pinta", "pintaba", "pintará"], "answer": 0 },
+    { "type": "gap", "q": "El pintor supo ___ la luz del Mediterráneo. (to capture)", "answer": "plasmar" },
+    { "type": "order", "answer": "El cuadro está en el Museo del Prado.", "en": "The painting is in the Prado Museum." }
+  ]
+}

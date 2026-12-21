@@ -58,14 +58,19 @@ group('course: curriculum index', () => {
     eq(ids.size, 180);
   });
 
-  test('A1 to B2 are written; C1 is being written unit by unit; C2 is an outline', async () => {
+  test('A1 to C1 are written; C2 is an outline', async () => {
     const cur = await loadCurriculum();
-    eq(cur.levels.map(l => l.status), ['full', 'full', 'full', 'full', 'partial', 'outline']);
+    eq(cur.levels.map(l => l.status), ['full', 'full', 'full', 'full', 'full', 'outline']);
     const c1 = C.levelOf(cur, 'C1');
-    ok(c1.units[0].ready, 'C1 unit 1 is ready');
-    ok(!C.canTakeLevelTest(cur, { ...C.emptyProgress(), reviews: Object.fromEntries(c1.units.map(u => [u.id, { best: 100 }])) }, 'C1'), 'no C1 level test until the level is full');
-    eq(C.unitReady(c1, c1.units[0]), true);
+    ok(C.canTakeLevelTest(cur, { ...C.emptyProgress(), reviews: Object.fromEntries(c1.units.map(u => [u.id, { best: 100 }])) }, 'C1'), 'C1 level test opens once every review is passed');
+    eq(C.unitReady(c1, c1.units[9]), true);
     eq(C.unitReady(C.levelOf(cur, 'C2'), C.levelOf(cur, 'C2').units[0]), false);
+  });
+
+  test('a partial level (written unit by unit) opens only its ready units', () => {
+    const level = { id: 'X', status: 'partial', units: [{ id: 'x-u01', ready: true }, { id: 'x-u02' }] };
+    eq(C.unitReady(level, level.units[0]), true);
+    eq(C.unitReady(level, level.units[1]), false);
   });
 
   test('tense unlocks point at real lessons and real tenses', async () => {
@@ -153,7 +158,7 @@ group('course: progress and unlocking', () => {
     ok(!C.canTakeLevelTest(cur, p, 'A1'));
     p = C.recordReview(p, 'a1-u10', 70, D);
     ok(C.canTakeLevelTest(cur, p, 'A1'));
-    ok(!C.canTakeLevelTest(cur, C.unlockUpTo(p, 'C1'), 'C1'), 'outline levels have no test');
+    ok(!C.canTakeLevelTest(cur, C.unlockUpTo(p, 'C2'), 'C2'), 'outline levels have no test');
   });
   test('next lesson skips finished lessons and locked or unwritten levels', async () => {
     const cur = await loadCurriculum();

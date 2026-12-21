@@ -1,0 +1,90 @@
+{
+  "id": "c1-u10-l3",
+  "title": "Comentar un texto",
+  "goals": [
+    "I can comment on a literary text: theme, structure, style and interpretation",
+    "I can identify common literary devices: metáfora, comparación, personificación, hipérbole",
+    "I can bring together C1 language to write a structured, nuanced commentary"
+  ],
+  "vocab": [
+    { "es": "el tema", "en": "theme", "ex": "El tema central del poema es el paso del tiempo." },
+    { "es": "el narrador", "en": "narrator", "ex": "El narrador cuenta la historia en primera persona." },
+    { "es": "la metáfora", "en": "metaphor", "ex": "«Nuestras vidas son los ríos» es una metáfora." },
+    { "es": "la comparación", "en": "simile", "ex": "La comparación «blanco como la nieve» es muy común." },
+    { "es": "la personificación", "en": "personification", "ex": "«El viento susurraba» es una personificación." },
+    { "es": "el verso", "en": "line of poetry", "ex": "El poema tiene catorce versos." },
+    { "es": "el tono", "en": "tone", "ex": "El tono del texto es melancólico." },
+    { "es": "el recurso literario", "en": "literary device", "ex": "El autor utiliza varios recursos literarios." },
+    { "es": "desprenderse", "en": "to follow, to emerge", "ex": "Del texto se desprende una visión pesimista." },
+    { "es": "a través de", "en": "through", "ex": "A través de imágenes sencillas, expresa una idea profunda." }
+  ],
+  "grammar": {
+    "title": "Commenting on a literary text",
+    "explanation": [
+      "A text commentary has four steps. Context: author, work and period (El fragmento pertenece a…, publicada en…). Theme: what it is about in one sentence (El tema central es…). Structure: how it is divided (El texto puede dividirse en tres partes…). Style and devices, then a personal assessment that connects form and meaning.",
+      "Common devices: metáfora (identifying two things: el amor es un fuego), comparación or símil (with como: frío como el hielo), personificación (human qualities for things: la ciudad duerme), hipérbole (exaggeration), anáfora (repeating the start of lines), antítesis (contrasting ideas). Say what effect they have, not just that they exist: La personificación del mar transmite su poder amenazante.",
+      "Commentary language draws on all of C1: impersonal and cautious phrasing (cabe destacar, se desprende que, podría interpretarse como), concessive nuance (si bien…), cause and consequence, and the present tense throughout (El autor utiliza…, el poema expresa…)."
+    ],
+    "table": {
+      "head": ["device", "example"],
+      "rows": [
+        ["metáfora", "Nuestras vidas son los ríos que van a dar en la mar."],
+        ["comparación", "Sus ojos brillaban como dos estrellas."],
+        ["personificación", "El viento susurraba entre los árboles."],
+        ["hipérbole", "Te lo he dicho un millón de veces."],
+        ["anáfora", "Verde que te quiero verde. Verde viento. Verdes ramas."],
+        ["antítesis", "Es hielo abrasador, es fuego helado."]
+      ]
+    },
+    "examples": [
+      { "es": "El fragmento pertenece a «Cien años de soledad», publicada en 1967.", "en": "The extract is from One Hundred Years of Solitude, published in 1967." },
+      { "es": "El texto puede dividirse en tres partes.", "en": "The text can be divided into three parts." },
+      { "es": "La metáfora de los ríos representa la vida humana que avanza hacia la muerte.", "en": "The metaphor of the rivers represents human life moving towards death." },
+      { "es": "Del poema se desprende una visión serena de la muerte.", "en": "A calm view of death emerges from the poem." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Comentario: «Coplas por la muerte de su padre»",
+    "body": [
+      "«Nuestras vidas son los ríos / que van a dar en la mar, / que es el morir; / allí van los señoríos / derechos a se acabar / y consumir; / allí los ríos caudales, / allí los otros medianos / y más chicos, / y llegados, son iguales / los que viven por sus manos / y los ricos.»",
+      "Estos versos pertenecen a las «Coplas por la muerte de su padre», que Jorge Manrique escribió a finales del siglo XV, tras la muerte de su padre, Rodrigo Manrique. Se trata de una de las elegías más célebres de la literatura en español.",
+      "El tema central de la estrofa es la muerte como destino común que iguala a todos los seres humanos, sin importar su riqueza ni su poder. La estrofa puede dividirse en dos partes: en los seis primeros versos se presenta la idea general, la vida como un camino hacia la muerte; en los seis últimos se desarrolla la consecuencia, la igualdad de todos ante ella.",
+      "Cabe destacar, en primer lugar, la metáfora inicial: las vidas son ríos y la muerte es el mar. A través de esta imagen sencilla, el poeta expresa que la existencia fluye de manera inevitable hacia su final. Asimismo, los ríos se clasifican según su tamaño, «caudales», «medianos» y «más chicos», lo cual representa las distintas clases sociales. La anáfora de «allí» refuerza la idea de que todos acaban en el mismo lugar, y la antítesis final entre «los que viven por sus manos» y «los ricos» subraya que la muerte borra las diferencias.",
+      "Si bien el poema nace de un dolor personal, de él se desprende una reflexión universal y serena, en la que la muerte se acepta sin miedo. Quizá por eso, más de cinco siglos después, sus versos siguen resultando sorprendentemente actuales."
+    ],
+    "en": [
+      "\"Our lives are the rivers / that flow into the sea, / which is dying; / there go the lordships / straight to their end / and consumption; / there the great rivers, / there the middling ones / and the smaller, / and once arrived, equal are / those who live by their hands / and the rich.\"",
+      "These lines come from the \"Verses on the Death of His Father\", which Jorge Manrique wrote at the end of the 15th century after the death of his father, Rodrigo Manrique. It is one of the most famous elegies in Spanish literature.",
+      "The central theme of the stanza is death as a common destiny that makes all human beings equal, regardless of their wealth or power. The stanza can be divided into two parts: the first six lines present the general idea, life as a path towards death; the last six develop the consequence, everyone's equality before it.",
+      "First of all, the opening metaphor is worth noting: lives are rivers and death is the sea. Through this simple image, the poet expresses that existence flows inevitably towards its end. Likewise, the rivers are classified by size, \"great\", \"middling\" and \"smaller\", which represents the different social classes. The anaphora of \"there\" reinforces the idea that everyone ends up in the same place, and the final antithesis between \"those who live by their hands\" and \"the rich\" underlines that death erases differences.",
+      "Although the poem arises from personal grief, a universal and serene reflection emerges from it, in which death is accepted without fear. Perhaps that is why, more than five centuries later, its lines still feel surprisingly modern."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does the sea represent in Manrique's metaphor?", "options": ["death", "wealth", "the poet's father"], "answer": 0 },
+    { "type": "choice", "q": "What do the different-sized rivers represent?", "options": ["social classes", "the seasons", "stages of a journey"], "answer": 0 },
+    { "type": "gap", "q": "Del poema se ___ una visión serena de la muerte. (desprenderse)", "answer": "desprende" },
+    { "type": "gap", "q": "El texto puede ___ en tres partes. (dividirse)", "answer": "dividirse" },
+    { "type": "match", "pairs": [["Nuestras vidas son los ríos.", "metáfora"], ["Frío como el hielo.", "comparación"], ["La ciudad duerme.", "personificación"], ["Te lo he dicho mil veces.", "hipérbole"]] },
+    { "type": "order", "answer": "El tono del texto es melancólico.", "en": "The tone of the text is melancholic." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a commentary (220–280 words) on a short poem or prose fragment you know, in Spanish or translated. If you need one, use these lines by Antonio Machado: «Caminante, son tus huellas / el camino y nada más; / caminante, no hay camino, / se hace camino al andar.»",
+    "checklist": [
+      "I gave the context and stated the theme in one sentence",
+      "I described the structure",
+      "I identified at least two literary devices and explained their effect",
+      "I used impersonal and nuanced C1 language (cabe destacar, se desprende, si bien…) and ended with my own assessment"
+    ],
+    "model": "Estos versos pertenecen a «Proverbios y cantares», incluidos en «Campos de Castilla», libro que Antonio Machado publicó en 1912. El tema central es la vida entendida como un camino que no está trazado de antemano, sino que cada persona construye con sus actos. La estrofa puede dividirse en dos partes: en los dos primeros versos, el poeta afirma que el camino no es más que las huellas que dejamos; en los dos últimos, extrae la consecuencia: no existe un camino previo, sino que se hace al andar. Cabe destacar, en primer lugar, la metáfora del camino como vida y de las huellas como experiencias. A través de esta imagen sencilla, Machado expresa una idea filosófica profunda: el ser humano es libre y responsable de su destino. Asimismo, la repetición del vocativo «caminante» crea un tono cercano, como si el poeta hablara directamente al lector. La negación rotunda «no hay camino» resulta sorprendente, pero se matiza inmediatamente en el último verso, lo cual convierte una idea en apariencia pesimista en una invitación a actuar. Si bien el poema es muy breve, de él se desprende una visión optimista de la existencia. En mi opinión, su fuerza reside precisamente en esa sencillez: con apenas veinte palabras, Machado consigue que cualquier lector, en cualquier época, se sienta interpelado."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«El viento susurraba entre los árboles» is an example of…", "options": ["personificación", "hipérbole", "comparación"], "answer": 0 },
+    { "type": "gap", "q": "El tema ___ del poema es el paso del tiempo.", "answer": "central" },
+    { "type": "choice", "q": "A good commentary should…", "options": ["explain the effect of each device", "only list the devices", "retell the plot in the past tense"], "answer": 0 },
+    { "type": "gap", "q": "El poema tiene catorce ___.", "answer": "versos" },
+    { "type": "order", "answer": "El narrador cuenta la historia en primera persona.", "en": "The narrator tells the story in the first person." }
+  ]
+}

@@ -17,10 +17,10 @@ Everything you do is saved in your browser's `localStorage`.
   with a self-check list, and a 5-question quiz (3 right completes it). Each unit ends with a 10-question review and each
   level with a 20-question test; 70% on the level test unlocks the next level, and the DELE placement quiz can unlock
   levels too. Finishing a lesson adds its words to a Course flashcard deck, and verb tenses unlock in the drills as the
-  course reaches them. A1 to B2 are complete (120 lessons); C1 and C2 are listed as outlines. See CURRICULUM.md.
+  course reaches them. A1 to C1 are complete (150 lessons); C2 is listed as an outline. See CURRICULUM.md.
 - **Learning roadmap** (`#/roadmap`, in the menu (the More menu on phones), on the Course pages, and as a card on Progress): for each level A1 → C2, what you can do by the end
   and a checklist of the grammar, vocabulary and speaking/writing topics to learn (`data/roadmap.js`). Each topic links
-  to the lesson that teaches it and ticks off as those lessons are finished; C1–C2 topics show as "coming soon".
+  to the lesson that teaches it and ticks off as those lessons are finished; C2 topics show as "coming soon".
   It also points to the level's verb tenses, vocabulary themes, readings and DELE practice. A test checks that every
   written lesson appears on the roadmap.
 - **My mistakes** (`#/mistakes`, card on Progress, link on Course): every question answered wrong in lesson practice
