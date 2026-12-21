@@ -1,6 +1,7 @@
 // Writes plain HTML pages that search engines can index, from the site's own data:
 //   spanish-verbs/                 every drill verb, grouped
 //   spanish-verbs/<verb>/          every tense of one verb, what is irregular, examples
+//   spanish-verbs/cheat-sheets/    printable verb cheat sheets (PDFs: `node tools/build-pdfs.js`)
 //   dele-exam/                     the six DELE levels
 //   dele-exam/<level>/             one level's tests, timings and pass marks
 //   sitemap.xml, robots.txt
@@ -11,6 +12,8 @@
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { VERBS, TENSES, PERSONS, conjugate, participle } from '../js/lib/conjugate.js';
 import { WORDS } from '../data/word-of-day.js';
+import { TOP_VERBS } from '../data/top-verbs.js';
+import { VERB_MISTAKES } from '../data/verb-mistakes.js';
 import { DELE_LEVELS, DELE_CONFIG } from '../data/dele-config.js';
 
 export const SITE = 'https://spanish-learning-sigma.vercel.app';
@@ -108,6 +111,18 @@ function irregularNotes(v) {
   return notes;
 }
 
+function mistakesSection(v) {
+  const items = VERB_MISTAKES[v.inf];
+  if (!items?.length) return '';
+  return `    <section>
+      <h2>Common mistakes with ${esc(v.inf)}</h2>
+      <ul class="seo-mistakes">
+${items.map(([wrong, right, why]) => `        <li><p><span class="seo-wrong" lang="es">✗ ${esc(wrong)}</span> <span class="seo-right" lang="es">✓ ${esc(right)}</span></p><p class="seo-muted">${esc(why)}</p></li>`).join('\n')}
+      </ul>
+    </section>
+`;
+}
+
 function table(v, t, where) {
   const forms = conjugate(v, t.id);
   return `      <section class="seo-tense" id="${t.id}">
@@ -153,6 +168,7 @@ ${w.phrases.map(([es, en]) => `        <li><strong lang="es">${esc(es)}</strong>
 ${irregularNotes(v).map(n => `      <p>${esc(n)}</p>`).join('\n')}
     </section>
 
+${mistakesSection(v)}
     <section>
       <h2>${cap(v.inf)} in all ${TENSES.length} tenses</h2>
       <p class="seo-muted">Jump to: ${TENSES.map(t => `<a href="#${t.id}">${esc(t.name)}</a>`).join(' · ')}</p>
@@ -185,7 +201,8 @@ ${cta(up, `Practise ${esc(v.inf)} until it's automatic`, `Reading a table is a s
 function verbHub() {
   const path = '/spanish-verbs/';
   const up = '../';
-  const body = ['regular', 'stem', 'irregular'].map(g => `
+  const body = `
+    <p class="seo-tip"><strong>Printable cheat sheets:</strong> the top 10 verbs, regular endings, stem-changing and irregular verbs on a few pages each. <a href="cheat-sheets/">Download the free PDFs →</a></p>` + ['regular', 'stem', 'irregular'].map(g => `
     <section>
       <h2>${GROUP_PLURAL[g]}</h2>
       <ul class="seo-verb-list">
@@ -202,6 +219,118 @@ ${VERBS.filter(v => v.group === g).map(v => `        <li><a href="${verbSlug(v.i
       lead: `Every verb below has its own page with all ${TENSES.length} tenses, from the present to the conditional perfect.`,
       body,
       crumbs: [['Hablalia', '/'], ['Spanish verbs', path]],
+    }),
+  };
+}
+
+// ---- Cheat sheets ------------------------------------------------------------------------------
+// Printable pages (A4, see the print rules in css/seo.css); tools/build-pdfs.js prints each one to downloads/<file>.
+
+const SHORT = ['yo', 'tú', 'él / ella', 'nosotros', 'vosotros', 'ellos / ellas'];
+const byInf = (a, b) => a.inf.localeCompare(b.inf, 'es');
+const formsTable = (cols, rows) => `<table class="sheet-table"><thead><tr>${cols.map(c => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>
+${rows.map(r => `<tr>${r.map((c, i) => i ? `<td lang="es">${c}</td>` : `<th scope="row" lang="es">${c}</th>`).join('')}</tr>`).join('\n')}
+</tbody></table>`;
+const f = (v, t, p) => esc(conjugate(v, t)[p]);
+
+// What changes in a stem-changing or spelling-change verb, in a few words.
+function stemChange(v) {
+  const out = [];
+  if (v.change) out.push(v.change.replace('>', ' → '));
+  if (v.yo) out.push(`yo: ${v.yo}`);
+  if (v.full?.present) out.push(`accent: ${v.full.present[0]}`);
+  const stem = v.inf.slice(0, -2);
+  if (v.inf.endsWith('ar') && /[cgz]$/.test(stem)) out.push({ c: 'c → qu', g: 'g → gu', z: 'z → c' }[stem.at(-1)] + ' before e');
+  return out.join(' · ');
+}
+
+export const SHEETS = [
+  {
+    id: 'top-10-verbs', title: 'The 10 most used Spanish verbs',
+    description: 'A printable cheat sheet of the 10 most used Spanish verbs (ser, haber, estar, tener, hacer, poder, decir, ir, ver, dar): present, preterite, imperfect and future, the past participle and an example for each.',
+    body: () => `<div class="sheet-grid">
+${TOP_VERBS.map((t, i) => {
+  const v = VERBS.find(x => x.inf === t.inf);
+  const [, es, en] = t.examples[0];
+  return `      <section class="sheet-verb">
+        <h2><span class="seo-muted">${i + 1}.</span> <span lang="es">${esc(v.inf)}</span> <small>${esc(v.en)}</small></h2>
+        ${formsTable(['', 'Present', 'Preterite', 'Imperfect', 'Future'], SHORT.map((p, k) => [p, f(v, 'present', k), f(v, 'preterite', k), f(v, 'imperfect', k), f(v, 'future', k)]))}
+        <p class="sheet-note">Past participle: <strong lang="es">${esc(participle(v))}</strong> · Subjunctive: <strong lang="es">${f(v, 'subjunctive', 0)}</strong></p>
+        <p class="sheet-note"><span lang="es">${esc(es)}</span> <span class="seo-muted">${esc(en)}</span></p>
+      </section>`;
+}).join('\n')}
+    </div>`,
+  },
+  {
+    id: 'regular-verb-endings', title: 'Spanish regular verb endings',
+    description: 'A printable cheat sheet of the regular -ar, -er and -ir verb endings in every Spanish tense, shown with hablar, comer and vivir.',
+    body: () => {
+      const [ar, er, ir] = ['hablar', 'comer', 'vivir'].map(inf => VERBS.find(x => x.inf === inf));
+      const block = t => `      <section class="sheet-verb">
+        <h2>${esc(TENSES.find(x => x.id === t).name)} <small lang="es">${esc(TENSES.find(x => x.id === t).es)}</small></h2>
+        ${formsTable(['', '-ar (hablar)', '-er (comer)', '-ir (vivir)'], SHORT.map((p, k) => [p, f(ar, t, k), f(er, t, k), f(ir, t, k)]))}
+      </section>`;
+      return `<div class="sheet-grid">
+${['present', 'preterite', 'imperfect', 'future', 'conditional', 'subjunctive', 'imperfectSubjunctive', 'perfect'].map(block).join('\n')}
+    </div>
+    <p class="sheet-note">The future and conditional add the same endings to the whole infinitive for all three groups. The perfect tenses are haber + past participle (-ar → -ado, -er/-ir → -ido): he hablado, había comido, habré vivido, habría vivido.</p>`;
+    },
+  },
+  {
+    id: 'stem-changing-verbs', title: 'Spanish stem-changing and spelling-change verbs',
+    description: `A printable cheat sheet of ${VERBS.filter(v => v.group === 'stem').length} Spanish stem-changing and spelling-change verbs: what changes, with the key present, preterite and subjunctive forms.`,
+    body: () => `<p class="sheet-note">The stem change (e → ie, o → ue, e → i) happens in the present in every form except nosotros and vosotros. -ar verbs ending in -car, -gar, -zar change their spelling before e to keep the sound.</p>
+    ${formsTable(['Verb', 'Meaning', 'What changes', 'Present yo · nosotros', 'Preterite yo · él', 'Subjunctive yo'],
+      VERBS.filter(v => v.group === 'stem').sort(byInf).map(v => [esc(v.inf), `<span lang="en">${esc(v.en)}</span>`, esc(stemChange(v)), `${f(v, 'present', 0)} · ${f(v, 'present', 3)}`, `${f(v, 'preterite', 0)} · ${f(v, 'preterite', 2)}`, f(v, 'subjunctive', 0)]))}`,
+  },
+  {
+    id: 'irregular-verbs', title: 'Spanish irregular verbs',
+    description: `A printable cheat sheet of ${VERBS.filter(v => v.group === 'irregular').length} Spanish irregular verbs with their key forms: present, preterite and future "yo", past participle and subjunctive.`,
+    body: () => `<p class="sheet-note">Learn the "yo" forms: the rest of each tense usually follows. The present subjunctive is built on the present "yo" form, and the imperfect subjunctive on the preterite.</p>
+    ${formsTable(['Verb', 'Meaning', 'Present yo', 'Preterite yo · él', 'Future yo', 'Participle', 'Subjunctive yo'],
+      VERBS.filter(v => v.group === 'irregular').sort(byInf).map(v => [esc(v.inf), `<span lang="en">${esc(v.en)}</span>`, f(v, 'present', 0), `${f(v, 'preterite', 0)} · ${f(v, 'preterite', 2)}`, f(v, 'future', 0), esc(participle(v)), f(v, 'subjunctive', 0)]))}`,
+  },
+];
+export const pdfName = s => `hablalia-${s.id}.pdf`;
+
+function sheetPage(s) {
+  const path = `/spanish-verbs/cheat-sheets/${s.id}/`;
+  const up = '../../../';
+  return {
+    path,
+    html: page({
+      path,
+      title: `${s.title}: free printable cheat sheet (PDF) | Hablalia`,
+      description: s.description,
+      h1: esc(s.title),
+      lead: `Free printable cheat sheet · <a href="${up}downloads/${pdfName(s)}" download>Download the PDF</a> · <a href="javascript:print()">Print this page</a>`,
+      body: `
+    ${s.body()}
+${cta(up, 'Practise until you know them by heart', 'A cheat sheet is for looking things up. In the Hablalia verb drill you type the forms, accents optional, and the ones you get wrong come back until you know them.', [['Go to the verb drill', '#/verbs'], ['Quiz the top 10 verbs', '#/verbs/top'], ['All cheat sheets', 'spanish-verbs/cheat-sheets/']])}`,
+      crumbs: [['Hablalia', '/'], ['Spanish verbs', '/spanish-verbs/'], ['Cheat sheets', '/spanish-verbs/cheat-sheets/'], [s.title, path]],
+    }),
+  };
+}
+
+function sheetHub() {
+  const path = '/spanish-verbs/cheat-sheets/';
+  const up = '../../';
+  return {
+    path,
+    html: page({
+      path,
+      title: 'Free printable Spanish verb cheat sheets (PDF) | Hablalia',
+      description: 'Free printable Spanish verb cheat sheets as PDFs: the 10 most used verbs, regular verb endings, stem-changing verbs and irregular verbs.',
+      h1: 'Spanish verb cheat sheets',
+      lead: 'Free to print or save. Each sheet is a page you can read here and a PDF to download.',
+      body: `
+    <section>
+      <ul class="seo-cards">
+${SHEETS.map(s => `        <li><a href="${s.id}/"><strong>${esc(s.title)}</strong></a><span class="seo-muted">${esc(s.description)}</span><p class="sheet-dl"><a class="seo-btn" href="${up}downloads/${pdfName(s)}" download>Download PDF</a></p></li>`).join('\n')}
+      </ul>
+    </section>
+${cta(up, 'Then practise them', 'The Hablalia verb drill and the top 10 verbs quiz turn these tables into forms you can use without looking.', [['Quiz the top 10 verbs', '#/verbs/top'], ['Go to the verb drill', '#/verbs']])}`,
+      crumbs: [['Hablalia', '/'], ['Spanish verbs', '/spanish-verbs/'], ['Cheat sheets', path]],
     }),
   };
 }
@@ -294,7 +423,7 @@ ${cta(up, 'Find your DELE level', 'The free placement quiz suggests which DELE l
 
 export async function renderSeoPages() {
   const levels = await tenseLevels();
-  const pages = [verbHub(), ...VERBS.map(v => verbPage(v, levels)), deleHub(), ...DELE_LEVELS.map(delePage)];
+  const pages = [verbHub(), ...VERBS.map(v => verbPage(v, levels)), sheetHub(), ...SHEETS.map(sheetPage), deleHub(), ...DELE_LEVELS.map(delePage)];
   const files = Object.fromEntries(pages.map(p => [p.path.slice(1) + 'index.html', p.html]));
   files['sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

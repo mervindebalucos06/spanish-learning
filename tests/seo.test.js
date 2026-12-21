@@ -30,6 +30,32 @@ group('search pages', () => {
     eq(new Set(titles).size, titles.length);
     ok(files['robots.txt'].includes(`Sitemap: ${SITE}/sitemap.xml`));
   });
+  test('every cheat sheet has a page, a sitemap entry and a PDF (run `npm run build:pdfs` if not)', async () => {
+    if (!isNode) return;
+    const { stat } = await import('node:fs/promises');
+    const { renderSeoPages, SHEETS, pdfName, SITE } = await import('../tools/build-seo-pages.js');
+    const files = await renderSeoPages();
+    ok(SHEETS.length >= 4, 'sheets');
+    for (const s of ['cheat-sheets/', ...SHEETS.map(x => `cheat-sheets/${x.id}/`)]) {
+      ok(files[`spanish-verbs/${s}index.html`], 'no page ' + s);
+      ok(files['sitemap.xml'].includes(`<loc>${SITE}/spanish-verbs/${s}</loc>`), 'not in sitemap: ' + s);
+    }
+    for (const x of SHEETS) {
+      ok(files['spanish-verbs/cheat-sheets/index.html'].includes(`downloads/${pdfName(x)}`), 'hub links ' + x.id);
+      const size = (await stat(new URL(`../downloads/${pdfName(x)}`, import.meta.url)).catch(() => ({ size: 0 }))).size;
+      ok(size > 10000, 'missing PDF ' + pdfName(x));
+    }
+    const irr = files['spanish-verbs/cheat-sheets/irregular-verbs/index.html'];
+    for (const form of ['quepo', 'anduve', 'deshecho', 'obtendré']) ok(irr.includes(form), 'irregular sheet missing ' + form);
+  });
+  test('verb pages show their common mistakes', async () => {
+    if (!isNode) return;
+    const { renderSeoPages } = await import('../tools/build-seo-pages.js');
+    const files = await renderSeoPages();
+    ok(files['spanish-verbs/tener/index.html'].includes('Common mistakes with tener'), 'tener');
+    ok(files['spanish-verbs/tener/index.html'].includes('Tengo 25 años.'), 'tener note');
+    ok(!files['spanish-verbs/bailar/index.html'].includes('Common mistakes'), 'no empty section');
+  });
   test('tener shows its irregular forms', async () => {
     if (!isNode) return;
     const { renderSeoPages } = await import('../tools/build-seo-pages.js');

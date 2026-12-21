@@ -5,6 +5,7 @@
     "test": "node tests/run.js",
     "serve": "node tests/serve.js",
     "build:vocab": "node tools/build-course-vocab.js && node tools/build-course-sentences.js",
-    "prepare-site": "node tools/build-course-vocab.js && node tools/build-course-sentences.js &&node tools/build-seo-pages.js && node tools/build-offline.js"
+    "prepare-site": "node tools/build-course-vocab.js && node tools/build-course-sentences.js &&node tools/build-seo-pages.js && node tools/build-offline.js",
+    "build:pdfs": "node tools/build-pdfs.js"
   }
 }

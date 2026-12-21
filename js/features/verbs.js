@@ -9,6 +9,7 @@ import { tenseStatus } from '../lib/course.js';
 import { isLimited } from '../access.js';
 import { FREE_LIMITS } from '../lib/access.js';
 import { TOP_VERBS } from '../../data/top-verbs.js';
+import { VERB_MISTAKES } from '../../data/verb-mistakes.js';
 import { playButton, stopAll } from '../ui/play-button.js';
 
 const SETS = [['all', 'All'], ['regular', 'Regular'], ['stem', 'Stem-changing'], ['irregular', 'Irregular']];
@@ -247,6 +248,8 @@ function renderTables(body, selectedInf) {
     h('div', { class: 'card stack' },
       select,
       h('div', { class: 'row' }, h('h2', { lang: 'es', style: 'margin:0' }, current.inf), h('span', { class: 'muted' }, current.en), h('span', { class: 'chip primary' }, groupLabel))),
+    mistakesCard(current.inf),
+    h('p', { class: 'small muted', style: 'margin-top:1rem' }, 'Want them on paper? ', h('a', { href: 'spanish-verbs/cheat-sheets/' }, 'Free printable verb cheat sheets (PDF) →')),
     h('div', { class: 'grid', style: 'margin-top:1rem' }, TENSES.map(t =>
       h('div', { class: 'card' }, h('h3', { style: 'margin-bottom:.6rem' }, t.name, h('div', { class: 'muted small', lang: 'es', style: 'font-weight:500' }, t.es)), conjugationTable(current, t.id)))));
 }
@@ -261,6 +264,19 @@ export function markForm(sentence, form) {
   const m = new RegExp(`(?<!\\p{L})${form}(?!\\p{L})`, 'iu').exec(sentence);
   if (!m) return null;
   return [sentence.slice(0, m.index), m[0], sentence.slice(m.index + m[0].length)];
+}
+
+// "Common mistakes" card for a verb: ✗ what learners say, ✓ the right Spanish, and why. Nothing if the verb has no notes.
+function mistakesCard(inf) {
+  const items = VERB_MISTAKES[inf];
+  if (!items?.length) return null;
+  return h('div', { class: 'card stack', style: 'margin-top:1rem' },
+    h('h3', { style: 'margin:0' }, `Common mistakes with `, h('span', { lang: 'es' }, inf)),
+    h('ul', { class: 'mistake-list' }, items.map(([wrong, right, why]) => h('li', {},
+      h('p', { class: 'mistake-pair' },
+        h('span', { class: 'mistake-wrong', lang: 'es' }, h('span', { 'aria-hidden': 'true' }, '✗ '), h('span', { class: 'sr-only' }, 'Not: '), wrong),
+        h('span', { class: 'mistake-right', lang: 'es' }, h('span', { 'aria-hidden': 'true' }, '✓ '), h('span', { class: 'sr-only' }, 'Say: '), right)),
+      h('p', { class: 'muted small', style: 'margin:0' }, why)))));
 }
 
 const TOP_TENSES = ['present', 'preterite', 'imperfect', 'future', 'conditional', 'subjunctive', 'perfect'];
@@ -296,7 +312,8 @@ function renderTop(body, selectedInf) {
   const prev = TOP_VERBS[idx - 1], next = TOP_VERBS[idx + 1];
   body.append(
     h('div', { class: 'card stack' },
-      h('p', { style: 'margin:0' }, 'The 10 verbs you will hear and use most in Spanish. Learn these first: each one comes with its forms and example sentences.'),
+      h('p', { style: 'margin:0' }, 'The 10 verbs you will hear and use most in Spanish. Learn these first: each one comes with its forms and example sentences. ',
+        h('a', { href: 'spanish-verbs/cheat-sheets/' }, 'Printable cheat sheets (PDF) →')),
       h('div', { class: 'row', role: 'group', 'aria-label': 'Choose a verb' }, TOP_VERBS.map((t, i) => h('button', {
         type: 'button', class: 'chip-toggle', 'aria-pressed': String(i === idx), lang: 'es', onclick: () => go(t.inf),
       }, `${i + 1}. ${t.inf}`)))),
@@ -316,6 +333,7 @@ function renderTop(body, selectedInf) {
       h('div', { class: 'card stack' },
         h('h3', { style: 'margin:0' }, 'Example sentences'),
         examples)),
+    mistakesCard(verb.inf),
     h('div', { class: 'btn-row', style: 'margin-top:1rem' },
       prev && h('button', { type: 'button', class: 'btn ghost', onclick: () => go(prev.inf) }, `← ${prev.inf}`),
       next && h('button', { type: 'button', class: 'btn primary', onclick: () => go(next.inf) }, `Next: ${next.inf} →`)));

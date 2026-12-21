@@ -960,3 +960,8 @@ body.feed-open .site-footer { display: none; }
 .top-blank.fb-correct { color: var(--ok); border-color: var(--ok); }
 .top-blank.fb-almost { color: var(--almost); border-color: var(--almost); }
 .top-blank.fb-wrong { color: var(--bad); border-color: var(--bad); }
+.mistake-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+.mistake-pair { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin: 0 0 .2rem; font-size: 1.02rem; }
+.mistake-wrong { color: var(--bad); text-decoration: line-through; text-decoration-thickness: 1px; }
+.mistake-wrong > span:first-child { display: inline-block; text-decoration: none; }
+.mistake-right { color: var(--ok); font-weight: 700; }

@@ -597,6 +597,19 @@ group('conjugation data', () => {
     eq(new Set(all.map(q => q.inf)).size, 10);
     eq(makeTopQuiz('nope'), []);
   });
+  test('common mistakes: known verbs, every top 10 verb covered, wrong differs from right', async () => {
+    const { VERB_MISTAKES } = await import('../data/verb-mistakes.js');
+    const { TOP_VERBS } = await import('../data/top-verbs.js');
+    for (const [inf, items] of Object.entries(VERB_MISTAKES)) {
+      ok(getVerb(inf), `${inf} is not in the verb list`);
+      ok(items.length > 0, inf);
+      for (const [wrong, right, why] of items) {
+        ok(wrong && right && why && why.length > 15, `${inf}: incomplete note`);
+        ok(wrong !== right, `${inf}: "${wrong}" is the same as the fix`);
+      }
+    }
+    for (const t of TOP_VERBS) ok(VERB_MISTAKES[t.inf]?.length >= 2, `${t.inf} needs common mistakes`);
+  });
   test('markForm finds whole words, any case', async () => {
     const { markForm } = await import('../js/features/verbs.js');
     eq(markForm('Mañana será un día largo.', 'será'), ['Mañana ', 'será', ' un día largo.']);

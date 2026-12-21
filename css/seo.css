@@ -41,3 +41,40 @@ body.seo { padding: 0; }
 .seo-btn.ghost { background: var(--surface); color: var(--primary); border: 1px solid var(--border); }
 .seo-top .seo-btn { color: var(--on-primary); }
 .seo-foot { text-align: center; color: var(--muted); font-size: .85rem; padding: 2rem 1rem; border-top: 1px solid var(--border); }
+.seo-mistakes { list-style: none; padding: 0; }
+.seo-mistakes li { margin-bottom: .9rem; }
+.seo-mistakes p { margin: 0 0 .15rem; }
+.seo-wrong { color: var(--bad); text-decoration: line-through; margin-right: .8rem; }
+.seo-right { color: var(--ok); font-weight: 800; }
+
+/* Cheat sheets */
+.sheet-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 1rem; }
+.sheet-verb { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: .8rem 1rem; break-inside: avoid; }
+.sheet-verb h2 { margin: 0 0 .4rem; font-size: 1.2rem; }
+.sheet-verb h2 small { font-weight: 600; color: var(--muted); font-size: .85rem; }
+.seo-main .sheet-table { font-size: .9rem; }
+.seo-main .sheet-table th, .seo-main .sheet-table td { padding: .25rem .4rem; }
+.sheet-table thead th { color: var(--muted); font-size: .8rem; }
+.sheet-table tbody th { font-weight: 800; }
+.sheet-note { font-size: .9rem; margin: .4rem 0 0; }
+
+@media print {
+  @page { size: A4; margin: 11mm; }
+  html, body.seo { background: #fff !important; color: #000 !important; }
+  body.seo * { color: #000 !important; background: transparent !important; box-shadow: none !important; }
+  .seo-top, .seo-crumbs, .seo-lead, .seo-cta, .seo-foot { display: none !important; }
+  .seo-main { max-width: none; padding: 0; }
+  .seo-main h1 { font-size: 20pt; margin: 0 0 2mm; }
+  .seo-main h1::after { content: "  ·  hablalia"; font-size: 10pt; font-weight: 600; }
+  .sheet-grid { grid-template-columns: 1fr 1fr; gap: 3mm; }
+  .sheet-verb { border: 1px solid #999 !important; border-radius: 2mm; padding: 2mm 3mm; }
+  .sheet-verb h2 { font-size: 12pt; }
+  .seo-main .sheet-table { font-size: 8.5pt; }
+  .seo-main .sheet-table th, .seo-main .sheet-table td { padding: .6mm 1.2mm; border-bottom: .5px solid #bbb; }
+  .sheet-table tr { break-inside: avoid; }
+  .sheet-table thead { display: table-header-group; }
+  .sheet-note { font-size: 8.5pt; margin-top: 1mm; }
+  a { text-decoration: none; }
+}
+.seo-cards .sheet-dl { margin: .7rem 0 0; }
+.seo-cards .sheet-dl a { display: inline-block; font-size: .95rem; margin: 0; }
