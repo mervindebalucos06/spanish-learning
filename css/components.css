@@ -954,3 +954,9 @@ body.feed-open .site-footer { display: none; }
 .top-ex-en { margin: .15rem 0 0; }
 .top-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 1rem; margin-top: 1rem; align-items: start; }
 @media (max-width: 760px) { .top-layout { grid-template-columns: 1fr; } }
+.top-quiz-es { margin: 0; font-size: 1.35rem; line-height: 1.5; }
+.top-blank { display: inline-block; min-width: 4.5em; text-align: center; color: var(--primary); font-weight: 700; border-bottom: 2px solid var(--primary); }
+.top-blank.filled { min-width: 0; padding: 0 .15em; }
+.top-blank.fb-correct { color: var(--ok); border-color: var(--ok); }
+.top-blank.fb-almost { color: var(--almost); border-color: var(--almost); }
+.top-blank.fb-wrong { color: var(--bad); border-color: var(--bad); }

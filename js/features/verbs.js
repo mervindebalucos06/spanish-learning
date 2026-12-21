@@ -304,7 +304,10 @@ function renderTop(body, selectedInf) {
       h('div', { class: 'row' },
         h('h2', { style: 'margin:0' }, h('span', { class: 'muted' }, `#${idx + 1} `), h('span', { lang: 'es' }, verb.inf)),
         h('span', { class: 'muted' }, verb.en), h('span', { class: 'chip primary' }, groupLabel), playButton(verb.inf, { label: 'Listen to ' + verb.inf })),
-      h('p', { style: 'margin:0' }, top.note)),
+      h('p', { style: 'margin:0' }, top.note),
+      h('div', { class: 'btn-row' },
+        h('button', { type: 'button', class: 'btn primary', onclick: () => startTopQuiz(body, top.inf, selectedInf) }, `Quiz me on ${verb.inf}`),
+        h('button', { type: 'button', class: 'btn', onclick: () => startTopQuiz(body, 'all', selectedInf) }, 'Quick quiz: all 10 verbs'))),
     h('div', { class: 'top-layout' },
       h('div', { class: 'card stack' },
         h('h3', { style: 'margin:0' }, 'Conjugation'),
@@ -316,4 +319,109 @@ function renderTop(body, selectedInf) {
     h('div', { class: 'btn-row', style: 'margin-top:1rem' },
       prev && h('button', { type: 'button', class: 'btn ghost', onclick: () => go(prev.inf) }, `← ${prev.inf}`),
       next && h('button', { type: 'button', class: 'btn primary', onclick: () => go(next.inf) }, `Next: ${next.inf} →`)));
+}
+
+// Quick quiz: fill the verb back into the example sentences.
+// scope = one verb's infinitive (its sentences, shuffled) or 'all' (one random sentence per verb).
+export function makeTopQuiz(scope, rand = Math.random) {
+  const pick = arr => arr[Math.floor(rand() * arr.length)];
+  const toQ = inf => ([tense, es, en, form]) => ({ inf, tense, es, en, form });
+  const qs = scope === 'all'
+    ? TOP_VERBS.map(t => toQ(t.inf)(pick(t.examples)))
+    : (TOP_VERBS.find(t => t.inf === scope)?.examples || []).map(toQ(scope));
+  for (let i = qs.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [qs[i], qs[j]] = [qs[j], qs[i]]; }
+  return qs;
+}
+
+function startTopQuiz(body, scope, backInf) {
+  stopAll();
+  const questions = makeTopQuiz(scope);
+  const results = [];
+  let i = 0;
+  const back = () => { stopAll(); body.replaceChildren(); renderTop(body, backInf); };
+  const title = scope === 'all' ? 'Quick quiz: all 10 verbs' : `Quiz: ${scope}`;
+  const setKeys = fn => {
+    cleanupKeys?.();
+    cleanupKeys = null;
+    if (fn) { document.addEventListener('keydown', fn); cleanupKeys = () => document.removeEventListener('keydown', fn); }
+  };
+
+  function show() {
+    setKeys(null);
+    stopAll();
+    if (i >= questions.length) return finish();
+    const q = questions[i];
+    const [before, asWritten, after] = markForm(q.es, q.form);
+    const blank = h('span', { class: 'top-blank' }, '_____');
+    const score = results.filter(r => r.result !== WRONG).length;
+    const input = answerInput({ placeholder: `Form of ${q.inf}…`, onSubmit: v => check(v) });
+    const checkBtn = h('button', { class: 'btn primary block', type: 'button', onclick: () => check(input.value) }, 'Check');
+    const controls = h('div', { class: 'stack', style: 'margin-top:1rem' }, input, checkBtn);
+
+    body.replaceChildren(
+      h('div', { class: 'session-head' },
+        h('span', { class: 'small muted' }, `${i + 1} / ${questions.length}`),
+        h('div', { class: 'progress', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': questions.length, 'aria-valuenow': i },
+          h('div', { style: `width:${(i / questions.length) * 100}%` })),
+        h('span', { class: 'small muted', title: 'Correct so far' }, `✓ ${score}`),
+        h('button', { class: 'btn ghost small', type: 'button', onclick: finish }, 'End')),
+      h('div', { class: 'card stack top-quiz' },
+        h('div', { class: 'hint' }, title, ' · fill in the verb'),
+        h('div', { class: 'row' },
+          h('span', { class: 'chip primary', lang: 'es' }, q.inf),
+          h('span', { class: 'chip' }, tenseName(q.tense).name)),
+        h('p', { class: 'top-quiz-es', lang: 'es' }, before, blank, after),
+        h('p', { class: 'muted', style: 'margin:0' }, q.en)),
+      controls);
+    input.focus();
+
+    let done = false;
+    function check(value) {
+      if (done) return;
+      if (!value.trim()) { input.focus(); return; }
+      done = true;
+      const res = checkAnswer(stripPronoun(value), q.form);
+      results.push({ q, given: value.trim(), result: res.result });
+      store.logVerb(q.tense, res.result);
+      input.disabled = true;
+      blank.textContent = asWritten;
+      blank.className = `top-blank filled fb-${res.result}`;
+      let advanced = false; // guards against Enter + click double-advancing
+      const next = h('button', { class: 'btn primary', type: 'button', onclick: () => { if (!advanced) { advanced = true; i++; show(); } } },
+        i + 1 < questions.length ? 'Next →' : 'See results');
+      checkBtn.replaceWith(feedback(res), h('div', { class: 'btn-row' }, playButton(q.es, { label: 'Listen to the sentence' }), next));
+      next.focus();
+      setTimeout(() => setKeys(e => { if (e.key === 'Enter') { e.preventDefault(); next.click(); } }), 0);
+    }
+  }
+
+  function finish() {
+    setKeys(null);
+    stopAll();
+    const n = results.length;
+    const tally = { correct: 0, almost: 0, wrong: 0 };
+    for (const r of results) tally[r.result]++;
+    const mistakes = results.filter(r => r.result !== 'correct');
+    body.replaceChildren(h('div', { class: 'stack' },
+      h('div', { class: 'card empty stack' },
+        h('h2', {}, n ? `${tally.correct + tally.almost} / ${n} right` : 'Quiz ended'),
+        h('div', { class: 'stat-row' },
+          h('div', { class: 'stat' }, h('b', { style: 'color:var(--ok)' }, tally.correct), h('span', {}, 'correct')),
+          h('div', { class: 'stat' }, h('b', { style: 'color:var(--almost)' }, tally.almost), h('span', {}, 'almost (accents)')),
+          h('div', { class: 'stat' }, h('b', { style: 'color:var(--bad)' }, tally.wrong), h('span', {}, 'wrong'))),
+        h('div', { class: 'btn-row' },
+          h('button', { class: 'btn', type: 'button', onclick: back }, '← Back to the verbs'),
+          h('button', { class: 'btn primary', type: 'button', onclick: () => startTopQuiz(body, scope, backInf) }, 'Quiz again'))),
+      mistakes.length > 0 && h('div', { class: 'card' },
+        h('h3', {}, 'Review these'),
+        h('ul', { class: 'list' }, mistakes.map(r => {
+          const [b, f, a] = markForm(r.q.es, r.q.form);
+          return h('li', { class: 'list-item' },
+            h('div', { class: 'list-main' },
+              h('div', { lang: 'es' }, b, h('strong', {}, f), a, ' ', h('span', { class: 'chip' }, `${r.q.inf} · ${tenseName(r.q.tense).name}`)),
+              h('div', { class: 'en' }, r.q.en, ' · You wrote: ', h('span', { lang: 'es', style: `color:var(--${r.result === 'almost' ? 'almost' : 'bad'})` }, r.given))));
+        })))));
+  }
+
+  show();
 }

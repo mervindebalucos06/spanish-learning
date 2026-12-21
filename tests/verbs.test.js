@@ -586,6 +586,17 @@ group('conjugation data', () => {
       }
     }
   });
+  test('top 10 quick quiz: one verb gives its six sentences, "all" gives one per verb', async () => {
+    const { makeTopQuiz } = await import('../js/features/verbs.js');
+    const { TOP_VERBS } = await import('../data/top-verbs.js');
+    const one = makeTopQuiz('hacer');
+    eq(one.length, TOP_VERBS.find(t => t.inf === 'hacer').examples.length);
+    ok(one.every(q => q.inf === 'hacer' && q.es && q.en && q.form && q.tense), 'hacer questions');
+    const all = makeTopQuiz('all');
+    eq(all.length, 10);
+    eq(new Set(all.map(q => q.inf)).size, 10);
+    eq(makeTopQuiz('nope'), []);
+  });
   test('markForm finds whole words, any case', async () => {
     const { markForm } = await import('../js/features/verbs.js');
     eq(markForm('Mañana será un día largo.', 'será'), ['Mañana ', 'será', ' un día largo.']);
