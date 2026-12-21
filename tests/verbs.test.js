@@ -569,6 +569,29 @@ group('conjugation data', () => {
     ok(qs.every((q, i) => i === 0 || q.inf !== qs[i - 1].inf), 'no back-to-back repeat');
     ok(qs.every(q => q.answer === conjugate(getVerb(q.inf), q.tense)[q.person]), 'answers match engine');
   });
+  test('top 10 verbs: each example uses a real form of its verb in the named tense', async () => {
+    const { TOP_VERBS } = await import('../data/top-verbs.js');
+    const { markForm } = await import('../js/features/verbs.js');
+    eq(TOP_VERBS.length, 10);
+    eq(new Set(TOP_VERBS.map(t => t.inf)).size, 10);
+    for (const t of TOP_VERBS) {
+      const verb = getVerb(t.inf);
+      ok(verb, `${t.inf} missing from verb data`);
+      ok(t.note && t.examples.length >= 5, `${t.inf}: note and examples`);
+      for (const [tense, es, en, form] of t.examples) {
+        ok(TENSES.some(x => x.id === tense), `${t.inf}: unknown tense ${tense}`);
+        ok(conjugate(verb, tense).includes(form), `${t.inf} ${tense}: "${form}" is not a form`);
+        ok(markForm(es, form), `${t.inf}: "${form}" not found in "${es}"`);
+        ok(en && en.length > 3, `${t.inf}: missing English for "${es}"`);
+      }
+    }
+  });
+  test('markForm finds whole words, any case', async () => {
+    const { markForm } = await import('../js/features/verbs.js');
+    eq(markForm('Mañana será un día largo.', 'será'), ['Mañana ', 'será', ' un día largo.']);
+    eq(markForm('Iba al colegio.', 'iba'), ['', 'Iba', ' al colegio.']);
+    eq(markForm('La vamos a ver.', 'va'), null);
+  });
   test('stripPronoun', () => {
     eq(stripPronoun('yo hablo'), 'hablo');
     eq(stripPronoun('Él habla'), 'habla');

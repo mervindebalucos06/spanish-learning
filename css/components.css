@@ -943,3 +943,14 @@ body.feed-open .site-footer { display: none; }
 .tp-review li.is-ok::marker { color: var(--ok); }
 .tp-review li.is-bad::marker { color: var(--bad); }
 @media (prefers-reduced-motion: reduce) { .tp-progress-fill { transition: none; } }
+
+/* Verbs: Top 10 verbs tab */
+.top-examples { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+.top-examples li { padding-bottom: .9rem; border-bottom: 1px solid var(--border, var(--surface-2)); }
+.top-examples li:last-child { padding-bottom: 0; border-bottom: none; }
+.top-ex-head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .35rem; }
+.top-ex-es { margin: 0; font-size: 1.05rem; }
+.top-ex-es strong { color: var(--primary); }
+.top-ex-en { margin: .15rem 0 0; }
+.top-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 1rem; margin-top: 1rem; align-items: start; }
+@media (max-width: 760px) { .top-layout { grid-template-columns: 1fr; } }

@@ -8,6 +8,8 @@ import { loadCurriculum } from '../lib/content.js';
 import { tenseStatus } from '../lib/course.js';
 import { isLimited } from '../access.js';
 import { FREE_LIMITS } from '../lib/access.js';
+import { TOP_VERBS } from '../../data/top-verbs.js';
+import { playButton, stopAll } from '../ui/play-button.js';
 
 const SETS = [['all', 'All'], ['regular', 'Regular'], ['stem', 'Stem-changing'], ['irregular', 'Irregular']];
 const tenseName = id => TENSES.find(t => t.id === id);
@@ -15,17 +17,19 @@ const tenseName = id => TENSES.find(t => t.id === id);
 let cleanupKeys = null;
 
 export function mount(root, params) {
-  const view = params[0] === 'table' ? 'table' : 'drill';
+  const view = ['table', 'top'].includes(params[0]) ? params[0] : 'drill';
   const body = h('div');
   root.append(
     h('div', { class: 'page-head' }, h('h1', {}, 'Verb drills'), h('p', {}, 'Type the conjugated form. Accents matter, but you get partial credit.')),
     h('div', { class: 'tabs', role: 'tablist' },
       h('button', { role: 'tab', 'aria-selected': String(view === 'drill'), class: view === 'drill' ? 'active' : '', onclick: () => (location.hash = '#/verbs') }, 'Drill'),
-      h('button', { role: 'tab', 'aria-selected': String(view === 'table'), class: view === 'table' ? 'active' : '', onclick: () => (location.hash = '#/verbs/table') }, 'Conjugation tables')),
+      h('button', { role: 'tab', 'aria-selected': String(view === 'table'), class: view === 'table' ? 'active' : '', onclick: () => (location.hash = '#/verbs/table') }, 'Conjugation tables'),
+      h('button', { role: 'tab', 'aria-selected': String(view === 'top'), class: view === 'top' ? 'active' : '', onclick: () => (location.hash = '#/verbs/top') }, 'Top 10 verbs')),
     body);
   if (view === 'table') renderTables(body, params[1]);
+  else if (view === 'top') renderTop(body, params[1]);
   else loadCurriculum().then(cur => renderSetup(body, cur), () => renderSetup(body, null));
-  return () => { cleanupKeys?.(); cleanupKeys = null; };
+  return () => { cleanupKeys?.(); cleanupKeys = null; stopAll(); };
 }
 
 // ---------------------------------------------------------------------------
@@ -245,4 +249,71 @@ function renderTables(body, selectedInf) {
       h('div', { class: 'row' }, h('h2', { lang: 'es', style: 'margin:0' }, current.inf), h('span', { class: 'muted' }, current.en), h('span', { class: 'chip primary' }, groupLabel))),
     h('div', { class: 'grid', style: 'margin-top:1rem' }, TENSES.map(t =>
       h('div', { class: 'card' }, h('h3', { style: 'margin-bottom:.6rem' }, t.name, h('div', { class: 'muted small', lang: 'es', style: 'font-weight:500' }, t.es)), conjugationTable(current, t.id)))));
+}
+
+// ---------------------------------------------------------------------------
+// Top 10 verbs: the most used verbs, with a table and example sentences
+// ---------------------------------------------------------------------------
+
+// Split a sentence around the verb form (any case, whole words only) so the form can be shown in bold.
+export function markForm(sentence, form) {
+  if (!/^[\p{L} ]+$/u.test(form)) return null; // forms are letters and spaces only
+  const m = new RegExp(`(?<!\\p{L})${form}(?!\\p{L})`, 'iu').exec(sentence);
+  if (!m) return null;
+  return [sentence.slice(0, m.index), m[0], sentence.slice(m.index + m[0].length)];
+}
+
+const TOP_TENSES = ['present', 'preterite', 'imperfect', 'future', 'conditional', 'subjunctive', 'perfect'];
+
+function renderTop(body, selectedInf) {
+  const idx = Math.max(0, TOP_VERBS.findIndex(t => t.inf === selectedInf));
+  const top = TOP_VERBS[idx];
+  const verb = getVerb(top.inf);
+  const go = inf => (location.hash = '#/verbs/top/' + encodeURIComponent(inf));
+  const groupLabel = { regular: 'Regular', stem: 'Stem / spelling change', irregular: 'Irregular' }[verb.group];
+
+  let tense = 'present';
+  const tableBox = h('div');
+  const showTable = () => tableBox.replaceChildren(conjugationTable(verb, tense));
+  showTable();
+  const tensePick = h('div', { class: 'row', role: 'group', 'aria-label': 'Tense' }, TOP_TENSES.map(id => h('button', {
+    type: 'button', class: 'chip-toggle', 'aria-pressed': String(id === tense), title: tenseName(id).es,
+    onclick: e => {
+      tense = id;
+      for (const b of tensePick.children) b.setAttribute('aria-pressed', String(b === e.currentTarget));
+      showTable();
+    },
+  }, tenseName(id).name)));
+
+  const examples = h('ul', { class: 'top-examples' }, top.examples.map(([t, es, en, form]) => {
+    const parts = markForm(es, form);
+    return h('li', {},
+      h('div', { class: 'top-ex-head' }, h('span', { class: 'chip' }, tenseName(t).name), playButton(es, { label: 'Listen to the sentence' })),
+      h('p', { class: 'top-ex-es', lang: 'es' }, parts ? [parts[0], h('strong', {}, parts[1]), parts[2]] : es),
+      h('p', { class: 'top-ex-en muted' }, en));
+  }));
+
+  const prev = TOP_VERBS[idx - 1], next = TOP_VERBS[idx + 1];
+  body.append(
+    h('div', { class: 'card stack' },
+      h('p', { style: 'margin:0' }, 'The 10 verbs you will hear and use most in Spanish. Learn these first: each one comes with its forms and example sentences.'),
+      h('div', { class: 'row', role: 'group', 'aria-label': 'Choose a verb' }, TOP_VERBS.map((t, i) => h('button', {
+        type: 'button', class: 'chip-toggle', 'aria-pressed': String(i === idx), lang: 'es', onclick: () => go(t.inf),
+      }, `${i + 1}. ${t.inf}`)))),
+    h('div', { class: 'card stack', style: 'margin-top:1rem' },
+      h('div', { class: 'row' },
+        h('h2', { style: 'margin:0' }, h('span', { class: 'muted' }, `#${idx + 1} `), h('span', { lang: 'es' }, verb.inf)),
+        h('span', { class: 'muted' }, verb.en), h('span', { class: 'chip primary' }, groupLabel), playButton(verb.inf, { label: 'Listen to ' + verb.inf })),
+      h('p', { style: 'margin:0' }, top.note)),
+    h('div', { class: 'top-layout' },
+      h('div', { class: 'card stack' },
+        h('h3', { style: 'margin:0' }, 'Conjugation'),
+        tensePick, tableBox,
+        h('a', { href: '#/verbs/table/' + encodeURIComponent(verb.inf), class: 'small' }, `All ${TENSES.length} tenses of ${verb.inf} →`)),
+      h('div', { class: 'card stack' },
+        h('h3', { style: 'margin:0' }, 'Example sentences'),
+        examples)),
+    h('div', { class: 'btn-row', style: 'margin-top:1rem' },
+      prev && h('button', { type: 'button', class: 'btn ghost', onclick: () => go(prev.inf) }, `← ${prev.inf}`),
+      next && h('button', { type: 'button', class: 'btn primary', onclick: () => go(next.inf) }, `Next: ${next.inf} →`)));
 }
