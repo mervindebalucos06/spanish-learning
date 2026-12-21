@@ -1,0 +1,106 @@
+{
+  "id": "c1-u07-l3",
+  "title": "Moderar un debate",
+  "goals": [
+    "I can open and close a debate as moderator and present the participants",
+    "I can give and take turns, keep time and redirect the discussion",
+    "I can summarise positions neutrally and calm a heated exchange"
+  ],
+  "vocab": [
+    { "es": "el moderador", "en": "moderator", "ex": "El moderador presentó a los invitados." },
+    { "es": "el turno de palabra", "en": "turn to speak", "ex": "Respeten el turno de palabra, por favor." },
+    { "es": "ceder la palabra", "en": "to give the floor", "ex": "Cedo la palabra a la señora Romero." },
+    { "es": "el invitado", "en": "guest", "ex": "Hoy tenemos tres invitados." },
+    { "es": "ir al grano", "en": "to get to the point", "ex": "Le ruego que vaya al grano." },
+    { "es": "desviarse del tema", "en": "to get off the subject", "ex": "Nos estamos desviando del tema." },
+    { "es": "la réplica", "en": "reply, rebuttal", "ex": "Tiene un minuto para la réplica." },
+    { "es": "acalorado", "en": "heated", "ex": "Fue un debate muy acalorado." },
+    { "es": "el punto en común", "en": "common ground", "ex": "Busquemos algún punto en común." },
+    { "es": "dar por concluido", "en": "to bring to a close", "ex": "Damos por concluido el debate." }
+  ],
+  "grammar": {
+    "title": "Chairing a debate",
+    "explanation": [
+      "Opening: welcome, present the topic and the guests, and explain the rules: Buenas tardes y bienvenidos. Hoy debatiremos sobre… Nos acompañan… Cada participante dispondrá de tres minutos para su intervención inicial y después habrá un turno de réplica.",
+      "Managing turns: Cedo la palabra a… / ¿Qué opina usted de lo que acaba de decir…? / Le ruego que sea breve / Le queda un minuto / Disculpe, pero ahora es el turno de… / Volvamos al tema que nos ocupa. Polite requests use rogar, pedir and querer + que + subjunctive: Les ruego que respeten el turno de palabra.",
+      "A good moderator stays neutral. Summarise without taking sides: Si no lo he entendido mal, usted sostiene que… mientras que… Calm tension: Entiendo que es un tema que despierta pasiones, pero… / Les pido que no se interrumpan. Closing: Para terminar, les pido una última frase / Muchas gracias a nuestros invitados; damos por concluido el debate."
+    ],
+    "table": {
+      "head": ["moment", "useful language"],
+      "rows": [
+        ["opening", "Hoy debatiremos sobre… Nos acompañan…"],
+        ["giving the floor", "Cedo la palabra a… / ¿Qué opina usted de…?"],
+        ["keeping time", "Le queda un minuto. / Le ruego que sea breve."],
+        ["redirecting", "Volvamos al tema que nos ocupa."],
+        ["summarising", "Si no lo he entendido mal, usted sostiene que…"],
+        ["closing", "Damos por concluido el debate."]
+      ]
+    },
+    "examples": [
+      { "es": "Les ruego que respeten el turno de palabra.", "en": "I ask you to wait your turn to speak." },
+      { "es": "Si no lo he entendido mal, usted sostiene que el turismo beneficia a la ciudad.", "en": "If I've understood correctly, you maintain that tourism benefits the city." },
+      { "es": "Disculpe, pero ahora es el turno del señor Gil.", "en": "Excuse me, but it's now Mr Gil's turn." },
+      { "es": "Entiendo que es un tema que despierta pasiones, pero les pido calma.", "en": "I understand this topic stirs strong feelings, but I ask you to stay calm." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Debate: el turismo en nuestra ciudad",
+    "lines": [
+      { "who": "Moderadora", "es": "Buenas tardes y bienvenidos. Hoy debatiremos sobre el turismo en nuestra ciudad. Nos acompañan Rosa Martín, presidenta de la asociación de vecinos, y Jorge Salas, representante de los hoteleros. Cada uno dispondrá de dos minutos. Señora Martín, tiene la palabra." },
+      { "who": "Rosa", "es": "Gracias. Los vecinos no estamos contra el turismo, pero el centro se ha convertido en un parque temático. Los alquileres han subido un 40 % en cinco años y las tiendas de toda la vida han desaparecido." },
+      { "who": "Moderadora", "es": "Gracias. Señor Salas, ¿qué opina usted de lo que acaba de decir la señora Martín?" },
+      { "who": "Jorge", "es": "Entiendo la preocupación, pero el turismo da trabajo a una de cada cinco personas en esta ciudad. Sin turistas, muchos de esos vecinos estarían en el paro." },
+      { "who": "Rosa", "es": "¡Pero si los sueldos del sector son bajísimos! Y ustedes…" },
+      { "who": "Moderadora", "es": "Disculpe, señora Martín, ahora es el turno del señor Salas. Le ruego que le deje terminar. Tendrá un minuto para la réplica." },
+      { "who": "Jorge", "es": "Gracias. Decía que el problema no son los hoteles, que pagan impuestos, sino los pisos turísticos ilegales." },
+      { "who": "Moderadora", "es": "Señora Martín, su réplica." },
+      { "who": "Rosa", "es": "En eso estoy de acuerdo: los pisos ilegales son el principal problema. Pero también pedimos un límite de cruceros." },
+      { "who": "Moderadora", "es": "Volvamos a ese punto en común. Si no lo he entendido mal, ambos consideran que el control de los pisos turísticos es urgente, aunque discrepan sobre el número de visitantes. Para terminar, les pido una última frase. Señor Salas." },
+      { "who": "Jorge", "es": "Un turismo de calidad es posible si todos colaboramos." },
+      { "who": "Rosa", "es": "Queremos una ciudad para vivir, no solo para visitar." },
+      { "who": "Moderadora", "es": "Muchas gracias a los dos. Damos por concluido el debate." }
+    ],
+    "en": [
+      "Moderator: Good afternoon and welcome. Today we'll be debating tourism in our city. With us are Rosa Martín, president of the residents' association, and Jorge Salas, representing hotel owners. Each will have two minutes. Ms Martín, you have the floor.",
+      "Rosa: Thank you. We residents aren't against tourism, but the centre has become a theme park. Rents have gone up 40% in five years and long-standing shops have disappeared.",
+      "Moderator: Thank you. Mr Salas, what do you think of what Ms Martín has just said?",
+      "Jorge: I understand the concern, but tourism employs one in five people in this city. Without tourists, many of those residents would be unemployed.",
+      "Rosa: But wages in the sector are extremely low! And you…",
+      "Moderator: Excuse me, Ms Martín, it's Mr Salas's turn now. Please let him finish. You'll have a minute to reply.",
+      "Jorge: Thank you. I was saying that the problem isn't the hotels, which pay taxes, but illegal tourist flats.",
+      "Moderator: Ms Martín, your reply.",
+      "Rosa: On that I agree: illegal flats are the main problem. But we're also asking for a limit on cruise ships.",
+      "Moderator: Let's go back to that common ground. If I've understood correctly, you both believe controlling tourist flats is urgent, although you disagree about the number of visitors. To finish, I'll ask you for one last sentence. Mr Salas.",
+      "Jorge: Quality tourism is possible if we all work together.",
+      "Rosa: We want a city to live in, not just to visit.",
+      "Moderator: Thank you both very much. That brings the debate to a close."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What do both guests agree on?", "options": ["illegal tourist flats must be controlled", "cruise ships should be limited", "wages in tourism are fair"], "answer": 0 },
+    { "type": "choice", "q": "Why does the moderator interrupt Rosa?", "options": ["it is Jorge's turn", "she has run out of time for the day", "she has insulted Jorge"], "answer": 0 },
+    { "type": "gap", "q": "Les ruego que ___ el turno de palabra. (respetar, ustedes)", "answer": "respeten" },
+    { "type": "gap", "q": "Le ruego que ___ breve. (ser, usted)", "answer": "sea" },
+    { "type": "match", "pairs": [["Cedo la palabra a…", "giving the floor"], ["Le queda un minuto.", "keeping time"], ["Volvamos al tema.", "redirecting"], ["Damos por concluido el debate.", "closing"]] },
+    { "type": "order", "answer": "Nos estamos desviando del tema.", "en": "We're getting off the subject." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Imagine you are moderating a debate on «¿Deberían ser obligatorias las prácticas en empresas para todos los universitarios?». Record the opening, two turn changes, one neutral summary and the closing.",
+    "checklist": [
+      "I presented the topic, the guests and the rules",
+      "I gave the floor and kept time at least twice",
+      "I used rogar or pedir que + subjunctive",
+      "I summarised both positions neutrally before closing"
+    ],
+    "model": "Buenas tardes y bienvenidos. Hoy debatiremos sobre si las prácticas en empresas deberían ser obligatorias para todos los universitarios. Nos acompañan Ana López, rectora de la universidad, y Marcos Gil, representante de los estudiantes. Cada uno dispondrá de tres minutos y después habrá un turno de réplica. Señora López, tiene la palabra. … Gracias. Señor Gil, ¿qué opina usted? … Disculpe, le queda medio minuto. Le ruego que vaya concluyendo. … Si no lo he entendido mal, la señora López sostiene que las prácticas mejoran la empleabilidad, mientras que el señor Gil considera que deberían ser obligatorias solo si son remuneradas. Parece que hay un punto en común: ambos quieren prácticas de calidad. Muchas gracias a los dos. Damos por concluido el debate."
+  },
+  "quiz": [
+    { "type": "choice", "q": "A neutral summary begins…", "options": ["Si no lo he entendido mal, usted sostiene que…", "Usted está equivocado porque…", "Yo estoy de acuerdo con el señor Gil."], "answer": 0 },
+    { "type": "gap", "q": "Cedo la ___ a la señora Romero.", "answer": "palabra" },
+    { "type": "choice", "q": "Les pido que no se ___.", "options": ["interrumpan", "interrumpen", "interrumpirán"], "answer": 0 },
+    { "type": "gap", "q": "Le ruego que vaya al ___.", "answer": "grano" },
+    { "type": "order", "answer": "Busquemos algún punto en común.", "en": "Let's look for some common ground." }
+  ]
+}

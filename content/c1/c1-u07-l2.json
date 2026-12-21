@@ -1,0 +1,87 @@
+{
+  "id": "c1-u07-l2",
+  "title": "Opiniones matizadas",
+  "goals": [
+    "I can give nuanced opinions instead of absolute ones: hasta cierto punto, en cierta medida",
+    "I can choose indicative or subjunctive after opinion verbs: creo que es / no creo que sea",
+    "I can express degrees of certainty: es indudable que, es probable que, dudo que"
+  ],
+  "vocab": [
+    { "es": "hasta cierto punto", "en": "up to a point", "ex": "Hasta cierto punto, tienes razón." },
+    { "es": "en cierta medida", "en": "to some extent", "ex": "En cierta medida, todos somos responsables." },
+    { "es": "matizar", "en": "to qualify, to nuance", "ex": "Me gustaría matizar lo que he dicho." },
+    { "es": "depende de", "en": "it depends on", "ex": "Depende de cómo se aplique la ley." },
+    { "es": "a mi modo de ver", "en": "the way I see it", "ex": "A mi modo de ver, el problema es otro." },
+    { "es": "no me cabe duda", "en": "I have no doubt", "ex": "No me cabe duda de que lo conseguirá." },
+    { "es": "es indudable", "en": "it is beyond doubt", "ex": "Es indudable que el clima está cambiando." },
+    { "es": "estar a favor de", "en": "to be in favour of", "ex": "Estoy a favor de la medida, con matices." },
+    { "es": "tajante", "en": "categorical", "ex": "No seas tan tajante." },
+    { "es": "el matiz", "en": "nuance", "ex": "Hay un matiz importante en su argumento." }
+  ],
+  "grammar": {
+    "title": "Opinions: mood and nuance",
+    "explanation": [
+      "Affirmative opinion verbs take the indicative: creo que, pienso que, me parece que, estoy seguro de que, es evidente que, es indudable que + indicative (Creo que es una buena idea). Negated, they take the subjunctive: no creo que, no pienso que, no me parece que, no es evidente que + subjunctive (No creo que sea una buena idea).",
+      "Probability, doubt and value judgements always take the subjunctive: es probable que, es posible que, puede que, dudo que, es lógico que, es comprensible que, me parece bien que (Es probable que suban los precios / Es lógico que la gente esté preocupada). Note the contrast: Es verdad que… + indicative, but No es verdad que… + subjunctive.",
+      "Nuance avoids absolute statements (siempre, nunca, todo el mundo): hasta cierto punto, en cierta medida, en parte, en general, depende de, no del todo, con matices. To qualify what you said: Me gustaría matizar… / Lo que quiero decir es que… / No digo que + subjunctive…, sino que + indicative."
+    ],
+    "table": {
+      "head": ["indicative", "subjunctive"],
+      "rows": [
+        ["Creo que es justo.", "No creo que sea justo."],
+        ["Es evidente que funciona.", "No es evidente que funcione."],
+        ["Estoy seguro de que vendrá.", "Dudo que venga."],
+        ["Es verdad que ha mejorado.", "Es probable que haya mejorado."],
+        ["Me parece que tiene razón.", "Me parece lógico que tenga dudas."]
+      ]
+    },
+    "examples": [
+      { "es": "No creo que prohibir sea la solución.", "en": "I don't think banning is the solution." },
+      { "es": "Es indudable que las redes han cambiado nuestra forma de comunicarnos.", "en": "There is no doubt that social media have changed the way we communicate." },
+      { "es": "Es comprensible que la gente tenga miedo a los cambios.", "en": "It is understandable that people are afraid of change." },
+      { "es": "No digo que sea fácil, sino que es necesario.", "en": "I'm not saying it's easy, but that it's necessary." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Contra el «todo o nada»",
+    "body": [
+      "En las redes sociales, las opiniones suelen ser tajantes: algo es genial o es un desastre, una persona es un héroe o un villano. Sin embargo, la mayoría de los temas importantes son demasiado complejos para reducirlos a un sí o un no.",
+      "Pensemos, por ejemplo, en la inteligencia artificial en la educación. Es indudable que puede ayudar a los estudiantes: explica conceptos con paciencia, se adapta al ritmo de cada uno y está disponible a cualquier hora. Ahora bien, no creo que pueda sustituir al profesor, porque aprender no consiste solo en recibir información, sino también en discutir, equivocarse y sentirse acompañado. Es probable, además, que algunos alumnos la utilicen para no pensar, y es lógico que muchos docentes estén preocupados.",
+      "¿Significa esto que habría que prohibirla en las aulas? A mi modo de ver, no. Prohibir una herramienta que los alumnos ya usan en casa tendría, en el mejor de los casos, un efecto limitado. Lo que quiero decir no es que todo valga, sino que conviene enseñar a usarla con sentido crítico.",
+      "Matizar no significa no tener opinión. Significa reconocer que una idea puede ser válida hasta cierto punto, que su valor depende del contexto y que la persona que piensa diferente puede tener, en cierta medida, parte de razón. En una época de titulares y frases cortas, quizá sea esta la forma más valiente de pensar."
+    ],
+    "en": [
+      "On social media, opinions tend to be categorical: something is brilliant or a disaster, a person is a hero or a villain. However, most important issues are too complex to reduce to a yes or a no.",
+      "Take, for example, artificial intelligence in education. There is no doubt that it can help students: it explains concepts patiently, adapts to each student's pace and is available at any time. That said, I don't think it can replace the teacher, because learning is not only about receiving information but also about discussing, making mistakes and feeling supported. It is also likely that some students will use it to avoid thinking, and it is understandable that many teachers are worried.",
+      "Does this mean it should be banned from classrooms? The way I see it, no. Banning a tool that students already use at home would, at best, have a limited effect. What I mean is not that anything goes, but that it is worth teaching people to use it critically.",
+      "Nuance does not mean having no opinion. It means recognising that an idea can be valid up to a point, that its value depends on the context, and that a person who thinks differently may, to some extent, be partly right. In an age of headlines and short phrases, this may be the bravest way to think."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is the author's view on AI in classrooms?", "options": ["teach students to use it critically", "ban it completely", "let it replace teachers"], "answer": 0 },
+    { "type": "choice", "q": "Which sentence is the most nuanced?", "options": ["Hasta cierto punto, tienes razón.", "Tienes toda la razón siempre.", "Eso es completamente absurdo."], "answer": 0 },
+    { "type": "gap", "q": "No creo que ___ sustituir al profesor. (poder, la IA)", "answer": "pueda" },
+    { "type": "gap", "q": "Es indudable que ___ ayudar a los estudiantes. (poder, la IA)", "answer": "puede" },
+    { "type": "match", "pairs": [["Creo que…", "opinion + indicative"], ["Dudo que…", "doubt + subjunctive"], ["Es evidente que…", "certainty + indicative"], ["Es lógico que…", "value judgement + subjunctive"]] },
+    { "type": "order", "answer": "Me gustaría matizar lo que he dicho.", "en": "I'd like to qualify what I said." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Give a nuanced two-minute opinion on one topic: «¿Deberían prohibirse los móviles a los menores de 14 años?», «¿Es mejor vivir en el campo o en la ciudad?» or a topic of your choice.",
+    "checklist": [
+      "I used at least two nuancing expressions (hasta cierto punto, en cierta medida, depende de…)",
+      "I used one opinion verb with the indicative and one negated with the subjunctive",
+      "I used an expression of probability or value with the subjunctive (es probable que, es lógico que…)",
+      "I qualified my opinion with no digo que… sino que…"
+    ],
+    "model": "Es una pregunta difícil y no creo que haya una respuesta única. Es indudable que el móvil puede ser perjudicial para un niño: le quita horas de sueño y de juego, y le expone a contenidos para los que no está preparado. Por eso es lógico que muchos padres estén preocupados. Ahora bien, no creo que la prohibición total sea la solución. Hasta cierto punto, el móvil también es una herramienta de comunicación y de aprendizaje, y es probable que, si se prohíbe, los niños lo usen a escondidas. A mi modo de ver, depende mucho de la edad y del uso. No digo que un niño de diez años deba tener un teléfono con acceso libre a internet, sino que podemos buscar alternativas intermedias, como teléfonos sin redes sociales o un tiempo de uso limitado."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Dudo que ___ a tiempo.", "options": ["lleguen", "llegan", "llegarán"], "answer": 0 },
+    { "type": "gap", "q": "Hasta cierto ___, tienes razón.", "answer": "punto" },
+    { "type": "choice", "q": "Estoy seguro de que ___.", "options": ["vendrá", "venga", "viniera"], "answer": 0 },
+    { "type": "gap", "q": "No digo que ___ fácil, sino que es necesario. (ser)", "answer": "sea" },
+    { "type": "order", "answer": "En cierta medida, todos somos responsables.", "en": "To some extent, we are all responsible." }
+  ]
+}

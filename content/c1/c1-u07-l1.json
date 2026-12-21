@@ -1,0 +1,100 @@
+{
+  "id": "c1-u07-l1",
+  "title": "Conceder y refutar",
+  "goals": [
+    "I can concede a point before disagreeing: es cierto que…, pero…",
+    "I can refute an argument with precise expressions: carece de fundamento, no se sostiene",
+    "I can use concessive structures with the right mood: por mucho que, aun así, si bien"
+  ],
+  "vocab": [
+    { "es": "conceder", "en": "to concede", "ex": "Concedo que el plan tiene ventajas." },
+    { "es": "refutar", "en": "to refute", "ex": "Es difícil refutar ese argumento." },
+    { "es": "admitir", "en": "to admit", "ex": "Admito que me equivoqué." },
+    { "es": "aun así", "en": "even so", "ex": "Es caro; aun así, merece la pena." },
+    { "es": "por mucho que", "en": "however much", "ex": "Por mucho que insistas, no voy a cambiar de opinión." },
+    { "es": "carecer de fundamento", "en": "to be groundless", "ex": "Esa acusación carece de fundamento." },
+    { "es": "el contraargumento", "en": "counterargument", "ex": "Prepara un contraargumento para cada objeción." },
+    { "es": "la falacia", "en": "fallacy", "ex": "Ese razonamiento es una falacia." },
+    { "es": "sostenerse", "en": "to hold up", "ex": "Ese argumento no se sostiene." },
+    { "es": "dar la razón", "en": "to agree with someone", "ex": "En eso te doy la razón." }
+  ],
+  "grammar": {
+    "title": "Conceding and refuting",
+    "explanation": [
+      "Concede first, then counter. This makes you sound reasonable: Es cierto que… pero… / Admito que…; sin embargo… / Si bien es verdad que…, no es menos cierto que… / En eso te doy la razón, pero… / Puede que tengas razón, pero… (puede que + subjunctive).",
+      "Concessive structures: por mucho que, por más que + subjunctive for something hypothetical or not accepted (Por mucho que bajen los precios, no compraré), + indicative for a known fact (Por mucho que estudia, no aprueba). Aun así and con todo mean even so. Aunque follows the same logic as unit 2.",
+      "Refuting: Eso no es del todo cierto / Ese argumento no se sostiene / Carece de fundamento / Los datos demuestran lo contrario / Eso es confundir causa y efecto. To expose a fallacy, name it: Eso es generalizar a partir de un caso / Es un falso dilema: hay más opciones. Attack the argument, never the person."
+    ],
+    "table": {
+      "head": ["move", "useful language"],
+      "rows": [
+        ["concede", "Es cierto que… / Admito que… / En eso te doy la razón."],
+        ["counter", "…pero / sin embargo / aun así / no es menos cierto que…"],
+        ["hypothetical concession", "Por mucho que + subjunctive / Puede que + subjunctive"],
+        ["refute", "Ese argumento no se sostiene. / Carece de fundamento."],
+        ["use evidence", "Los datos demuestran lo contrario."],
+        ["name a fallacy", "Es un falso dilema. / Eso es generalizar."]
+      ]
+    },
+    "examples": [
+      { "es": "Es cierto que el transporte público es caro, pero el coche lo es todavía más.", "en": "It's true that public transport is expensive, but the car is even more so." },
+      { "es": "Puede que tengas razón, pero los datos demuestran lo contrario.", "en": "You may be right, but the data show the opposite." },
+      { "es": "Por mucho que suban los impuestos, el problema no se resolverá.", "en": "However much taxes go up, the problem won't be solved." },
+      { "es": "Es un falso dilema: no tenemos que elegir entre economía y medio ambiente.", "en": "It's a false dilemma: we don't have to choose between the economy and the environment." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "¿Semana laboral de cuatro días?",
+    "lines": [
+      { "who": "Lucía", "es": "Yo creo que la semana de cuatro días es el futuro. La gente descansa más y rinde mejor." },
+      { "who": "Tomás", "es": "Es cierto que descansar mejora el rendimiento, pero no todos los sectores pueden permitírselo. Piensa en un hospital o en un restaurante." },
+      { "who": "Lucía", "es": "En eso te doy la razón, aunque esos sectores podrían organizarse por turnos. En Islandia se hizo una prueba con miles de trabajadores, incluidos hospitales, y la productividad se mantuvo." },
+      { "who": "Tomás", "es": "Puede que funcionara allí, pero Islandia es un país pequeño. Eso es generalizar a partir de un solo caso." },
+      { "who": "Lucía", "es": "No es un solo caso. También hubo pruebas en el Reino Unido y en España, con resultados parecidos." },
+      { "who": "Tomás", "es": "Admito que los datos son interesantes. Aun así, me preocupa el coste para las pequeñas empresas. Por mucho que mejore la productividad, alguien tiene que cubrir ese quinto día." },
+      { "who": "Lucía", "es": "Ese argumento no se sostiene del todo. Si la productividad se mantiene, el coste no aumenta. Y además, las empresas ahorran en bajas por estrés." },
+      { "who": "Tomás", "es": "Bueno, eso depende del tipo de trabajo. Si eres camarero, no puedes servir cinco días de mesas en cuatro." },
+      { "who": "Lucía", "es": "Vale, no digo que haya que imponerlo a todo el mundo. Pero tampoco es un falso dilema entre cuatro días para todos o nada. Se puede empezar por los sectores donde funciona." },
+      { "who": "Tomás", "es": "Eso ya me parece más razonable. Si se hace de forma gradual y voluntaria, podría estar de acuerdo." }
+    ],
+    "en": [
+      "Lucía: I think the four-day week is the future. People rest more and perform better.",
+      "Tomás: It's true that rest improves performance, but not every sector can afford it. Think of a hospital or a restaurant.",
+      "Lucía: I'll give you that, although those sectors could work in shifts. In Iceland they ran a trial with thousands of workers, including hospitals, and productivity held steady.",
+      "Tomás: It may have worked there, but Iceland is a small country. That's generalising from a single case.",
+      "Lucía: It isn't a single case. There were also trials in the UK and Spain, with similar results.",
+      "Tomás: I admit the data are interesting. Even so, I'm worried about the cost for small businesses. However much productivity improves, someone has to cover that fifth day.",
+      "Lucía: That argument doesn't entirely hold up. If productivity stays the same, the cost doesn't go up. And companies also save on stress-related sick leave.",
+      "Tomás: Well, that depends on the type of job. If you're a waiter, you can't serve five days' worth of tables in four.",
+      "Lucía: OK, I'm not saying it should be imposed on everyone. But it isn't an either-or between four days for everyone or nothing. You can start with the sectors where it works.",
+      "Tomás: That sounds more reasonable. If it's done gradually and voluntarily, I could agree."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What do Lucía and Tomás finally agree on?", "options": ["a gradual, voluntary introduction", "imposing it on everyone", "rejecting the idea completely"], "answer": 0 },
+    { "type": "choice", "q": "Why does Tomás say «eso es generalizar»?", "options": ["Lucía relies on one country's example", "Lucía insults him", "the data are false"], "answer": 0 },
+    { "type": "gap", "q": "Por mucho que ___ la productividad, alguien tiene que cubrir ese día. (mejorar)", "answer": "mejore" },
+    { "type": "gap", "q": "Puede que ___ razón, pero los datos dicen otra cosa. (tener, tú)", "answer": "tengas" },
+    { "type": "match", "pairs": [["En eso te doy la razón.", "to concede"], ["Ese argumento no se sostiene.", "to refute"], ["Es un falso dilema.", "to name a fallacy"], ["Aun así…", "to counter"]] },
+    { "type": "order", "answer": "Esa acusación carece de fundamento.", "en": "That accusation is groundless." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Choose a statement you disagree with, for example «Los videojuegos son una pérdida de tiempo». Write a paragraph (150–180 words) that concedes two points and refutes the statement.",
+    "checklist": [
+      "I conceded at least two points (es cierto que, admito que, puede que…)",
+      "I countered each one (pero, sin embargo, aun así)",
+      "I used por mucho que or por más que correctly",
+      "I refuted with evidence or by naming a fallacy"
+    ],
+    "model": "Se dice a menudo que los videojuegos son una pérdida de tiempo. Es cierto que algunos jóvenes pasan demasiadas horas delante de la pantalla, y admito que ciertos juegos están diseñados para crear dependencia. Sin embargo, afirmar que todos los videojuegos son una pérdida de tiempo es generalizar a partir de los peores casos. Varios estudios demuestran que los juegos de estrategia mejoran la capacidad de planificación y que los juegos en equipo desarrollan la cooperación. Puede que un adulto no vea la utilidad de construir una ciudad virtual, pero en ese proceso el jugador aprende a gestionar recursos y a resolver problemas. Además, el sector da trabajo a miles de programadores, artistas y guionistas. Por mucho que se critiquen, los videojuegos son hoy una forma de cultura como el cine o la literatura. El verdadero debate, por tanto, no es si debemos jugar, sino cuánto y a qué."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Por mucho que ___, no voy a cambiar de opinión. (insist, hypothetical)", "options": ["insistas", "insistes", "insistirás"], "answer": 0 },
+    { "type": "gap", "q": "Es caro; aun ___, merece la pena.", "answer": "así" },
+    { "type": "choice", "q": "Which sentence concedes a point?", "options": ["Admito que tiene ventajas, pero…", "Eso carece de fundamento.", "Estás completamente equivocado."], "answer": 0 },
+    { "type": "gap", "q": "Esa acusación ___ de fundamento. (carecer)", "answer": "carece" },
+    { "type": "order", "answer": "En eso te doy la razón.", "en": "I'll give you that." }
+  ]
+}

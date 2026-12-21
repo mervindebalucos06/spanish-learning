@@ -229,7 +229,7 @@
           { "id": "c1-u06-l1", "title": "El informe", "en": "Reports" },
           { "id": "c1-u06-l2", "title": "Reuniones y negociación", "en": "Meetings and negotiation" },
           { "id": "c1-u06-l3", "title": "Presentaciones", "en": "Presentations" } ] },
-        { "id": "c1-u07", "title": "Debatir", "summary": "Debating.", "lessons": [
+        { "id": "c1-u07", "ready": true, "title": "Debatir", "summary": "Debating.", "lessons": [
           { "id": "c1-u07-l1", "title": "Conceder y refutar", "en": "Conceding and refuting" },
           { "id": "c1-u07-l2", "title": "Opiniones matizadas", "en": "Nuanced opinions" },
           { "id": "c1-u07-l3", "title": "Moderar un debate", "en": "Chairing a debate" } ] },
