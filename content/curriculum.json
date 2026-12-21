@@ -256,7 +256,7 @@
           { "id": "c2-u01-l1", "title": "Precisión léxica", "en": "Lexical precision" },
           { "id": "c2-u01-l2", "title": "Nominalización", "en": "Nominalisation" },
           { "id": "c2-u01-l3", "title": "Orden y ritmo de la frase", "en": "Word order and rhythm" } ] },
-        { "id": "c2-u02", "title": "Matices del subjuntivo", "summary": "Nuances of the subjunctive.", "lessons": [
+        { "id": "c2-u02", "ready": true, "title": "Matices del subjuntivo", "summary": "Nuances of the subjunctive.", "lessons": [
           { "id": "c2-u02-l1", "title": "Indicativo o subjuntivo: cambios de sentido", "en": "Mood and meaning" },
           { "id": "c2-u02-l2", "title": "El hecho de que…", "en": "The fact that…" },
           { "id": "c2-u02-l3", "title": "El futuro de subjuntivo en textos legales", "en": "The future subjunctive in legal texts" } ] },

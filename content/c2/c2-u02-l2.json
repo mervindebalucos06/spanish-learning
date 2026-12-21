@@ -1,0 +1,90 @@
+{
+  "id": "c2-u02-l2",
+  "title": "El hecho de que…",
+  "goals": [
+    "I can use el hecho de que and que at the start of a sentence with the subjunctive, even for facts",
+    "I can use no es que + subjunctive… sino que + indicative to correct an interpretation",
+    "I can use de ahí que + subjunctive and lo de que to refer to known information"
+  ],
+  "vocab": [
+    { "es": "el hecho de que", "en": "the fact that", "ex": "El hecho de que sea joven no es un problema." },
+    { "es": "de ahí que", "en": "hence, that's why", "ex": "Llovía mucho; de ahí que se suspendiera el partido." },
+    { "es": "no es que", "en": "it's not that", "ex": "No es que no quiera, es que no puedo." },
+    { "es": "el mero hecho", "en": "the mere fact", "ex": "El mero hecho de intentarlo ya tiene mérito." },
+    { "es": "atribuir", "en": "to attribute", "ex": "Atribuyen el éxito a la suerte." },
+    { "es": "achacar", "en": "to put down to, to blame on", "ex": "Achacó el retraso al tráfico." },
+    { "es": "extrañar", "en": "to surprise", "ex": "Me extraña que no haya llamado." },
+    { "es": "resultar llamativo", "en": "to be striking", "ex": "Resulta llamativo que nadie protestara." },
+    { "es": "justificar", "en": "to justify", "ex": "Nada justifica que se insulte a alguien." },
+    { "es": "lo de", "en": "the business about, the matter of", "ex": "¿Te has enterado de lo de Marta?" }
+  ],
+  "grammar": {
+    "title": "El hecho de que, que… and no es que",
+    "explanation": [
+      "El hecho de que and a que-clause at the start of a sentence usually take the subjunctive, even when they describe a fact, because the speaker is not informing but commenting on or evaluating something already known: El hecho de que nadie protestara resulta llamativo / Que no hayas venido me ha dolido. The indicative is possible after el hecho de que when the fact is presented as new information, especially at the end of a sentence: Esto se debe al hecho de que la población envejece.",
+      "No es que + subjunctive rejects an interpretation, and sino que or es que + indicative gives the real reason: No es que no me guste, es que estoy lleno / No es que sea caro, sino que no lo necesito. Similarly, no porque + subjunctive, sino porque + indicative. De ahí que (hence) takes the subjunctive, because the consequence is presented as known: Había huelga; de ahí que no hubiera trenes.",
+      "Lo de + noun or lo de que + clause refers to a matter both speakers know about: Lo de tu hermano me parece injusto / Lo de que van a cerrar la fábrica es un rumor. Verbs of feeling and value (me extraña, me molesta, resulta lógico, nada justifica) + que always take the subjunctive."
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["el hecho de que + subjunctive", "El hecho de que sea joven no importa."],
+        ["que + subjunctive (subject)", "Que llegues tarde siempre me molesta."],
+        ["no es que + subj., es que + ind.", "No es que no quiera, es que no puedo."],
+        ["no porque + subj., sino porque + ind.", "No lo hizo porque quisiera, sino porque debía."],
+        ["de ahí que + subjunctive", "Había huelga; de ahí que no hubiera trenes."],
+        ["lo de (que)", "Lo de que suben los impuestos es falso."]
+      ]
+    },
+    "examples": [
+      { "es": "El hecho de que el informe se publicara tan tarde levantó sospechas.", "en": "The fact that the report was published so late raised suspicions." },
+      { "es": "Que la empresa tenga beneficios no justifica que suba los precios.", "en": "The company making a profit doesn't justify it raising prices." },
+      { "es": "No es que el plan sea malo, sino que llega tarde.", "en": "It's not that the plan is bad, but that it comes too late." },
+      { "es": "Los datos eran confusos; de ahí que nadie se atreviera a dar una cifra.", "en": "The data were confusing; hence nobody dared to give a figure." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "¿Por qué no leemos los términos y condiciones?",
+    "body": [
+      "Casi todos hemos hecho clic alguna vez en «He leído y acepto los términos y condiciones» sin haber leído una sola línea. Según un estudio de dos universidades estadounidenses, el 98 % de los participantes aceptó las condiciones de una red social ficticia que incluían, entre otras cláusulas, la obligación de entregar a su primer hijo a la empresa. Que casi nadie se diera cuenta dice mucho de nuestra relación con estos documentos.",
+      "No es que los usuarios sean descuidados, sino que la tarea es prácticamente imposible. Se calcula que leer todas las condiciones de los servicios digitales que usamos en un año nos llevaría más de doscientas horas. El hecho de que estos textos estén redactados en un lenguaje jurídico denso, con frases interminables y referencias a otras normas, no ayuda precisamente. De ahí que la mayoría de las personas haya renunciado a intentarlo.",
+      "Las empresas suelen achacar esta situación a la complejidad de la ley, que les obliga a detallar cada aspecto del servicio. Sin embargo, resulta llamativo que esas mismas compañías sean capaces de explicar sus productos con mensajes breves, claros y atractivos cuando se trata de venderlos. Para muchos expertos, el mero hecho de que existan versiones resumidas en otros países demuestra que la claridad es posible.",
+      "En los últimos años, algunas instituciones europeas han propuesto obligar a las plataformas a incluir un resumen de una página con los puntos esenciales: qué datos se recogen, con quién se comparten y cómo darse de baja. Nada justifica, argumentan, que un ciudadano tenga que firmar un contrato que no puede entender.",
+      "Mientras tanto, lo de leer la letra pequeña sigue siendo, para la mayoría, una buena intención que nunca se cumple."
+    ],
+    "en": [
+      "Almost all of us have at some point clicked \"I have read and accept the terms and conditions\" without having read a single line. According to a study by two American universities, 98% of participants accepted the terms of a fictitious social network which included, among other clauses, an obligation to hand over their first-born child to the company. The fact that almost nobody noticed says a lot about our relationship with these documents.",
+      "It's not that users are careless, but that the task is practically impossible. It's estimated that reading all the terms of the digital services we use in a year would take us more than two hundred hours. The fact that these texts are written in dense legal language, with endless sentences and references to other regulations, doesn't exactly help. That's why most people have given up trying.",
+      "Companies tend to put this situation down to the complexity of the law, which forces them to detail every aspect of the service. However, it's striking that these same companies are able to explain their products in short, clear, attractive messages when it comes to selling them. For many experts, the mere fact that summarised versions exist in other countries shows that clarity is possible.",
+      "In recent years, some European institutions have proposed obliging platforms to include a one-page summary of the essential points: what data is collected, who it is shared with and how to unsubscribe. Nothing justifies, they argue, a citizen having to sign a contract they cannot understand.",
+      "In the meantime, reading the small print remains, for most people, a good intention that is never fulfilled."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "According to the text, why don't people read terms and conditions?", "options": ["the task is practically impossible", "they are careless", "the texts are too short"], "answer": 0 },
+    { "type": "choice", "q": "What do some European institutions propose?", "options": ["a one-page summary of the essential points", "banning terms and conditions", "fining users who don't read them"], "answer": 0 },
+    { "type": "gap", "q": "Que casi nadie se ___ cuenta dice mucho. (dar, imperfect subjunctive)", "answer": "diera" },
+    { "type": "gap", "q": "No es que no ___, es que no puedo. (querer, yo)", "answer": "quiera" },
+    { "type": "match", "pairs": [["de ahí que", "hence"], ["el mero hecho", "the mere fact"], ["achacar", "to put down to"], ["lo de", "the matter of"]] },
+    { "type": "order", "answer": "Me extraña que no haya llamado.", "en": "I'm surprised he hasn't called." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a short opinion paragraph (150–190 words) about a common behaviour that surprises or annoys you (people using their phones at concerts, not voting, tipping…). Comment on it rather than describe it.",
+    "checklist": [
+      "I started at least one sentence with el hecho de que or que + subjunctive",
+      "I used no es que… sino que / es que…",
+      "I used de ahí que + subjunctive",
+      "I used a verb of feeling or value + que + subjunctive (me extraña que, nada justifica que…)"
+    ],
+    "model": "En cualquier concierto, cientos de personas pasan la mayor parte del tiempo grabando con el móvil. El hecho de que hayan pagado una entrada cara para ver el espectáculo a través de una pantalla me resulta difícil de entender. No es que esté en contra de guardar un recuerdo, sino que me parece que, al intentar conservar el momento, nos lo perdemos. Me extraña, además, que pocos vuelvan a ver esos vídeos, que suelen tener un sonido pésimo. Que alguien quiera grabar una canción para enviársela a un amigo es comprensible; que se pase dos horas con el brazo levantado tapando la vista a los demás, no tanto. Hay quien lo achaca a las redes sociales, que nos empujan a demostrar dónde estamos en lugar de disfrutarlo. De ahí que algunos artistas hayan empezado a prohibir los móviles en sus conciertos. Y, según cuentan quienes han asistido, el público nunca había cantado con tanta energía."
+  },
+  "quiz": [
+    { "type": "choice", "q": "El hecho de que ___ joven no es un problema.", "options": ["sea", "es", "será"], "answer": 0 },
+    { "type": "gap", "q": "Había huelga; de ahí que no ___ trenes. (haber, imperfect subjunctive)", "answer": "hubiera" },
+    { "type": "choice", "q": "No lo hizo porque ___, sino porque debía.", "options": ["quisiera", "quería", "querrá"], "answer": 0 },
+    { "type": "gap", "q": "Nada ___ que se insulte a alguien. (justificar)", "answer": "justifica" },
+    { "type": "order", "answer": "Achacó el retraso al tráfico.", "en": "He put the delay down to the traffic." }
+  ]
+}

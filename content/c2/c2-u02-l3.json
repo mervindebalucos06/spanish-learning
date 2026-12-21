@@ -1,0 +1,88 @@
+{
+  "id": "c2-u02-l3",
+  "title": "El futuro de subjuntivo en textos legales",
+  "goals": [
+    "I can recognise and form the future subjunctive: hablare, tuviere, fuere",
+    "I can understand it in legal texts, proverbs and fixed expressions: quien infringiere, sea cual fuere",
+    "I can rewrite archaic legal language in modern Spanish"
+  ],
+  "vocab": [
+    { "es": "el reglamento", "en": "regulations, rules", "ex": "El reglamento prohíbe fumar en el recinto." },
+    { "es": "el infractor", "en": "offender", "ex": "Los infractores serán sancionados." },
+    { "es": "la cláusula", "en": "clause", "ex": "Lee con atención la cláusula tercera." },
+    { "es": "la sanción", "en": "penalty", "ex": "La sanción puede llegar a 600 euros." },
+    { "es": "incurrir en", "en": "to incur, to commit", "ex": "Quien no pague incurrirá en una falta grave." },
+    { "es": "a efectos de", "en": "for the purposes of", "ex": "A efectos de este contrato, se considera vivienda el piso y el trastero." },
+    { "es": "vigente", "en": "in force, current", "ex": "La ley vigente no permite esa práctica." },
+    { "es": "la disposición", "en": "provision", "ex": "Esta disposición entra en vigor mañana." },
+    { "es": "el arrendatario", "en": "tenant", "ex": "El arrendatario deberá pagar la fianza." },
+    { "es": "derogar", "en": "to repeal", "ex": "El Parlamento derogó la ley en 2015." }
+  ],
+  "grammar": {
+    "title": "The future subjunctive",
+    "explanation": [
+      "Form: take the third person plural of the preterite, remove -ron and add -re, -res, -re, -remos, -reis, -ren (with an accent in the nosotros form): hablaron → hablare, hablares, hablare, habláremos, hablareis, hablaren; tuvieron → tuviere; fueron → fuere; hicieron → hiciere. It looks like the -ra imperfect subjunctive with e instead of a.",
+      "It has disappeared from everyday speech, where the present subjunctive or the present indicative replaces it: Quien infringiere esta norma será sancionado = Quien infrinja esta norma… ; Si no se presentare el interesado… = Si no se presenta el interesado… It survives in older legal and administrative texts, some current laws, and very formal documents, always for hypothetical future situations.",
+      "It also lives on in proverbs and fixed expressions: Adonde fueres, haz lo que vieres (when in Rome, do as the Romans do); sea lo que fuere / sea como fuere (be that as it may); venga lo que viniere (come what may); a lo que hubiere lugar (as appropriate). At C2 you need to recognise it and understand it, and to use the fixed expressions; in your own legal writing, plain language with the present subjunctive is preferred."
+    ],
+    "table": {
+      "head": ["future subjunctive", "modern equivalent"],
+      "rows": [
+        ["Quien infringiere esta norma…", "Quien infrinja esta norma…"],
+        ["Si el arrendatario no pagare…", "Si el arrendatario no paga…"],
+        ["…en el caso de que hubiere daños", "…en el caso de que haya daños"],
+        ["Adonde fueres, haz lo que vieres.", "Allá donde vayas, haz lo que veas."],
+        ["Sea como fuere…", "En cualquier caso…"]
+      ]
+    },
+    "examples": [
+      { "es": "Quien causare daños en el edificio estará obligado a repararlos.", "en": "Anyone who causes damage to the building shall be obliged to repair it." },
+      { "es": "Si el arrendatario no abonare la renta, el contrato quedará resuelto.", "en": "Should the tenant fail to pay the rent, the contract shall be terminated." },
+      { "es": "Sea como fuere, la decisión ya está tomada.", "en": "Be that as it may, the decision has been made." },
+      { "es": "Adonde fueres, haz lo que vieres.", "en": "When in Rome, do as the Romans do." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Un reglamento de 1950",
+    "body": [
+      "En el archivo de una comunidad de vecinos de Zaragoza apareció hace poco el reglamento original del edificio, redactado en 1950. Su lectura es un pequeño viaje en el tiempo, no solo por lo que dice, sino por cómo lo dice. Estos son algunos de sus artículos:",
+      "«Artículo 4. El vecino que tendiere ropa en la fachada principal incurrirá en una falta leve. Artículo 7. Quien causare daños en la escalera o en el ascensor estará obligado a costear su reparación, sea cual fuere la cuantía de los mismos. Artículo 9. Si algún propietario no abonare la cuota en el plazo establecido, la junta podrá adoptar las medidas a que hubiere lugar. Artículo 12. A efectos del presente reglamento, se considerará vecino a toda persona que residiere en el inmueble más de tres meses.»",
+      "Lo que más llama la atención al lector actual es una forma verbal que casi nadie usa hoy: el futuro de subjuntivo. Tendiere, causare, fuere, abonare, hubiere, residiere: todas expresan una situación hipotética y futura, algo que puede ocurrir o no. Durante siglos, esta fue la forma habitual en las leyes y los contratos, y todavía hoy aparece en algunos textos jurídicos vigentes. En la lengua hablada, en cambio, desapareció hace mucho tiempo, sustituida por el presente de subjuntivo o de indicativo.",
+      "Reescrito en español actual, el artículo 7 diría simplemente: «Quien cause daños en la escalera o en el ascensor deberá pagar la reparación, cueste lo que cueste». El significado es exactamente el mismo, pero el texto resulta mucho más claro.",
+      "Por cierto, la junta de vecinos decidió derogar el artículo 4 por unanimidad. Sea como fuere, nadie recuerda que se haya multado jamás a un vecino por tender la ropa."
+    ],
+    "en": [
+      "In the archive of a residents' association in Zaragoza, the building's original rules, drawn up in 1950, recently came to light. Reading them is a small journey back in time, not only because of what they say, but because of how they say it. These are some of its articles:",
+      "\"Article 4. Any resident who shall hang washing on the main façade shall commit a minor offence. Article 7. Whosoever shall cause damage to the stairs or the lift shall be obliged to pay for its repair, whatever the amount thereof. Article 9. Should any owner fail to pay the fee within the established period, the board may take such measures as may be appropriate. Article 12. For the purposes of these rules, any person who shall reside in the building for more than three months shall be considered a resident.\"",
+      "What most strikes today's reader is a verb form that hardly anyone uses now: the future subjunctive. Tendiere, causare, fuere, abonare, hubiere, residiere: they all express a hypothetical, future situation, something that may or may not happen. For centuries this was the usual form in laws and contracts, and it still appears in some legal texts in force today. In the spoken language, by contrast, it disappeared long ago, replaced by the present subjunctive or indicative.",
+      "Rewritten in modern Spanish, article 7 would simply say: \"Anyone who causes damage to the stairs or the lift must pay for the repair, whatever it costs.\" The meaning is exactly the same, but the text is much clearer.",
+      "Incidentally, the residents' board voted unanimously to repeal article 4. Be that as it may, nobody remembers a resident ever being fined for hanging out the washing."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What kind of situation does the future subjunctive express?", "options": ["a hypothetical future situation", "a past habit", "a certain fact"], "answer": 0 },
+    { "type": "choice", "q": "What happened to article 4?", "options": ["it was repealed", "it was made stricter", "it was translated"], "answer": 0 },
+    { "type": "gap", "q": "Quien ___ daños estará obligado a repararlos. (causar, future subjunctive)", "answer": "causare" },
+    { "type": "gap", "q": "Quien ___ daños deberá repararlos. (causar, modern Spanish)", "answer": "cause" },
+    { "type": "match", "pairs": [["hablaron", "hablare"], ["tuvieron", "tuviere"], ["fueron", "fuere"], ["hicieron", "hiciere"]] },
+    { "type": "order", "answer": "Los infractores serán sancionados.", "en": "Offenders will be penalised." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Rewrite these three rules from an old sports club in clear modern Spanish, then add two rules of your own in the same modern style (100–140 words in total): «El socio que no abonare la cuota anual perderá sus derechos. Quien utilizare las instalaciones sin autorización será expulsado. Si algún socio causare desperfectos, deberá indemnizar al club, sea cual fuere su importe.»",
+    "checklist": [
+      "I replaced every future subjunctive with the present subjunctive or indicative",
+      "My rules are clear and use plain language",
+      "I kept or explained one fixed expression (sea cual fuere / sea como fuere)"
+    ],
+    "model": "Normas del club (versión actualizada). 1. Los socios que no paguen la cuota anual perderán sus derechos. 2. Quien utilice las instalaciones sin autorización será expulsado del club. 3. Si un socio causa daños en las instalaciones, deberá pagar la reparación, cueste lo que cueste. 4. Los socios podrán invitar a un máximo de dos personas al mes, siempre que lo comuniquen en la recepción con un día de antelación. 5. Quien reserve una pista y no se presente sin avisar no podrá hacer nuevas reservas durante una semana. Estas normas sustituyen al reglamento de 1962, que queda derogado."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Si el arrendatario no abonare la renta» in modern Spanish:", "options": ["Si el arrendatario no paga la renta", "Si el arrendatario no pagó la renta", "Si el arrendatario no pagaría la renta"], "answer": 0 },
+    { "type": "gap", "q": "Sea como ___, la decisión ya está tomada.", "answer": "fuere" },
+    { "type": "choice", "q": "Where does the future subjunctive mainly survive today?", "options": ["in legal texts and proverbs", "in everyday conversation", "in text messages"], "answer": 0 },
+    { "type": "gap", "q": "El Parlamento ___ la ley en 2015. (derogar, preterite)", "answer": "derogó" },
+    { "type": "order", "answer": "La ley vigente no permite esa práctica.", "en": "The law in force does not allow that practice." }
+  ]
+}

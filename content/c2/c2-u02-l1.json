@@ -1,0 +1,288 @@
+{
+  "id": "c2-u02-l1",
+  "title": "Indicativo o subjuntivo: cambios de sentido",
+  "goals": [
+    "I can use verbs whose meaning changes with the mood: decir, sentir, comprender, temer, suponer",
+    "I can contrast como + indicative (since) with como + subjunctive (if, as a warning)",
+    "I can choose the mood in relative clauses with known and unknown antecedents"
+  ],
+  "vocab": [
+    {
+      "es": "advertir",
+      "en": "to notice / to warn",
+      "ex": "Le advertí que no se fiara de él."
+    },
+    {
+      "es": "insistir en",
+      "en": "to insist on",
+      "ex": "Insiste en que la culpa es nuestra."
+    },
+    {
+      "es": "sentir",
+      "en": "to feel, to sense / to be sorry",
+      "ex": "Siento que hayas tenido que esperar."
+    },
+    {
+      "es": "comprender",
+      "en": "to understand / to find understandable",
+      "ex": "Comprendo que estés enfadado."
+    },
+    {
+      "es": "temerse",
+      "en": "to be afraid (polite)",
+      "ex": "Me temo que no quedan entradas."
+    },
+    {
+      "es": "suponer",
+      "en": "to suppose / to entail",
+      "ex": "Supongo que vendrá más tarde."
+    },
+    {
+      "es": "la certeza",
+      "en": "certainty",
+      "ex": "No tengo la certeza de que sea verdad."
+    },
+    {
+      "es": "la conjetura",
+      "en": "conjecture, guess",
+      "ex": "Por ahora son solo conjeturas."
+    },
+    {
+      "es": "la amenaza",
+      "en": "threat",
+      "ex": "Lo dijo en tono de amenaza."
+    },
+    {
+      "es": "el modo verbal",
+      "en": "grammatical mood",
+      "ex": "El modo verbal cambia el sentido de la frase."
+    }
+  ],
+  "grammar": {
+    "title": "Mood that changes meaning",
+    "explanation": [
+      "Some verbs change meaning with the mood. Decir, escribir, insistir en, advertir: + indicative to report information (Dice que viene mañana – she says she's coming), + subjunctive to give an order (Dice que vengas mañana – she says you should come). Sentir: + indicative to perceive (Siento que algo va mal – I sense), + subjunctive to regret (Siento que te vayas – I'm sorry). Comprender, entender: + indicative to understand a fact (Comprendo que es difícil), + subjunctive to find it understandable (Comprendo que estés cansado).",
+      "Como: + indicative at the start of a sentence means since or as (Como no venías, me fui), and also the way (Hazlo como quieras / como te dije). + subjunctive at the start means if, often as a warning (Como no vengas, me enfado – if you don't come…). Suponer que + indicative is to suppose; supón que + subjunctive is to imagine (Supón que te toque la lotería).",
+      "Relative clauses: indicative when the antecedent is known and exists (Busco al chico que vende fruta), subjunctive when it is unknown, hypothetical or denied (Busco a alguien que hable ruso / No hay nadie que lo sepa). The same with el que, lo que and donde: Haremos lo que dices (I know what you say) vs Haremos lo que digas (whatever you say)."
+    ],
+    "table": {
+      "head": [
+        "+ indicative",
+        "+ subjunctive"
+      ],
+      "rows": [
+        [
+          "Dice que viene. (information)",
+          "Dice que vengas. (order)"
+        ],
+        [
+          "Siento que algo va mal. (perceive)",
+          "Siento que te vayas. (regret)"
+        ],
+        [
+          "Comprendo que es caro. (understand)",
+          "Comprendo que estés harto. (sympathise)"
+        ],
+        [
+          "Como no venías, me fui. (since)",
+          "Como no vengas, me enfado. (if – warning)"
+        ],
+        [
+          "Haremos lo que dices. (known)",
+          "Haremos lo que digas. (whatever)"
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "es": "Me escribió que había llegado bien.",
+        "en": "She wrote to tell me she had arrived safely."
+      },
+      {
+        "es": "Me escribió que la llamara en cuanto pudiera.",
+        "en": "She wrote asking me to call her as soon as I could."
+      },
+      {
+        "es": "Como sigas así, vas a suspender.",
+        "en": "If you carry on like this, you're going to fail."
+      },
+      {
+        "es": "No conozco a nadie que haya leído el libro entero.",
+        "en": "I don't know anyone who has read the whole book."
+      }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Malentendidos en la oficina",
+    "lines": [
+      {
+        "who": "Clara",
+        "es": "Oye, Iván, ¿has leído el correo de la directora? Dice que mañana llegamos a las ocho."
+      },
+      {
+        "who": "Iván",
+        "es": "No, no dice eso. Dice que lleguemos a las ocho. No es una información, es una orden."
+      },
+      {
+        "who": "Clara",
+        "es": "Ah, pues eso cambia las cosas. Yo pensaba que nos estaba contando el horario de los demás."
+      },
+      {
+        "who": "Iván",
+        "es": "Ya, el subjuntivo lo cambia todo. Por cierto, siento que tengas que madrugar; sé que vives lejos."
+      },
+      {
+        "who": "Clara",
+        "es": "Gracias. Y yo siento que algo raro está pasando. Llevamos una semana con reuniones a puerta cerrada."
+      },
+      {
+        "who": "Iván",
+        "es": "Supongo que será por la fusión con la otra empresa. Pero son solo conjeturas."
+      },
+      {
+        "who": "Clara",
+        "es": "Pues como haya despidos, me voy a enterar por el periódico, como siempre."
+      },
+      {
+        "who": "Iván",
+        "es": "Comprendo que estés preocupada, pero no adelantes acontecimientos. Como la directora no ha dicho nada todavía, prefiero no pensar en lo peor."
+      },
+      {
+        "who": "Clara",
+        "es": "Tienes razón. Lo que me molesta es que no haya nadie que nos explique nada."
+      },
+      {
+        "who": "Iván",
+        "es": "Bueno, mañana a las ocho nos lo explicará. Haremos lo que diga y ya está."
+      },
+      {
+        "who": "Clara",
+        "es": "¿Lo que diga? Yo haré lo que dice el contrato, ni más ni menos."
+      },
+      {
+        "who": "Iván",
+        "es": "Hombre, me refería a lo que diga sobre el horario, no a todo. Pero me temo que en eso tienes toda la razón. Y te advierto que no seré yo quien te lleve la contraria."
+      }
+    ],
+    "en": [
+      "Clara: Hey, Iván, have you read the director's email? She says we're arriving at eight tomorrow.",
+      "Iván: No, that's not what it says. It says we should arrive at eight. It isn't information, it's an order.",
+      "Clara: Oh, well that changes things. I thought she was telling us about everyone else's schedule.",
+      "Iván: Yes, the subjunctive changes everything. By the way, I'm sorry you'll have to get up early; I know you live far away.",
+      "Clara: Thanks. And I sense that something strange is going on. We've had closed-door meetings for a week.",
+      "Iván: I suppose it'll be because of the merger with the other company. But it's just guesswork.",
+      "Clara: Well, if there are redundancies, I'll find out from the newspaper, as usual.",
+      "Iván: I understand you're worried, but don't jump the gun. Since the director hasn't said anything yet, I'd rather not think the worst.",
+      "Clara: You're right. What bothers me is that there's nobody to explain anything to us.",
+      "Iván: Well, she'll explain it to us tomorrow at eight. We'll do whatever she says and that's that.",
+      "Clara: Whatever she says? I'll do what the contract says, no more, no less.",
+      "Iván: Well, I meant whatever she says about the schedule, not everything. But I am afraid you are absolutely right about that. And I warn you, I won’t be the one to contradict you."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "q": "What did Clara misunderstand in the email?",
+      "options": [
+        "she read an order as information",
+        "she read the wrong time",
+        "she thought it was from another company"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "«Como haya despidos, me voy a enterar por el periódico» means…",
+      "options": [
+        "if there are redundancies…",
+        "since there are redundancies…",
+        "like the redundancies…"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "gap",
+      "q": "La directora dice que ___ a las ocho. (llegar, nosotros – an order)",
+      "answer": "lleguemos"
+    },
+    {
+      "type": "gap",
+      "q": "Comprendo que ___ preocupada. (estar, tú)",
+      "answer": "estés"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "Siento que algo va mal.",
+          "I sense"
+        ],
+        [
+          "Siento que te vayas.",
+          "I'm sorry"
+        ],
+        [
+          "Como no venías…",
+          "since"
+        ],
+        [
+          "Como no vengas…",
+          "if"
+        ]
+      ]
+    },
+    {
+      "type": "order",
+      "answer": "No tengo la certeza de que sea verdad.",
+      "en": "I'm not certain that it's true."
+    }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a short email (120–160 words) to a colleague passing on a message from your boss. Include at least one piece of information and one instruction with the same verb (dice que…), and one sentence each with sentir, comprender and como.",
+    "checklist": [
+      "I used decir or escribir once with the indicative and once with the subjunctive",
+      "I used sentir or comprender with the subjunctive",
+      "I used como + indicative (since) or como + subjunctive (if)"
+    ],
+    "model": "Hola, Pablo: Te escribo porque hoy no has venido a la reunión. Marta dice que el cliente ha aceptado el presupuesto, así que el proyecto empieza el lunes. También dice que prepares la presentación para el jueves y que se la envíes antes del miércoles a mediodía. Siento que te toque a ti otra vez, pero como eres el único que conoce bien el producto, no había otra opción. Comprendo que estés saturado; si necesitas ayuda con las diapositivas, dímelo y lo hacemos juntos. Eso sí, como no llegue a tiempo la información del departamento técnico, tendremos que retrasar la entrega, así que te aconsejo que se la pidas hoy mismo. Un abrazo, Lucía"
+  },
+  "quiz": [
+    {
+      "type": "choice",
+      "q": "Me escribió que la ___ en cuanto pudiera. (an instruction)",
+      "options": [
+        "llamara",
+        "llamaba",
+        "llamé"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "gap",
+      "q": "Busco a alguien que ___ ruso. (hablar)",
+      "answer": "hable"
+    },
+    {
+      "type": "choice",
+      "q": "Haremos lo que ___. (whatever you say)",
+      "options": [
+        "digas",
+        "dices",
+        "dirás"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "gap",
+      "q": "Me ___ que no quedan entradas. (temerse, yo)",
+      "answer": "temo"
+    },
+    {
+      "type": "order",
+      "answer": "Insiste en que la culpa es nuestra.",
+      "en": "He insists that it's our fault."
+    }
+  ]
+}
