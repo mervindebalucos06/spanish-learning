@@ -1,0 +1,85 @@
+{
+  "id": "c1-u02-l1",
+  "title": "Aunque + indicativo o subjuntivo",
+  "goals": [
+    "I can use aunque with the indicative for facts and with the subjunctive for possibilities",
+    "I can use aunque + imperfect subjunctive for unlikely situations",
+    "I can use a pesar de que, por mucho que and por más que"
+  ],
+  "vocab": [
+    { "es": "a pesar de que", "en": "despite the fact that", "ex": "A pesar de que llovía, salimos a pasear." },
+    { "es": "por mucho que", "en": "however much", "ex": "Por mucho que insistas, no voy a cambiar de opinión." },
+    { "es": "por más que", "en": "no matter how much", "ex": "Por más que se lo expliques, no lo va a entender." },
+    { "es": "aun así", "en": "even so", "ex": "Estaba cansada; aun así, terminó el informe." },
+    { "es": "de todos modos", "en": "anyway", "ex": "No sé si podré ir, pero de todos modos te aviso." },
+    { "es": "salir adelante", "en": "to get through", "ex": "Con mucho esfuerzo, la familia salió adelante." },
+    { "es": "el obstáculo", "en": "obstacle", "ex": "Ningún obstáculo le impidió terminar la carrera." },
+    { "es": "la beca", "en": "grant, scholarship", "ex": "Consiguió una beca para estudiar en Salamanca." },
+    { "es": "rendirse", "en": "to give up", "ex": "Aunque fracase, no pienso rendirme." },
+    { "es": "valer la pena", "en": "to be worth it", "ex": "Aunque cueste mucho, vale la pena." }
+  ],
+  "grammar": {
+    "title": "Concession: aunque + indicative or subjunctive",
+    "explanation": [
+      "Aunque + indicative presents a fact the speaker knows or accepts: Aunque llueve, voy a salir = It's raining (I can see it), but I'm going out. Aunque + present subjunctive presents a possibility, or a fact that doesn't matter to the speaker: Aunque llueva, voy a salir = Even if it rains (or whether it rains or not), I'm going out.",
+      "Aunque + imperfect subjunctive is for unlikely or imaginary situations: Aunque me tocara la lotería, seguiría trabajando = Even if I won the lottery, I would keep working. For the past, use the pluperfect subjunctive: Aunque me lo hubieras pedido, no habría ido.",
+      "A pesar de que works the same way as aunque. Por mucho que and por más que (however much, no matter how much) usually take the subjunctive: Por mucho que corras, no llegarás. With a noun, mucho agrees: por muchos libros que leas."
+    ],
+    "table": {
+      "head": ["", "fact (indicative)", "possibility or it doesn't matter (subjunctive)"],
+      "rows": [
+        ["aunque", "Aunque está cansado, sigue trabajando.", "Aunque esté cansado, seguirá trabajando."],
+        ["a pesar de que", "A pesar de que es caro, lo compro.", "A pesar de que sea caro, lo compraré."],
+        ["por mucho que", "Por mucho que estudia, no aprueba.", "Por mucho que estudie, no aprobará."],
+        ["unlikely situation", "—", "Aunque tuviera dinero, no me lo compraría."]
+      ]
+    },
+    "examples": [
+      { "es": "Aunque no hablo bien alemán, me entiendo con mis compañeros.", "en": "Although I don't speak German well, I get by with my colleagues." },
+      { "es": "Aunque no te guste, tienes que ir.", "en": "Even if you don't like it, you have to go." },
+      { "es": "Aunque me ofrecieran el doble, no cambiaría de trabajo.", "en": "Even if they offered me twice as much, I wouldn't change jobs." },
+      { "es": "Por más que lo intenten, no van a convencerme.", "en": "No matter how hard they try, they won't convince me." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Contra viento y marea",
+    "body": [
+      "Rosa nació en un pueblo pequeño de Extremadura donde casi ninguna chica iba a la universidad. Aunque sus padres apenas sabían leer, siempre le repetían que estudiar era lo más importante.",
+      "A los dieciocho años consiguió una beca para estudiar Medicina en Salamanca. Aunque la beca cubría la matrícula, no era suficiente para pagar el alquiler, así que por las tardes trabajaba en una cafetería. A pesar de que dormía poco, nunca suspendió un examen. Aun así, muchas noches pensaba que no podría seguir.",
+      "Hubo momentos difíciles. En segundo curso, su padre se puso enfermo y ella pensó en dejarlo todo. «Aunque tenga que repetir el curso, voy a volver a casa», le dijo a su profesora. Pero su madre no la dejó: «Por mucho que nos eches de menos, tu sitio está allí. Nosotros saldremos adelante».",
+      "Hoy Rosa es médica en el hospital de su comarca. Aunque podría ganar más en una gran ciudad, prefiere trabajar cerca de su pueblo. «Aunque me ofrecieran un puesto en Madrid, no me iría», dice. «Aquí cada obstáculo valió la pena»."
+    ],
+    "en": [
+      "Rosa was born in a small village in Extremadura where almost no girls went to university. Although her parents could barely read, they always told her that studying was the most important thing.",
+      "At eighteen she got a grant to study Medicine in Salamanca. Although the grant covered the tuition fees, it wasn't enough to pay the rent, so she worked in a café in the afternoons. Despite sleeping very little, she never failed an exam. Even so, many nights she thought she wouldn't be able to carry on.",
+      "There were hard times. In her second year her father fell ill and she thought about giving it all up. \"Even if I have to repeat the year, I'm going back home,\" she told her professor. But her mother wouldn't let her: \"However much you miss us, your place is there. We'll get through this.\"",
+      "Today Rosa is a doctor at the hospital in her area. Although she could earn more in a big city, she prefers to work near her village. \"Even if they offered me a job in Madrid, I wouldn't go,\" she says. \"Here, every obstacle was worth it.\""
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why did Rosa work in a café?", "options": ["the grant didn't cover her rent", "she wanted to leave medicine", "her professor asked her to"], "answer": 0 },
+    { "type": "choice", "q": "Aunque ___ mañana, iremos a la playa. (we don't know the weather yet)", "options": ["llueva", "llueve", "lloverá"], "answer": 0 },
+    { "type": "gap", "q": "Aunque me ___ la lotería, seguiría trabajando. (tocar, imperfect subjunctive)", "answer": "tocara" },
+    { "type": "gap", "q": "Por mucho que ___, no llegarás a tiempo. (correr, tú)", "answer": "corras" },
+    { "type": "match", "pairs": [["Aunque está lloviendo,", "salimos igual."], ["Aunque llueva mañana,", "saldremos igual."], ["Aunque lloviera,", "saldríamos igual."], ["Aunque hubiera llovido,", "habríamos salido igual."]] },
+    { "type": "order", "answer": "Aunque no te guste, tienes que ir.", "en": "Even if you don't like it, you have to go." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write about a goal you achieved, or want to achieve, despite difficulties (160–200 words).",
+    "checklist": [
+      "I used aunque with the indicative for a fact and with the present subjunctive for a possibility",
+      "I used aunque + imperfect subjunctive for an unlikely situation",
+      "I used a pesar de que and por mucho que or por más que"
+    ],
+    "model": "Hace tres años decidí aprender español, aunque trabajaba diez horas al día en un centro de llamadas. A pesar de que llegaba agotada a casa, estudiaba media hora cada noche con el móvil. Al principio no entendía casi nada y pensé en rendirme muchas veces. Por mucho que repetía los verbos, se me olvidaban al día siguiente. Aun así, seguí adelante. Ahora quiero aprobar el DELE B2, y aunque tenga que presentarme dos veces, lo voy a conseguir. Mis amigos me preguntan por qué me esfuerzo tanto si en mi trabajo no lo necesito. La verdad es que, aunque no me pagaran más por hablar español, seguiría estudiando, porque me ha abierto un mundo nuevo: series, música y amigos de otros países. Por más que me cueste, vale la pena."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Aunque es caro, lo compro» means the speaker…", "options": ["knows it is expensive", "doesn't know the price", "thinks it is cheap"], "answer": 0 },
+    { "type": "gap", "q": "Por más que se lo ___, no lo va a entender. (explicar, tú)", "answer": "expliques" },
+    { "type": "choice", "q": "Aunque me ___ el doble, no cambiaría de trabajo.", "options": ["ofrecieran", "ofrecen", "ofrecerán"], "answer": 0 },
+    { "type": "gap", "q": "A pesar de que ___ poco, nunca suspendió. (dormir, ella, imperfect)", "answer": "dormía" },
+    { "type": "order", "answer": "Aunque cueste mucho, vale la pena.", "en": "Even if it costs a lot, it's worth it." }
+  ]
+}

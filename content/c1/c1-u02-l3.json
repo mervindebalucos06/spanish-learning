@@ -1,0 +1,103 @@
+{
+  "id": "c1-u02-l3",
+  "title": "A menos que, con tal de que",
+  "goals": [
+    "I can set conditions with a menos que, con tal de que, siempre que and en caso de que",
+    "I can tell siempre que + indicative (whenever) from siempre que + subjunctive (as long as)",
+    "I can use these connectors in the past with the imperfect subjunctive"
+  ],
+  "vocab": [
+    { "es": "a menos que", "en": "unless", "ex": "No iré a menos que me lo pidas." },
+    { "es": "a no ser que", "en": "unless", "ex": "Saldremos a las ocho, a no ser que llueva." },
+    { "es": "con tal de que", "en": "provided that", "ex": "Te lo presto con tal de que me lo devuelvas." },
+    { "es": "siempre que", "en": "as long as, whenever", "ex": "Puedes usar el coche siempre que lo cuides." },
+    { "es": "en caso de que", "en": "in case", "ex": "En caso de que no funcione, llame al técnico." },
+    { "es": "sin que", "en": "without (someone) doing", "ex": "Salió sin que nadie lo viera." },
+    { "es": "el requisito", "en": "requirement", "ex": "Hablar inglés es un requisito." },
+    { "es": "la fianza", "en": "deposit", "ex": "Hay que pagar dos meses de fianza." },
+    { "es": "el inquilino", "en": "tenant", "ex": "El inquilino se quejó del ruido." },
+    { "es": "hacerse cargo de", "en": "to take charge of", "ex": "El propietario se hace cargo de las reparaciones." }
+  ],
+  "grammar": {
+    "title": "Conditions beyond si",
+    "explanation": [
+      "A menos que and a no ser que (unless), con tal de que (provided that), en caso de que (in case) and sin que (without someone doing) always take the subjunctive: Te ayudo con tal de que me invites a cenar. Compare si, which never takes the present subjunctive: Si llueve, no salimos / A menos que llueva, saldremos.",
+      "Siempre que has two meanings. With the indicative it means whenever (a habit): Siempre que viene, trae flores. With the subjunctive it means as long as (a condition): Puedes venir siempre que avises antes.",
+      "In the past, or after a conditional, use the imperfect subjunctive: Me dijo que me lo prestaría con tal de que se lo devolviera. Sin que is for a different subject; with the same subject use sin + infinitive: Salió sin decir nada / Salió sin que nadie lo viera."
+    ],
+    "table": {
+      "head": ["connector", "meaning", "example"],
+      "rows": [
+        ["a menos que / a no ser que", "unless", "No voy a menos que vengas tú."],
+        ["con tal de que", "provided that", "Te lo dejo con tal de que lo cuides."],
+        ["siempre que + subjunctive", "as long as", "Puedes salir siempre que vuelvas pronto."],
+        ["siempre que + indicative", "whenever", "Siempre que sale, se lleva el paraguas."],
+        ["en caso de que", "in case", "En caso de que llueva, lleva paraguas."],
+        ["sin que", "without (someone) doing", "Entró sin que lo oyéramos."]
+      ]
+    },
+    "examples": [
+      { "es": "Puedes quedarte en casa con tal de que no hagas ruido.", "en": "You can stay at the house as long as you don't make any noise." },
+      { "es": "No firmes nada a menos que lo hayas leído antes.", "en": "Don't sign anything unless you have read it first." },
+      { "es": "En caso de que haya algún problema, llámeme.", "en": "If there is any problem, call me." },
+      { "es": "Se fue sin que nadie se diera cuenta.", "en": "He left without anyone noticing." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "El contrato de alquiler",
+    "lines": [
+      { "who": "Sr. Ruiz", "es": "Bueno, este es el piso. ¿Qué le parece?" },
+      { "who": "Sofía", "es": "Me encanta, sobre todo la luz. ¿Cuáles son las condiciones?" },
+      { "who": "Sr. Ruiz", "es": "El alquiler son 750 euros al mes y hay que pagar dos meses de fianza. Se la devolveré cuando se vaya, siempre que el piso esté en buen estado." },
+      { "who": "Sofía", "es": "Me parece justo. ¿Puedo tener un gato?" },
+      { "who": "Sr. Ruiz", "es": "Puede tenerlo con tal de que no estropee los muebles. Si hay algún daño, usted se hace cargo." },
+      { "who": "Sofía", "es": "De acuerdo. ¿Y quién paga las reparaciones?" },
+      { "who": "Sr. Ruiz", "es": "Yo me hago cargo de las reparaciones grandes, a menos que el problema lo haya causado usted. En caso de que se rompa la caldera, por ejemplo, llámeme enseguida." },
+      { "who": "Sofía", "es": "¿Y usted podría entrar en el piso sin avisarme?" },
+      { "who": "Sr. Ruiz", "es": "No, nunca entraré sin que usted lo sepa. Siempre que necesito entrar en un piso, aviso con dos días de antelación." },
+      { "who": "Sofía", "es": "Perfecto. ¿Cuándo podríamos firmar el contrato?" },
+      { "who": "Sr. Ruiz", "es": "Mañana mismo, a no ser que necesite más tiempo para pensarlo. Solo le pido una cosa: el contrato es de un año, así que no se vaya antes a menos que me avise con dos meses." },
+      { "who": "Sofía", "es": "Me parece bien. Entonces, hasta mañana." }
+    ],
+    "en": [
+      "Mr Ruiz: Well, this is the flat. What do you think?",
+      "Sofía: I love it, especially the light. What are the terms?",
+      "Mr Ruiz: The rent is 750 euros a month and there's a two-month deposit. I'll give it back when you leave, as long as the flat is in good condition.",
+      "Sofía: That seems fair. Can I have a cat?",
+      "Mr Ruiz: You can, provided it doesn't damage the furniture. If there's any damage, you're responsible.",
+      "Sofía: All right. And who pays for repairs?",
+      "Mr Ruiz: I take care of major repairs, unless you caused the problem. If the boiler breaks down, for example, call me straight away.",
+      "Sofía: And could you come into the flat without telling me?",
+      "Mr Ruiz: No, I'll never come in without you knowing. Whenever I need to enter a flat, I give two days' notice.",
+      "Sofía: Perfect. When could we sign the contract?",
+      "Mr Ruiz: Tomorrow, unless you need more time to think about it. I only ask one thing: the contract is for a year, so don't leave early unless you give me two months' notice.",
+      "Sofía: That's fine with me. See you tomorrow, then."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "When will Sofía get her deposit back?", "options": ["when she leaves, if the flat is in good condition", "after the first month", "only if she doesn't have a cat"], "answer": 0 },
+    { "type": "choice", "q": "Te lo presto con tal de que me lo ___.", "options": ["devuelvas", "devuelves", "devolverás"], "answer": 0 },
+    { "type": "gap", "q": "No iré a menos que tú también ___. (venir)", "answer": "vengas" },
+    { "type": "gap", "q": "Salió sin que nadie lo ___. (ver, imperfect subjunctive)", "answer": "viera" },
+    { "type": "match", "pairs": [["Siempre que viene,", "trae flores."], ["Puedes venir siempre que", "avises antes."], ["En caso de que llueva,", "lleva paraguas."], ["Si llueve,", "no salimos."]] },
+    { "type": "order", "answer": "Puedes usar el coche siempre que lo cuides.", "en": "You can use the car as long as you look after it." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Role-play: you are renting out your flat, or lending something valuable to a friend. Set out your conditions for about two minutes.",
+    "checklist": [
+      "I used at least four different connectors: a menos que, con tal de que, siempre que, en caso de que, sin que",
+      "I used siempre que with both meanings",
+      "I reported one condition in the past with the imperfect subjunctive"
+    ],
+    "model": "Mira, te dejo el coche este fin de semana con tal de que me lo devuelvas el domingo por la noche. Puedes usarlo siempre que no lo lleves a la playa, porque la última vez que se lo dejé a mi hermano me dijo que lo limpiaría y me lo devolvió lleno de arena. En caso de que tengas algún problema, llama a este número del seguro. Ah, y no se lo dejes a nadie sin que yo lo sepa. Siempre que lo uso, le pongo gasolina antes de devolverlo, así que te pido lo mismo. A menos que pase algo raro, todo irá bien."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Siempre que viene, trae flores» means…", "options": ["whenever he comes, he brings flowers", "as long as he comes, he'll bring flowers", "he will always come with flowers"], "answer": 0 },
+    { "type": "gap", "q": "En caso de que ___ algún problema, llámeme. (haber)", "answer": "haya" },
+    { "type": "choice", "q": "Me dijo que me ayudaría con tal de que le ___ a cenar.", "options": ["invitara", "invito", "invitaré"], "answer": 0 },
+    { "type": "gap", "q": "Saldremos a las ocho, a no ser que ___. (llover)", "answer": "llueva" },
+    { "type": "order", "answer": "No firmes nada a menos que lo hayas leído.", "en": "Don't sign anything unless you've read it." }
+  ]
+}

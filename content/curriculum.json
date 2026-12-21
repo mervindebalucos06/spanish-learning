@@ -209,7 +209,7 @@
           { "id": "c1-u01-l1", "title": "El pluscuamperfecto de subjuntivo", "en": "Pluperfect subjunctive" },
           { "id": "c1-u01-l2", "title": "Condicionales irreales del pasado", "en": "Unreal past conditions" },
           { "id": "c1-u01-l3", "title": "Ojalá hubiera…", "en": "Regrets" } ] },
-        { "id": "c1-u02", "title": "Subjuntivo avanzado", "summary": "Concessive, time, purpose and condition clauses.", "lessons": [
+        { "id": "c1-u02", "ready": true, "title": "Subjuntivo avanzado", "summary": "Concessive, time, purpose and condition clauses.", "lessons": [
           { "id": "c1-u02-l1", "title": "Aunque + indicativo o subjuntivo", "en": "Concession" },
           { "id": "c1-u02-l2", "title": "En cuanto, a fin de que", "en": "Time and purpose" },
           { "id": "c1-u02-l3", "title": "A menos que, con tal de que", "en": "Conditions" } ] },

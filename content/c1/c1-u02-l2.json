@@ -1,0 +1,88 @@
+{
+  "id": "c1-u02-l2",
+  "title": "En cuanto, a fin de que",
+  "goals": [
+    "I can use cuando, en cuanto, hasta que and antes de que with the subjunctive for the future",
+    "I can express purpose with para que, a fin de que and con el fin de",
+    "I can choose between the infinitive and que + subjunctive"
+  ],
+  "vocab": [
+    { "es": "en cuanto", "en": "as soon as", "ex": "Te llamo en cuanto llegue." },
+    { "es": "tan pronto como", "en": "as soon as", "ex": "Tan pronto como termine, te lo envío." },
+    { "es": "hasta que", "en": "until", "ex": "No me iré hasta que me lo expliques." },
+    { "es": "antes de que", "en": "before", "ex": "Vámonos antes de que empiece a llover." },
+    { "es": "después de que", "en": "after", "ex": "Después de que se fueran los invitados, recogimos todo." },
+    { "es": "a fin de que", "en": "so that (formal)", "ex": "Le enviamos el contrato a fin de que lo revise." },
+    { "es": "con el fin de", "en": "in order to", "ex": "Se mudó con el fin de estar cerca de su familia." },
+    { "es": "de modo que", "en": "so that", "ex": "Habla más alto, de modo que todos te oigan." },
+    { "es": "el plazo", "en": "deadline", "ex": "El plazo termina el viernes." },
+    { "es": "la mudanza", "en": "house or office move", "ex": "La mudanza fue agotadora." }
+  ],
+  "grammar": {
+    "title": "Time and purpose clauses",
+    "explanation": [
+      "Time connectors (cuando, en cuanto, tan pronto como, hasta que, mientras, después de que) take the indicative for habits and past facts, but the subjunctive when the action is still in the future: Cuando llego a casa, ceno (habit) / Cuando llegue a casa, cenaré (future). Never use the future after them: say cuando llegue, not cuando llegaré.",
+      "Antes de que always takes the subjunctive, even in the past: Salimos antes de que empezara a llover. When the subject is the same, use the infinitive instead: antes de salir, después de comer, hasta terminar.",
+      "Purpose: para que, a fin de que (formal) and de modo que take the subjunctive when the subject changes: Te lo explico para que lo entiendas. With the same subject, use para, a fin de or con el fin de + infinitive: Se mudó con el fin de ahorrar. In the past, use the imperfect subjunctive: Se lo expliqué para que lo entendiera."
+    ],
+    "table": {
+      "head": ["connector", "future or purpose (subjunctive)", "habit or past fact (indicative)"],
+      "rows": [
+        ["cuando", "Cuando llegue, te llamo.", "Cuando llego, te llamo."],
+        ["en cuanto", "En cuanto sepa algo, te aviso.", "En cuanto supe algo, te avisé."],
+        ["hasta que", "Espera hasta que vuelva.", "Esperé hasta que volvió."],
+        ["antes de que", "Sal antes de que llueva.", "— always subjunctive"],
+        ["para que", "Te lo digo para que lo sepas.", "— always subjunctive"]
+      ]
+    },
+    "examples": [
+      { "es": "En cuanto tenga los resultados, te los mando.", "en": "As soon as I have the results, I'll send them to you." },
+      { "es": "No nos iremos hasta que llegue el técnico.", "en": "We won't leave until the technician arrives." },
+      { "es": "Os lo cuento para que no os preocupéis.", "en": "I'm telling you so that you don't worry." },
+      { "es": "Firmaron el acuerdo antes de que terminara el plazo.", "en": "They signed the agreement before the deadline ran out." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Mudanza de la oficina: instrucciones",
+    "body": [
+      "Estimados compañeros: Como ya sabéis, el próximo lunes nos trasladamos a la nueva oficina de la calle Alcalá. A fin de que la mudanza sea lo más rápida posible, os pedimos que sigáis estas instrucciones.",
+      "Antes de que llegue la empresa de mudanzas, el viernes por la mañana, cada uno debe guardar sus cosas en las cajas que os hemos dejado. Escribid vuestro nombre en cada caja, de modo que podamos colocarlas en el sitio correcto.",
+      "Los ordenadores los desconectará el equipo informático. Por favor, no los toquéis hasta que ellos os lo indiquen. En cuanto estén instalados en la nueva oficina, os enviaremos un mensaje para que podáis comprobar que todo funciona.",
+      "El viernes por la tarde no se podrá trabajar en la oficina. Quienes tengan reuniones con clientes deberán hacerlas por videollamada o cambiarlas de día, con el fin de no perjudicar a nadie.",
+      "Cuando lleguéis el lunes, recogeréis la nueva tarjeta de acceso en recepción. Si tenéis cualquier duda, escribidme antes de que termine el plazo, es decir, antes del jueves a las tres. Muchas gracias por vuestra colaboración. Un saludo, Laura Gómez, Recursos Humanos."
+    ],
+    "en": [
+      "Dear colleagues: As you already know, next Monday we are moving to the new office on Calle Alcalá. So that the move goes as quickly as possible, please follow these instructions.",
+      "Before the removal company arrives on Friday morning, everyone must pack their things in the boxes we have left for you. Write your name on each box so that we can put them in the right place.",
+      "The IT team will disconnect the computers. Please don't touch them until they tell you to. As soon as they are set up in the new office, we will send you a message so that you can check that everything works.",
+      "On Friday afternoon it will not be possible to work in the office. Anyone with client meetings should hold them by video call or move them to another day, so as not to inconvenience anyone.",
+      "When you arrive on Monday, you will pick up your new access card at reception. If you have any questions, write to me before the deadline, that is, before three o'clock on Thursday. Thank you very much for your cooperation. Best wishes, Laura Gómez, Human Resources."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "When should staff pack their things?", "options": ["before the removal company arrives on Friday", "on Monday morning", "after the IT team calls them"], "answer": 0 },
+    { "type": "choice", "q": "Te llamaré cuando ___ a Madrid.", "options": ["llegue", "llegaré", "llego"], "answer": 0 },
+    { "type": "gap", "q": "Salimos antes de que ___ a llover. (empezar, imperfect subjunctive)", "answer": "empezara" },
+    { "type": "gap", "q": "Os lo explico para que lo ___. (entender, vosotros)", "answer": "entendáis" },
+    { "type": "match", "pairs": [["Estudio para", "aprobar el examen."], ["Te ayudo para que", "apruebes el examen."], ["Cuando termino de trabajar,", "voy al gimnasio."], ["Cuando termine el proyecto,", "me iré de vacaciones."]] },
+    { "type": "order", "answer": "No me iré hasta que me lo expliques.", "en": "I won't leave until you explain it to me." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write an email (150–180 words) to your colleagues or flatmates explaining how a change will be organised: a move, a trip or an event.",
+    "checklist": [
+      "I used at least three time connectors with the subjunctive for the future (cuando, en cuanto, hasta que, antes de que)",
+      "I used para que or a fin de que + subjunctive, and para or con el fin de + infinitive",
+      "My greeting and closing suit the reader"
+    ],
+    "model": "Hola a todos: Como sabéis, el sábado celebramos el cumpleaños de Marta en el piso. Os escribo para que nos organicemos bien. Antes de que llegue ella, a las nueve, tenemos que tener todo preparado, así que os pido que estéis en casa a las siete. Javi y yo iremos al supermercado en cuanto salgamos del trabajo, con el fin de comprar la comida y las bebidas. Ana, ¿puedes encargarte de la tarta? Cuando la recojas, escóndela en mi habitación, de modo que Marta no la vea. Pablo pondrá la música, pero no subáis el volumen hasta que ella abra la puerta, porque queremos que sea una sorpresa. Después de la fiesta, recogeremos entre todos antes de irnos a dormir. Si alguien no puede venir, avisadme antes del jueves para que pueda cambiar los planes. ¡Gracias! Lucía"
+  },
+  "quiz": [
+    { "type": "gap", "q": "En cuanto ___ algo, te aviso. (saber, yo)", "answer": "sepa" },
+    { "type": "choice", "q": "Which sentence is correct?", "options": ["Cuando tenga tiempo, te escribiré.", "Cuando tendré tiempo, te escribiré.", "Cuando tendría tiempo, te escribiré."], "answer": 0 },
+    { "type": "choice", "q": "Se mudó ___ estar cerca de su familia.", "options": ["con el fin de", "a fin de que", "para que"], "answer": 0 },
+    { "type": "gap", "q": "Le enviamos el contrato a fin de que lo ___. (revisar, usted)", "answer": "revise" },
+    { "type": "order", "answer": "Vámonos antes de que empiece a llover.", "en": "Let's go before it starts raining." }
+  ]
+}
