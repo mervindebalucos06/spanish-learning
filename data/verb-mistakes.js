@@ -1,5 +1,5 @@
 // Common learner mistakes, by verb: [what learners say ✗, the correct Spanish ✓, why].
-// Shown on the Top 10 verbs tab, in the conjugation tables and on the verb's search page.
+// Shown on the Top 50 verbs tab, in the conjugation tables and on the verb's search page.
 
 export const VERB_MISTAKES = {
   ser: [
@@ -96,5 +96,125 @@ export const VERB_MISTAKES = {
   ],
   escuchar: [
     ['Escucho a la música.', 'Escucho música.', 'The personal a is only for people: escucho a mi profesor, but escucho música.'],
+  ],
+  querer: [
+    ['Quiero que vienes.', 'Quiero que vengas.', 'When you want someone else to do something, querer que takes the subjunctive.'],
+    ['Quiero mi madre.', 'Quiero a mi madre.', 'Querer a + person = to love someone. Without a, quiero means I want: quiero un café.'],
+  ],
+  llegar: [
+    ['Llegué en casa a las diez.', 'Llegué a casa a las diez.', 'You arrive "to" a place in Spanish: llegar a casa, llegar a Madrid, llegar al aeropuerto.'],
+    ['Llegé tarde.', 'Llegué tarde.', 'Before e, the g becomes gu to keep the hard g sound: llegué, llegue, lleguemos.'],
+  ],
+  pasar: [
+    ['Pasé un buen tiempo.', 'Lo pasé bien.', '"To have a good time" is pasarlo bien: lo pasamos muy bien. Pasar un buen tiempo is a word-for-word translation from English.'],
+    ['¿Qué está pasando contigo?', '¿Qué te pasa?', 'To ask what is wrong with someone, use pasar with an indirect object pronoun: ¿qué te pasa?, ¿qué le pasa?'],
+  ],
+  poner: [
+    ['Poní el libro en la mesa.', 'Puse el libro en la mesa.', 'Poner has an irregular preterite: puse, pusiste, puso, pusimos, pusisteis, pusieron.'],
+    ['He ponido la mesa.', 'He puesto la mesa.', 'The past participle of poner is puesto, not ponido. The same goes for its family: supuesto, propuesto, compuesto.'],
+  ],
+  parecer: [
+    ['Yo parezco que es verdad.', 'Me parece que es verdad.', 'For an opinion, parecer works like gustar: me parece, te parece, nos parece.'],
+    ['Parece a su padre.', 'Se parece a su padre.', 'To look like someone is parecerse a, with the reflexive pronoun: me parezco a mi madre.'],
+  ],
+  quedar: [
+    ['Quedé en casa todo el día.', 'Me quedé en casa todo el día.', 'To stay somewhere is quedarse, with the pronoun. Quedar on its own means to meet up or to be left.'],
+    ['Encontramos a las seis.', 'Quedamos a las seis.', 'To arrange to meet up is quedar: ¿quedamos mañana? Encontrar means to find.'],
+  ],
+  creer: [
+    ['No creo que es verdad.', 'No creo que sea verdad.', 'Creo que takes the indicative, but no creo que takes the subjunctive.'],
+    ['Nadie me creió.', 'Nadie me creyó.', 'Between two vowels, the i of the ending becomes y: creyó, creyeron, creyendo. Leer does the same: leyó.'],
+  ],
+  hablar: [
+    ['Hablo el español.', 'Hablo español.', 'After hablar, languages usually take no article: hablo inglés, hablamos francés.'],
+    ['Hablé a mi jefe ayer.', 'Hablé con mi jefe ayer.', 'You talk with someone in Spanish: hablar con. Hablar de = to talk about.'],
+  ],
+  seguir: [
+    ['Siguo estudiando.', 'Sigo estudiando.', 'Before o and a, the gu of seguir becomes g: sigo, siga, sigamos.'],
+    ['Sigo a estudiar.', 'Sigo estudiando.', 'To keep doing something is seguir + gerund (-ando / -iendo), not seguir a + infinitive.'],
+  ],
+  encontrar: [
+    ['Encontro mis llaves.', 'Encuentro mis llaves.', 'The o becomes ue when it is stressed: encuentro, encuentras, encuentra, encuentran (but encontramos).'],
+    ['Me encontré mis llaves.', 'Encontré mis llaves.', 'To find something is encontrar, with no pronoun. Encontrarse con alguien means to run into someone.'],
+  ],
+  llamar: [
+    ['Yo llamo Ana.', 'Me llamo Ana.', 'To give your name, use llamarse with the pronoun: me llamo Ana is literally "I call myself Ana". Yo llamo means I call.'],
+    ['Llamé mi madre.', 'Llamé a mi madre.', 'When the person you call is the object, add the personal a: llamar a alguien.'],
+  ],
+  venir: [
+    ['Vení a la fiesta ayer.', 'Vine a la fiesta ayer.', 'Venir has an irregular preterite: vine, viniste, vino, vinimos, vinisteis, vinieron.'],
+    ['¡Ya vengo! (when leaving to go to someone)', '¡Ya voy!', 'Venir is movement towards where the speaker is. When you go to the other person, use ir: ¡ya voy!'],
+  ],
+  volver: [
+    ['He volvido a casa.', 'He vuelto a casa.', 'The past participle of volver is vuelto. So are devuelto and envuelto.'],
+    ['Volví el libro a la biblioteca.', 'Devolví el libro a la biblioteca.', 'To give or bring something back is devolver. Volver means to come or go back yourself.'],
+  ],
+  tomar: [
+    ['Tomé el examen ayer.', 'Hice el examen ayer.', 'Taking an exam as a student is hacer un examen. In Latin America, tomar un examen means giving one, as a teacher.'],
+    ['Tomé un buen tiempo en la fiesta.', 'Lo pasé bien en la fiesta.', 'To have a good time is pasarlo bien. Tomar is for taking things, transport and food or drink.'],
+  ],
+  vivir: [
+    ['Vivo a Madrid.', 'Vivo en Madrid.', 'You live "in" a place: vivir en.'],
+    ['Viví aquí desde 2020.', 'Vivo aquí desde 2020.', 'For something that started in the past and is still true, Spanish uses the present with desde: vivo aquí desde 2020.'],
+  ],
+  sentir: [
+    ['Siento cansado.', 'Me siento cansado.', 'To feel + adjective is sentirse, with the pronoun: me siento bien. Sentir + noun has no pronoun: siento frío.'],
+    ['Lo sento.', 'Lo siento.', 'The e becomes ie when it is stressed: siento, sientes, siente, sienten.'],
+  ],
+  tratar: [
+    ['Traté a llamarte.', 'Traté de llamarte.', 'To try to do something is tratar de + infinitive.'],
+    ['El libro trata sobre de amor.', 'El libro trata de amor.', 'What a book or film is about uses tratar de (or trata sobre), with one preposition.'],
+  ],
+  mirar: [
+    ['Miré a la televisión.', 'Miré la televisión.', 'The personal a is only for people: miro a mi hermano, but miro la tele.'],
+    ['Miro bien hoy.', 'Hoy estoy guapo. / Hoy tengo buena cara.', 'English "to look good" is not mirar. Mirar is to look at. Use estar or tener buena cara instead.'],
+  ],
+  contar: [
+    ['Conto hasta diez.', 'Cuento hasta diez.', 'The o becomes ue when it is stressed: cuento, cuentas, cuenta, cuentan (but contamos).'],
+    ['Cuento en ti.', 'Cuento contigo.', 'To count on someone is contar con: cuento contigo, puedes contar conmigo.'],
+  ],
+  empezar: [
+    ['Empecé estudiar español.', 'Empecé a estudiar español.', 'To start doing something is empezar a + infinitive.'],
+    ['Empezé ayer.', 'Empecé ayer.', 'Before e, the z becomes c: empecé, empiece. The same with comenzar: comencé.'],
+  ],
+  entrar: [
+    ['Entré la casa.', 'Entré en la casa.', 'Entrar needs a preposition before the place: entrar en (Spain) or entrar a (Latin America).'],
+    ['Entra la llave en la puerta.', 'Mete la llave en la puerta.', 'Entrar means to go in yourself. To put something inside, use meter.'],
+  ],
+  trabajar: [
+    ['Trabajo como un profesor.', 'Trabajo de profesor.', 'To work as something is trabajar de (or como) + job, with no un/una.'],
+    ['Mi teléfono no trabaja.', 'Mi teléfono no funciona.', 'Machines "work" with funcionar. Trabajar is for people doing a job.'],
+  ],
+  escribir: [
+    ['He escribido una carta.', 'He escrito una carta.', 'The past participle of escribir is escrito. So are describir (descrito) and inscribir (inscrito).'],
+    ['Escribo mi amigo.', 'Le escribo a mi amigo.', 'You write "to" someone: escribir a alguien, usually with le / les as well.'],
+  ],
+  perder: [
+    ['Perdo siempre.', 'Pierdo siempre.', 'The e becomes ie when it is stressed: pierdo, pierdes, pierde, pierden (but perdemos).'],
+    ['Perdí en el centro.', 'Me perdí en el centro.', 'To get lost is perderse, with the pronoun. Perder on its own needs an object: perdí las llaves.'],
+  ],
+  producir: [
+    ['El accidente produció daños.', 'El accidente produjo daños.', 'Every -ducir verb has a j in the preterite: produje, produjo, produjeron (not produjieron).'],
+    ['Yo produco vino.', 'Yo produzco vino.', 'The yo form adds a z: produzco, conduzco, traduzco. The present subjunctive keeps it: produzca.'],
+  ],
+  entender: [
+    ['No entendo.', 'No entiendo.', 'The e becomes ie when it is stressed: entiendo, entiendes, entiende, entienden.'],
+    ['Entiendo a la pregunta.', 'Entiendo la pregunta.', 'The personal a is only for people: entiendo a mi profesor, but entiendo la pregunta.'],
+  ],
+  recibir: [
+    ['Recibí una llamada a mi madre.', 'Recibí una llamada de mi madre.', 'Who something comes from takes de: recibí un mensaje de Ana.'],
+    ['Recibo mucho dinero de ganar.', 'Gano mucho dinero.', 'To earn money is ganar, not recibir. Recibir is for things given or sent to you.'],
+  ],
+  recordar: [
+    ['Recordo tu cara.', 'Recuerdo tu cara.', 'The o becomes ue when it is stressed: recuerdo, recuerdas, recuerda, recuerdan (but recordamos).'],
+    ['Me recuerdo de ti.', 'Te recuerdo. / Me acuerdo de ti.', 'Recordar takes a direct object, with no de. Acordarse de means the same: me acuerdo de ti.'],
+  ],
+  terminar: [
+    ['Terminé comer.', 'Terminé de comer.', 'To finish doing something is terminar de + infinitive.'],
+    ['Terminé con el libro.', 'Terminé el libro.', 'Terminar takes a direct object: terminé el libro. Terminar con alguien means to break up with someone.'],
+  ],
+  permitir: [
+    ['Me permiten a salir.', 'Me permiten salir.', 'Permitir is followed directly by the infinitive, with no a.'],
+    ['No permite que yo salgo.', 'No permite que yo salga.', 'Permitir que takes the subjunctive.'],
   ],
 };
