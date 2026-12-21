@@ -1,0 +1,87 @@
+{
+  "id": "c2-u10-l2",
+  "title": "Reformular para otro público",
+  "goals": [
+    "I can adapt the same information for different audiences: experts, the general public, children",
+    "I can explain technical terms with definitions, analogies and examples",
+    "I can change register, sentence length and form of address to suit the reader"
+  ],
+  "vocab": [
+    { "es": "el público destinatario", "en": "target audience", "ex": "Antes de escribir, piensa en el público destinatario." },
+    { "es": "adaptar", "en": "to adapt", "ex": "Hay que adaptar el mensaje a cada público." },
+    { "es": "el tecnicismo", "en": "technical term", "ex": "El folleto está lleno de tecnicismos." },
+    { "es": "la analogía", "en": "analogy", "ex": "Usó una analogía para explicar cómo funciona el corazón." },
+    { "es": "accesible", "en": "accessible, easy to understand", "ex": "Explica la física de forma accesible." },
+    { "es": "dirigirse a", "en": "to address", "ex": "El anuncio se dirige a los jóvenes." },
+    { "es": "poner al alcance de", "en": "to make accessible to", "ex": "El libro pone la ciencia al alcance de todos." },
+    { "es": "divulgar", "en": "to popularise, to spread", "ex": "Le gusta divulgar la historia en las redes." },
+    { "es": "infantil", "en": "for children, childish", "ex": "Escribe libros de divulgación infantil." },
+    { "es": "el lego", "en": "layperson", "ex": "El texto debe entenderlo incluso un lego en la materia." }
+  ],
+  "grammar": {
+    "title": "Rewording for another audience",
+    "explanation": [
+      "Before rewording, ask three questions: who is the reader (a specialist, an adult non-specialist, a child), what do they already know, and what do they need to do with the information. The content stays the same; what changes is the vocabulary, the level of detail, the sentence length, the examples and the form of address.",
+      "Explaining technical terms: define them (La hipertensión, es decir, la tensión arterial alta…), use an analogy (Las arterias son como tuberías: si se estrechan, el corazón tiene que empujar con más fuerza), give an everyday example, or replace the term entirely when the reader doesn't need it. Useful frames: lo que los médicos llaman…, dicho de otro modo…, para que nos entendamos…, imagina que…",
+      "Register: for specialists, use precise terminology, nominalisation and the impersonal; for the general public, usted or an inclusive nosotros, active verbs and short paragraphs; for children, tú, short sentences, concrete images, questions and a warm tone. Mediating well means being faithful to the meaning while being free with the form."
+    ],
+    "table": {
+      "head": ["audience", "features"],
+      "rows": [
+        ["specialists", "technical terms, nominalisation, impersonal forms, data"],
+        ["general public", "usted, defined terms, examples, short paragraphs"],
+        ["children", "tú, short sentences, analogies, questions, warm tone"]
+      ]
+    },
+    "examples": [
+      { "es": "La hipertensión, es decir, la tensión arterial alta, afecta a uno de cada tres adultos.", "en": "Hypertension, that is, high blood pressure, affects one in three adults." },
+      { "es": "Imagina que tus arterias son como las tuberías de una casa.", "en": "Imagine your arteries are like the pipes in a house." },
+      { "es": "Dicho de otro modo, cuanto menos sal tomemos, mejor.", "en": "In other words, the less salt we eat, the better." },
+      { "es": "El folleto pone la información médica al alcance de cualquier lector.", "en": "The leaflet makes the medical information accessible to any reader." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Una información, tres públicos",
+    "body": [
+      "Una médica de familia tiene que comunicar la misma información, los riesgos del exceso de sal en la dieta, a tres públicos diferentes. Estas son sus tres versiones.",
+      "Para sus colegas, en un informe interno: «Los datos del último trimestre confirman una prevalencia de hipertensión arterial del 33 % en la población adulta atendida en el centro. El consumo medio de sodio estimado duplica el límite recomendado por la OMS (5 g de sal diarios). Se propone reforzar la intervención dietética en consulta, con especial atención a los alimentos procesados, responsables de en torno al 70 % de la ingesta de sal».",
+      "Para los pacientes, en un folleto de la sala de espera: «¿Sabía que uno de cada tres adultos tiene la tensión alta? Muchas veces no da síntomas, pero aumenta el riesgo de sufrir un infarto o un ictus. Una de las principales causas es tomar demasiada sal. La mayoría de la sal que consumimos no la echamos nosotros en la comida: está escondida en el pan, los embutidos, las salsas y los platos preparados. Le recomendamos leer las etiquetas, cocinar con hierbas y especias y no tomar más de una cucharadita de sal al día».",
+      "Para los niños de un colegio, en una charla: «¿Os habéis fijado en que, cuando regáis las plantas con una manguera y apretáis la punta, el agua sale con mucha más fuerza? Pues dentro de nuestro cuerpo pasa algo parecido. La sangre viaja por unos tubitos que se llaman arterias, y el corazón la empuja como una bomba. Si comemos mucha sal, el corazón tiene que empujar más fuerte, y se cansa. Por eso es mejor comer fruta en lugar de patatas fritas de bolsa. ¡Vuestro corazón os lo agradecerá!».",
+      "El mensaje de fondo es el mismo en los tres casos. Lo que cambia es todo lo demás: las palabras, la longitud de las frases, los datos, el tratamiento y, sobre todo, la manera de conectar con quien escucha."
+    ],
+    "en": [
+      "A family doctor has to communicate the same information, the risks of too much salt in the diet, to three different audiences. These are her three versions.",
+      "For her colleagues, in an internal report: \"Data from the last quarter confirm a 33% prevalence of hypertension in the adult population seen at the health centre. Estimated average sodium intake is double the limit recommended by the WHO (5 g of salt per day). We propose strengthening dietary intervention in consultations, with particular attention to processed foods, which account for around 70% of salt intake.\"",
+      "For patients, in a leaflet in the waiting room: \"Did you know that one in three adults has high blood pressure? It often has no symptoms, but it increases the risk of a heart attack or stroke. One of the main causes is eating too much salt. Most of the salt we eat isn't what we add to our food: it's hidden in bread, cold meats, sauces and ready meals. We recommend reading labels, cooking with herbs and spices and having no more than a teaspoon of salt a day.\"",
+      "For children at a school, in a talk: \"Have you noticed that when you water the plants with a hose and squeeze the end, the water comes out much harder? Well, something similar happens inside our bodies. Blood travels through little tubes called arteries, and the heart pushes it like a pump. If we eat lots of salt, the heart has to push harder, and it gets tired. That's why it's better to eat fruit instead of bags of crisps. Your heart will thank you!\"",
+      "The underlying message is the same in all three cases. What changes is everything else: the words, the length of the sentences, the data, the form of address and, above all, the way of connecting with the listener."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Which analogy does the doctor use with the children?", "options": ["a garden hose", "a car engine", "a balloon"], "answer": 0 },
+    { "type": "choice", "q": "Which version uses the most nominalisation and data?", "options": ["the report for colleagues", "the leaflet for patients", "the talk for children"], "answer": 0 },
+    { "type": "gap", "q": "El folleto está lleno de ___. (technical terms)", "answer": "tecnicismos" },
+    { "type": "gap", "q": "El anuncio se ___ a los jóvenes. (dirigirse)", "answer": "dirige" },
+    { "type": "match", "pairs": [["specialists", "technical terms and data"], ["general public", "usted and examples"], ["children", "tú and analogies"], ["a layperson", "el lego"]] },
+    { "type": "order", "answer": "Hay que adaptar el mensaje a cada público.", "en": "The message must be adapted to each audience." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Choose a topic you know well (your job, a hobby, a scientific idea). Explain the same key idea in three short versions (60–90 words each): for an expert, for an adult non-specialist and for a ten-year-old.",
+    "checklist": [
+      "The content is the same in the three versions",
+      "I adapted vocabulary, sentence length and form of address",
+      "I defined or replaced technical terms for non-specialists",
+      "I used an analogy for the child"
+    ],
+    "model": "Tema: las copias de seguridad. Para un experto: Se recomienda aplicar la regla 3-2-1: mantener tres copias de los datos críticos en dos soportes diferentes, una de ellas fuera de las instalaciones, preferentemente en un servicio en la nube con cifrado y versionado, a fin de mitigar el riesgo de pérdida por fallo de hardware o ataques de ransomware. — Para un adulto: ¿Qué pasaría si mañana su ordenador dejara de funcionar? Para no perder sus fotos y documentos, le aconsejamos guardar siempre tres copias: la original, otra en un disco externo y una tercera en internet, en lo que se llama «la nube». Así, aunque se estropee un aparato, sus archivos estarán a salvo. — Para un niño: ¿Tienes un dibujo que te encanta? Imagina que haces dos fotocopias: una la guardas en tu cuarto y otra se la das a tu abuela. Si se te mancha el dibujo, ¡todavía tienes los otros! Con el ordenador hacemos lo mismo: guardamos nuestras cosas en varios sitios para no perderlas."
+  },
+  "quiz": [
+    { "type": "choice", "q": "When rewording for another audience, what should stay the same?", "options": ["the essential content", "the vocabulary", "the sentence length"], "answer": 0 },
+    { "type": "gap", "q": "Usó una ___ para explicar cómo funciona el corazón. (analogy)", "answer": "analogía" },
+    { "type": "choice", "q": "«Lo que los médicos llaman hipertensión» is a way of…", "options": ["introducing a technical term", "avoiding the topic", "addressing a child"], "answer": 0 },
+    { "type": "gap", "q": "Explica la física de forma ___. (accessible)", "answer": "accesible" },
+    { "type": "order", "answer": "El libro pone la ciencia al alcance de todos.", "en": "The book makes science accessible to everyone." }
+  ]
+}

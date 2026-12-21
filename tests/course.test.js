@@ -58,12 +58,11 @@ group('course: curriculum index', () => {
     eq(ids.size, 180);
   });
 
-  test('A1 to C1 are written; C2 is being written unit by unit', async () => {
+  test('every level from A1 to C2 is written', async () => {
     const cur = await loadCurriculum();
-    eq(cur.levels.map(l => l.status), ['full', 'full', 'full', 'full', 'full', 'partial']);
+    eq(cur.levels.map(l => l.status), ['full', 'full', 'full', 'full', 'full', 'full']);
     const c2 = C.levelOf(cur, 'C2');
-    ok(c2.units[0].ready, 'C2 unit 1 is ready');
-    ok(!C.canTakeLevelTest(cur, { ...C.emptyProgress(), reviews: Object.fromEntries(c2.units.map(u => [u.id, { best: 100 }])) }, 'C2'), 'no C2 level test until the level is full');
+    ok(C.canTakeLevelTest(cur, { ...C.emptyProgress(), reviews: Object.fromEntries(c2.units.map(u => [u.id, { best: 100 }])) }, 'C2'), 'C2 level test opens once every review is passed');
     const c1 = C.levelOf(cur, 'C1');
     ok(C.canTakeLevelTest(cur, { ...C.emptyProgress(), reviews: Object.fromEntries(c1.units.map(u => [u.id, { best: 100 }])) }, 'C1'), 'C1 level test opens once every review is passed');
     eq(C.unitReady(c1, c1.units[9]), true);
@@ -160,7 +159,7 @@ group('course: progress and unlocking', () => {
     ok(!C.canTakeLevelTest(cur, p, 'A1'));
     p = C.recordReview(p, 'a1-u10', 70, D);
     ok(C.canTakeLevelTest(cur, p, 'A1'));
-    ok(!C.canTakeLevelTest(cur, C.unlockUpTo(p, 'C2'), 'C2'), 'levels still being written have no test');
+    ok(!C.canTakeLevelTest(cur, C.unlockUpTo(p, 'C2'), 'C2'), 'C2 test needs its unit reviews first');
   });
   test('next lesson skips finished lessons and locked or unwritten levels', async () => {
     const cur = await loadCurriculum();

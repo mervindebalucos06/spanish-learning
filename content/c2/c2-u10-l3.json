@@ -1,0 +1,92 @@
+{
+  "id": "c2-u10-l3",
+  "title": "Traducir con matices",
+  "goals": [
+    "I can avoid false friends and calques when moving between English and Spanish",
+    "I can find natural equivalents for idioms and culturally specific words",
+    "I can translate meaning, register and tone, not just words"
+  ],
+  "vocab": [
+    { "es": "el falso amigo", "en": "false friend", "ex": "«Actual» es un falso amigo: significa current." },
+    { "es": "el calco", "en": "calque, loan translation", "ex": "«Hacer sentido» es un calco del inglés." },
+    { "es": "la traducción literal", "en": "literal translation", "ex": "La traducción literal suena poco natural." },
+    { "es": "intraducible", "en": "untranslatable", "ex": "Dicen que «sobremesa» es intraducible." },
+    { "es": "la sobremesa", "en": "time spent chatting at the table after a meal", "ex": "La sobremesa duró hasta las seis." },
+    { "es": "estrenar", "en": "to use or wear for the first time", "ex": "Hoy estreno zapatos." },
+    { "es": "el equivalente", "en": "equivalent", "ex": "No hay un equivalente exacto en inglés." },
+    { "es": "el traductor", "en": "translator", "ex": "El traductor tuvo que adaptar los chistes." },
+    { "es": "la vergüenza ajena", "en": "second-hand embarrassment", "ex": "Me dio vergüenza ajena verlo." },
+    { "es": "trasladar", "en": "to convey, to transfer", "ex": "Es difícil trasladar el humor a otra lengua." }
+  ],
+  "grammar": {
+    "title": "Translating with nuance",
+    "explanation": [
+      "False friends look similar but mean different things: actual (current), actualmente (currently), realizar (to carry out, not to realise = darse cuenta), embarazada (pregnant, not embarrassed = avergonzado), éxito (success, not exit = salida), constipado (having a cold), sensible (sensitive; sensible = sensato), carpeta (folder), librería (bookshop; library = biblioteca), asistir (to attend). Check them every time.",
+      "Calques copy English structures and sound unnatural: hacer sentido → tener sentido; aplicar para un trabajo → solicitar un trabajo; en base a → basándose en, según; jugar un papel → desempeñar un papel; el pasivo with ser overused (fue decidido → se decidió); unnecessary possessives with body parts (me lavé mis manos → me lavé las manos). Idioms need equivalents, not word-for-word versions: it's raining cats and dogs → llueve a cántaros; to cost an arm and a leg → costar un ojo de la cara.",
+      "Some words have no single equivalent: sobremesa, madrugar, estrenar, merendar, vergüenza ajena, friolero, or English cosy, awkward. Translate them with a short paraphrase, an approximate word, or keep the original with an explanation, depending on the text. Register also travels: English you must become tú, usted or vosotros/ustedes, and the choice changes the tone of the whole text."
+    ],
+    "table": {
+      "head": ["false friend or calque", "natural Spanish"],
+      "rows": [
+        ["actualmente (≠ actually)", "en realidad = actually"],
+        ["realizar (≠ realise)", "darse cuenta = realise"],
+        ["hacer sentido", "tener sentido"],
+        ["aplicar para un puesto", "solicitar un puesto"],
+        ["it's raining cats and dogs", "llueve a cántaros"],
+        ["to cost an arm and a leg", "costar un ojo de la cara"]
+      ]
+    },
+    "examples": [
+      { "es": "Me di cuenta de que había olvidado las llaves.", "en": "I realised I had forgotten my keys." },
+      { "es": "Eso no tiene ningún sentido.", "en": "That doesn't make any sense." },
+      { "es": "Este piso cuesta un ojo de la cara.", "en": "This flat costs an arm and a leg." },
+      { "es": "Después de comer, nos quedamos dos horas de sobremesa.", "en": "After lunch, we stayed chatting at the table for two hours." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Confesiones de una traductora",
+    "body": [
+      "Llevo veinte años traduciendo novelas del inglés al español, y todavía hoy hay frases que me quitan el sueño. La gente suele pensar que traducir consiste en sustituir cada palabra por su equivalente en otro idioma, como quien cambia euros por dólares. Ojalá fuera tan sencillo.",
+      "El primer enemigo son los falsos amigos. Al principio de mi carrera traduje «she was very embarrassed» por «estaba muy embarazada». Por suerte, el editor lo detectó antes de que el libro llegara a la imprenta, porque la protagonista tenía setenta años. Desde entonces desconfío de cualquier palabra que se parezca demasiado a su prima inglesa: actual, eventual, sensible, realizar, asistir.",
+      "Más peligrosos todavía son los calcos, porque no parecen errores. «Hacer sentido», «aplicar para un trabajo» o «jugar un papel importante» se han extendido tanto que muchos lectores ya no los perciben como extraños. Pero un buen traductor sabe que en español las cosas tienen sentido, los trabajos se solicitan y los papeles se desempeñan.",
+      "Luego están las palabras que no tienen traducción. ¿Cómo explicar a un lector inglés lo que es la sobremesa, esas horas de conversación alrededor de la mesa cuando ya se ha terminado de comer? ¿Y cómo traducir al español «cosy» o «awkward» sin escribir una frase entera? A veces hay que elegir una palabra aproximada; otras, añadir una breve explicación; y otras, aceptar que algo se pierde por el camino.",
+      "Lo más difícil, sin embargo, no son las palabras, sino el tono. Una broma que en inglés funciona con un juego de palabras exige inventar otro juego distinto en español. Un personaje que habla con un acento regional necesita una voz equivalente, sin que parezca de Sevilla ni de Buenos Aires. Y un simple «you» obliga a decidir, en cada diálogo, si los personajes se tutean o se hablan de usted, una elección que cambia por completo su relación.",
+      "Por eso digo siempre que traducir no es cambiar palabras, sino trasladar mundos."
+    ],
+    "en": [
+      "I've been translating novels from English into Spanish for twenty years, and even today there are sentences that keep me awake at night. People tend to think translating means replacing each word with its equivalent in another language, like changing euros into dollars. If only it were that simple.",
+      "The first enemy is false friends. Early in my career I translated \"she was very embarrassed\" as \"estaba muy embarazada\" (she was very pregnant). Luckily, the editor spotted it before the book went to print, because the protagonist was seventy years old. Since then I've been wary of any word that looks too much like its English cousin: actual, eventual, sensible, realizar, asistir.",
+      "Calques are even more dangerous, because they don't look like mistakes. \"Hacer sentido\", \"aplicar para un trabajo\" or \"jugar un papel importante\" have become so widespread that many readers no longer notice them as odd. But a good translator knows that in Spanish things tienen sentido, jobs se solicitan and roles se desempeñan.",
+      "Then there are words with no translation. How do you explain to an English reader what sobremesa is, those hours of conversation around the table after the meal is over? And how do you translate \"cosy\" or \"awkward\" into Spanish without writing a whole sentence? Sometimes you have to choose an approximate word; sometimes add a brief explanation; and sometimes accept that something gets lost along the way.",
+      "The hardest thing, however, isn't the words but the tone. A joke that works in English with a pun requires inventing a different pun in Spanish. A character who speaks with a regional accent needs an equivalent voice, without sounding as if they come from Seville or Buenos Aires. And a simple \"you\" forces you to decide, in every dialogue, whether the characters use tú or usted with each other, a choice that completely changes their relationship.",
+      "That's why I always say that translating isn't changing words, but carrying worlds across."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What was the translator's early mistake?", "options": ["she translated embarrassed as embarazada", "she forgot a chapter", "she used usted for children"], "answer": 0 },
+    { "type": "choice", "q": "Why are calques more dangerous than false friends, according to her?", "options": ["they don't look like mistakes", "they are rude", "they are always longer"], "answer": 0 },
+    { "type": "gap", "q": "Eso no ___ ningún sentido. (tener)", "answer": "tiene" },
+    { "type": "gap", "q": "Me di ___ de que había olvidado las llaves. (I realised)", "answer": "cuenta" },
+    { "type": "match", "pairs": [["actual", "current"], ["embarazada", "pregnant"], ["librería", "bookshop"], ["éxito", "success"]] },
+    { "type": "order", "answer": "Es difícil trasladar el humor a otra lengua.", "en": "It's difficult to convey humour in another language." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Translate this paragraph into natural Spanish (about 100 words), then write a short note (60–90 words) explaining two decisions you made. «Actually, I didn't realise how much I'd miss home. Last Sunday, after a huge lunch, we sat around the table chatting for hours. It was so cosy. My new flat costs an arm and a leg, and nothing here makes sense yet. But I've applied for a better job, and if I get it, I'll finally feel at home.»",
+    "checklist": [
+      "I avoided the false friends actually and realise",
+      "I avoided the calques make sense and apply for",
+      "I used natural equivalents for the idiom and for cosy",
+      "My note explains two translation choices"
+    ],
+    "model": "Traducción: En realidad, no me había dado cuenta de cuánto iba a echar de menos mi casa. El domingo pasado, después de una comida enorme, nos quedamos horas de sobremesa. Fue tan acogedor… Mi piso nuevo me cuesta un ojo de la cara y aquí todavía nada tiene sentido. Pero he solicitado un trabajo mejor y, si me lo dan, por fin me sentiré como en casa. — Nota: Traduje «actually» por «en realidad», porque «actualmente» significa currently. Para «we sat around the table chatting for hours» elegí «nos quedamos horas de sobremesa», una palabra muy española que expresa exactamente esa idea en menos palabras. Además, sustituí el calco «aplicar para» por «solicitar»."
+  },
+  "quiz": [
+    { "type": "choice", "q": "The Spanish equivalent of «it's raining cats and dogs» is…", "options": ["llueve a cántaros", "llueven gatos y perros", "hace mucho viento"], "answer": 0 },
+    { "type": "gap", "q": "Hoy ___ zapatos. (estrenar, yo)", "answer": "estreno" },
+    { "type": "choice", "q": "«Aplicar para un trabajo» is…", "options": ["a calque; say solicitar un trabajo", "correct formal Spanish", "a regional variant only"], "answer": 0 },
+    { "type": "gap", "q": "Me dio vergüenza ___ verlo. (second-hand)", "answer": "ajena" },
+    { "type": "order", "answer": "No hay un equivalente exacto en inglés.", "en": "There is no exact equivalent in English." }
+  ]
+}

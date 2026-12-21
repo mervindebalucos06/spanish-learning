@@ -248,43 +248,43 @@
       ]
     },
     {
-      "id": "C2", "name": "Maestría", "status": "partial",
+      "id": "C2", "name": "Maestría", "status": "full",
       "summary": "Master style, nuance and the varieties of Spanish, from literary to colloquial.",
       "grammar": "style and nuance, regional varieties, literary and colloquial Spanish, precise expression",
       "units": [
-        { "id": "c2-u01", "ready": true, "title": "Estilo", "summary": "Style.", "lessons": [
+        { "id": "c2-u01", "title": "Estilo", "summary": "Style.", "lessons": [
           { "id": "c2-u01-l1", "title": "Precisión léxica", "en": "Lexical precision" },
           { "id": "c2-u01-l2", "title": "Nominalización", "en": "Nominalisation" },
           { "id": "c2-u01-l3", "title": "Orden y ritmo de la frase", "en": "Word order and rhythm" } ] },
-        { "id": "c2-u02", "ready": true, "title": "Matices del subjuntivo", "summary": "Nuances of the subjunctive.", "lessons": [
+        { "id": "c2-u02", "title": "Matices del subjuntivo", "summary": "Nuances of the subjunctive.", "lessons": [
           { "id": "c2-u02-l1", "title": "Indicativo o subjuntivo: cambios de sentido", "en": "Mood and meaning" },
           { "id": "c2-u02-l2", "title": "El hecho de que…", "en": "The fact that…" },
           { "id": "c2-u02-l3", "title": "El futuro de subjuntivo en textos legales", "en": "The future subjunctive in legal texts" } ] },
-        { "id": "c2-u03", "ready": true, "title": "Variedades del español", "summary": "Regional varieties.", "lessons": [
+        { "id": "c2-u03", "title": "Variedades del español", "summary": "Regional varieties.", "lessons": [
           { "id": "c2-u03-l1", "title": "España y América", "en": "Spain and Latin America" },
           { "id": "c2-u03-l2", "title": "El voseo", "en": "Voseo" },
           { "id": "c2-u03-l3", "title": "Caribe, Andes y Río de la Plata", "en": "Regional features" } ] },
-        { "id": "c2-u04", "ready": true, "title": "Lengua coloquial", "summary": "Colloquial Spanish.", "lessons": [
+        { "id": "c2-u04", "title": "Lengua coloquial", "summary": "Colloquial Spanish.", "lessons": [
           { "id": "c2-u04-l1", "title": "Muletillas y marcadores", "en": "Fillers and markers" },
           { "id": "c2-u04-l2", "title": "Jerga juvenil", "en": "Youth slang" },
           { "id": "c2-u04-l3", "title": "Ironía y atenuación", "en": "Irony and hedging" } ] },
-        { "id": "c2-u05", "ready": true, "title": "Lengua literaria", "summary": "Literary Spanish.", "lessons": [
+        { "id": "c2-u05", "title": "Lengua literaria", "summary": "Literary Spanish.", "lessons": [
           { "id": "c2-u05-l1", "title": "Figuras retóricas", "en": "Rhetorical figures" },
           { "id": "c2-u05-l2", "title": "Narrativa", "en": "Narrative" },
           { "id": "c2-u05-l3", "title": "Poesía", "en": "Poetry" } ] },
-        { "id": "c2-u06", "ready": true, "title": "Humor y doble sentido", "summary": "Humour and double meanings.", "lessons": [
+        { "id": "c2-u06", "title": "Humor y doble sentido", "summary": "Humour and double meanings.", "lessons": [
           { "id": "c2-u06-l1", "title": "Juegos de palabras", "en": "Wordplay" },
           { "id": "c2-u06-l2", "title": "Refranes", "en": "Proverbs" },
           { "id": "c2-u06-l3", "title": "El humor según el país", "en": "Humour across countries" } ] },
-        { "id": "c2-u07", "ready": true, "title": "Expresión precisa", "summary": "Precise expression.", "lessons": [
+        { "id": "c2-u07", "title": "Expresión precisa", "summary": "Precise expression.", "lessons": [
           { "id": "c2-u07-l1", "title": "Marcadores discursivos", "en": "Discourse markers" },
           { "id": "c2-u07-l2", "title": "Conectores formales", "en": "Formal connectors" },
           { "id": "c2-u07-l3", "title": "Matizar sin ambigüedad", "en": "Nuance without ambiguity" } ] },
-        { "id": "c2-u08", "ready": true, "title": "Textos jurídicos y administrativos", "summary": "Legal and administrative texts.", "lessons": [
+        { "id": "c2-u08", "title": "Textos jurídicos y administrativos", "summary": "Legal and administrative texts.", "lessons": [
           { "id": "c2-u08-l1", "title": "Contratos", "en": "Contracts" },
           { "id": "c2-u08-l2", "title": "Reclamaciones", "en": "Formal complaints" },
           { "id": "c2-u08-l3", "title": "Lenguaje claro", "en": "Plain language" } ] },
-        { "id": "c2-u09", "ready": true, "title": "Periodismo y opinión", "summary": "Journalism and opinion.", "lessons": [
+        { "id": "c2-u09", "title": "Periodismo y opinión", "summary": "Journalism and opinion.", "lessons": [
           { "id": "c2-u09-l1", "title": "La columna", "en": "The column" },
           { "id": "c2-u09-l2", "title": "El editorial", "en": "The editorial" },
           { "id": "c2-u09-l3", "title": "Réplica y contrarréplica", "en": "Reply and rejoinder" } ] },

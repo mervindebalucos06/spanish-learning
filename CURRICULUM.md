@@ -7,7 +7,7 @@ A structured course that follows the CEFR levels, using the *Plan Curricular del
 **Build order:**
 1. The lesson system (player, exercises, progress, unlocking, placement).
 2. Full content for **A1 and A2** (60 lessons), then **B1** and **B2** (30 more each, added later).
-3. **C1** written in full (30 lessons); **C2** as an outline: its titles and goals appear in the app marked "coming soon", ready to be filled in.
+3. **C1** and **C2** written in full (30 lessons each): all 180 lessons are now live.
 
 ---
 
@@ -72,8 +72,8 @@ Every lesson has the same seven parts:
 
 ```
 content/
-  curriculum.json          index: every level, unit and lesson title, goals, tense unlocks, status (full / outline)
-  a1/a1-u01-l1.json        one file per lesson (A1 to C1 are written; C2 is an outline in curriculum.json)
+  curriculum.json          index: every level, unit and lesson title, goals, tense unlocks, status (full, or partial / outline while a level is being written)
+  a1/a1-u01-l1.json        one file per lesson (all six levels, A1 to C2, are written)
   a2/...
 ```
 
@@ -384,7 +384,7 @@ That way a broken new lesson fails `npm test` before it goes live.
 
 **C1 level test** → unlocks C2 · links to DELE C1
 
-## C2: Maestría *(outline)*
+## C2: Maestría
 **Grammar path:** style and nuance · regional varieties · literary and colloquial Spanish · precise expression.
 
 - **U1 · Estilo**

@@ -1,0 +1,89 @@
+{
+  "id": "c2-u10-l1",
+  "title": "Resumir",
+  "goals": [
+    "I can identify the main and secondary ideas of a complex text",
+    "I can summarise using generalisation, nominalisation and reporting verbs",
+    "I can write an objective summary that is faithful to the source"
+  ],
+  "vocab": [
+    { "es": "resumir", "en": "to summarise", "ex": "Resume el texto en cien palabras." },
+    { "es": "sintetizar", "en": "to synthesise", "ex": "Hay que sintetizar las ideas principales." },
+    { "es": "la idea principal", "en": "main idea", "ex": "La idea principal aparece en el primer párrafo." },
+    { "es": "la idea secundaria", "en": "secondary idea", "ex": "Los ejemplos ilustran ideas secundarias." },
+    { "es": "a grandes rasgos", "en": "broadly speaking", "ex": "A grandes rasgos, el texto defiende la reforma." },
+    { "es": "en líneas generales", "en": "in general terms", "ex": "En líneas generales, el informe es positivo." },
+    { "es": "condensar", "en": "to condense", "ex": "Condensó un libro entero en una página." },
+    { "es": "prescindir de", "en": "to do without, to leave out", "ex": "En el resumen se prescinde de los ejemplos." },
+    { "es": "el hiperónimo", "en": "hypernym, umbrella term", "ex": "«Fruta» es el hiperónimo de manzana y pera." },
+    { "es": "fiel", "en": "faithful", "ex": "Un buen resumen es fiel al original." }
+  ],
+  "grammar": {
+    "title": "How to summarise",
+    "explanation": [
+      "Steps: read the whole text and identify its topic and thesis; mark the main idea of each paragraph; delete examples, repetitions, anecdotes and secondary details; then rewrite in your own words. A summary is usually a quarter or less of the original, keeps the author's order and adds no opinions of your own.",
+      "Techniques to condense: generalisation with hypernyms (manzanas, peras y naranjas → fruta; médicos, enfermeros y celadores → el personal sanitario); nominalisation (porque los precios subieron → debido a la subida de los precios); and combining several sentences into one with connectors. Never copy whole sentences from the original.",
+      "Language of summaries: the present tense and reporting verbs that show the author's attitude: El texto aborda… / El autor plantea, sostiene, defiende, critica, propone, advierte de, concluye que… Useful frames: A grandes rasgos… / En líneas generales… / En síntesis… / Según el autor… Keep a neutral, objective tone: summarising is not commenting."
+    ],
+    "table": {
+      "head": ["technique", "before → after"],
+      "rows": [
+        ["delete examples", "Hay muchas ventajas, como el precio, la rapidez… → Tiene numerosas ventajas."],
+        ["hypernym", "coches, autobuses y motos → los vehículos"],
+        ["nominalise", "cuando se aprobó la ley → tras la aprobación de la ley"],
+        ["reporting verb", "Dice que deberíamos… → La autora propone…"],
+        ["summary frame", "En síntesis, el texto defiende que…"]
+      ]
+    },
+    "examples": [
+      { "es": "El texto aborda las consecuencias del turismo masivo en las ciudades.", "en": "The text deals with the consequences of mass tourism in cities." },
+      { "es": "La autora sostiene que el problema no es el turismo, sino su concentración.", "en": "The author maintains that the problem is not tourism but its concentration." },
+      { "es": "En síntesis, propone diversificar los destinos y limitar los pisos turísticos.", "en": "In short, she proposes diversifying destinations and limiting tourist flats." },
+      { "es": "En el resumen se prescinde de los datos estadísticos.", "en": "The statistical data are left out of the summary." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Del texto al resumen",
+    "body": [
+      "Texto original: «Las ciudades medianas españolas viven una paradoja. Durante décadas perdieron población en favor de Madrid, Barcelona y las capitales costeras, y muchos de sus jóvenes tuvieron que marcharse para encontrar trabajo. Sin embargo, desde la pandemia, ciudades como Logroño, Cáceres, León o Teruel han empezado a recibir nuevos habitantes: profesionales que teletrabajan, familias que buscan una vivienda más barata y jubilados que regresan a su tierra. El alquiler cuesta allí la mitad que en las grandes capitales, los desplazamientos son cortos y la oferta cultural, aunque más modesta, es suficiente para muchos. No obstante, los expertos advierten de que este fenómeno no será duradero si no se acompaña de inversiones en transporte, conexión a internet y servicios sanitarios, ya que, de lo contrario, los recién llegados podrían volver a marcharse en cuanto cambien sus circunstancias laborales.»",
+      "Para resumir este párrafo, el primer paso es identificar el tema: la llegada de nuevos habitantes a las ciudades medianas. A continuación, se distinguen las ideas principales de las secundarias. Las principales son tres: estas ciudades perdieron población durante décadas; desde la pandemia, han empezado a recuperarla; y la tendencia solo se mantendrá si hay inversiones. Todo lo demás, como los nombres de las ciudades, los tipos de recién llegados o la comparación del precio del alquiler, son ejemplos o detalles que pueden suprimirse o agruparse.",
+      "El siguiente paso es generalizar. «Profesionales que teletrabajan, familias y jubilados» puede convertirse en «nuevos residentes»; «transporte, conexión a internet y servicios sanitarios», en «infraestructuras y servicios». Finalmente, se redacta el resumen con palabras propias y un verbo que indique la postura de la fuente.",
+      "Resumen: «El texto aborda la recuperación demográfica de las ciudades medianas españolas que, tras décadas de despoblación, atraen desde la pandemia a nuevos residentes gracias a su menor coste de vida. Los expertos advierten, sin embargo, de que la tendencia solo se consolidará si se invierte en infraestructuras y servicios».",
+      "El original tiene unas 150 palabras; el resumen, apenas 50. Y, sin embargo, no falta ninguna idea esencial."
+    ],
+    "en": [
+      "Original text: \"Medium-sized Spanish cities are living a paradox. For decades they lost population to Madrid, Barcelona and the coastal capitals, and many of their young people had to leave to find work. However, since the pandemic, cities such as Logroño, Cáceres, León and Teruel have begun to receive new inhabitants: professionals who work remotely, families looking for cheaper housing and retired people returning to their home region. Rent there costs half as much as in the big capitals, journeys are short and the cultural offer, though more modest, is enough for many. Nevertheless, experts warn that this phenomenon will not last unless it is accompanied by investment in transport, internet connection and health services, since otherwise the newcomers could leave again as soon as their work circumstances change.\"",
+      "To summarise this paragraph, the first step is to identify the topic: the arrival of new inhabitants in medium-sized cities. Next, the main ideas are separated from the secondary ones. There are three main ideas: these cities lost population for decades; since the pandemic, they have begun to recover it; and the trend will only continue if there is investment. Everything else, such as the names of the cities, the types of newcomers or the comparison of rental prices, are examples or details that can be deleted or grouped together.",
+      "The next step is to generalise. \"Professionals who work remotely, families and retired people\" can become \"new residents\"; \"transport, internet connection and health services\" becomes \"infrastructure and services\". Finally, the summary is written in your own words with a verb that shows the source's stance.",
+      "Summary: \"The text deals with the demographic recovery of medium-sized Spanish cities which, after decades of depopulation, have been attracting new residents since the pandemic thanks to their lower cost of living. Experts warn, however, that the trend will only become established if there is investment in infrastructure and services.\"",
+      "The original has about 150 words; the summary, barely 50. And yet no essential idea is missing."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Which of these is a secondary detail in the original text?", "options": ["the names of the cities", "the cities lost population for decades", "the trend needs investment to last"], "answer": 0 },
+    { "type": "choice", "q": "Which hypernym replaces «transporte, conexión a internet y servicios sanitarios»?", "options": ["infraestructuras y servicios", "ciudades medianas", "nuevos residentes"], "answer": 0 },
+    { "type": "gap", "q": "En el resumen se ___ de los ejemplos. (prescindir)", "answer": "prescinde" },
+    { "type": "gap", "q": "A grandes ___, el texto defiende la reforma.", "answer": "rasgos" },
+    { "type": "match", "pairs": [["manzanas y peras", "fruta"], ["coches y autobuses", "vehículos"], ["médicos y enfermeros", "personal sanitario"], ["sillas y mesas", "muebles"]] },
+    { "type": "order", "answer": "Un buen resumen es fiel al original.", "en": "A good summary is faithful to the original." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Choose an opinion article or news report in Spanish of about 400–600 words (from a newspaper or from this course, for example the editorial «El agua no puede esperar»). Summarise it in 80–120 words.",
+    "checklist": [
+      "I identified the topic and the thesis",
+      "I left out examples and secondary details",
+      "I used at least one hypernym and one nominalisation",
+      "I used reporting verbs and added no opinion of my own"
+    ],
+    "model": "El editorial «El agua no puede esperar» aborda la grave sequía que sufren varios municipios del sur del país por tercer verano consecutivo. Aunque reconoce que el cambio climático es una de sus causas principales, el periódico sostiene que la escasez se ve agravada por la mala gestión: las pérdidas en una red de distribución anticuada, el elevado consumo del regadío y la paralización de las infraestructuras previstas. Tras criticar el enfrentamiento entre administraciones, el diario insta a firmar un pacto nacional del agua que permita modernizar las redes y el regadío y poner en marcha las obras pendientes. En síntesis, defiende que el agua debe tratarse como una cuestión de Estado."
+  },
+  "quiz": [
+    { "type": "choice", "q": "A good summary…", "options": ["keeps the essential ideas without the author's examples", "adds the reader's opinion", "copies the best sentences"], "answer": 0 },
+    { "type": "gap", "q": "Hay que ___ las ideas principales. (to synthesise)", "answer": "sintetizar" },
+    { "type": "choice", "q": "Which verb best reports a proposal?", "options": ["La autora propone…", "La autora dice que dice…", "La autora es…"], "answer": 0 },
+    { "type": "gap", "q": "En ___ generales, el informe es positivo.", "answer": "líneas" },
+    { "type": "order", "answer": "La idea principal aparece en el primer párrafo.", "en": "The main idea appears in the first paragraph." }
+  ]
+}
