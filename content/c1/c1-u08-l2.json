@@ -1,0 +1,89 @@
+{
+  "id": "c1-u08-l2",
+  "title": "Hábitos y bienestar",
+  "goals": [
+    "I can talk about habits, routines and changes with verbal periphrases: llevar, seguir, dejar de, volver a",
+    "I can give advice and warnings with conviene que, es aconsejable que + subjunctive",
+    "I can discuss wellbeing topics: stress, sleep, diet and screen time"
+  ],
+  "vocab": [
+    { "es": "el bienestar", "en": "wellbeing", "ex": "El ejercicio mejora el bienestar emocional." },
+    { "es": "el sedentarismo", "en": "sedentary lifestyle", "ex": "El sedentarismo es un problema creciente." },
+    { "es": "dejar de", "en": "to stop doing", "ex": "Dejé de fumar hace dos años." },
+    { "es": "volver a", "en": "to do again", "ex": "He vuelto a correr después de la lesión." },
+    { "es": "llevar", "en": "to have been doing (time)", "ex": "Llevo tres meses haciendo yoga." },
+    { "es": "seguir", "en": "to keep on, to still be", "ex": "Sigo durmiendo mal." },
+    { "es": "desconectar", "en": "to switch off, to unwind", "ex": "Necesito desconectar del trabajo." },
+    { "es": "la pantalla", "en": "screen", "ex": "Paso demasiadas horas delante de la pantalla." },
+    { "es": "conciliar el sueño", "en": "to get to sleep", "ex": "Me cuesta conciliar el sueño." },
+    { "es": "el agotamiento", "en": "exhaustion", "ex": "El agotamiento laboral se llama también burnout." }
+  ],
+  "grammar": {
+    "title": "Periphrases for habits and change, and giving advice",
+    "explanation": [
+      "Verbal periphrases describe habits and change precisely. Llevar + time + gerund: how long something has been going on (Llevo un año sin comer carne). Seguir + gerund: still doing (Sigo durmiendo mal). Dejar de + infinitive: stop (Dejé de tomar café). Volver a + infinitive: do again (He vuelto a nadar). Acabar de + infinitive: have just (Acabo de levantarme). Soler + infinitive: usually (Suelo acostarme a las once).",
+      "Llevar sin + infinitive means not having done something for a time: Llevo dos semanas sin mirar el móvil por la noche. Ponerse a + infinitive means start suddenly: Me puse a correr. Empezar a and ponerse a both mean start; ponerse a is more spontaneous.",
+      "Advice and warnings with impersonal expressions + subjunctive: conviene que, es aconsejable que, es fundamental que, es recomendable que (Es aconsejable que apagues las pantallas una hora antes de dormir). With no specific person, use the infinitive: Conviene dormir siete horas. For warnings: Ojo con… / Cuidado con… / No es bueno que…"
+    ],
+    "table": {
+      "head": ["periphrasis", "example"],
+      "rows": [
+        ["llevar + time + gerund", "Llevo tres meses yendo al gimnasio."],
+        ["llevar + time + sin + infinitive", "Llevo un año sin fumar."],
+        ["seguir + gerund", "Sigo durmiendo mal."],
+        ["dejar de + infinitive", "Dejé de tomar azúcar."],
+        ["volver a + infinitive", "He vuelto a meditar."],
+        ["soler + infinitive", "Suelo caminar al trabajo."]
+      ]
+    },
+    "examples": [
+      { "es": "Llevo seis meses sin usar el móvil en la cama.", "en": "I haven't used my phone in bed for six months." },
+      { "es": "Sigo trabajando demasiadas horas.", "en": "I'm still working too many hours." },
+      { "es": "Es aconsejable que hagas pausas cada hora.", "en": "It's advisable for you to take breaks every hour." },
+      { "es": "Conviene dormir entre siete y ocho horas.", "en": "It's a good idea to sleep between seven and eight hours." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Mi año de pequeños cambios",
+    "body": [
+      "Hace un año estaba agotada. Llevaba meses durmiendo mal, trabajaba diez horas al día delante del ordenador y por la noche seguía mirando el móvil en la cama hasta las dos. Un día, mi médica me dijo algo que me hizo pensar: «No necesitas una vida nueva; necesitas pequeños cambios que puedas mantener».",
+      "Así que empecé por lo más sencillo. Dejé de tomar café después de las cuatro de la tarde y me puse una alarma a las once para apagar todas las pantallas. Las primeras semanas me costaba conciliar el sueño, pero ahora llevo ocho meses sin usar el móvil en la cama y suelo dormirme en menos de veinte minutos.",
+      "Después vino el movimiento. Siempre había odiado los gimnasios, así que en lugar de apuntarme a uno, empecé a ir andando al trabajo. Son veinticinco minutos de ida y otros tantos de vuelta. Hace dos meses, además, volví a nadar, algo que no hacía desde que era adolescente.",
+      "No todo ha salido bien. Sigo trabajando más horas de las que debería, y a veces vuelvo a caer en las malas costumbres, sobre todo cuando estoy estresada. Pero he aprendido que no pasa nada por fallar un día; lo importante es retomar el hábito al siguiente.",
+      "Si alguien me pidiera un consejo, le diría esto: es fundamental que empieces por un solo cambio y que sea realista. Y, sobre todo, conviene ser amable con uno mismo. El bienestar no es una meta, sino un camino."
+    ],
+    "en": [
+      "A year ago I was exhausted. I had been sleeping badly for months, I worked ten hours a day in front of the computer and at night I would still be looking at my phone in bed until two. One day my doctor said something that made me think: \"You don't need a new life; you need small changes you can keep up.\"",
+      "So I started with the simplest thing. I stopped drinking coffee after four in the afternoon and set an alarm for eleven to switch off all screens. For the first few weeks I found it hard to get to sleep, but now I haven't used my phone in bed for eight months and I usually fall asleep in less than twenty minutes.",
+      "Then came exercise. I'd always hated gyms, so instead of joining one, I started walking to work. It's twenty-five minutes there and the same back. Two months ago, I also started swimming again, something I hadn't done since I was a teenager.",
+      "Not everything has gone well. I'm still working more hours than I should, and sometimes I slip back into bad habits, especially when I'm stressed. But I've learned that it doesn't matter if you fail one day; what matters is picking the habit up again the next.",
+      "If someone asked me for advice, I'd tell them this: it's essential to start with a single change and make it realistic. And, above all, it's important to be kind to yourself. Wellbeing isn't a destination but a path."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What was the doctor's advice?", "options": ["make small changes you can keep up", "join a gym", "change your whole life"], "answer": 0 },
+    { "type": "choice", "q": "How long has the writer gone without using her phone in bed?", "options": ["eight months", "two months", "one year"], "answer": 0 },
+    { "type": "gap", "q": "Llevo ocho meses ___ usar el móvil en la cama.", "answer": "sin" },
+    { "type": "gap", "q": "Es aconsejable que ___ pausas cada hora. (hacer, tú)", "answer": "hagas" },
+    { "type": "match", "pairs": [["dejar de", "to stop doing"], ["volver a", "to do again"], ["seguir + gerund", "to still be doing"], ["soler", "to usually do"]] },
+    { "type": "order", "answer": "Llevo tres meses haciendo yoga.", "en": "I've been doing yoga for three months." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write about your own habits (160–200 words): what you have changed, what you are still doing, what you have stopped or started again, and one piece of advice for others.",
+    "checklist": [
+      "I used llevar + time + gerund or sin + infinitive",
+      "I used at least three other periphrases (seguir, dejar de, volver a, soler…)",
+      "I gave advice with conviene que, es aconsejable que or es fundamental que + subjunctive"
+    ],
+    "model": "En los últimos años he cambiado bastantes cosas. Llevo dos años sin comer carne roja, algo que al principio me parecía imposible, y desde hace seis meses suelo cocinar en casa en lugar de pedir comida a domicilio. También dejé de usar el ascensor en el trabajo: subo los cuatro pisos andando cada día. Sin embargo, hay cosas que no he conseguido cambiar. Sigo acostándome demasiado tarde, sobre todo los fines de semana, y llevo meses diciendo que voy a apuntarme a clases de baile sin hacerlo. Lo que sí he hecho es volver a leer antes de dormir, en papel y no en la pantalla, y he notado que me relaja mucho. Mi consejo para quien quiera mejorar sus hábitos es sencillo: es fundamental que no intentes cambiarlo todo a la vez. Conviene elegir un hábito, mantenerlo un mes y solo entonces pasar al siguiente."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Acabo de levantarme» means…", "options": ["I've just got up", "I've finished getting up", "I usually get up"], "answer": 0 },
+    { "type": "gap", "q": "Llevo un año sin ___. (fumar)", "answer": "fumar" },
+    { "type": "choice", "q": "Conviene que ___ siete horas.", "options": ["duermas", "duermes", "dormir"], "answer": 0 },
+    { "type": "gap", "q": "Me cuesta conciliar el ___.", "answer": "sueño" },
+    { "type": "order", "answer": "Dejé de fumar hace dos años.", "en": "I stopped smoking two years ago." }
+  ]
+}

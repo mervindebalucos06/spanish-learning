@@ -1,0 +1,87 @@
+{
+  "id": "c1-u08-l1",
+  "title": "Divulgación científica",
+  "goals": [
+    "I can understand a popular science article and explain a study's findings",
+    "I can use the passive with ser and the passive se to describe research",
+    "I can report results cautiously: los resultados sugieren, según parece, al parecer"
+  ],
+  "vocab": [
+    { "es": "el hallazgo", "en": "finding, discovery", "ex": "El hallazgo fue publicado en una revista científica." },
+    { "es": "la investigación", "en": "research", "ex": "La investigación duró cinco años." },
+    { "es": "la hipótesis", "en": "hypothesis", "ex": "Los datos confirmaron la hipótesis inicial." },
+    { "es": "el experimento", "en": "experiment", "ex": "El experimento se repitió tres veces." },
+    { "es": "llevar a cabo", "en": "to carry out", "ex": "El estudio fue llevado a cabo en Barcelona." },
+    { "es": "sugerir", "en": "to suggest", "ex": "Los resultados sugieren una relación clara." },
+    { "es": "al parecer", "en": "apparently", "ex": "Al parecer, el efecto dura varias semanas." },
+    { "es": "la muestra", "en": "sample", "ex": "La muestra estaba formada por 300 voluntarios." },
+    { "es": "el grupo de control", "en": "control group", "ex": "El grupo de control no recibió el tratamiento." },
+    { "es": "el avance", "en": "breakthrough, advance", "ex": "Es un avance importante para la medicina." }
+  ],
+  "grammar": {
+    "title": "The passive and cautious reporting",
+    "explanation": [
+      "The passive with ser + participle (agreeing in gender and number) is common in news and science, especially with an agent: El estudio fue publicado por la Universidad de Salamanca / Las muestras fueron analizadas en el laboratorio. Use it mostly in the preterite, future and perfect.",
+      "The passive se is more frequent when the agent isn't mentioned: Se analizaron 300 muestras / Se ha descubierto una nueva especie. The verb agrees with the noun: se analizó una muestra, se analizaron muchas muestras. Estar + participle describes a result, not an action: El estudio está publicado.",
+      "Popular science avoids overstating. Cautious language: los resultados sugieren / apuntan a que, todo indica que, al parecer, según parece. The conditional reports unconfirmed information: El virus procedería de los murciélagos (it is thought to come from). A correlation is not a cause: Que dos cosas coincidan no significa que una cause la otra (subjunctive after no significa que)."
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["ser + participle", "El fármaco fue probado en 500 pacientes."],
+        ["passive se, singular", "Se descubrió un nuevo planeta."],
+        ["passive se, plural", "Se analizaron 300 muestras."],
+        ["estar + participle (result)", "Los datos están disponibles en internet."],
+        ["conditional of rumour", "El fósil tendría unos 80 millones de años."]
+      ]
+    },
+    "examples": [
+      { "es": "El estudio fue llevado a cabo por un equipo de la Universidad de Granada.", "en": "The study was carried out by a team from the University of Granada." },
+      { "es": "Se observó una mejora en el 60 % de los participantes.", "en": "An improvement was observed in 60% of the participants." },
+      { "es": "Los resultados sugieren que el ejercicio protege la memoria.", "en": "The results suggest that exercise protects memory." },
+      { "es": "Que dos fenómenos coincidan no significa que uno cause el otro.", "en": "Two phenomena happening together doesn't mean one causes the other." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Caminar para recordar",
+    "body": [
+      "Un paseo diario de media hora podría proteger la memoria de las personas mayores. Esa es la principal conclusión de un estudio que fue publicado el mes pasado por un equipo de investigadores de la Universidad de Granada.",
+      "La investigación fue llevada a cabo durante dos años con una muestra de 300 voluntarios de entre 65 y 80 años. Los participantes fueron divididos en dos grupos. El primero caminó treinta minutos al día, cinco días por semana, mientras que el grupo de control mantuvo su rutina habitual. Al principio y al final del estudio se realizaron pruebas de memoria y se tomaron imágenes del cerebro.",
+      "Los resultados sugieren que la actividad física moderada tiene un efecto protector. En el grupo que caminaba se observó una mejora de la memoria en el 60 % de los participantes, frente al 25 % del grupo de control. Además, en las imágenes se detectó un aumento del volumen del hipocampo, la zona del cerebro relacionada con la memoria.",
+      "Los autores, sin embargo, piden prudencia. «Es un hallazgo prometedor, pero la muestra es limitada y no podemos afirmar que caminar evite la demencia», explica la directora del estudio. Al parecer, el efecto podría deberse no solo al ejercicio, sino también al contacto social, ya que muchos participantes caminaban en grupo. El próximo paso será repetir el experimento con más personas y en otros países. Mientras tanto, los médicos recuerdan que caminar no tiene contraindicaciones y aporta muchos otros beneficios para la salud."
+    ],
+    "en": [
+      "A daily half-hour walk could protect older people's memory. That is the main conclusion of a study published last month by a team of researchers from the University of Granada.",
+      "The research was carried out over two years with a sample of 300 volunteers aged between 65 and 80. The participants were divided into two groups. The first walked for thirty minutes a day, five days a week, while the control group kept to their usual routine. Memory tests were carried out and brain scans were taken at the start and end of the study.",
+      "The results suggest that moderate physical activity has a protective effect. In the walking group, an improvement in memory was observed in 60% of participants, compared with 25% in the control group. In addition, the scans showed an increase in the volume of the hippocampus, the area of the brain linked to memory.",
+      "The authors, however, urge caution. \"It's a promising finding, but the sample is limited and we can't say that walking prevents dementia,\" explains the study's director. Apparently, the effect could be due not only to exercise but also to social contact, as many participants walked in groups. The next step will be to repeat the experiment with more people and in other countries. In the meantime, doctors point out that walking has no contraindications and brings many other health benefits."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why do the authors urge caution?", "options": ["the sample is limited", "the results were negative", "the study was too long"], "answer": 0 },
+    { "type": "choice", "q": "What did the control group do?", "options": ["kept their usual routine", "walked an hour a day", "took a medicine"], "answer": 0 },
+    { "type": "gap", "q": "Los participantes fueron ___ en dos grupos. (dividir)", "answer": "divididos" },
+    { "type": "gap", "q": "Se ___ 300 muestras en el laboratorio. (analizar, preterite)", "answer": "analizaron" },
+    { "type": "match", "pairs": [["la hipótesis", "hypothesis"], ["la muestra", "sample"], ["el hallazgo", "finding"], ["el avance", "breakthrough"]] },
+    { "type": "order", "answer": "Los resultados sugieren una relación clara.", "en": "The results suggest a clear relationship." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a short popular science news item (180–220 words) about a real or invented study. Explain who carried it out, how, what they found and why caution is needed.",
+    "checklist": [
+      "I used the passive with ser at least twice",
+      "I used the passive se at least twice",
+      "I reported the results cautiously (sugieren, al parecer, todo indica que)",
+      "I mentioned a limitation of the study"
+    ],
+    "model": "Dormir menos de seis horas podría aumentar el riesgo de resfriarse. Así lo indica un estudio que fue publicado esta semana por investigadores de la Universidad de Valencia. El experimento fue realizado con 200 voluntarios sanos, cuyo sueño se registró durante dos semanas mediante una pulsera. Después, se les expuso de forma controlada al virus del resfriado y se observó quién desarrollaba síntomas. Los resultados sugieren una relación clara: los participantes que dormían menos de seis horas tenían cuatro veces más probabilidades de enfermar que los que dormían más de siete. Al parecer, la falta de sueño debilita las defensas del organismo. No obstante, los autores advierten de que la muestra es pequeña y de que todos los participantes eran adultos jóvenes, por lo que los resultados no pueden generalizarse. Además, que dos factores estén relacionados no significa que uno cause el otro. El estudio será repetido el próximo año con personas mayores."
+  },
+  "quiz": [
+    { "type": "choice", "q": "El estudio ___ publicado en 2024.", "options": ["fue", "estuvo", "se"], "answer": 0 },
+    { "type": "gap", "q": "Se ___ un nuevo planeta. (descubrir, preterite)", "answer": "descubrió" },
+    { "type": "choice", "q": "«El fósil tendría 80 millones de años» means…", "options": ["the fossil is thought to be 80 million years old", "the fossil would have to be 80 million years old", "the fossil had 80 million years"], "answer": 0 },
+    { "type": "gap", "q": "La muestra estaba formada por 300 ___.", "answer": "voluntarios" },
+    { "type": "order", "answer": "El experimento se repitió tres veces.", "en": "The experiment was repeated three times." }
+  ]
+}

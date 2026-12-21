@@ -233,7 +233,7 @@
           { "id": "c1-u07-l1", "title": "Conceder y refutar", "en": "Conceding and refuting" },
           { "id": "c1-u07-l2", "title": "Opiniones matizadas", "en": "Nuanced opinions" },
           { "id": "c1-u07-l3", "title": "Moderar un debate", "en": "Chairing a debate" } ] },
-        { "id": "c1-u08", "title": "Ciencia y salud", "summary": "Science and health.", "lessons": [
+        { "id": "c1-u08", "ready": true, "title": "Ciencia y salud", "summary": "Science and health.", "lessons": [
           { "id": "c1-u08-l1", "title": "Divulgación científica", "en": "Popular science" },
           { "id": "c1-u08-l2", "title": "Hábitos y bienestar", "en": "Habits and wellbeing" },
           { "id": "c1-u08-l3", "title": "Ética e innovación", "en": "Ethics and innovation" } ] },

@@ -1,0 +1,89 @@
+{
+  "id": "c1-u08-l3",
+  "title": "Ética e innovación",
+  "goals": [
+    "I can discuss ethical questions raised by new technologies",
+    "I can speculate about the future and hypothetical scenarios: ¿y si…?, de + infinitive",
+    "I can weigh risks and benefits: por un lado… por otro, a costa de, en aras de"
+  ],
+  "vocab": [
+    { "es": "la ética", "en": "ethics", "ex": "La ética debería guiar la investigación." },
+    { "es": "el dilema", "en": "dilemma", "ex": "Es un dilema sin respuesta fácil." },
+    { "es": "la privacidad", "en": "privacy", "ex": "Esta aplicación pone en riesgo nuestra privacidad." },
+    { "es": "la edición genética", "en": "gene editing", "ex": "La edición genética podría curar enfermedades." },
+    { "es": "regular", "en": "to regulate", "ex": "Es urgente regular el uso de los datos." },
+    { "es": "a costa de", "en": "at the expense of", "ex": "Crecen a costa de nuestros datos personales." },
+    { "es": "en aras de", "en": "for the sake of", "ex": "No todo vale en aras del progreso." },
+    { "es": "el consentimiento", "en": "consent", "ex": "No se pueden usar los datos sin consentimiento." },
+    { "es": "las consecuencias", "en": "consequences", "ex": "Nadie sabe cuáles serán las consecuencias." },
+    { "es": "el límite", "en": "limit", "ex": "¿Dónde ponemos el límite?" }
+  ],
+  "grammar": {
+    "title": "Speculating and weighing ethics",
+    "explanation": [
+      "Hypotheses: si + imperfect subjunctive + conditional for imaginary situations (Si pudiéramos elegir los genes de nuestros hijos, ¿lo haríamos?). De + infinitive is a formal alternative to si: De aprobarse esta ley, cambiaría todo (If this law were passed…). ¿Y si…? + indicative or imperfect subjunctive opens a scenario: ¿Y si las máquinas tomaran decisiones médicas?",
+      "Future speculation: the future and conditional express probability (Dentro de veinte años, habrá robots en todas las casas). Es posible que, puede que + subjunctive. Expressions of time: a corto, medio and largo plazo; tarde o temprano; el día de mañana.",
+      "Weighing an issue: por un lado… por otro…, a costa de (at the expense of), en aras de (for the sake of, formal), en detrimento de (to the detriment of), siempre y cuando + subjunctive (as long as). Ethical questions often use deber: ¿Debería permitirse…? / ¿Hasta qué punto es lícito…? / ¿Quién debería asumir la responsabilidad?"
+    ],
+    "table": {
+      "head": ["structure", "example"],
+      "rows": [
+        ["si + imperfect subj. + conditional", "Si pudiéramos editar genes, ¿lo haríamos?"],
+        ["de + infinitive", "De aprobarse la ley, cambiaría todo."],
+        ["¿y si…?", "¿Y si una máquina se equivocara?"],
+        ["siempre y cuando + subjunctive", "Lo aceptaría siempre y cuando fuera seguro."],
+        ["a costa de / en aras de", "Progreso en aras de la salud, no a costa de la privacidad."]
+      ]
+    },
+    "examples": [
+      { "es": "De permitirse la edición genética, ¿quién decidiría qué es una enfermedad?", "en": "If gene editing were allowed, who would decide what counts as a disease?" },
+      { "es": "¿Y si un coche autónomo tuviera que elegir entre dos accidentes?", "en": "What if a self-driving car had to choose between two accidents?" },
+      { "es": "Aceptaría compartir mis datos siempre y cuando fueran anónimos.", "en": "I would agree to share my data as long as it was anonymous." },
+      { "es": "No podemos avanzar a costa de los derechos de las personas.", "en": "We can't make progress at the expense of people's rights." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "¿Bebés a la carta?",
+    "body": [
+      "En 2018, un científico chino anunció que había modificado los genes de dos bebés para hacerlos resistentes al VIH. La noticia provocó un escándalo internacional, y el investigador acabó en la cárcel. Sin embargo, la pregunta que planteó sigue abierta: ¿hasta qué punto es lícito modificar el ser humano?",
+      "Por un lado, las posibilidades son extraordinarias. La técnica CRISPR permite cortar y corregir fragmentos de ADN con una precisión desconocida hasta ahora. De perfeccionarse, podría eliminar enfermedades hereditarias graves, como la fibrosis quística o algunas formas de ceguera. ¿Quién se negaría a evitar el sufrimiento de un hijo, si pudiera hacerlo?",
+      "Por otro lado, los riesgos son enormes. Los cambios en un embrión se transmiten a las generaciones futuras, y nadie sabe cuáles serán las consecuencias a largo plazo. Además, ¿dónde ponemos el límite? Hoy hablamos de curar una enfermedad, pero ¿y si mañana los padres quisieran elegir la altura, el color de los ojos o la inteligencia de sus hijos? Muchos expertos temen que la medicina se convierta en un negocio para ricos, en detrimento de la igualdad.",
+      "La mayoría de los países prohíbe hoy la edición genética de embriones con fines reproductivos, pero permite investigar con células adultas. Varios comités de ética proponen un camino intermedio: aceptar estas técnicas siempre y cuando se utilicen para tratar enfermedades graves, con un control internacional estricto y con el consentimiento informado de los pacientes.",
+      "Lo que está claro es que la ciencia avanza más rápido que las leyes. Tarde o temprano, la sociedad tendrá que decidir, y conviene que lo haga antes de que la tecnología decida por nosotros."
+    ],
+    "en": [
+      "In 2018, a Chinese scientist announced that he had modified the genes of two babies to make them resistant to HIV. The news caused an international scandal, and the researcher ended up in prison. However, the question he raised remains open: to what extent is it legitimate to modify human beings?",
+      "On the one hand, the possibilities are extraordinary. The CRISPR technique makes it possible to cut and correct fragments of DNA with unprecedented precision. If it were perfected, it could eliminate serious hereditary diseases such as cystic fibrosis or some forms of blindness. Who would refuse to prevent a child's suffering if they could?",
+      "On the other hand, the risks are enormous. Changes to an embryo are passed on to future generations, and nobody knows what the long-term consequences will be. Besides, where do we draw the line? Today we're talking about curing a disease, but what if tomorrow parents wanted to choose their children's height, eye colour or intelligence? Many experts fear that medicine will become a business for the rich, to the detriment of equality.",
+      "Most countries today ban gene editing of embryos for reproductive purposes but allow research on adult cells. Several ethics committees propose a middle way: accepting these techniques as long as they are used to treat serious diseases, under strict international oversight and with patients' informed consent.",
+      "What is clear is that science is moving faster than the law. Sooner or later, society will have to decide, and it had better do so before technology decides for us."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What middle way do ethics committees propose?", "options": ["allow it only for serious diseases, with strict control", "ban all genetic research", "let parents choose freely"], "answer": 0 },
+    { "type": "choice", "q": "Why are changes to an embryo especially risky?", "options": ["they pass to future generations", "they are very expensive", "they are illegal everywhere"], "answer": 0 },
+    { "type": "gap", "q": "Si ___ evitar el sufrimiento de un hijo, ¿quién se negaría? (poder, uno)", "answer": "pudiera" },
+    { "type": "gap", "q": "Lo aceptaría siempre y cuando ___ seguro. (ser, imperfect subjunctive)", "answer": "fuera" },
+    { "type": "match", "pairs": [["a costa de", "at the expense of"], ["en aras de", "for the sake of"], ["en detrimento de", "to the detriment of"], ["siempre y cuando", "as long as"]] },
+    { "type": "order", "answer": "No todo vale en aras del progreso.", "en": "Not everything is acceptable for the sake of progress." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write an opinion piece (200–240 words) on one ethical question: «¿Deberían los coches autónomos decidir en caso de accidente?», «¿Es aceptable el reconocimiento facial en la calle?» or gene editing.",
+    "checklist": [
+      "I presented the benefits and the risks (por un lado… por otro…)",
+      "I used at least one hypothesis with si + imperfect subjunctive or de + infinitive",
+      "I used a costa de, en aras de, en detrimento de or siempre y cuando",
+      "I ended with a clear position"
+    ],
+    "model": "Cada vez más ciudades instalan cámaras con reconocimiento facial. Por un lado, sus defensores afirman que esta tecnología permite encontrar a personas desaparecidas y detener a delincuentes en cuestión de minutos. Si una cámara pudiera localizar a un niño perdido, ¿quién se opondría? Por otro lado, los riesgos para la privacidad son evidentes. De generalizarse estos sistemas, cualquier persona podría ser identificada y seguida sin su consentimiento cada vez que saliera a la calle. Además, varios estudios han demostrado que los algoritmos se equivocan más con las mujeres y con las personas de piel oscura, lo que podría provocar detenciones injustas. ¿Y si esos datos cayeran en manos de un gobierno autoritario? A mi modo de ver, no podemos aceptar una vigilancia masiva en aras de la seguridad. La seguridad es importante, pero no a costa de la libertad. Por eso considero que el reconocimiento facial solo debería permitirse en casos muy concretos, siempre y cuando un juez lo autorice y los datos se borren después."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«De aprobarse la ley» means…", "options": ["if the law were passed", "because the law was passed", "after passing the law"], "answer": 0 },
+    { "type": "gap", "q": "No se pueden usar los datos sin ___.", "answer": "consentimiento" },
+    { "type": "choice", "q": "¿Y si una máquina se ___?", "options": ["equivocara", "equivoque", "equivocará"], "answer": 0 },
+    { "type": "gap", "q": "Crecen a ___ de nuestros datos personales.", "answer": "costa" },
+    { "type": "order", "answer": "Es un dilema sin respuesta fácil.", "en": "It's a dilemma with no easy answer." }
+  ]
+}
