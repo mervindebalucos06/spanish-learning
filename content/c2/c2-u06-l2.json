@@ -1,0 +1,106 @@
+{
+  "id": "c2-u06-l2",
+  "title": "Refranes",
+  "goals": [
+    "I can understand and use common Spanish proverbs and their English equivalents",
+    "I can introduce a proverb naturally: como dice el refrán, ya lo dice el refrán",
+    "I can use the first half of a proverb, as native speakers often do"
+  ],
+  "vocab": [
+    { "es": "el refrán", "en": "proverb, saying", "ex": "Como dice el refrán, más vale tarde que nunca." },
+    { "es": "el refranero", "en": "collection of proverbs", "ex": "El refranero español es riquísimo." },
+    { "es": "la moraleja", "en": "moral (of a story)", "ex": "La moraleja de la historia es clara." },
+    { "es": "la sabiduría popular", "en": "folk wisdom", "ex": "Los refranes recogen la sabiduría popular." },
+    { "es": "madrugar", "en": "to get up early", "ex": "A quien madruga, Dios le ayuda." },
+    { "es": "el trecho", "en": "distance, stretch", "ex": "Del dicho al hecho hay mucho trecho." },
+    { "es": "más vale", "en": "it's better", "ex": "Más vale prevenir que curar." },
+    { "es": "venir al pelo", "en": "to be just right", "ex": "Ese refrán viene al pelo." },
+    { "es": "el herrero", "en": "blacksmith", "ex": "En casa del herrero, cuchillo de palo." },
+    { "es": "aplicarse el cuento", "en": "to take the lesson to heart", "ex": "Ya sabes, aplícate el cuento." }
+  ],
+  "grammar": {
+    "title": "Using proverbs",
+    "explanation": [
+      "Proverbs often follow fixed patterns: comparison with más vale… que (Más vale pájaro en mano que ciento volando); a quien / el que + verb (A quien madruga, Dios le ayuda / El que algo quiere, algo le cuesta); no hay… que (No hay mal que por bien no venga – note the subjunctive); and parallel halves without a verb (Ojos que no ven, corazón que no siente / En casa del herrero, cuchillo de palo).",
+      "Introduce them naturally: como dice el refrán…, ya lo dice el refrán…, ya sabes lo que dicen…, y nunca mejor dicho. Native speakers often say only the first half and let the listener complete it: Bueno, ya sabes, a caballo regalado… / En fin, en casa del herrero… Using a proverb in a fully formal text is rare; in conversation, journalism and speeches it adds colour.",
+      "Many proverbs have English equivalents with different images: No hay mal que por bien no venga (every cloud has a silver lining); Dime con quién andas y te diré quién eres (birds of a feather); A caballo regalado no le mires el diente (don't look a gift horse in the mouth – very similar); Camarón que se duerme se lo lleva la corriente (you snooze, you lose); Del dicho al hecho hay mucho trecho (easier said than done)."
+    ],
+    "table": {
+      "head": ["refrán", "English equivalent"],
+      "rows": [
+        ["Más vale tarde que nunca.", "Better late than never."],
+        ["No hay mal que por bien no venga.", "Every cloud has a silver lining."],
+        ["Del dicho al hecho hay mucho trecho.", "Easier said than done."],
+        ["En casa del herrero, cuchillo de palo.", "The shoemaker's children go barefoot."],
+        ["Ojos que no ven, corazón que no siente.", "Out of sight, out of mind."],
+        ["Camarón que se duerme se lo lleva la corriente.", "You snooze, you lose."]
+      ]
+    },
+    "examples": [
+      { "es": "Perdí el tren, pero conocí a mi mejor amiga. No hay mal que por bien no venga.", "en": "I missed the train, but I met my best friend. Every cloud has a silver lining." },
+      { "es": "Es diseñadora y su web es horrible; en casa del herrero, cuchillo de palo.", "en": "She's a designer and her website is awful; the shoemaker's children go barefoot." },
+      { "es": "Prometió que lo haría, pero ya sabes, del dicho al hecho…", "en": "He promised he'd do it, but you know, easier said than done…" },
+      { "es": "Como dice el refrán, más vale prevenir que curar.", "en": "As the saying goes, prevention is better than cure." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "La abuela y los refranes",
+    "lines": [
+      { "who": "Nieto", "es": "Abuela, me han ofrecido un trabajo en Londres, pero no sé si aceptarlo. Me da miedo irme tan lejos." },
+      { "who": "Abuela", "es": "Hijo, camarón que se duerme se lo lleva la corriente. Oportunidades así no aparecen todos los días." },
+      { "who": "Nieto", "es": "Ya, pero aquí tengo a mis amigos, a mi novia… Y dicen que el clima es horrible." },
+      { "who": "Abuela", "es": "Bueno, el que algo quiere, algo le cuesta. Y lo de la novia, si te quiere de verdad, sabrá esperar. Ojos que no ven, corazón que no siente, dicen, pero yo no me lo creo." },
+      { "who": "Nieto", "es": "Ella dice que vendrá a verme cada mes, pero no sé…" },
+      { "who": "Abuela", "es": "Del dicho al hecho hay mucho trecho, eso es verdad. Pero tampoco adelantes acontecimientos." },
+      { "who": "Nieto", "es": "Lo que más me preocupa es el inglés. Lo estudié en el colegio, pero hace años que no lo practico." },
+      { "who": "Abuela", "es": "Pues más vale tarde que nunca. Allí lo aprenderás en dos días. Tu abuelo se fue a Alemania sin saber ni una palabra de alemán, y mira." },
+      { "who": "Nieto", "es": "¿El abuelo vivió en Alemania? No lo sabía." },
+      { "who": "Abuela", "es": "Tres años, en una fábrica de coches. Lo pasó mal al principio, pero allí ahorró para comprar esta casa. No hay mal que por bien no venga." },
+      { "who": "Nieto", "es": "Vaya, abuela, tienes un refrán para todo." },
+      { "who": "Abuela", "es": "Es que los refranes son la sabiduría de los que vinieron antes. Y ya sabes: más sabe el diablo por viejo que por diablo." },
+      { "who": "Nieto", "es": "Vale, vale, me aplico el cuento. Mañana les digo que sí." }
+    ],
+    "en": [
+      "Grandson: Grandma, I've been offered a job in London, but I don't know whether to take it. I'm scared of going so far away.",
+      "Grandmother: Love, you snooze, you lose. Opportunities like that don't come along every day.",
+      "Grandson: I know, but I've got my friends here, my girlfriend… And they say the weather is awful.",
+      "Grandmother: Well, nothing worth having comes easy. And as for your girlfriend, if she really loves you, she'll wait. Out of sight, out of mind, they say, but I don't believe it.",
+      "Grandson: She says she'll come and see me every month, but I don't know…",
+      "Grandmother: Easier said than done, that's true. But don't jump the gun either.",
+      "Grandson: What worries me most is English. I studied it at school, but I haven't practised it for years.",
+      "Grandmother: Well, better late than never. You'll pick it up there in no time. Your grandfather went to Germany without a word of German, and look.",
+      "Grandson: Grandpa lived in Germany? I didn't know that.",
+      "Grandmother: Three years, in a car factory. He had a hard time at first, but that's where he saved up to buy this house. Every cloud has a silver lining.",
+      "Grandson: Wow, Grandma, you've got a saying for everything.",
+      "Grandmother: That's because sayings are the wisdom of those who came before. And you know: the devil knows more for being old than for being the devil.",
+      "Grandson: OK, OK, I'll take it to heart. Tomorrow I'll tell them yes."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does the grandson decide in the end?", "options": ["to accept the job in London", "to stay at home", "to go to Germany"], "answer": 0 },
+    { "type": "choice", "q": "«Camarón que se duerme se lo lleva la corriente» means…", "options": ["if you don't act, you miss the chance", "shrimps sleep in rivers", "sleep is important"], "answer": 0 },
+    { "type": "gap", "q": "No hay mal que por bien no ___. (venir)", "answer": "venga" },
+    { "type": "gap", "q": "Del dicho al hecho hay mucho ___.", "answer": "trecho" },
+    { "type": "match", "pairs": [["Más vale tarde…", "…que nunca."], ["En casa del herrero…", "…cuchillo de palo."], ["Ojos que no ven…", "…corazón que no siente."], ["A quien madruga…", "…Dios le ayuda."]] },
+    { "type": "order", "answer": "Más vale prevenir que curar.", "en": "Prevention is better than cure." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a short anecdote (150–190 words), real or invented, that ends with a fitting proverb. Use at least two other proverbs along the way, one of them cut short.",
+    "checklist": [
+      "I used at least three different proverbs",
+      "I introduced at least one with como dice el refrán or ya lo dice el refrán",
+      "I cut one proverb short, as native speakers do",
+      "The final proverb sums up the moral of the story"
+    ],
+    "model": "El verano pasado decidí pintar mi piso yo mismo para ahorrarme el dinero del pintor. Mi padre, que es pintor profesional, se ofreció a ayudarme, pero le dije que no hacía falta. Al fin y al cabo, pensé, ¿qué podía ser tan difícil? Compré la pintura más barata, porque ya se sabe: a caballo regalado… bueno, en este caso no era regalado, pero casi. Empecé un sábado a las ocho de la mañana, porque, como dice el refrán, a quien madruga, Dios le ayuda. A mediodía, el salón parecía un campo de batalla: había manchas en el suelo, en las ventanas y hasta en el techo. Por la tarde llamé a mi padre, que llegó con sus brochas y una sonrisa irónica. En dos horas lo arregló todo. «Lo curioso», me dijo, «es que mi propia casa está sin pintar desde hace diez años». En casa del herrero, cuchillo de palo. Desde entonces, cada vez que me creo capaz de todo, me acuerdo de aquel día: del dicho al hecho hay mucho trecho."
+  },
+  "quiz": [
+    { "type": "choice", "q": "The equivalent of «Easier said than done» is…", "options": ["Del dicho al hecho hay mucho trecho.", "Más vale tarde que nunca.", "A quien madruga, Dios le ayuda."], "answer": 0 },
+    { "type": "gap", "q": "Ese refrán viene al ___.", "answer": "pelo" },
+    { "type": "choice", "q": "Why might a speaker say only «En casa del herrero…»?", "options": ["the listener knows how it ends", "the rest is rude", "it is a different proverb"], "answer": 0 },
+    { "type": "gap", "q": "La ___ de la historia es clara. (moral)", "answer": "moraleja" },
+    { "type": "order", "answer": "El refranero español es riquísimo.", "en": "The Spanish stock of proverbs is extremely rich." }
+  ]
+}

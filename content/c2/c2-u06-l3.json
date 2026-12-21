@@ -1,0 +1,90 @@
+{
+  "id": "c2-u06-l3",
+  "title": "El humor según el país",
+  "goals": [
+    "I can describe different traditions of humour in the Spanish-speaking world",
+    "I can use expressions about humour: tomar el pelo, partirse de risa, hacer gracia, ir en broma",
+    "I can discuss the limits of humour and why a joke can offend"
+  ],
+  "vocab": [
+    { "es": "tomar el pelo", "en": "to pull someone's leg", "ex": "No te lo creas, te está tomando el pelo." },
+    { "es": "partirse de risa", "en": "to crack up laughing", "ex": "Nos partimos de risa con la película." },
+    { "es": "el humor negro", "en": "black humour", "ex": "Su humor negro no le gusta a todo el mundo." },
+    { "es": "en broma", "en": "jokingly, as a joke", "ex": "Lo dije en broma, no te enfades." },
+    { "es": "la viñeta", "en": "cartoon (strip)", "ex": "Cada día publica una viñeta en el periódico." },
+    { "es": "el humorista", "en": "comedian", "ex": "Es el humorista más famoso del país." },
+    { "es": "el albur", "en": "Mexican sexual double entendre", "ex": "El albur es un juego verbal muy mexicano." },
+    { "es": "el choteo", "en": "mocking banter (Cuba)", "ex": "El choteo cubano no respeta a nadie." },
+    { "es": "reírse de uno mismo", "en": "to laugh at yourself", "ex": "Hay que saber reírse de uno mismo." },
+    { "es": "pasarse de la raya", "en": "to overstep the mark", "ex": "Con ese chiste se pasó de la raya." }
+  ],
+  "grammar": {
+    "title": "Talking about humour",
+    "explanation": [
+      "Expressions: tener gracia (to be funny: Tiene mucha gracia contando chistes), hacer gracia (to amuse someone: Me hace gracia su acento), tomar el pelo (to pull someone's leg), ir en broma / decir algo en broma (to be joking), partirse / morirse / mearse de risa (to laugh a lot; the last one is vulgar), no tener ni pizca de gracia, pasarse de la raya (to go too far).",
+      "With hacer gracia and other verbs of feeling, a que-clause takes the subjunctive: Me hace gracia que hables con acento argentino / No me hace ninguna gracia que te rías de mí. Contrast: Me hace gracia (it amuses me) with Me da las gracias (he thanks me).",
+      "Humour types: la ironía and el sarcasmo (more aggressive), el humor absurdo (Les Luthiers, Gila), el humor negro (about death and misfortune), la sátira política (Quino's Mafalda), la parodia and la autocrítica or reírse de uno mismo. Humour depends heavily on culture: what is a harmless joke in one country can go too far (pasarse de la raya) in another."
+    ],
+    "table": {
+      "head": ["expression", "meaning"],
+      "rows": [
+        ["tener gracia", "to be funny"],
+        ["hacer gracia (a alguien)", "to amuse someone"],
+        ["tomar el pelo", "to pull someone's leg"],
+        ["decir algo en broma", "to say something as a joke"],
+        ["partirse de risa", "to crack up laughing"],
+        ["pasarse de la raya", "to go too far"]
+      ]
+    },
+    "examples": [
+      { "es": "Me hace mucha gracia que mi hijo hable con acento mexicano.", "en": "It really amuses me that my son speaks with a Mexican accent." },
+      { "es": "¿Lo dices en serio o me estás tomando el pelo?", "en": "Are you serious or are you pulling my leg?" },
+      { "es": "Las viñetas de Mafalda siguen siendo actuales.", "en": "Mafalda's cartoon strips are still relevant today." },
+      { "es": "Hacer chistes sobre la tragedia era pasarse de la raya.", "en": "Making jokes about the tragedy was going too far." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "¿De qué se ríen los hispanohablantes?",
+    "body": [
+      "Se dice que el humor es lo último que se aprende de un idioma, y no es extraño: para entender un chiste hay que conocer no solo las palabras, sino también la historia, las costumbres y los complejos de quienes lo cuentan. Y en el mundo hispanohablante hay muchas maneras de reírse.",
+      "En España, el humor suele ser irónico, directo y, a menudo, autocrítico. Los españoles se ríen con gusto de sus propios defectos, de la burocracia o de las diferencias entre regiones, y aprecian el absurdo, como el de Miguel Gila, que contaba la guerra hablando por teléfono con el enemigo. El humor negro también tiene una larga tradición, quizá como forma de enfrentarse a la desgracia.",
+      "En Argentina, el humor tiende a ser intelectual y melancólico. La niña Mafalda, creada por Quino en los años sesenta, criticaba la política, la guerra y el consumismo con una lucidez que sigue sorprendiendo a los lectores de hoy. El grupo Les Luthiers, por su parte, llevó a los escenarios un humor musical basado en juegos de palabras, parodias y un absurdo exquisito.",
+      "En México, uno de los rasgos más característicos es el albur, un duelo verbal lleno de dobles sentidos, casi siempre sexuales, en el que gana quien deja al otro sin respuesta. Cantinflas convirtió en arte el discurso que habla mucho sin decir nada, hasta el punto de que el verbo cantinflear figura en el diccionario. En Cuba, el choteo es una burla constante que no respeta jerarquías y que ayuda a sobrellevar las dificultades.",
+      "Por eso conviene ser prudente. Un chiste que en Madrid haría reír puede ofender en Lima, y una broma inocente en Buenos Aires puede sonar agresiva en Bogotá. Antes de bromear, merece la pena escuchar de qué se ríe la gente. Y, sobre todo, aprender a reírse de uno mismo, que funciona en todas partes."
+    ],
+    "en": [
+      "They say humour is the last thing you learn in a language, and it's no surprise: to understand a joke you need to know not only the words but also the history, customs and insecurities of the people telling it. And in the Spanish-speaking world there are many ways of laughing.",
+      "In Spain, humour tends to be ironic, direct and often self-critical. Spaniards happily laugh at their own faults, at bureaucracy or at regional differences, and they appreciate the absurd, like that of Miguel Gila, who described the war by talking on the phone to the enemy. Black humour also has a long tradition, perhaps as a way of facing misfortune.",
+      "In Argentina, humour tends to be intellectual and melancholic. The little girl Mafalda, created by Quino in the 1960s, criticised politics, war and consumerism with a clarity that still surprises readers today. The group Les Luthiers, for their part, brought to the stage a musical humour based on wordplay, parody and exquisite absurdity.",
+      "In Mexico, one of the most characteristic features is the albur, a verbal duel full of double meanings, almost always sexual, won by whoever leaves the other speechless. Cantinflas turned talking a lot without saying anything into an art, to the point that the verb cantinflear is in the dictionary. In Cuba, choteo is a constant mockery that respects no hierarchies and helps people cope with hardship.",
+      "That's why it pays to be careful. A joke that would make people laugh in Madrid can offend in Lima, and an innocent joke in Buenos Aires can sound aggressive in Bogotá. Before joking, it's worth listening to what people laugh at. And, above all, learning to laugh at yourself, which works everywhere."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is the albur?", "options": ["a Mexican verbal duel of double meanings", "a Spanish comedy show", "an Argentine comic strip"], "answer": 0 },
+    { "type": "choice", "q": "What advice does the text end with?", "options": ["learn to laugh at yourself", "never tell jokes abroad", "always use black humour"], "answer": 0 },
+    { "type": "gap", "q": "Me hace gracia que ___ con acento argentino. (hablar, tú)", "answer": "hables" },
+    { "type": "gap", "q": "No te lo creas, te está tomando el ___.", "answer": "pelo" },
+    { "type": "match", "pairs": [["Mafalda", "Argentina"], ["el albur", "México"], ["el choteo", "Cuba"], ["Miguel Gila", "España"]] },
+    { "type": "order", "answer": "Hay que saber reírse de uno mismo.", "en": "You have to know how to laugh at yourself." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write an opinion piece (180–230 words): «¿Tiene límites el humor?». Use examples and at least five expressions from this lesson.",
+    "checklist": [
+      "I gave a clear opinion with nuance",
+      "I used at least five expressions about humour",
+      "I used hacer gracia or another verb of feeling + que + subjunctive",
+      "I mentioned cultural differences"
+    ],
+    "model": "Pocas preguntas generan tanto debate como la de los límites del humor. Por un lado, el humor es una herramienta de libertad: los humoristas han servido siempre para criticar al poder, y prohibir ciertos temas supondría darle a alguien el derecho a decidir de qué podemos reírnos. Mafalda, por ejemplo, se burlaba de los gobiernos con una ironía que más de un político habría querido censurar. Por otro lado, no todo chiste es inocente. A nadie le hace gracia que se rían de una desgracia que acaba de sufrir, y un chiste que humilla a quien ya está en una posición débil se pasa de la raya, por mucho que se diga en broma. Además, el humor depende del contexto cultural: lo que en un país provoca que la gente se parta de risa puede resultar ofensivo en otro. A mi modo de ver, el humor no debería tener límites legales, pero sí límites personales. La pregunta no es tanto de qué nos reímos, sino de quién: no es lo mismo reírse del poderoso que del vulnerable. Y, en caso de duda, siempre queda la opción más segura y, a menudo, la más divertida: reírse de uno mismo."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Me hace gracia» means…", "options": ["it amuses me", "it thanks me", "it makes me angry"], "answer": 0 },
+    { "type": "gap", "q": "Lo dije en ___, no te enfades.", "answer": "broma" },
+    { "type": "choice", "q": "Which expression means «to go too far»?", "options": ["pasarse de la raya", "partirse de risa", "tener gracia"], "answer": 0 },
+    { "type": "gap", "q": "Nos ___ de risa con la película. (partirse, preterite)", "answer": "partimos" },
+    { "type": "order", "answer": "Su humor negro no le gusta a todo el mundo.", "en": "Not everyone likes his black humour." }
+  ]
+}

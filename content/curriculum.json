@@ -272,7 +272,7 @@
           { "id": "c2-u05-l1", "title": "Figuras retóricas", "en": "Rhetorical figures" },
           { "id": "c2-u05-l2", "title": "Narrativa", "en": "Narrative" },
           { "id": "c2-u05-l3", "title": "Poesía", "en": "Poetry" } ] },
-        { "id": "c2-u06", "title": "Humor y doble sentido", "summary": "Humour and double meanings.", "lessons": [
+        { "id": "c2-u06", "ready": true, "title": "Humor y doble sentido", "summary": "Humour and double meanings.", "lessons": [
           { "id": "c2-u06-l1", "title": "Juegos de palabras", "en": "Wordplay" },
           { "id": "c2-u06-l2", "title": "Refranes", "en": "Proverbs" },
           { "id": "c2-u06-l3", "title": "El humor según el país", "en": "Humour across countries" } ] },

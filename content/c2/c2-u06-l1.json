@@ -1,0 +1,86 @@
+{
+  "id": "c2-u06-l1",
+  "title": "Juegos de palabras",
+  "goals": [
+    "I can understand jokes and slogans based on polysemy and homophones",
+    "I can recognise a calambur and other classic forms of Spanish wordplay",
+    "I can explain why a pun works and create a simple one"
+  ],
+  "vocab": [
+    { "es": "el juego de palabras", "en": "pun, wordplay", "ex": "El titular es un ingenioso juego de palabras." },
+    { "es": "el doble sentido", "en": "double meaning", "ex": "La frase tiene un doble sentido." },
+    { "es": "la polisemia", "en": "polysemy (one word, several meanings)", "ex": "La polisemia de «banco» da mucho juego." },
+    { "es": "homófono", "en": "homophone", "ex": "«Hola» y «ola» son palabras homófonas." },
+    { "es": "el calambur", "en": "pun created by regrouping syllables", "ex": "«Yo lo coloco y ella lo quita» es un calambur famoso." },
+    { "es": "el chiste", "en": "joke", "ex": "Me contó un chiste buenísimo." },
+    { "es": "pillar", "en": "to get (a joke), to catch", "ex": "No pillé el chiste hasta el día siguiente." },
+    { "es": "hacer gracia", "en": "to amuse, to find funny", "ex": "No me hace ninguna gracia." },
+    { "es": "la ocurrencia", "en": "witty remark, bright idea", "ex": "¡Qué ocurrencia tan graciosa!" },
+    { "es": "ingenioso", "en": "witty, clever", "ex": "Es un anuncio muy ingenioso." }
+  ],
+  "grammar": {
+    "title": "Types of wordplay",
+    "explanation": [
+      "Polysemy: one word with several meanings (banco = bench / bank / shoal of fish; gato = cat / car jack; capital = capital city / money). Jokes and headlines exploit the switch: ¿Qué hace una abeja en el gimnasio? ¡Zum-ba! Homonymy: different words that sound the same, homophones (hola / ola, vaca / baca, tubo / tuvo, hecho / echo) or are written the same (vino = wine / he came).",
+      "The calambur regroups syllables so that the same sounds produce a different meaning. The classic example is attributed to Quevedo, who supposedly said to the queen, who had a limp: «Entre el clavel blanco y la rosa roja, su majestad escoja» – which can also be heard as «su majestad es coja» (her majesty is lame). Another: «Yo lo coloco y ella lo quita» (yo loco loco y ella loquita).",
+      "Other resources: dilogía, a word used with two meanings at once (Siempre que voy a la playa me quedo en la arena… y sin blanca); paronimia, similar-sounding words (actitud / aptitud, efectivo / afectivo), common in slogans such as «Más que efectivo, afectivo»; and fixed expressions taken literally. To explain a pun, identify the two meanings and show how the context activates both: El chiste funciona porque «zumba» es a la vez el sonido de la abeja y una clase de gimnasia."
+    ],
+    "table": {
+      "head": ["type", "example"],
+      "rows": [
+        ["polisemia", "banco: bench, bank, shoal"],
+        ["homófonos", "hola / ola, vaca / baca, tuvo / tubo"],
+        ["homógrafos", "vino (wine) / vino (he came)"],
+        ["calambur", "su majestad escoja / su majestad es coja"],
+        ["dilogía", "quedarse sin blanca (no money) at the beach (white sand)"]
+      ]
+    },
+    "examples": [
+      { "es": "—¿Qué le dice una iguana a su hermana gemela? —¡Somos iguanitas!", "en": "\"What does one iguana say to its twin sister?\" \"We're iguanitas!\" (iguanitas = little iguanas, which sounds like igualitas, exactly alike)" },
+      { "es": "El chiste funciona porque «banco» tiene dos significados.", "en": "The joke works because banco has two meanings." },
+      { "es": "No pillé el doble sentido del eslogan hasta que me lo explicaron.", "en": "I didn't get the double meaning of the slogan until it was explained to me." },
+      { "es": "Los titulares deportivos están llenos de juegos de palabras.", "en": "Sports headlines are full of puns." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "El arte de jugar con las palabras",
+    "body": [
+      "Cuentan que Francisco de Quevedo, el gran poeta del Siglo de Oro, apostó con sus amigos a que se atrevería a llamar coja a la reina Isabel de Borbón, que cojeaba ligeramente. Ni corto ni perezoso, se presentó ante ella con un clavel blanco en una mano y una rosa roja en la otra, y le dijo con una reverencia: «Entre el clavel blanco y la rosa roja, su majestad escoja». La reina, halagada, eligió una flor. Quevedo ganó la apuesta, porque todos habían oído claramente «su majestad es coja».",
+      "Probablemente la anécdota sea falsa, pero ilustra a la perfección qué es un calambur: una combinación de sílabas que, agrupadas de otra manera, significan algo distinto. Es uno de los juegos de palabras más difíciles y apreciados del español, una lengua que, por la regularidad de su pronunciación, se presta mucho a este tipo de ingenio.",
+      "Hoy los juegos de palabras están más vivos que nunca, aunque los encontramos sobre todo en la publicidad, los titulares y las redes sociales. Un periódico deportivo puede titular «El Betis se queda sin blanca» cuando pierde contra el Real Madrid, y una tienda de colchones anunciar sus productos con un «Descanse en paz». Los chistes infantiles, por su parte, viven casi exclusivamente de la polisemia y la homofonía: «¿Qué le dice un techo a otro? Techo de menos».",
+      "Para un estudiante, entender estos juegos es una de las últimas fronteras del idioma. Exige conocer los distintos significados de las palabras, las expresiones hechas y, a menudo, la cultura que hay detrás. Por eso, el día en que uno se ríe de un chiste en español sin necesidad de que se lo expliquen, puede estar seguro de que ha llegado muy lejos."
+    ],
+    "en": [
+      "The story goes that Francisco de Quevedo, the great Golden Age poet, bet his friends that he would dare to call Queen Isabel de Borbón, who had a slight limp, lame. Without a second thought, he went before her holding a white carnation in one hand and a red rose in the other and said, with a bow: \"Between the white carnation and the red rose, may your majesty choose.\" The queen, flattered, chose a flower. Quevedo won the bet, because everyone had clearly heard \"your majesty is lame\".",
+      "The anecdote is probably untrue, but it perfectly illustrates what a calambur is: a combination of syllables which, grouped differently, mean something else. It is one of the most difficult and prized types of wordplay in Spanish, a language which, because of its regular pronunciation, lends itself very well to this kind of wit.",
+      "Today puns are more alive than ever, though we mainly find them in advertising, headlines and social media. A sports paper might run the headline \"Betis left without a blanca\" when they lose to Real Madrid (whose team is nicknamed the whites, and \"sin blanca\" means broke), and a mattress shop might advertise its products with \"Rest in peace\". Children's jokes, meanwhile, live almost entirely on polysemy and homophones: \"What does one ceiling say to another? I miss you\" (techo de menos sounds like te echo de menos).",
+      "For a learner, understanding this wordplay is one of the last frontiers of the language. It requires knowing the different meanings of words, set expressions and often the culture behind them. That's why, the day you laugh at a joke in Spanish without needing it explained, you can be sure you've come a very long way."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "How did Quevedo win the bet?", "options": ["with a calambur that sounded like «es coja»", "by giving the queen a rose", "by writing a poem about her"], "answer": 0 },
+    { "type": "choice", "q": "Why does «Techo de menos» work as a joke?", "options": ["it sounds like «te echo de menos»", "techo has two spellings", "it is a proverb"], "answer": 0 },
+    { "type": "gap", "q": "«Hola» y «ola» son palabras ___.", "answer": "homófonas" },
+    { "type": "gap", "q": "No ___ el chiste hasta el día siguiente. (pillar, yo, preterite)", "answer": "pillé" },
+    { "type": "match", "pairs": [["banco: bench and bank", "polisemia"], ["vaca and baca", "homófonos"], ["escoja and es coja", "calambur"], ["vino: wine and he came", "homógrafos"]] },
+    { "type": "order", "answer": "Es un anuncio muy ingenioso.", "en": "It's a very clever advert." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Choose three jokes, headlines or slogans in Spanish based on wordplay (you can use the ones in this lesson or find others). For each one, explain in 40–60 words why it works.",
+    "checklist": [
+      "I identified the type of wordplay in each case",
+      "I explained both meanings",
+      "I used the vocabulary of the lesson (polisemia, homófono, doble sentido…)"
+    ],
+    "model": "1. «Descanse en paz», en el anuncio de una tienda de colchones. Es un juego de doble sentido: la frase se usa normalmente en las lápidas y los funerales, pero aquí se interpreta literalmente, como una invitación a dormir bien. El contraste entre ambos contextos provoca la sorpresa. 2. «El Betis se queda sin blanca». Se trata de una dilogía: «quedarse sin blanca» significa quedarse sin dinero, pero «la blanca» también alude al Real Madrid, cuyo equipo viste de blanco. 3. «¿Qué le dice un techo a otro? Techo de menos». El chiste se basa en la homofonía: «techo de menos» suena exactamente igual que «te echo de menos», una frase cariñosa muy habitual."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which pair are homophones?", "options": ["tubo / tuvo", "casa / cosa", "perro / pero"], "answer": 0 },
+    { "type": "gap", "q": "La frase tiene un doble ___.", "answer": "sentido" },
+    { "type": "choice", "q": "«No me hace ninguna gracia» means…", "options": ["I don't find it funny at all", "it doesn't thank me", "it's free"], "answer": 0 },
+    { "type": "gap", "q": "El titular es un ingenioso juego de ___.", "answer": "palabras" },
+    { "type": "order", "answer": "Me contó un chiste buenísimo.", "en": "He told me a really good joke." }
+  ]
+}
