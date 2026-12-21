@@ -1,7 +1,7 @@
 // Speak & listen (#/speak/<view>/<scope>): pronunciation check and dictation on short sentences.
 //   view  = 'pronounce' (say the sentence; speech recognition checks it word by word)
 //         | 'dictation' (hear the sentence; type it; checked word by word)
-//   scope = 'top10' (Top 10 verbs examples) | 'learned' (finished lessons) | a level ('A1'…)
+//   scope = 'top10' … 'top50' (examples of top verbs 1–10 … 41–50) | 'learned' (finished lessons) | a level ('A1'…)
 // Speech recognition is the browser's own (Chrome, Edge, Safari): no AI service and no cost.
 
 import { h, emptyState } from '../ui/dom.js';
@@ -12,7 +12,7 @@ import { bestOf, PASS } from '../lib/speaking.js';
 import { compareDictation, OK, ACCENT } from '../lib/dictation.js';
 import * as T from '../lib/translation-practice.js';
 import { normalizeProgress, isUnlocked } from '../lib/course.js';
-import { TOP_VERBS } from '../../data/top-verbs.js';
+import { SET_COUNT, topSet, setLabel } from '../../data/top-verbs.js';
 import { isLimited } from '../access.js';
 import { FREE_LEVEL } from '../lib/access.js';
 
@@ -21,7 +21,10 @@ export const MAX_CHARS = 90; // long sentences are hard to say or hold in your h
 
 const VIEWS = [['pronounce', '🎤 Pronunciation'], ['dictation', '✍ Dictation']];
 
-export const topSentences = () => TOP_VERBS.flatMap(t => t.examples.map(([, es, en]) => ({ es, en, lesson: 'top10' })));
+// The example sentences of one set of ten top verbs (set counts from 0: 'top10' is set 0).
+export const topSentences = (set = 0) => topSet(set).flatMap(t => t.examples.map(([, es, en]) => ({ es, en, lesson: 'top' + (set + 1) * 10 })));
+const TOP_SCOPES = Array.from({ length: SET_COUNT }, (_, n) => ['top' + (n + 1) * 10, `Top verbs ${setLabel(n)}`, true]);
+const topScopeSet = id => TOP_SCOPES.findIndex(([x]) => x === id);
 
 // A set of up to SET_SIZE short sentences from the pool, in random order.
 export function pickSet(pool, rand = Math.random) {
@@ -67,12 +70,12 @@ function setup(body, view, wanted, course) {
   const levelOpen = l => !(limited && l !== FREE_LEVEL) && isUnlocked(progress, l);
   const hasLearned = T.sentencesFor(course, progress, 'learned').length > 0;
   const scopes = [ // [id, label, open, why closed]
-    ['top10', 'Top 10 verbs', true],
+    ...TOP_SCOPES,
     ['learned', 'My finished lessons', !limited && hasLearned, limited ? 'locked' : 'none yet'],
     ...T.sentenceLevels(course).map(l => [l, `Level ${l}`, levelOpen(l), 'locked']),
   ];
   let scope = scopes.find(([id, , open]) => id === wanted && open)?.[0] || 'top10';
-  const poolFor = id => (id === 'top10' ? topSentences() : T.sentencesFor(course, progress, id));
+  const poolFor = id => (topScopeSet(id) >= 0 ? topSentences(topScopeSet(id)) : T.sentencesFor(course, progress, id));
 
   const canSpeak = ttsSupported();
   const canListen = recognitionSupported();
@@ -95,7 +98,7 @@ function setup(body, view, wanted, course) {
 
   body.replaceChildren(h('div', { class: 'card stack' },
     h('div', { class: 'option-row' }, h('span', { class: 'option-label' }, 'Sentences'), select),
-    limited && h('p', { class: 'small muted', style: 'margin:0' }, `On the free plan: Top 10 verbs and ${FREE_LEVEL}. `, h('a', { href: '#/pay' }, 'Unlock every level'), '.'),
+    limited && h('p', { class: 'small muted', style: 'margin:0' }, `On the free plan: the top verbs and ${FREE_LEVEL}. `, h('a', { href: '#/pay' }, 'Unlock every level'), '.'),
     view === 'pronounce'
       ? h('ol', { class: 'small muted', style: 'margin:0;padding-left:1.2rem' },
         h('li', {}, 'Press ▶ to hear the sentence (🐢 plays it slowly).'),

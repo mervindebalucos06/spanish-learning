@@ -8,7 +8,7 @@ import { loadCurriculum } from '../lib/content.js';
 import { tenseStatus } from '../lib/course.js';
 import { isLimited } from '../access.js';
 import { FREE_LIMITS } from '../lib/access.js';
-import { TOP_VERBS } from '../../data/top-verbs.js';
+import { TOP_VERBS, SET_COUNT, topSet, setLabel, setOf } from '../../data/top-verbs.js';
 import { VERB_MISTAKES } from '../../data/verb-mistakes.js';
 import { playButton, stopAll } from '../ui/play-button.js';
 
@@ -25,7 +25,7 @@ export function mount(root, params) {
     h('div', { class: 'tabs', role: 'tablist' },
       h('button', { role: 'tab', 'aria-selected': String(view === 'drill'), class: view === 'drill' ? 'active' : '', onclick: () => (location.hash = '#/verbs') }, 'Drill'),
       h('button', { role: 'tab', 'aria-selected': String(view === 'table'), class: view === 'table' ? 'active' : '', onclick: () => (location.hash = '#/verbs/table') }, 'Conjugation tables'),
-      h('button', { role: 'tab', 'aria-selected': String(view === 'top'), class: view === 'top' ? 'active' : '', onclick: () => (location.hash = '#/verbs/top') }, 'Top 10 verbs')),
+      h('button', { role: 'tab', 'aria-selected': String(view === 'top'), class: view === 'top' ? 'active' : '', onclick: () => (location.hash = '#/verbs/top') }, `Top ${TOP_VERBS.length} verbs`)),
     body);
   if (view === 'table') renderTables(body, params[1]);
   else if (view === 'top') renderTop(body, params[1]);
@@ -255,7 +255,7 @@ function renderTables(body, selectedInf) {
 }
 
 // ---------------------------------------------------------------------------
-// Top 10 verbs: the most used verbs, with a table and example sentences
+// Top 50 verbs, in sets of ten: the most used verbs, with a table and example sentences
 // ---------------------------------------------------------------------------
 
 // Split a sentence around the verb form (any case, whole words only) so the form can be shown in bold.
@@ -310,23 +310,30 @@ function renderTop(body, selectedInf) {
   }));
 
   const prev = TOP_VERBS[idx - 1], next = TOP_VERBS[idx + 1];
+  const set = setOf(top.inf), base = set * 10, label = setLabel(set);
+  const speakScope = topScope(set);
   body.append(
     h('div', { class: 'card stack' },
-      h('p', { style: 'margin:0' }, 'The 10 verbs you will hear and use most in Spanish. Learn these first: each one comes with its forms and example sentences. ',
-        h('a', { href: 'spanish-verbs/cheat-sheets/' }, 'Printable cheat sheets (PDF) →')),
-      h('div', { class: 'row', role: 'group', 'aria-label': 'Choose a verb' }, TOP_VERBS.map((t, i) => h('button', {
-        type: 'button', class: 'chip-toggle', 'aria-pressed': String(i === idx), lang: 'es', onclick: () => go(t.inf),
-      }, `${i + 1}. ${t.inf}`)))),
+      h('p', { style: 'margin:0' }, set === 0
+        ? `The ${TOP_VERBS.length} verbs you will hear and use most in Spanish, in sets of ten. Start with 1–10: each verb comes with its forms and example sentences. `
+        : `Verbs ${label} of the ${TOP_VERBS.length} most used in Spanish. Each one comes with its forms and example sentences. `,
+        h('a', { href: 'spanish-verbs/most-common/' + label.replace('–', '-') + '/' }, 'Read this set as a page →')),
+      h('div', { class: 'row', role: 'group', 'aria-label': 'Choose a set of ten verbs' }, Array.from({ length: SET_COUNT }, (_, n) => h('button', {
+        type: 'button', class: n === set ? 'btn primary small' : 'btn ghost small', 'aria-pressed': String(n === set), onclick: () => go(topSet(n)[0].inf),
+      }, setLabel(n)))),
+      h('div', { class: 'row', role: 'group', 'aria-label': 'Choose a verb' }, topSet(set).map((t, i) => h('button', {
+        type: 'button', class: 'chip-toggle', 'aria-pressed': String(base + i === idx), lang: 'es', onclick: () => go(t.inf),
+      }, `${base + i + 1}. ${t.inf}`)))),
     h('div', { class: 'card stack', style: 'margin-top:1rem' },
       h('div', { class: 'row' },
         h('h2', { style: 'margin:0' }, h('span', { class: 'muted' }, `#${idx + 1} `), h('span', { lang: 'es' }, verb.inf)),
         h('span', { class: 'muted' }, verb.en), h('span', { class: 'chip primary' }, groupLabel), playButton(verb.inf, { label: 'Listen to ' + verb.inf })),
       h('p', { style: 'margin:0' }, top.note),
       h('div', { class: 'btn-row' },
-        h('button', { type: 'button', class: 'btn primary', onclick: () => startTopQuiz(body, top.inf, selectedInf) }, `Quiz me on ${verb.inf}`),
-        h('button', { type: 'button', class: 'btn', onclick: () => startTopQuiz(body, 'all', selectedInf) }, 'Quick quiz: all 10 verbs')),
+        h('button', { type: 'button', class: 'btn primary', onclick: () => startTopQuiz(body, top.inf, top.inf) }, `Quiz me on ${verb.inf}`),
+        h('button', { type: 'button', class: 'btn', onclick: () => startTopQuiz(body, 'set:' + set, top.inf) }, `Quick quiz: verbs ${label}`)),
       h('p', { class: 'small', style: 'margin:0' }, 'Practise the example sentences out loud: ',
-        h('a', { href: '#/speak/pronounce/top10' }, '🎤 pronunciation check'), ' · ', h('a', { href: '#/speak/dictation/top10' }, '✍ dictation'))),
+        h('a', { href: '#/speak/pronounce/' + speakScope }, '🎤 pronunciation check'), ' · ', h('a', { href: '#/speak/dictation/' + speakScope }, '✍ dictation'))),
     h('div', { class: 'top-layout' },
       h('div', { class: 'card stack' },
         h('h3', { style: 'margin:0' }, 'Conjugation'),
@@ -341,13 +348,17 @@ function renderTop(body, selectedInf) {
       next && h('button', { type: 'button', class: 'btn primary', onclick: () => go(next.inf) }, `Next: ${next.inf} →`)));
 }
 
+// The Speak & listen scope for a set of ten: 'top10', 'top20' … 'top50'.
+export const topScope = set => 'top' + (set + 1) * 10;
+
 // Quick quiz: fill the verb back into the example sentences.
-// scope = one verb's infinitive (its sentences, shuffled) or 'all' (one random sentence per verb).
+// scope = one verb's infinitive (its sentences, shuffled) or 'set:<n>' (one random sentence per verb of set n, from 0).
 export function makeTopQuiz(scope, rand = Math.random) {
   const pick = arr => arr[Math.floor(rand() * arr.length)];
   const toQ = inf => ([tense, es, en, form]) => ({ inf, tense, es, en, form });
-  const qs = scope === 'all'
-    ? TOP_VERBS.map(t => toQ(t.inf)(pick(t.examples)))
+  const set = /^set:\d+$/.test(scope) ? Number(scope.slice(4)) : null;
+  const qs = set !== null
+    ? topSet(set).map(t => toQ(t.inf)(pick(t.examples)))
     : (TOP_VERBS.find(t => t.inf === scope)?.examples || []).map(toQ(scope));
   for (let i = qs.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [qs[i], qs[j]] = [qs[j], qs[i]]; }
   return qs;
@@ -359,7 +370,7 @@ function startTopQuiz(body, scope, backInf) {
   const results = [];
   let i = 0;
   const back = () => { stopAll(); body.replaceChildren(); renderTop(body, backInf); };
-  const title = scope === 'all' ? 'Quick quiz: all 10 verbs' : `Quiz: ${scope}`;
+  const title = scope.startsWith('set:') ? `Quick quiz: verbs ${setLabel(Number(scope.slice(4)))}` : `Quiz: ${scope}`;
   const setKeys = fn => {
     cleanupKeys?.();
     cleanupKeys = null;

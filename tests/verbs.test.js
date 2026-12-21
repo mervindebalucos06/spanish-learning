@@ -569,11 +569,12 @@ group('conjugation data', () => {
     ok(qs.every((q, i) => i === 0 || q.inf !== qs[i - 1].inf), 'no back-to-back repeat');
     ok(qs.every(q => q.answer === conjugate(getVerb(q.inf), q.tense)[q.person]), 'answers match engine');
   });
-  test('top 10 verbs: each example uses a real form of its verb in the named tense', async () => {
+  test('top 50 verbs: each example uses a real form of its verb in the named tense', async () => {
     const { TOP_VERBS } = await import('../data/top-verbs.js');
     const { markForm } = await import('../js/features/verbs.js');
-    eq(TOP_VERBS.length, 10);
-    eq(new Set(TOP_VERBS.map(t => t.inf)).size, 10);
+    eq(TOP_VERBS.length, 50);
+    eq(new Set(TOP_VERBS.map(t => t.inf)).size, 50);
+    eq(TOP_VERBS.slice(0, 10).map(t => t.inf), ['ser', 'haber', 'estar', 'tener', 'hacer', 'poder', 'decir', 'ir', 'ver', 'dar']);
     for (const t of TOP_VERBS) {
       const verb = getVerb(t.inf);
       ok(verb, `${t.inf} missing from verb data`);
@@ -583,18 +584,22 @@ group('conjugation data', () => {
         ok(conjugate(verb, tense).includes(form), `${t.inf} ${tense}: "${form}" is not a form`);
         ok(markForm(es, form), `${t.inf}: "${form}" not found in "${es}"`);
         ok(en && en.length > 3, `${t.inf}: missing English for "${es}"`);
+        ok(es.length <= 90, `${t.inf}: too long to say: "${es}"`);
       }
     }
   });
-  test('top 10 quick quiz: one verb gives its six sentences, "all" gives one per verb', async () => {
+  test('top verbs quick quiz: one verb gives its six sentences, a set gives one per verb', async () => {
     const { makeTopQuiz } = await import('../js/features/verbs.js');
     const { TOP_VERBS } = await import('../data/top-verbs.js');
     const one = makeTopQuiz('hacer');
     eq(one.length, TOP_VERBS.find(t => t.inf === 'hacer').examples.length);
     ok(one.every(q => q.inf === 'hacer' && q.es && q.en && q.form && q.tense), 'hacer questions');
-    const all = makeTopQuiz('all');
+    const all = makeTopQuiz('set:0');
     eq(all.length, 10);
     eq(new Set(all.map(q => q.inf)).size, 10);
+    const s3 = makeTopQuiz('set:2');
+    eq(new Set(s3.map(q => q.inf)), new Set(TOP_VERBS.slice(20, 30).map(t => t.inf)));
+    eq(makeTopQuiz('set:9'), []);
     eq(makeTopQuiz('nope'), []);
   });
   test('common mistakes: known verbs, every top 10 verb covered, wrong differs from right', async () => {
@@ -608,7 +613,7 @@ group('conjugation data', () => {
         ok(wrong !== right, `${inf}: "${wrong}" is the same as the fix`);
       }
     }
-    for (const t of TOP_VERBS) ok(VERB_MISTAKES[t.inf]?.length >= 2, `${t.inf} needs common mistakes`);
+    for (const t of TOP_VERBS.slice(0, 10)) ok(VERB_MISTAKES[t.inf]?.length >= 2, `${t.inf} needs common mistakes`);
   });
   test('markForm finds whole words, any case', async () => {
     const { markForm } = await import('../js/features/verbs.js');

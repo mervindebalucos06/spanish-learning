@@ -48,6 +48,22 @@ group('search pages', () => {
     const irr = files['spanish-verbs/cheat-sheets/irregular-verbs/index.html'];
     for (const form of ['quepo', 'anduve', 'deshecho', 'obtendré']) ok(irr.includes(form), 'irregular sheet missing ' + form);
   });
+  test('the most common verbs: a hub and one page per set of ten, in the sitemap', async () => {
+    if (!isNode) return;
+    const { renderSeoPages, SITE } = await import('../tools/build-seo-pages.js');
+    const { TOP_VERBS } = await import('../data/top-verbs.js');
+    const files = await renderSeoPages();
+    for (const p of ['most-common/', 'most-common/1-10/', 'most-common/11-20/', 'most-common/21-30/', 'most-common/31-40/', 'most-common/41-50/']) {
+      ok(files[`spanish-verbs/${p}index.html`], 'no page ' + p);
+      ok(files['sitemap.xml'].includes(`<loc>${SITE}/spanish-verbs/${p}</loc>`), 'not in sitemap: ' + p);
+    }
+    const set2 = files['spanish-verbs/most-common/11-20/index.html'];
+    for (const t of TOP_VERBS.slice(10, 20)) ok(set2.includes(`id="${t.inf}"`), 'set page lists ' + t.inf);
+    ok(set2.includes('Nadie me <strong>creyó</strong>.'), 'examples with the form in bold');
+    ok(files['spanish-verbs/creer/index.html'].includes('number 19 of the'), 'verb page links its set');
+    ok(files['spanish-verbs/index.html'].includes('href="most-common/"'), 'hub links the list');
+    eq((files['spanish-verbs/cheat-sheets/top-10-verbs/index.html'].match(/class="sheet-verb"/g) || []).length, 10);
+  });
   test('verb pages show their common mistakes', async () => {
     if (!isNode) return;
     const { renderSeoPages } = await import('../tools/build-seo-pages.js');

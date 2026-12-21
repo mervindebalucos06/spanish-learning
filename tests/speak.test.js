@@ -47,6 +47,10 @@ group('speak & listen', () => {
     eq(new Set(set.map(s => s.es)).size, SET_SIZE);
     ok(set.every(s => s.es.length <= MAX_CHARS));
     eq(pickSet([{ es: 'x'.repeat(MAX_CHARS + 1), en: 'long' }]), []);
+    const last = topSentences(4);
+    eq(last.length, 60);
+    ok(last.every(s => s.lesson === 'top50'), 'set 5 scope');
+    ok(!last.some(s => top.some(t => t.es === s.es)), 'sets do not overlap');
   });
   test('the page is on the menu and free', async () => {
     const { FEATURES } = await import('../js/ui/menu.js');

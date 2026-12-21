@@ -1,6 +1,7 @@
 // Writes plain HTML pages that search engines can index, from the site's own data:
 //   spanish-verbs/                 every drill verb, grouped
 //   spanish-verbs/<verb>/          every tense of one verb, what is irregular, examples
+//   spanish-verbs/most-common/   the 50 most used verbs in sets of ten (…/1-10/ … /41-50/)
 //   spanish-verbs/cheat-sheets/    printable verb cheat sheets (PDFs: `node tools/build-pdfs.js`)
 //   dele-exam/                     the six DELE levels
 //   dele-exam/<level>/             one level's tests, timings and pass marks
@@ -12,7 +13,7 @@
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { VERBS, TENSES, PERSONS, conjugate, participle } from '../js/lib/conjugate.js';
 import { WORDS } from '../data/word-of-day.js';
-import { TOP_VERBS } from '../data/top-verbs.js';
+import { TOP_VERBS, SET_COUNT, topSet, setLabel, setOf } from '../data/top-verbs.js';
 import { VERB_MISTAKES } from '../data/verb-mistakes.js';
 import { DELE_LEVELS, DELE_CONFIG } from '../data/dele-config.js';
 
@@ -134,6 +135,29 @@ ${PERSONS.map((p, i) => `          <tr><th scope="row" lang="es">${esc(p)}</th><
       </section>`;
 }
 
+const tenseLabel = id => TENSES.find(t => t.id === id).name;
+const setSlug = n => setLabel(n).replace('–', '-');
+// An example sentence with the verb form in bold.
+function markedEs(es, form) {
+  const i = es.toLowerCase().search(new RegExp(`(?<!\\p{L})${form.toLowerCase()}(?!\\p{L})`, 'u'));
+  return i < 0 ? esc(es) : `${esc(es.slice(0, i))}<strong>${esc(es.slice(i, i + form.length))}</strong>${esc(es.slice(i + form.length))}`;
+}
+const topExamples = t => `<ul class="seo-examples">
+${t.examples.map(([tense, es, en, form]) => `        <li><span class="seo-muted">${esc(tenseLabel(tense))}:</span> <span lang="es">${markedEs(es, form)}</span><br><span class="seo-muted">${esc(en)}</span></li>`).join('\n')}
+      </ul>`;
+
+function topSection(v, up) {
+  const i = TOP_VERBS.findIndex(t => t.inf === v.inf);
+  if (i < 0) return '';
+  const t = TOP_VERBS[i], n = setOf(v.inf);
+  return `    <section>
+      <h2>${esc(cap(v.inf))} in every tense: example sentences</h2>
+      <p>${cap(v.inf)} is number ${i + 1} of the <a href="${up}spanish-verbs/most-common/${setSlug(n)}/">${TOP_VERBS.length} most used Spanish verbs</a>. ${esc(t.note)}</p>
+      ${topExamples(t)}
+    </section>
+`;
+}
+
 function verbPage(v, levels) {
   const slug = verbSlug(v.inf);
   const path = `/spanish-verbs/${slug}/`;
@@ -168,7 +192,7 @@ ${w.phrases.map(([es, en]) => `        <li><strong lang="es">${esc(es)}</strong>
 ${irregularNotes(v).map(n => `      <p>${esc(n)}</p>`).join('\n')}
     </section>
 
-${mistakesSection(v)}
+${topSection(v, up)}${mistakesSection(v)}
     <section>
       <h2>${cap(v.inf)} in all ${TENSES.length} tenses</h2>
       <p class="seo-muted">Jump to: ${TENSES.map(t => `<a href="#${t.id}">${esc(t.name)}</a>`).join(' · ')}</p>
@@ -188,7 +212,7 @@ ${cta(up, `Practise ${esc(v.inf)} until it's automatic`, `Reading a table is a s
     path,
     html: page({
       path,
-      title: `${cap(v.inf)} conjugation: all Spanish tenses${w ? ' with examples' : ''} | Hablalia`,
+      title: `${cap(v.inf)} conjugation: all Spanish tenses${w || TOP_VERBS.some(t => t.inf === v.inf) ? ' with examples' : ''} | Hablalia`,
       description: `${cap(v.inf)} (${v.en}) conjugated in all ${TENSES.length} Spanish tenses. Present: ${pres.slice(0, 3).join(', ')}… Preterite: ${pret[0]}, ${pret[1]}… Past participle: ${part}. ${GROUP[v.group]}.`,
       h1: `<span lang="es">${esc(cap(v.inf))}</span> conjugation`,
       lead: `<span lang="es">${esc(v.inf)}</span> = ${esc(v.en)} · ${GROUP[v.group]}`,
@@ -202,6 +226,7 @@ function verbHub() {
   const path = '/spanish-verbs/';
   const up = '../';
   const body = `
+    <p class="seo-tip"><strong>Where to start:</strong> the ${TOP_VERBS.length} most used verbs, in sets of ten, with example sentences in every tense. <a href="most-common/">The most common Spanish verbs →</a></p>
     <p class="seo-tip"><strong>Printable cheat sheets:</strong> the top 10 verbs, regular endings, stem-changing and irregular verbs on a few pages each. <a href="cheat-sheets/">Download the free PDFs →</a></p>` + ['regular', 'stem', 'irregular'].map(g => `
     <section>
       <h2>${GROUP_PLURAL[g]}</h2>
@@ -219,6 +244,66 @@ ${VERBS.filter(v => v.group === g).map(v => `        <li><a href="${verbSlug(v.i
       lead: `Every verb below has its own page with all ${TENSES.length} tenses, from the present to the conditional perfect.`,
       body,
       crumbs: [['Hablalia', '/'], ['Spanish verbs', path]],
+    }),
+  };
+}
+
+// ---- Most common verbs, in sets of ten ---------------------------------------------------------
+
+function topSetPage(n) {
+  const label = setLabel(n), path = `/spanish-verbs/most-common/${setSlug(n)}/`, up = '../../../';
+  const verbs = topSet(n), base = n * 10;
+  const names = verbs.map(t => t.inf);
+  const body = `
+    <p class="seo-links">${Array.from({ length: SET_COUNT }, (_, k) => k === n ? `<strong>${setLabel(k)}</strong>` : `<a href="../${setSlug(k)}/">${setLabel(k)}</a>`).join(' ')}</p>
+    <p class="seo-links">${verbs.map((t, i) => `<a href="#${verbSlug(t.inf)}" lang="es">${base + i + 1}. ${esc(t.inf)}</a>`).join(' ')}</p>
+${verbs.map((t, i) => {
+  const v = VERBS.find(x => x.inf === t.inf);
+  return `    <section id="${verbSlug(t.inf)}">
+      <h2><span class="seo-muted">${base + i + 1}.</span> <span lang="es">${esc(v.inf)}</span> <small class="seo-muted">${esc(v.en)}</small></h2>
+      <p>${esc(t.note)}</p>
+      <p class="seo-muted"><strong>Present:</strong> <span lang="es">${conjugate(v, 'present').map(esc).join(', ')}</span> · <strong>Preterite:</strong> <span lang="es">${conjugate(v, 'preterite').map(esc).join(', ')}</span></p>
+      ${topExamples(t)}
+      <p><a href="${up}spanish-verbs/${verbSlug(v.inf)}/">${esc(cap(v.inf))} in all ${TENSES.length} tenses →</a></p>
+    </section>`;
+}).join('\n')}
+${cta(up, `Quiz yourself on verbs ${label}`, 'In the Hablalia app each of these verbs has its conjugation table, the sentences above read aloud, and a quick quiz where you fill the verb back in. You can also say the sentences out loud and get them checked.',
+    [[`Quiz verbs ${label}`, `#/verbs/top/${encodeURIComponent(verbs[0].inf)}`], ['Say them out loud', `#/speak/pronounce/top${(n + 1) * 10}`]])}
+    <p class="seo-links">${n > 0 ? `<a href="../${setSlug(n - 1)}/">← Verbs ${setLabel(n - 1)}</a>` : ''} ${n < SET_COUNT - 1 ? `<a href="../${setSlug(n + 1)}/">Verbs ${setLabel(n + 1)} →</a>` : ''}</p>`;
+  return {
+    path,
+    html: page({
+      path,
+      title: `The most common Spanish verbs ${label}: forms and example sentences | Hablalia`,
+      description: `Spanish verbs ${label} by frequency (${names.join(', ')}): what each one means, its present and preterite, and six example sentences in different tenses with English translations.`,
+      h1: `The most common Spanish verbs: ${label}`,
+      lead: `Verbs ${label} of the ${TOP_VERBS.length} you will hear and use most, each with example sentences in different tenses.`,
+      body,
+      crumbs: [['Hablalia', '/'], ['Spanish verbs', '/spanish-verbs/'], ['Most common verbs', '/spanish-verbs/most-common/'], [label, path]],
+    }),
+  };
+}
+
+function topHub() {
+  const path = '/spanish-verbs/most-common/', up = '../../';
+  const body = `
+${Array.from({ length: SET_COUNT }, (_, n) => `    <section>
+      <h2><a href="${setSlug(n)}/">Verbs ${setLabel(n)}</a></h2>
+      <ol class="seo-verb-list" start="${n * 10 + 1}">
+${topSet(n).map(t => `        <li><a href="${setSlug(n)}/#${verbSlug(t.inf)}" lang="es">${esc(t.inf)}</a> <span class="seo-muted">${esc(VERBS.find(x => x.inf === t.inf).en)}</span></li>`).join('\n')}
+      </ol>
+    </section>`).join('\n')}
+${cta(up, 'Learn them ten at a time', 'In the Hablalia app every set has conjugation tables, the example sentences read aloud and a quick quiz.', [['Start with verbs 1–10', '#/verbs/top'], ['Printable cheat sheets', 'spanish-verbs/cheat-sheets/']])}`;
+  return {
+    path,
+    html: page({
+      path,
+      title: `The ${TOP_VERBS.length} most common Spanish verbs, with example sentences | Hablalia`,
+      description: `The ${TOP_VERBS.length} most used Spanish verbs in order of frequency, in sets of ten: ${TOP_VERBS.slice(0, 8).map(t => t.inf).join(', ')}… Each verb with its meaning, key forms and example sentences in English and Spanish.`,
+      h1: `The ${TOP_VERBS.length} most common Spanish verbs`,
+      lead: `In order of how often they are used, in sets of ten. Learn the first ten and you can already say a lot.`,
+      body,
+      crumbs: [['Hablalia', '/'], ['Spanish verbs', '/spanish-verbs/'], ['Most common verbs', path]],
     }),
   };
 }
@@ -249,7 +334,7 @@ export const SHEETS = [
     id: 'top-10-verbs', title: 'The 10 most used Spanish verbs',
     description: 'A printable cheat sheet of the 10 most used Spanish verbs (ser, haber, estar, tener, hacer, poder, decir, ir, ver, dar): present, preterite, imperfect and future, the past participle and an example for each.',
     body: () => `<div class="sheet-grid">
-${TOP_VERBS.map((t, i) => {
+${topSet(0).map((t, i) => {
   const v = VERBS.find(x => x.inf === t.inf);
   const [, es, en] = t.examples[0];
   return `      <section class="sheet-verb">
@@ -306,7 +391,7 @@ function sheetPage(s) {
       lead: `Free printable cheat sheet · <a href="${up}downloads/${pdfName(s)}" download>Download the PDF</a> · <a href="javascript:print()">Print this page</a>`,
       body: `
     ${s.body()}
-${cta(up, 'Practise until you know them by heart', 'A cheat sheet is for looking things up. In the Hablalia verb drill you type the forms, accents optional, and the ones you get wrong come back until you know them.', [['Go to the verb drill', '#/verbs'], ['Quiz the top 10 verbs', '#/verbs/top'], ['All cheat sheets', 'spanish-verbs/cheat-sheets/']])}`,
+${cta(up, 'Practise until you know them by heart', 'A cheat sheet is for looking things up. In the Hablalia verb drill you type the forms, accents optional, and the ones you get wrong come back until you know them.', [['Go to the verb drill', '#/verbs'], ['Quiz the top verbs', '#/verbs/top'], ['All cheat sheets', 'spanish-verbs/cheat-sheets/']])}`,
       crumbs: [['Hablalia', '/'], ['Spanish verbs', '/spanish-verbs/'], ['Cheat sheets', '/spanish-verbs/cheat-sheets/'], [s.title, path]],
     }),
   };
@@ -423,7 +508,7 @@ ${cta(up, 'Find your DELE level', 'The free placement quiz suggests which DELE l
 
 export async function renderSeoPages() {
   const levels = await tenseLevels();
-  const pages = [verbHub(), ...VERBS.map(v => verbPage(v, levels)), sheetHub(), ...SHEETS.map(sheetPage), deleHub(), ...DELE_LEVELS.map(delePage)];
+  const pages = [verbHub(), ...VERBS.map(v => verbPage(v, levels)), topHub(), ...Array.from({ length: SET_COUNT }, (_, n) => topSetPage(n)), sheetHub(), ...SHEETS.map(sheetPage), deleHub(), ...DELE_LEVELS.map(delePage)];
   const files = Object.fromEntries(pages.map(p => [p.path.slice(1) + 'index.html', p.html]));
   files['sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
