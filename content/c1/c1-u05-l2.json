@@ -1,0 +1,85 @@
+{
+  "id": "c1-u05-l2",
+  "title": "Citar y parafrasear",
+  "goals": [
+    "I can quote a source with según, de acuerdo con and en palabras de",
+    "I can use precise reporting verbs (afirmar, sostener, señalar, advertir) with the right tenses",
+    "I can paraphrase a source in my own words and avoid plagiarism"
+  ],
+  "vocab": [
+    { "es": "según", "en": "according to", "ex": "Según el informe, el desempleo ha bajado." },
+    { "es": "de acuerdo con", "en": "according to, in line with", "ex": "De acuerdo con los datos, la población envejece." },
+    { "es": "afirmar", "en": "to state", "ex": "El autor afirma que la medida es insuficiente." },
+    { "es": "sostener", "en": "to maintain, to argue", "ex": "Algunos expertos sostienen lo contrario." },
+    { "es": "señalar", "en": "to point out", "ex": "La OMS señala que el problema es global." },
+    { "es": "advertir", "en": "to warn", "ex": "Los científicos advierten del riesgo." },
+    { "es": "la fuente", "en": "source", "ex": "Hay que citar siempre la fuente." },
+    { "es": "el plagio", "en": "plagiarism", "ex": "Copiar sin citar es plagio." },
+    { "es": "la cita textual", "en": "direct quotation", "ex": "Pon la cita textual entre comillas." },
+    { "es": "en palabras de", "en": "in the words of", "ex": "En palabras de la ministra, «no hay tiempo que perder»." }
+  ],
+  "grammar": {
+    "title": "Quoting, reporting and paraphrasing",
+    "explanation": [
+      "Direct quotation: copy the words exactly, in comillas (« » or “ ”), and name the source: En palabras de la autora, «la lectura es un acto de libertad». Introduce it with según, de acuerdo con, como afirma or en palabras de.",
+      "Reporting verbs are more precise than decir: afirmar (state), sostener (maintain), señalar (point out), advertir (warn), subrayar (stress), reconocer (admit), cuestionar (question), proponer (propose). After a present verb, keep the tense: El informe señala que el paro ha bajado. After a past verb, move it back: El informe señalaba que el paro había bajado.",
+      "Paraphrasing means expressing the same idea in your own words, still citing the source. Change the structure (verb to noun: aumentar → el aumento; active to passive), use synonyms and shorten. Original: «Los jóvenes leen cada vez menos libros en papel». Paraphrase: Según García (2023), la lectura de libros impresos ha disminuido entre los jóvenes. Copying without citing is plagio."
+    ],
+    "table": {
+      "head": ["original", "paraphrase"],
+      "rows": [
+        ["Los precios han subido mucho.", "Se ha producido un aumento considerable de los precios."],
+        ["La gente usa más el móvil que el ordenador.", "El uso del teléfono móvil supera al del ordenador."],
+        ["Muchos estudiantes no terminan la carrera.", "El abandono universitario es elevado."],
+        ["Las ciudades contaminan cada vez más.", "La contaminación urbana sigue en aumento."]
+      ]
+    },
+    "examples": [
+      { "es": "Según un estudio de la Universidad de Granada, dormir poco afecta a la memoria.", "en": "According to a study by the University of Granada, sleeping too little affects memory." },
+      { "es": "La autora sostiene que la educación debería ser gratuita.", "en": "The author maintains that education should be free." },
+      { "es": "El informe advertía que la situación había empeorado.", "en": "The report warned that the situation had worsened." },
+      { "es": "Como afirma el autor, «leer es viajar sin moverse».", "en": "As the author states, \"reading is travelling without moving\"." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "¿Leen menos los jóvenes?",
+    "body": [
+      "Es frecuente oír que los jóvenes ya no leen. Sin embargo, los datos ofrecen una imagen más compleja. Según el último barómetro de hábitos de lectura, el 75 % de los jóvenes de entre 14 y 24 años lee libros en su tiempo libre, un porcentaje superior al de cualquier otro grupo de edad.",
+      "La socióloga Marta Ruiz sostiene que el problema no es la cantidad, sino el formato. En sus palabras, «los jóvenes leen más que nunca, pero leen de otra manera: en pantallas, en fragmentos y a menudo mientras hacen otras cosas». De acuerdo con esta visión, la lectura no estaría desapareciendo, sino transformándose.",
+      "Otros expertos, en cambio, se muestran más pesimistas. El psicólogo Andrés Molina advierte que la lectura en pantalla favorece una comprensión superficial y señala que, en sus estudios, los estudiantes que leían en papel recordaban mejor los detalles del texto. Molina reconoce, no obstante, que las diferencias disminuyen cuando los lectores están acostumbrados al formato digital.",
+      "En resumen, las fuentes coinciden en que los jóvenes siguen leyendo, aunque discrepan sobre las consecuencias del cambio de formato. Parafraseando a Ruiz, podría decirse que la pregunta ya no es si los jóvenes leen, sino cómo lo hacen."
+    ],
+    "en": [
+      "You often hear that young people no longer read. However, the data paint a more complex picture. According to the latest survey of reading habits, 75% of young people aged 14 to 24 read books in their free time, a higher percentage than any other age group.",
+      "The sociologist Marta Ruiz maintains that the problem is not quantity but format. In her words, \"young people read more than ever, but they read differently: on screens, in fragments and often while doing other things.\" According to this view, reading is not disappearing but changing.",
+      "Other experts, by contrast, are more pessimistic. The psychologist Andrés Molina warns that reading on screens encourages superficial understanding, and points out that in his studies, students who read on paper remembered the details of the text better. Molina admits, however, that the differences shrink when readers are used to the digital format.",
+      "In short, the sources agree that young people are still reading, although they disagree about the consequences of the change of format. To paraphrase Ruiz, one could say that the question is no longer whether young people read, but how they do it."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does Marta Ruiz say about young people's reading?", "options": ["they read a lot, but in a different way", "they hardly read at all", "they only read on paper"], "answer": 0 },
+    { "type": "choice", "q": "Which reporting verb means «to warn»?", "options": ["advertir", "reconocer", "sostener"], "answer": 0 },
+    { "type": "gap", "q": "El informe señalaba que el paro ___ bajado. (haber, pluperfect)", "answer": "había" },
+    { "type": "gap", "q": "Copiar un texto sin citar la fuente es ___.", "answer": "plagio" },
+    { "type": "match", "pairs": [["afirmar", "to state"], ["sostener", "to maintain"], ["señalar", "to point out"], ["reconocer", "to admit"]] },
+    { "type": "order", "answer": "Hay que citar siempre la fuente.", "en": "You must always cite the source." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a paragraph (150–180 words) presenting two views on social media: «Las redes sociales han acercado a las personas como nunca antes» (Laura Gil, periodista) and «Nunca hemos estado tan conectados ni nos hemos sentido tan solos» (Pedro Vidal, psicólogo). Use one direct quote and one paraphrase.",
+    "checklist": [
+      "I used one direct quote in comillas, introduced with en palabras de, según or como afirma",
+      "I paraphrased the other view in my own words and still named the source",
+      "I used at least three different reporting verbs"
+    ],
+    "model": "Las opiniones sobre el impacto de las redes sociales están muy divididas. Por un lado, la periodista Laura Gil sostiene que estas plataformas han reducido las distancias entre las personas. Según Gil, nunca había sido tan fácil mantener el contacto con familiares que viven lejos o encontrar a personas con nuestros mismos intereses. Por otro lado, el psicólogo Pedro Vidal advierte de un efecto contrario. En sus palabras, «nunca hemos estado tan conectados ni nos hemos sentido tan solos». Vidal señala que la comunicación a través de la pantalla no sustituye al contacto real y reconoce que muchos de sus pacientes jóvenes pasan horas en las redes sin sentirse acompañados. En mi opinión, ambas posturas tienen parte de razón: las redes acercan a quienes están lejos, pero pueden alejar a quienes están a nuestro lado."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which is a good paraphrase of «Los precios han subido mucho»?", "options": ["Se ha producido un aumento considerable de los precios.", "Los precios han subido mucho, dice el autor.", "Los precios son caros."], "answer": 0 },
+    { "type": "gap", "q": "___ el informe, el desempleo ha bajado.", "answer": "Según" },
+    { "type": "choice", "q": "La autora afirmó que la medida ___ insuficiente.", "options": ["era", "sea", "será sido"], "answer": 0 },
+    { "type": "gap", "q": "En ___ de la ministra, «no hay tiempo que perder».", "answer": "palabras" },
+    { "type": "order", "answer": "Algunos expertos sostienen lo contrario.", "en": "Some experts argue the opposite." }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "c1-u05-l1",
+  "title": "Estructura del ensayo",
+  "goals": [
+    "I can organise an argumentative essay: introduction, body and conclusion",
+    "I can use connectors to order, add, contrast, give examples and show consequences",
+    "I can use impersonal structures typical of academic writing: se considera que, cabe destacar que"
+  ],
+  "vocab": [
+    { "es": "en primer lugar", "en": "firstly", "ex": "En primer lugar, conviene definir el problema." },
+    { "es": "asimismo", "en": "likewise, also", "ex": "Asimismo, el estudio analiza los costes." },
+    { "es": "no obstante", "en": "however", "ex": "No obstante, los resultados no son definitivos." },
+    { "es": "por un lado", "en": "on the one hand", "ex": "Por un lado, el teletrabajo ahorra tiempo." },
+    { "es": "por otro lado", "en": "on the other hand", "ex": "Por otro lado, puede provocar aislamiento." },
+    { "es": "cabe destacar", "en": "it is worth noting", "ex": "Cabe destacar que la muestra era pequeña." },
+    { "es": "en lo que respecta a", "en": "as regards", "ex": "En lo que respecta a la salud, los datos son positivos." },
+    { "es": "de ahí que", "en": "hence", "ex": "Ahorran tiempo; de ahí que estén más satisfechos." },
+    { "es": "el argumento", "en": "argument", "ex": "Su argumento principal es económico." },
+    { "es": "la tesis", "en": "thesis", "ex": "La tesis del autor es que el teletrabajo ha llegado para quedarse." }
+  ],
+  "grammar": {
+    "title": "Structuring an argumentative essay",
+    "explanation": [
+      "A C1 essay has three parts. Introduction: present the topic and state your thesis (En este ensayo se analizará… / Mi postura es que…). Body: one main idea per paragraph, each with an argument and an example or a figure. Conclusion: sum up and give a final assessment (see lesson 3).",
+      "Connectors guide the reader. Order: en primer lugar, en segundo lugar, por último. Addition: además, asimismo, del mismo modo. Contrast: sin embargo, no obstante, por el contrario. Concession: si bien + indicative (si bien es cierto que…). Examples: por ejemplo, tal es el caso de. Consequence: por consiguiente, por lo tanto, de ahí que + subjunctive.",
+      "Academic Spanish prefers impersonal structures to yo: se considera que, se ha demostrado que, cabe destacar que, conviene señalar que, es preciso tener en cuenta que. Use the present for general truths, and replace informal words (cosa, mucho, súper) with precise ones (aspecto, considerablemente, sumamente)."
+    ],
+    "table": {
+      "head": ["function", "connectors"],
+      "rows": [
+        ["order", "en primer lugar, en segundo lugar, por último"],
+        ["addition", "además, asimismo, del mismo modo"],
+        ["contrast", "sin embargo, no obstante, por el contrario"],
+        ["concession", "si bien, aun cuando, a pesar de que"],
+        ["example", "por ejemplo, tal es el caso de"],
+        ["consequence", "por consiguiente, por lo tanto, de ahí que"]
+      ]
+    },
+    "examples": [
+      { "es": "En este ensayo se analizarán las ventajas y los inconvenientes del teletrabajo.", "en": "This essay will analyse the advantages and disadvantages of remote work." },
+      { "es": "Si bien es cierto que ahorra tiempo, también puede provocar aislamiento.", "en": "While it is true that it saves time, it can also cause isolation." },
+      { "es": "Se ha demostrado que la productividad no disminuye.", "en": "It has been shown that productivity does not fall." },
+      { "es": "Los trabajadores tienen más tiempo libre; de ahí que estén más satisfechos.", "en": "Workers have more free time; hence they are more satisfied." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "¿Ha llegado el teletrabajo para quedarse?",
+    "body": [
+      "Desde 2020, millones de personas trabajan desde casa al menos una parte de la semana. En este ensayo se analizarán las ventajas y los inconvenientes de esta modalidad, con el fin de valorar si se trata de una moda pasajera o de un cambio duradero.",
+      "En primer lugar, cabe destacar el ahorro de tiempo y de dinero. Un trabajador que tarda una hora en llegar a la oficina recupera diez horas semanales, que puede dedicar a su familia o a descansar. Asimismo, las empresas reducen gastos en alquiler, electricidad y material.",
+      "En segundo lugar, se ha demostrado que la productividad no disminuye, siempre que los objetivos estén bien definidos. Varias encuestas indican, además, que los empleados se sienten más satisfechos; de ahí que muchas empresas utilicen el teletrabajo para atraer talento.",
+      "No obstante, el teletrabajo también presenta inconvenientes. Por un lado, puede provocar aislamiento y dificultar la colaboración espontánea entre compañeros. Por otro lado, no todas las viviendas reúnen las condiciones adecuadas, lo cual perjudica especialmente a los trabajadores más jóvenes, que suelen vivir en pisos pequeños o compartidos.",
+      "En lo que respecta al futuro, todo parece indicar que se impondrá un modelo híbrido. Si bien es cierto que la oficina seguirá siendo necesaria para ciertas tareas, resulta difícil imaginar una vuelta completa a la situación anterior."
+    ],
+    "en": [
+      "Since 2020, millions of people have worked from home for at least part of the week. This essay will analyse the advantages and disadvantages of this way of working in order to assess whether it is a passing fashion or a lasting change.",
+      "Firstly, it is worth noting the savings in time and money. A worker who takes an hour to get to the office gains ten hours a week, which they can spend with their family or resting. Likewise, companies cut spending on rent, electricity and supplies.",
+      "Secondly, it has been shown that productivity does not fall, provided that goals are clearly defined. Several surveys also indicate that employees feel more satisfied; hence many companies use remote work to attract talent.",
+      "However, remote work also has drawbacks. On the one hand, it can cause isolation and make spontaneous collaboration between colleagues more difficult. On the other hand, not all homes are suitable, which particularly affects younger workers, who often live in small or shared flats.",
+      "As regards the future, everything suggests that a hybrid model will prevail. While it is true that the office will still be needed for certain tasks, it is hard to imagine a complete return to how things were before."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "According to the essay, which model is likely to prevail?", "options": ["a hybrid model", "full remote work", "a full return to the office"], "answer": 0 },
+    { "type": "choice", "q": "Which connector introduces a contrast?", "options": ["no obstante", "asimismo", "en primer lugar"], "answer": 0 },
+    { "type": "gap", "q": "Tienen más tiempo libre; de ahí que ___ más satisfechos. (estar, ellos)", "answer": "estén" },
+    { "type": "gap", "q": "Cabe ___ que la muestra era pequeña.", "answer": "destacar" },
+    { "type": "match", "pairs": [["en primer lugar", "order"], ["asimismo", "addition"], ["no obstante", "contrast"], ["tal es el caso de", "example"]] },
+    { "type": "order", "answer": "Se ha demostrado que la productividad no disminuye.", "en": "It has been shown that productivity does not fall." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write an argumentative essay (220–260 words) on «¿Deberían ser gratuitas las universidades?» or a topic of your choice.",
+    "checklist": [
+      "My introduction presents the topic and states my thesis",
+      "Each body paragraph has one main idea, an argument and an example",
+      "I used at least six connectors from at least four groups",
+      "I used at least two impersonal structures (se considera que, cabe destacar que…)"
+    ],
+    "model": "En muchos países se debate si la universidad debería ser gratuita. En este ensayo se defenderá que el acceso a la educación superior debe ser gratuito, aunque con ciertas condiciones. En primer lugar, cabe destacar que la educación es un derecho y no un privilegio. Si el precio de la matrícula es alto, solo estudian quienes pueden pagarlo; de ahí que muchos jóvenes con talento se queden fuera. Asimismo, se ha demostrado que una población más formada genera más riqueza y paga más impuestos a largo plazo. En segundo lugar, la gratuidad reduce el endeudamiento de los estudiantes. Tal es el caso de Alemania, donde las universidades públicas no cobran matrícula. No obstante, es preciso tener en cuenta el coste para el Estado. Por consiguiente, sería razonable exigir un rendimiento mínimo: si un estudiante suspende varias veces, debería pagar parte de los estudios. En definitiva, considero que la universidad gratuita es una inversión, no un gasto, siempre que se gestione con responsabilidad."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which sentence sounds the most academic?", "options": ["Se considera que el problema es grave.", "Yo creo que es una cosa muy grave.", "El problema es súper grave."], "answer": 0 },
+    { "type": "gap", "q": "Si ___ es cierto que ahorra tiempo, también aísla.", "answer": "bien" },
+    { "type": "choice", "q": "«Asimismo» means…", "options": ["likewise, also", "however", "therefore"], "answer": 0 },
+    { "type": "gap", "q": "En lo que ___ a la salud, los datos son positivos.", "answer": "respecta" },
+    { "type": "order", "answer": "Por otro lado, puede provocar aislamiento.", "en": "On the other hand, it can cause isolation." }
+  ]
+}

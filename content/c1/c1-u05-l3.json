@@ -1,0 +1,86 @@
+{
+  "id": "c1-u05-l3",
+  "title": "Conclusiones sólidas",
+  "goals": [
+    "I can write a conclusion that sums up, gives a final assessment and looks ahead",
+    "I can use concluding connectors: en definitiva, en suma, a la luz de lo expuesto",
+    "I can avoid weak endings: new arguments, repetition and empty clichés"
+  ],
+  "vocab": [
+    { "es": "en definitiva", "en": "ultimately, in short", "ex": "En definitiva, las ventajas superan a los inconvenientes." },
+    { "es": "en suma", "en": "in sum", "ex": "En suma, se trata de un problema complejo." },
+    { "es": "a modo de conclusión", "en": "by way of conclusion", "ex": "A modo de conclusión, conviene recordar tres ideas." },
+    { "es": "a la luz de", "en": "in light of", "ex": "A la luz de los datos, la medida parece eficaz." },
+    { "es": "por consiguiente", "en": "consequently", "ex": "Por consiguiente, es necesario actuar." },
+    { "es": "resulta imprescindible", "en": "it is essential", "ex": "Resulta imprescindible invertir en educación." },
+    { "es": "a largo plazo", "en": "in the long term", "ex": "A largo plazo, los beneficios serán mayores." },
+    { "es": "queda por ver", "en": "it remains to be seen", "ex": "Queda por ver si la medida funcionará." },
+    { "es": "abordar", "en": "to tackle", "ex": "Es urgente abordar el problema de la vivienda." },
+    { "es": "el tópico", "en": "cliché", "ex": "Evita terminar con un tópico." }
+  ],
+  "grammar": {
+    "title": "Writing a strong conclusion",
+    "explanation": [
+      "A good conclusion does three things: it sums up the main ideas in new words (En definitiva, el teletrabajo ofrece…), it gives a clear final assessment that answers the question in the title, and it looks ahead or proposes something (Resulta imprescindible que las empresas…, A largo plazo…).",
+      "Concluding connectors: en definitiva, en suma, en conclusión, a modo de conclusión, en resumen, a la luz de lo expuesto, por todo lo anterior. Vary them rather than always writing para concluir. Proposals often use an expression + subjunctive: es necesario que, resulta imprescindible que + present subjunctive; sería conveniente que + imperfect subjunctive.",
+      "Weak conclusions introduce a new argument, copy the introduction word for word, or end with an empty cliché (cada persona es un mundo, el tiempo lo dirá). A strong final sentence is concrete: a recommendation, a question for the future, or a link back to the opening."
+    ],
+    "table": {
+      "head": ["step", "useful language"],
+      "rows": [
+        ["sum up", "En definitiva… / En suma… / A la luz de lo expuesto…"],
+        ["assess", "Todo parece indicar que… / Considero que… / Las ventajas superan a…"],
+        ["propose", "Resulta imprescindible que… / Sería conveniente que… + subjunctive"],
+        ["look ahead", "A largo plazo… / Queda por ver si…"]
+      ]
+    },
+    "examples": [
+      { "es": "En definitiva, el teletrabajo ofrece más ventajas que inconvenientes.", "en": "Ultimately, remote work offers more advantages than disadvantages." },
+      { "es": "A la luz de lo expuesto, resulta imprescindible que las empresas establezcan normas claras.", "en": "In light of the above, it is essential that companies set clear rules." },
+      { "es": "Sería conveniente que el Gobierno ofreciera ayudas a los jóvenes.", "en": "It would be advisable for the government to offer support to young people." },
+      { "es": "Queda por ver si este modelo se mantendrá a largo plazo.", "en": "It remains to be seen whether this model will last in the long term." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Dos conclusiones para el mismo ensayo",
+    "body": [
+      "Un profesor pidió a sus alumnos un ensayo sobre la pregunta «¿Debería prohibirse el uso del móvil en los colegios?». Estas son las conclusiones de dos estudiantes.",
+      "Conclusión de Pablo: «Para concluir, el móvil tiene cosas buenas y cosas malas. Además, muchos padres piensan que los niños necesitan el móvil para estar localizados. Cada persona es un mundo, así que es difícil saber qué es mejor. El tiempo lo dirá».",
+      "Conclusión de Irene: «En definitiva, los argumentos analizados muestran que el uso libre del móvil en clase perjudica la concentración y la convivencia, aunque el dispositivo puede ser útil en actividades concretas. A la luz de lo expuesto, considero que no debería prohibirse por completo, sino regularse: resulta imprescindible que cada centro establezca normas claras sobre cuándo y para qué se puede usar. A largo plazo, enseñar a los alumnos a utilizar la tecnología con responsabilidad será más eficaz que cualquier prohibición».",
+      "El profesor explicó a la clase por qué la segunda conclusión era mejor. La de Pablo introducía un argumento nuevo, el de los padres, no respondía a la pregunta y terminaba con dos tópicos vacíos. La de Irene, en cambio, resumía las ideas principales con otras palabras, daba una opinión clara y proponía una solución concreta."
+    ],
+    "en": [
+      "A teacher asked his students for an essay on the question \"Should mobile phones be banned in schools?\" These are two students' conclusions.",
+      "Pablo's conclusion: \"To conclude, mobile phones have good things and bad things. Also, many parents think children need a phone so they can be reached. Everyone is different, so it's hard to know what is best. Time will tell.\"",
+      "Irene's conclusion: \"Ultimately, the arguments analysed show that unrestricted phone use in class harms concentration and relationships, although the device can be useful in specific activities. In light of the above, I believe it should not be banned completely but regulated: it is essential that each school sets clear rules on when and for what it can be used. In the long term, teaching students to use technology responsibly will be more effective than any ban.\"",
+      "The teacher explained to the class why the second conclusion was better. Pablo's introduced a new argument, the one about parents, didn't answer the question and ended with two empty clichés. Irene's, on the other hand, summed up the main ideas in different words, gave a clear opinion and proposed a concrete solution."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is Irene's final position?", "options": ["phones should be regulated, not banned", "phones should be completely banned", "each student should decide"], "answer": 0 },
+    { "type": "choice", "q": "Which is a weakness of Pablo's conclusion?", "options": ["it introduces a new argument", "it is too long", "it uses too many connectors"], "answer": 0 },
+    { "type": "gap", "q": "Resulta imprescindible que cada centro ___ normas claras. (establecer)", "answer": "establezca" },
+    { "type": "gap", "q": "Sería conveniente que el Gobierno ___ ayudas. (ofrecer, imperfect subjunctive)", "answer": "ofreciera" },
+    { "type": "match", "pairs": [["En definitiva…", "sum up"], ["Considero que…", "assess"], ["Resulta imprescindible que…", "propose"], ["Queda por ver si…", "look ahead"]] },
+    { "type": "order", "answer": "En definitiva, las ventajas superan a los inconvenientes.", "en": "Ultimately, the advantages outweigh the disadvantages." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write two possible conclusions (80–100 words each) for an essay on «¿Deberían las ciudades prohibir los coches en el centro?»: one in favour and one against.",
+    "checklist": [
+      "Each conclusion sums up, gives a clear assessment and proposes or looks ahead",
+      "I used at least three different concluding connectors",
+      "I used resulta imprescindible que or sería conveniente que + subjunctive",
+      "I avoided new arguments and clichés"
+    ],
+    "model": "A favor: En definitiva, los datos analizados demuestran que limitar el tráfico en el centro reduce la contaminación y mejora la calidad de vida de los vecinos. Por consiguiente, considero que las ciudades deberían prohibir los coches privados en sus cascos históricos. Resulta imprescindible, eso sí, que esta medida vaya acompañada de un transporte público eficaz y barato. — En contra: En suma, aunque la contaminación es un problema real, una prohibición total perjudicaría a los comercios y a las personas con movilidad reducida. A la luz de lo expuesto, sería conveniente que los ayuntamientos apostaran por alternativas graduales, como peajes o zonas de bajas emisiones. Queda por ver, en cualquier caso, cómo evolucionará el coche eléctrico."
+  },
+  "quiz": [
+    { "type": "choice", "q": "Which ending is a cliché to avoid?", "options": ["El tiempo lo dirá.", "Resulta imprescindible regular su uso.", "Queda por ver si la medida funcionará."], "answer": 0 },
+    { "type": "gap", "q": "A la ___ de los datos, la medida parece eficaz.", "answer": "luz" },
+    { "type": "choice", "q": "A good conclusion should…", "options": ["answer the question in the title", "add a new argument", "repeat the introduction word for word"], "answer": 0 },
+    { "type": "gap", "q": "Es urgente ___ el problema de la vivienda. (to tackle)", "answer": "abordar" },
+    { "type": "order", "answer": "Queda por ver si este modelo se mantendrá.", "en": "It remains to be seen whether this model will last." }
+  ]
+}
