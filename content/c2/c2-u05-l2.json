@@ -1,0 +1,92 @@
+{
+  "id": "c2-u05-l2",
+  "title": "Narrativa",
+  "goals": [
+    "I can analyse a narrative: narrator, point of view, time and structure",
+    "I can use narrative tenses with literary control, including flashback and foreshadowing",
+    "I can recognise and use direct, indirect and free indirect speech"
+  ],
+  "vocab": [
+    { "es": "el narrador omnisciente", "en": "omniscient narrator", "ex": "El narrador omnisciente conoce los pensamientos de todos." },
+    { "es": "el narrador testigo", "en": "witness narrator", "ex": "El narrador testigo cuenta lo que vio." },
+    { "es": "el punto de vista", "en": "point of view", "ex": "La historia se cuenta desde el punto de vista del niño." },
+    { "es": "la analepsis", "en": "flashback", "ex": "La novela empieza con una analepsis." },
+    { "es": "la prolepsis", "en": "flash-forward, foreshadowing", "ex": "La prolepsis anticipa la muerte del personaje." },
+    { "es": "el estilo indirecto libre", "en": "free indirect speech", "ex": "El estilo indirecto libre mezcla la voz del narrador y del personaje." },
+    { "es": "el desenlace", "en": "ending, outcome", "ex": "El desenlace es inesperado." },
+    { "es": "la trama", "en": "plot", "ex": "La trama se desarrolla en un solo día." },
+    { "es": "el personaje", "en": "character", "ex": "Es un personaje lleno de contradicciones." },
+    { "es": "verosímil", "en": "plausible, believable", "ex": "Los diálogos resultan muy verosímiles." }
+  ],
+  "grammar": {
+    "title": "Analysing and writing narrative",
+    "explanation": [
+      "The narrator can be omnisciente (third person, knows everything, including thoughts), protagonista (first person, tells their own story), testigo (first or third person, tells what they saw) or equisciente (third person, but limited to one character's point of view). Ask: who speaks, what do they know, and how close are they to the characters?",
+      "Time: the imperfect describes the background and habits, the preterite moves the action forward, and the pluperfect takes us back (analepsis: Años antes, su padre había abandonado el pueblo). The conditional can anticipate the future from the past (prolepsis: Aquella sería la última vez que la viera). Many stories begin in medias res, in the middle of the action, and fill in the past later.",
+      "Speech: direct (Dijo: «Me voy»), indirect (Dijo que se iba) and free indirect, which blends the narrator's voice with the character's thoughts without verbs of saying or quotation marks (Se iba. Claro que se iba. ¿Qué otra cosa podía hacer?). Free indirect speech brings the reader very close to the character and is common in modern fiction."
+    ],
+    "table": {
+      "head": ["technique", "example"],
+      "rows": [
+        ["imperfect – background", "Llovía y el bar estaba vacío."],
+        ["preterite – action", "De pronto, se abrió la puerta."],
+        ["pluperfect – flashback", "Diez años antes, la había conocido en ese mismo bar."],
+        ["conditional – prolepsis", "No sabía que aquella sería su última noche juntos."],
+        ["direct speech", "Le dijo: «No me esperes»."],
+        ["free indirect speech", "No la esperaría. ¿Cómo iba a esperarla después de todo?"]
+      ]
+    },
+    "examples": [
+      { "es": "La novela empieza in medias res, con el protagonista ya en la cárcel.", "en": "The novel begins in medias res, with the protagonist already in prison." },
+      { "es": "Años antes, su abuela le había contado aquella historia.", "en": "Years earlier, his grandmother had told him that story." },
+      { "es": "Aquella sería la última carta que recibiera de él.", "en": "That would be the last letter she received from him." },
+      { "es": "Tenía que decírselo. Pero ¿cómo? ¿Y si no la creía?", "en": "She had to tell him. But how? And what if he didn't believe her?" }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "La última carta",
+    "body": [
+      "El cartero llegó a las once, como todos los martes, pero aquel día Elvira no salió a recibirlo. Llevaba una semana sin salir de casa. Desde la ventana de la cocina lo vio dejar un sobre en el buzón y alejarse calle abajo, con su bicicleta oxidada y su silbido de siempre.",
+      "Tardó una hora en atreverse a bajar. El sobre era azul, la letra inclinada, el sello de Buenos Aires. Lo reconoció enseguida. Cuarenta años. Cuarenta años sin una sola palabra, y ahora esto.",
+      "La última vez que había visto a Julián fue en la estación de tren, en el otoño de 1983. Él le había prometido que volvería en cuanto encontrara trabajo, que solo serían unos meses, que le escribiría cada semana. Ella le había creído, porque a los veinte años se cree todo. Durante el primer año llegaron seis cartas; después, ninguna.",
+      "Elvira se sentó en el banco del patio y dio vueltas al sobre entre las manos. ¿Y si eran malas noticias? ¿Y si era otra mentira? No, no pensaba abrirlo. Lo tiraría a la basura, como debería haber hecho con su recuerdo hacía mucho tiempo. Pero no lo tiró.",
+      "Lo abrió al anochecer, con la luz ya encendida. Dentro había una sola hoja y una fotografía en blanco y negro: los dos, muy jóvenes, riendo en la playa de Gijón. Al dorso, con la misma letra inclinada, Julián había escrito: «Nunca dejé de escribirte. Las cartas que no te llegaron las tiene mi madre».",
+      "Elvira no lo sabía todavía, pero aquella noche sería la primera de muchas que pasaría en vela, leyendo, por fin, cuarenta años de cartas."
+    ],
+    "en": [
+      "The postman arrived at eleven, as he did every Tuesday, but that day Elvira didn't go out to meet him. She hadn't left the house for a week. From the kitchen window she watched him leave an envelope in the letterbox and ride off down the street, on his rusty bicycle, whistling as always.",
+      "It took her an hour to pluck up the courage to go down. The envelope was blue, the handwriting slanted, the stamp from Buenos Aires. She recognised it immediately. Forty years. Forty years without a single word, and now this.",
+      "The last time she had seen Julián was at the railway station, in the autumn of 1983. He had promised her that he would come back as soon as he found work, that it would only be a few months, that he would write to her every week. She had believed him, because at twenty you believe everything. During the first year six letters arrived; after that, none.",
+      "Elvira sat down on the bench in the courtyard and turned the envelope over in her hands. What if it was bad news? What if it was another lie? No, she wasn't going to open it. She would throw it in the bin, as she should have done with her memory of him long ago. But she didn't throw it away.",
+      "She opened it at dusk, with the light already on. Inside there was a single sheet of paper and a black-and-white photograph: the two of them, very young, laughing on the beach at Gijón. On the back, in the same slanted handwriting, Julián had written: \"I never stopped writing to you. The letters that never reached you are with my mother.\"",
+      "Elvira didn't know it yet, but that night would be the first of many she would spend awake, reading, at last, forty years of letters."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does the last paragraph contain?", "options": ["a prolepsis (it anticipates the future)", "a flashback to 1983", "direct speech"], "answer": 0 },
+    { "type": "choice", "q": "«¿Y si eran malas noticias? ¿Y si era otra mentira?» is an example of…", "options": ["free indirect speech", "direct speech", "an omniscient comment"], "answer": 0 },
+    { "type": "gap", "q": "La última vez que la ___ visto fue en 1983. (haber, él)", "answer": "había" },
+    { "type": "gap", "q": "Aquella noche ___ la primera de muchas. (ser, conditional)", "answer": "sería" },
+    { "type": "match", "pairs": [["la analepsis", "flashback"], ["la prolepsis", "flash-forward"], ["el desenlace", "ending"], ["la trama", "plot"]] },
+    { "type": "order", "answer": "El desenlace es inesperado.", "en": "The ending is unexpected." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write the opening of a short story (220–280 words). Start in medias res, include one flashback with the pluperfect, a moment of free indirect speech and one prolepsis with the conditional.",
+    "checklist": [
+      "I started in the middle of the action",
+      "I used the imperfect for background and the preterite for events",
+      "I included a flashback with the pluperfect",
+      "I used free indirect speech and a prolepsis (sería, volvería…)"
+    ],
+    "model": "Cuando sonó el teléfono, Tomás ya sabía quién llamaba. Eran las tres de la madrugada y solo una persona en el mundo se atrevería a despertarlo a esas horas. Dejó que sonara cuatro, cinco, seis veces. Afuera llovía sobre los tejados del barrio y el reloj de la cocina marcaba los segundos con una lentitud insoportable. Su hermano y él no se hablaban desde hacía tres años. La última vez, en el entierro de su padre, habían discutido delante de todo el pueblo por una herencia que, al final, ni siquiera existía. Tomás había jurado entonces que no volvería a dirigirle la palabra. ¿Y ahora qué? ¿Qué podía querer a las tres de la mañana? Dinero, seguro. O algo peor. No, no iba a contestar. Que llamara a otro. El teléfono dejó de sonar. Tomás respiró hondo y volvió a la cama, pero no consiguió dormirse. A las cuatro, sin saber muy bien por qué, se levantó, se vistió y cogió las llaves del coche. No podía imaginar que aquel viaje por la carretera de la costa cambiaría su vida para siempre, ni que, antes del amanecer, volvería a abrazar a su hermano por primera vez en tres años."
+  },
+  "quiz": [
+    { "type": "choice", "q": "A narrator who knows the thoughts of all the characters is…", "options": ["omnisciente", "testigo", "protagonista"], "answer": 0 },
+    { "type": "gap", "q": "La novela empieza con una ___. (flashback)", "answer": "analepsis" },
+    { "type": "choice", "q": "Which tense usually moves the action forward in a story?", "options": ["the preterite", "the imperfect", "the pluperfect"], "answer": 0 },
+    { "type": "gap", "q": "Los diálogos resultan muy ___. (believable)", "answer": "verosímiles" },
+    { "type": "order", "answer": "Es un personaje lleno de contradicciones.", "en": "It's a character full of contradictions." }
+  ]
+}

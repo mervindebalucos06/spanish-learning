@@ -268,7 +268,7 @@
           { "id": "c2-u04-l1", "title": "Muletillas y marcadores", "en": "Fillers and markers" },
           { "id": "c2-u04-l2", "title": "Jerga juvenil", "en": "Youth slang" },
           { "id": "c2-u04-l3", "title": "Ironía y atenuación", "en": "Irony and hedging" } ] },
-        { "id": "c2-u05", "title": "Lengua literaria", "summary": "Literary Spanish.", "lessons": [
+        { "id": "c2-u05", "ready": true, "title": "Lengua literaria", "summary": "Literary Spanish.", "lessons": [
           { "id": "c2-u05-l1", "title": "Figuras retóricas", "en": "Rhetorical figures" },
           { "id": "c2-u05-l2", "title": "Narrativa", "en": "Narrative" },
           { "id": "c2-u05-l3", "title": "Poesía", "en": "Poetry" } ] },

@@ -1,0 +1,93 @@
+{
+  "id": "c2-u05-l1",
+  "title": "Figuras retóricas",
+  "goals": [
+    "I can identify advanced rhetorical figures: oxímoron, paradoja, quiasmo, hipérbaton, sinestesia, aliteración",
+    "I can explain the effect of a figure in a text, not just name it",
+    "I can recognise rhetorical figures in advertising, speeches and everyday language"
+  ],
+  "vocab": [
+    { "es": "el oxímoron", "en": "oxymoron", "ex": "«Un silencio atronador» es un oxímoron." },
+    { "es": "la paradoja", "en": "paradox", "ex": "«Vivo sin vivir en mí» es una paradoja." },
+    { "es": "el quiasmo", "en": "chiasmus", "ex": "«Ni son todos los que están, ni están todos los que son» es un quiasmo." },
+    { "es": "el hipérbaton", "en": "hyperbaton, inverted word order", "ex": "El hipérbaton altera el orden lógico de la frase." },
+    { "es": "la sinestesia", "en": "synaesthesia", "ex": "«Un color chillón» es una sinestesia." },
+    { "es": "la aliteración", "en": "alliteration", "ex": "La aliteración repite un mismo sonido." },
+    { "es": "el asíndeton", "en": "asyndeton (omitting conjunctions)", "ex": "«Llegué, vi, vencí» es un asíndeton." },
+    { "es": "el polisíndeton", "en": "polysyndeton (repeating conjunctions)", "ex": "El polisíndeton ralentiza el ritmo." },
+    { "es": "la metonimia", "en": "metonymy", "ex": "«Leer a Cervantes» es una metonimia." },
+    { "es": "el eslogan", "en": "slogan", "ex": "El eslogan juega con el doble sentido." }
+  ],
+  "grammar": {
+    "title": "Rhetorical figures",
+    "explanation": [
+      "Figures of contrast: the oxímoron joins two opposite words (un silencio atronador, la soledad sonora); the paradoja expresses an apparently contradictory idea that hides a truth (Muero porque no muero – Santa Teresa); the quiasmo repeats two elements in reverse order (Hay que comer para vivir, no vivir para comer).",
+      "Figures of sound and order: the aliteración repeats a sound to create an effect (En el silencio solo se escuchaba / un susurro de abejas que sonaba – Garcilaso: the s imitates the buzzing); the hipérbaton changes the normal word order (Del salón en el ángulo oscuro – Bécquer); the asíndeton removes conjunctions to speed up (Acude, corre, vuela) and the polisíndeton multiplies them to slow down or accumulate (y llora y grita y suplica).",
+      "Figures of meaning: the sinestesia mixes senses (un verde chillón, una voz dulce); the metonimia names something by a related thing (tomar una copa, leer a Cervantes, la Corona). In a commentary, always link the figure to its effect: El asíndeton acelera el ritmo y transmite la angustia del poeta. These figures are also everywhere in advertising and political speeches."
+    ],
+    "table": {
+      "head": ["figure", "example"],
+      "rows": [
+        ["oxímoron", "un silencio atronador / la música callada"],
+        ["paradoja", "Vivo sin vivir en mí."],
+        ["quiasmo", "Comer para vivir, no vivir para comer."],
+        ["aliteración", "un susurro de abejas que sonaba"],
+        ["hipérbaton", "Del salón en el ángulo oscuro…"],
+        ["asíndeton / polisíndeton", "Acude, corre, vuela. / y llora y grita y suplica"],
+        ["sinestesia", "un amarillo chillón"],
+        ["metonimia", "tomar una copa / leer a Cervantes"]
+      ]
+    },
+    "examples": [
+      { "es": "El oxímoron «la soledad sonora» sugiere una soledad llena de vida.", "en": "The oxymoron \"sonorous solitude\" suggests a solitude full of life." },
+      { "es": "La aliteración de la ese imita el zumbido de las abejas.", "en": "The alliteration of the s imitates the buzzing of the bees." },
+      { "es": "El asíndeton acelera el ritmo y transmite urgencia.", "en": "The asyndeton speeds up the rhythm and conveys urgency." },
+      { "es": "Muchos eslóganes publicitarios se basan en un quiasmo.", "en": "Many advertising slogans are based on a chiasmus." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "La retórica, de los clásicos al anuncio",
+    "body": [
+      "Solemos pensar que las figuras retóricas pertenecen a los libros de texto y a los poemas del Siglo de Oro. Sin embargo, las usamos a diario sin darnos cuenta, y los publicistas y los políticos las conocen mejor que muchos profesores de literatura.",
+      "Pensemos en el oxímoron. Cuando San Juan de la Cruz habla de «la música callada» y «la soledad sonora», une conceptos opuestos para expresar una experiencia mística que no cabe en el lenguaje ordinario. Pero cuando un anuncio promete un «lujo asequible» o un periódico describe un «silencio atronador» en el Parlamento, el mecanismo es exactamente el mismo: el choque entre dos ideas contrarias llama la atención del lector.",
+      "Algo parecido ocurre con el quiasmo. La famosa frase «Ni están todos los que son, ni son todos los que están», que se atribuye a la puerta de un manicomio, se recuerda precisamente por su estructura en espejo. Por eso, tantos eslóganes y discursos la imitan: «No te preguntes qué puede hacer tu país por ti; pregúntate qué puedes hacer tú por tu país».",
+      "La aliteración, por su parte, explota la música de las palabras. Garcilaso de la Vega la usó para que el lector casi escuchara a las abejas: «En el silencio solo se escuchaba / un susurro de abejas que sonaba». Hoy la encontramos en las marcas y en los titulares, porque los sonidos repetidos se quedan grabados en la memoria.",
+      "Incluso el asíndeton tiene una larga historia. Julio César resumió una victoria con tres palabras, «Vine, vi, vencí», y siglos después Lope de Vega definió el amor en un soneto que acumula verbos sin conjunciones: «Desmayarse, atreverse, estar furioso». La ausencia de nexos acelera el ritmo y transmite agitación.",
+      "Conocer estas figuras no sirve solo para aprobar un examen de literatura. Sirve, sobre todo, para leer el mundo con ojos críticos y descubrir cómo intentan persuadirnos."
+    ],
+    "en": [
+      "We tend to think that rhetorical figures belong in textbooks and Golden Age poems. However, we use them every day without realising, and advertisers and politicians know them better than many literature teachers.",
+      "Take the oxymoron. When Saint John of the Cross speaks of \"silent music\" and \"sonorous solitude\", he joins opposite concepts to express a mystical experience that cannot fit into ordinary language. But when an advert promises \"affordable luxury\" or a newspaper describes a \"deafening silence\" in Parliament, the mechanism is exactly the same: the clash between two opposing ideas grabs the reader's attention.",
+      "Something similar happens with chiasmus. The famous phrase \"Not all who are mad are in here, and not all in here are mad\", supposedly written on the door of an asylum, is remembered precisely for its mirror structure. That's why so many slogans and speeches imitate it: \"Ask not what your country can do for you; ask what you can do for your country.\"",
+      "Alliteration, for its part, exploits the music of words. Garcilaso de la Vega used it so that the reader could almost hear the bees: \"In the silence all that could be heard / was a whisper of bees humming.\" Today we find it in brand names and headlines, because repeated sounds stick in the memory.",
+      "Even asyndeton has a long history. Julius Caesar summed up a victory in three words, \"I came, I saw, I conquered\", and centuries later Lope de Vega defined love in a sonnet that piles up verbs without conjunctions: \"To faint, to dare, to be furious\". The absence of connectors speeds up the rhythm and conveys agitation.",
+      "Knowing these figures isn't only useful for passing a literature exam. Above all, it helps us read the world with a critical eye and discover how others try to persuade us."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "According to the text, why is it useful to know rhetorical figures?", "options": ["to read the world critically and spot persuasion", "only to pass literature exams", "to write longer sentences"], "answer": 0 },
+    { "type": "choice", "q": "«Un lujo asequible» is an example of…", "options": ["oxímoron", "aliteración", "hipérbaton"], "answer": 0 },
+    { "type": "gap", "q": "«Vine, vi, vencí» es un ___. (figure without conjunctions)", "answer": "asíndeton" },
+    { "type": "gap", "q": "La ___ repite un mismo sonido.", "answer": "aliteración" },
+    { "type": "match", "pairs": [["un silencio atronador", "oxímoron"], ["un amarillo chillón", "sinestesia"], ["leer a Cervantes", "metonimia"], ["comer para vivir, no vivir para comer", "quiasmo"]] },
+    { "type": "order", "answer": "El polisíndeton ralentiza el ritmo.", "en": "Polysyndeton slows down the rhythm." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Find (or invent) three slogans, headlines or lines of a song that use rhetorical figures. Write a short analysis (150–190 words) naming each figure and explaining its effect.",
+    "checklist": [
+      "I analysed at least three different figures",
+      "For each one, I explained the effect, not just the name",
+      "I used commentary language (el autor utiliza, transmite, sugiere, refuerza…)"
+    ],
+    "model": "El primer ejemplo es el eslogan de una cadena de supermercados: «Calidad, precio, cercanía». Se trata de un asíndeton: la ausencia de conjunciones crea un ritmo rápido y contundente, como si la marca no necesitara dar más explicaciones. El segundo es un titular deportivo publicado tras una derrota inesperada: «Un silencio atronador en el estadio». El oxímoron une dos ideas opuestas para transmitir la intensidad del momento: el silencio de miles de aficionados resulta más impactante que cualquier grito. Por último, en el estribillo de una canción popular se repite «Ni contigo ni sin ti tienen mis males remedio». Esta paradoja, que procede de un antiguo poema, expresa la contradicción de un amor que hace sufrir tanto cuando está presente como cuando falta. En los tres casos, las figuras retóricas cumplen la misma función: llamar la atención y hacer que el mensaje se quede grabado en la memoria."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Del salón en el ángulo oscuro» (Bécquer) is an example of…", "options": ["hipérbaton", "sinestesia", "metonimia"], "answer": 0 },
+    { "type": "gap", "q": "«Una voz dulce» mezcla dos sentidos: es una ___.", "answer": "sinestesia" },
+    { "type": "choice", "q": "«Tomar una copa» (have a drink) is…", "options": ["a metonymy", "a paradox", "an alliteration"], "answer": 0 },
+    { "type": "gap", "q": "«Vivo sin vivir en mí» es una ___.", "answer": "paradoja" },
+    { "type": "order", "answer": "El eslogan juega con el doble sentido.", "en": "The slogan plays on the double meaning." }
+  ]
+}

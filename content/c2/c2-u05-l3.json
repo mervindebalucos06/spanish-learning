@@ -1,0 +1,92 @@
+{
+  "id": "c2-u05-l3",
+  "title": "Poesía",
+  "goals": [
+    "I can count syllables in Spanish poetry, including sinalefa and the final-stress rule",
+    "I can identify common metres and forms: octosílabo, endecasílabo, soneto, romance",
+    "I can distinguish rima consonante and rima asonante and comment on a short poem"
+  ],
+  "vocab": [
+    { "es": "la métrica", "en": "metre, prosody", "ex": "La métrica estudia la medida de los versos." },
+    { "es": "la sílaba métrica", "en": "metrical syllable", "ex": "Las sílabas métricas no siempre coinciden con las gramaticales." },
+    { "es": "la sinalefa", "en": "synaloepha (joining vowels)", "ex": "Por la sinalefa, «mi alma» cuenta como dos sílabas." },
+    { "es": "la estrofa", "en": "stanza", "ex": "El poema tiene cuatro estrofas." },
+    { "es": "el soneto", "en": "sonnet", "ex": "Un soneto tiene catorce versos endecasílabos." },
+    { "es": "el romance", "en": "ballad (octosyllabic)", "ex": "El romance es una forma muy popular." },
+    { "es": "la rima asonante", "en": "assonant rhyme (vowels only)", "ex": "«Casa» y «mala» tienen rima asonante." },
+    { "es": "la rima consonante", "en": "full rhyme", "ex": "«Canción» y «corazón» tienen rima consonante." },
+    { "es": "el yo poético", "en": "poetic voice, speaker", "ex": "El yo poético se dirige a la amada." },
+    { "es": "el verso libre", "en": "free verse", "ex": "Muchos poetas modernos escriben en verso libre." }
+  ],
+  "grammar": {
+    "title": "Spanish metre and rhyme",
+    "explanation": [
+      "Counting syllables: count up to the last stressed syllable and add one. So a line ending in a word stressed on the penultimate syllable (llana) has the same count as its grammatical syllables; ending in an aguda (stress on the last syllable, e.g. azul) add one; ending in an esdrújula (e.g. pájaro) subtract one. Sinalefa: a vowel at the end of a word joins the vowel at the start of the next one into a single syllable (mi‿alma = 3 sílabas: mi‿al-ma).",
+      "Lines of up to eight syllables are de arte menor; nine or more, de arte mayor. The octosílabo (8) is the line of popular poetry and the romance: an unlimited series of octosyllables with assonant rhyme in the even lines. The endecasílabo (11) came from Italy in the 16th century and is the line of the soneto: 14 hendecasyllables in two quartets and two tercets (ABBA ABBA CDC DCD, among other patterns).",
+      "Rima consonante: vowels and consonants match from the last stressed vowel (canción / corazón). Rima asonante: only the vowels match (casa / mala / alma: a-a). Lines without rhyme are versos sueltos or blancos; poems without regular metre are in verso libre, common since the 20th century. In a commentary, connect form and meaning: a short line can suggest speed or song; a long one, reflection."
+    ],
+    "table": {
+      "head": ["term", "example"],
+      "rows": [
+        ["sinalefa", "mi‿alma: mi-al-ma (3, not 4)"],
+        ["final aguda (+1)", "en mi pupila tu pupila azul: 10 + 1 = 11"],
+        ["octosílabo", "Verde que te quiero verde (8)"],
+        ["endecasílabo", "Cerrar podrá mis ojos la postrera (11)"],
+        ["rima consonante", "canción / corazón"],
+        ["rima asonante", "casa / alma (a-a)"]
+      ]
+    },
+    "examples": [
+      { "es": "«Verde que te quiero verde» es un octosílabo de Lorca.", "en": "\"Green, how I want you green\" is an octosyllable by Lorca." },
+      { "es": "En el romance, riman en asonante los versos pares.", "en": "In a romance, the even lines have assonant rhyme." },
+      { "es": "El soneto consta de dos cuartetos y dos tercetos.", "en": "The sonnet consists of two quatrains and two tercets." },
+      { "es": "La brevedad del verso refuerza la intensidad del mensaje.", "en": "The brevity of the line reinforces the intensity of the message." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Comentario: la Rima XXI de Bécquer",
+    "body": [
+      "«¿Qué es poesía?, dices mientras clavas / en mi pupila tu pupila azul. / ¿Qué es poesía? ¿Y tú me lo preguntas? / Poesía… eres tú.»",
+      "Gustavo Adolfo Bécquer publicó sus Rimas en 1871, un año después de su muerte, gracias a sus amigos. Son poemas breves, de lenguaje sencillo y tono íntimo, que anuncian la poesía moderna en español. La Rima XXI es probablemente la más famosa.",
+      "El tema es la definición de la poesía, que el yo poético identifica con la mujer amada. La estructura es la de un pequeño diálogo: en los dos primeros versos, la amada formula una pregunta; en los dos últimos, el poeta responde con otra pregunta y una afirmación final.",
+      "La forma refuerza el sentido. Los tres primeros versos son endecasílabos o casi, con un ritmo amplio, mientras que el último es mucho más breve: «Po-e-sí-a‿e-res-tú» tiene siete sílabas gramaticales, pero, por la sinalefa entre «poesía» y «eres» y por la palabra aguda final, se cuenta como un heptasílabo. Esa brevedad, junto con los puntos suspensivos que crean una pausa de expectación, hace que la respuesta caiga con toda la fuerza de una revelación. La rima es asonante en los versos pares (azul / tú), como en buena parte de la lírica popular.",
+      "Cabe destacar también la repetición de la pregunta «¿Qué es poesía?» y el paralelismo de «mi pupila tu pupila», que une las miradas de los dos amantes en el centro del verso. Del poema se desprende una idea profundamente romántica: la poesía no está en las palabras ni en los libros, sino en la experiencia del amor y la belleza.",
+      "En apenas veinte palabras, Bécquer consigue lo que muchos tratados no logran: definir la poesía haciéndola."
+    ],
+    "en": [
+      "\"What is poetry?, you say as you fix / your blue pupil on my pupil. / What is poetry? And you ask me? / Poetry… is you.\"",
+      "Gustavo Adolfo Bécquer's Rimas were published in 1871, a year after his death, thanks to his friends. They are short poems, in simple language and with an intimate tone, which herald modern poetry in Spanish. Rima XXI is probably the most famous.",
+      "The theme is the definition of poetry, which the poetic voice identifies with the beloved woman. The structure is that of a short dialogue: in the first two lines, the beloved asks a question; in the last two, the poet answers with another question and a final statement.",
+      "The form reinforces the meaning. The first three lines are hendecasyllables or nearly so, with a broad rhythm, while the last is much shorter: \"Po-e-sí-a e-res tú\" has seven grammatical syllables, but because of the synaloepha between \"poesía\" and \"eres\" and the stressed final word, it counts as a seven-syllable line. That brevity, together with the ellipsis that creates a pause of expectation, makes the answer land with all the force of a revelation. The rhyme is assonant in the even lines (azul / tú), as in much popular lyric poetry.",
+      "Also worth noting is the repetition of the question \"What is poetry?\" and the parallelism of \"my pupil your pupil\", which joins the two lovers' gazes in the middle of the line. A deeply Romantic idea emerges from the poem: poetry is not in words or books, but in the experience of love and beauty.",
+      "In barely twenty words, Bécquer achieves what many treatises fail to: defining poetry by doing it."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "Why is the last line of the poem so effective, according to the commentary?", "options": ["its brevity and the pause before it", "it has the longest line", "it uses a difficult word"], "answer": 0 },
+    { "type": "choice", "q": "What type of rhyme do «azul» and «tú» have?", "options": ["asonante", "consonante", "no rhyme"], "answer": 0 },
+    { "type": "gap", "q": "Por la ___, «mi alma» cuenta como dos sílabas.", "answer": "sinalefa" },
+    { "type": "gap", "q": "Un soneto tiene catorce versos ___. (11 syllables)", "answer": "endecasílabos" },
+    { "type": "match", "pairs": [["octosílabo", "8 syllables"], ["endecasílabo", "11 syllables"], ["soneto", "14 lines"], ["romance", "assonant even lines"]] },
+    { "type": "order", "answer": "El poema tiene cuatro estrofas.", "en": "The poem has four stanzas." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a short commentary (180–230 words) on a poem or song lyric of your choice, or on these lines by Antonio Machado: «Todo pasa y todo queda, / pero lo nuestro es pasar, / pasar haciendo caminos, / caminos sobre la mar.»",
+    "checklist": [
+      "I stated the theme and the structure",
+      "I counted the syllables of at least one line and named the metre",
+      "I identified the type of rhyme",
+      "I connected the form (metre, repetition, rhyme) to the meaning"
+    ],
+    "model": "Estos versos de Antonio Machado, incluidos en «Proverbios y cantares», reflexionan sobre el paso del tiempo y el sentido de la vida humana. La estrofa puede dividirse en dos partes: el primer verso presenta una paradoja de alcance universal, «Todo pasa y todo queda», y los tres siguientes la aplican al ser humano, cuyo destino es pasar dejando huella. Desde el punto de vista métrico, se trata de cuatro octosílabos, el verso más característico de la poesía popular española; por ejemplo, «To-do-pa-sa‿y-to-do-que-da» tiene ocho sílabas gracias a la sinalefa. La rima es asonante en los versos pares (pasar / mar), como en el romance tradicional, lo que da al poema un tono sencillo y cercano. Cabe destacar la anadiplosis, es decir, la repetición de la última palabra de un verso al comienzo del siguiente: «pasar / pasar», «caminos / caminos». Esta figura encadena los versos del mismo modo que los pasos encadenan un camino, y crea un ritmo de avance continuo. La imagen final, «caminos sobre la mar», resulta especialmente poderosa: en el mar las huellas se borran enseguida, de modo que nuestra vida, aunque deja rastro, es también efímera. En mi opinión, Machado consigue expresar una idea filosófica compleja con una forma popular y sencilla."
+  },
+  "quiz": [
+    { "type": "choice", "q": "A line ending in an aguda word (e.g. azul): you…", "options": ["add one syllable", "subtract one syllable", "count normally"], "answer": 0 },
+    { "type": "gap", "q": "«Canción» y «corazón» tienen rima ___.", "answer": "consonante" },
+    { "type": "choice", "q": "Lines of up to eight syllables are…", "options": ["de arte menor", "de arte mayor", "versos libres"], "answer": 0 },
+    { "type": "gap", "q": "El yo ___ se dirige a la amada.", "answer": "poético" },
+    { "type": "order", "answer": "Muchos poetas modernos escriben en verso libre.", "en": "Many modern poets write in free verse." }
+  ]
+}
