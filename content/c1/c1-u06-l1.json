@@ -1,0 +1,87 @@
+{
+  "id": "c1-u06-l1",
+  "title": "El informe",
+  "goals": [
+    "I can organise a report: objective, methodology, results and recommendations",
+    "I can write objectively with the passive se and impersonal phrases",
+    "I can present and compare figures: aumentar un 10 %, uno de cada cuatro, frente a"
+  ],
+  "vocab": [
+    { "es": "el objetivo", "en": "aim", "ex": "El objetivo del informe es analizar las ventas." },
+    { "es": "la metodología", "en": "methodology", "ex": "La metodología incluye encuestas y entrevistas." },
+    { "es": "la encuesta", "en": "survey", "ex": "Se realizó una encuesta a 500 clientes." },
+    { "es": "el incremento", "en": "increase", "ex": "Se registró un incremento del 15 %." },
+    { "es": "la disminución", "en": "decrease", "ex": "Hubo una disminución de las quejas." },
+    { "es": "frente a", "en": "compared with", "ex": "Las ventas crecieron un 8 % frente al 3 % del año anterior." },
+    { "es": "respecto a", "en": "in relation to", "ex": "Los costes bajaron respecto a 2023." },
+    { "es": "se recomienda", "en": "it is recommended", "ex": "Se recomienda ampliar el horario de atención." },
+    { "es": "el plazo de entrega", "en": "delivery time", "ex": "El plazo de entrega se redujo a dos días." },
+    { "es": "el punto débil", "en": "weak point", "ex": "El precio es nuestro principal punto débil." }
+  ],
+  "grammar": {
+    "title": "Writing a report",
+    "explanation": [
+      "A report has clear sections with headings: 1. Objetivo (El presente informe tiene como objetivo…), 2. Metodología (Se realizó… / Se entrevistó a…), 3. Resultados, 4. Conclusiones y recomendaciones (Se recomienda…). Keep paragraphs short and let the figures speak.",
+      "Objectivity: use the impersonal or passive se and the passive with ser: Se analizaron 500 respuestas / Los datos fueron recogidos en marzo. Avoid yo and opinion words (creo, me parece) and use se observa que, los datos indican que, cabe señalar que.",
+      "Figures: aumentar or crecer un 10 % (note the un), pasar de X a Y, la mitad, un tercio, uno de cada cuatro, frente a, respecto a. Percentages take an article: el 40 % de los clientes. The verb can agree with either part: El 40 % de los clientes está satisfecho / están satisfechos."
+    ],
+    "table": {
+      "head": ["section", "typical phrases"],
+      "rows": [
+        ["objective", "El presente informe tiene como objetivo…"],
+        ["methodology", "Se realizó una encuesta a… / Se analizaron…"],
+        ["results", "Los datos indican que… / Se observa un aumento del…"],
+        ["comparison", "…frente al 3 % del año anterior / respecto a 2023"],
+        ["recommendations", "Se recomienda… / Sería conveniente que…"]
+      ]
+    },
+    "examples": [
+      { "es": "El presente informe tiene como objetivo evaluar la satisfacción de los clientes.", "en": "The aim of this report is to assess customer satisfaction." },
+      { "es": "Se realizaron 40 entrevistas entre enero y marzo.", "en": "Forty interviews were carried out between January and March." },
+      { "es": "Las ventas online aumentaron un 25 % respecto al año anterior.", "en": "Online sales rose by 25% compared with the previous year." },
+      { "es": "Uno de cada cuatro clientes se quejó del plazo de entrega.", "en": "One in four customers complained about delivery times." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Informe: satisfacción de los clientes de la tienda online",
+    "body": [
+      "1. Objetivo. El presente informe tiene como objetivo evaluar la satisfacción de los clientes de la tienda online durante el primer semestre del año y proponer medidas de mejora.",
+      "2. Metodología. Se realizó una encuesta en línea a 500 clientes que habían comprado al menos una vez entre enero y junio. Asimismo, se analizaron las 320 reclamaciones recibidas por correo electrónico y por teléfono en el mismo periodo.",
+      "3. Resultados. Los datos indican que el 78 % de los clientes está satisfecho o muy satisfecho con la calidad de los productos, frente al 71 % del año anterior. Sin embargo, se observa un aumento de las quejas relacionadas con la entrega: uno de cada cuatro clientes considera que el plazo de entrega es demasiado largo. Por otra parte, las devoluciones disminuyeron un 12 %, lo cual podría deberse a la mejora de las fotografías y de las descripciones de la web.",
+      "4. Conclusiones y recomendaciones. En términos generales, la valoración de la tienda es positiva. No obstante, el plazo de entrega constituye el principal punto débil. Por consiguiente, se recomienda negociar con la empresa de transporte un servicio de entrega en 48 horas e informar al cliente del estado de su pedido mediante mensajes automáticos. Asimismo, sería conveniente que el servicio de atención al cliente ampliara su horario a los sábados."
+    ],
+    "en": [
+      "1. Objective. The aim of this report is to assess the satisfaction of the online shop's customers during the first half of the year and to propose improvements.",
+      "2. Methodology. An online survey was sent to 500 customers who had bought at least once between January and June. In addition, the 320 complaints received by email and phone in the same period were analysed.",
+      "3. Results. The data show that 78% of customers are satisfied or very satisfied with the quality of the products, compared with 71% the previous year. However, there is an increase in complaints about delivery: one in four customers thinks delivery takes too long. Returns, on the other hand, fell by 12%, which may be due to the improved photos and descriptions on the website.",
+      "4. Conclusions and recommendations. Overall, the shop is rated positively. However, delivery time is its main weak point. It is therefore recommended to negotiate a 48-hour delivery service with the courier and to keep customers informed of their order status with automatic messages. It would also be advisable for customer service to open on Saturdays."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What is the shop's main weak point?", "options": ["delivery times", "product quality", "the website photos"], "answer": 0 },
+    { "type": "choice", "q": "Which sentence sounds objective?", "options": ["Los datos indican que las ventas han subido.", "Yo creo que vendemos más.", "Me parece que va genial."], "answer": 0 },
+    { "type": "gap", "q": "Las ventas aumentaron ___ 25 % respecto al año anterior.", "answer": "un" },
+    { "type": "gap", "q": "Se ___ una encuesta a 500 clientes. (realizar, preterite)", "answer": "realizó" },
+    { "type": "match", "pairs": [["objective", "El presente informe tiene como objetivo…"], ["methodology", "Se analizaron 320 reclamaciones."], ["results", "Se observa un aumento de las quejas."], ["recommendations", "Se recomienda ampliar el horario."]] },
+    { "type": "order", "answer": "Uno de cada cuatro clientes se quejó.", "en": "One in four customers complained." }
+  ],
+  "task": {
+    "kind": "writing",
+    "prompt": "Write a short report (200–240 words) on a survey at your school, workplace or neighbourhood. You can invent the data. Include an objective, the methodology, the results and recommendations.",
+    "checklist": [
+      "My report has four headed sections",
+      "I used the passive se at least three times (se realizó, se analizaron…)",
+      "I compared figures with frente a, respecto a or uno de cada…",
+      "I made at least two recommendations (se recomienda, sería conveniente que…)"
+    ],
+    "model": "1. Objetivo. El presente informe tiene como objetivo conocer la opinión de los empleados sobre el nuevo horario flexible. 2. Metodología. Se realizó una encuesta anónima a los 120 trabajadores de la empresa durante la primera semana de mayo y se entrevistó a cinco jefes de equipo. 3. Resultados. Los datos indican que el 82 % de los empleados está satisfecho con el horario flexible, frente al 54 % que valoraba positivamente el horario anterior. Además, las bajas por enfermedad disminuyeron un 15 % respecto al mismo periodo del año pasado. Sin embargo, uno de cada tres jefes de equipo señala que resulta más difícil organizar reuniones. 4. Recomendaciones. Se recomienda mantener el horario flexible y establecer una franja común, de diez a una, en la que todos los empleados estén disponibles. Asimismo, sería conveniente que se utilizara un calendario compartido para planificar las reuniones con antelación."
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Frente al 71 % del año anterior» is used to…", "options": ["compare figures", "give a recommendation", "describe the method"], "answer": 0 },
+    { "type": "gap", "q": "Se ___ ampliar el horario de atención. (recomendar)", "answer": "recomienda" },
+    { "type": "choice", "q": "Las devoluciones ___ un 12 %.", "options": ["disminuyeron", "disminuyó de", "disminuyendo"], "answer": 0 },
+    { "type": "gap", "q": "El presente informe tiene como ___ evaluar la satisfacción.", "answer": "objetivo" },
+    { "type": "order", "answer": "Los datos indican que el plazo es demasiado largo.", "en": "The data show that delivery takes too long." }
+  ]
+}

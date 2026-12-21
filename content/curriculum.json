@@ -225,7 +225,7 @@
           { "id": "c1-u05-l1", "title": "Estructura del ensayo", "en": "Essay structure" },
           { "id": "c1-u05-l2", "title": "Citar y parafrasear", "en": "Quoting and paraphrasing" },
           { "id": "c1-u05-l3", "title": "Conclusiones sólidas", "en": "Strong conclusions" } ] },
-        { "id": "c1-u06", "title": "El mundo profesional", "summary": "Professional communication.", "lessons": [
+        { "id": "c1-u06", "ready": true, "title": "El mundo profesional", "summary": "Professional communication.", "lessons": [
           { "id": "c1-u06-l1", "title": "El informe", "en": "Reports" },
           { "id": "c1-u06-l2", "title": "Reuniones y negociación", "en": "Meetings and negotiation" },
           { "id": "c1-u06-l3", "title": "Presentaciones", "en": "Presentations" } ] },

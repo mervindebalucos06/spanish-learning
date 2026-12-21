@@ -1,0 +1,88 @@
+{
+  "id": "c1-u06-l3",
+  "title": "Presentaciones",
+  "goals": [
+    "I can open a presentation with an outline and close it with a summary",
+    "I can guide the audience with signposting: a continuación, paso ahora a, como pueden ver",
+    "I can handle questions, including ones I can't answer straight away"
+  ],
+  "vocab": [
+    { "es": "la diapositiva", "en": "slide", "ex": "En la siguiente diapositiva verán los datos." },
+    { "es": "constar de", "en": "to consist of", "ex": "La presentación consta de tres partes." },
+    { "es": "a continuación", "en": "next", "ex": "A continuación, les explicaré el proyecto." },
+    { "es": "pasar a", "en": "to move on to", "ex": "Paso ahora a la segunda parte." },
+    { "es": "como pueden ver", "en": "as you can see", "ex": "Como pueden ver en el gráfico, las ventas suben." },
+    { "es": "el gráfico", "en": "chart", "ex": "Este gráfico muestra la evolución de los precios." },
+    { "es": "hacer hincapié en", "en": "to emphasise", "ex": "Quiero hacer hincapié en este punto." },
+    { "es": "retomar", "en": "to come back to", "ex": "Retomaré esta idea más adelante." },
+    { "es": "el turno de preguntas", "en": "question time", "ex": "Al final habrá un turno de preguntas." },
+    { "es": "el público", "en": "audience", "ex": "El público hizo muchas preguntas." }
+  ],
+  "grammar": {
+    "title": "Giving a presentation",
+    "explanation": [
+      "Opening: greet, introduce yourself and the topic, and give an outline: Buenos días a todos. Me llamo… y hoy voy a hablarles de… La presentación consta de tres partes: en primer lugar…, a continuación… y, por último…",
+      "Signposting tells the audience where they are: Paso ahora a… / Como pueden ver en este gráfico… / Quiero hacer hincapié en… / Retomaré esta idea más adelante / Para resumir lo dicho hasta ahora… With an audience you don't know, use ustedes (les, verán); in a team meeting in Spain, vosotros is normal.",
+      "Closing and questions: sum up (En resumen…), thank the audience (Muchas gracias por su atención) and invite questions (Si tienen alguna pregunta, estaré encantado de responderla). For difficult questions: Es una pregunta muy interesante / Si me permite, lo comprobaré y le enviaré la información / Como decía antes…"
+    ],
+    "table": {
+      "head": ["stage", "useful language"],
+      "rows": [
+        ["opening", "Hoy voy a hablarles de… / La presentación consta de tres partes."],
+        ["moving on", "A continuación… / Paso ahora a…"],
+        ["visuals", "Como pueden ver en este gráfico…"],
+        ["emphasis", "Quiero hacer hincapié en…"],
+        ["closing", "En resumen… Muchas gracias por su atención."],
+        ["questions", "Es una buena pregunta. / Lo comprobaré y se lo enviaré."]
+      ]
+    },
+    "examples": [
+      { "es": "La presentación consta de tres partes.", "en": "The presentation is in three parts." },
+      { "es": "Como pueden ver en este gráfico, el consumo se ha duplicado.", "en": "As you can see in this chart, consumption has doubled." },
+      { "es": "Quiero hacer hincapié en la importancia de la formación.", "en": "I want to stress the importance of training." },
+      { "es": "Si tienen alguna pregunta, estaré encantada de responderla.", "en": "If you have any questions, I'll be happy to answer them." }
+    ]
+  },
+  "text": {
+    "kind": "reading",
+    "title": "Presentación: huertos en las azoteas",
+    "body": [
+      "Buenos días a todos y gracias por venir. Me llamo Carmen Ortiz, soy arquitecta, y hoy voy a hablarles de un proyecto que hemos desarrollado en nuestro barrio: los huertos urbanos en las azoteas. La presentación consta de tres partes: en primer lugar, les explicaré cómo surgió la idea; a continuación, veremos los resultados del primer año y, por último, les presentaré nuestras propuestas para el futuro.",
+      "Empiezo por el origen. Hace dos años, un grupo de vecinos se dio cuenta de que las azoteas de los edificios estaban vacías. Como pueden ver en esta diapositiva, solo en nuestro barrio hay más de 30.000 metros cuadrados sin utilizar.",
+      "Paso ahora a los resultados. En este gráfico se observa que la producción de verduras pasó de 200 kilos en los primeros meses a casi dos toneladas al final del año. Pero quiero hacer hincapié en algo que no aparece en el gráfico: los vecinos se conocen mejor, y muchas personas mayores que antes vivían solas participan cada semana.",
+      "Para terminar, en resumen: los huertos urbanos son baratos, sostenibles y crean comunidad. Por eso proponemos que el ayuntamiento ofrezca ayudas para extender el proyecto a otros barrios. Muchas gracias por su atención. Si tienen alguna pregunta, estaré encantada de responderla."
+    ],
+    "en": [
+      "Good morning, everyone, and thank you for coming. My name is Carmen Ortiz, I'm an architect, and today I'm going to talk to you about a project we have developed in our neighbourhood: urban gardens on rooftops. The presentation is in three parts: first, I'll explain how the idea came about; next, we'll look at the results of the first year; and finally, I'll present our proposals for the future.",
+      "I'll start with the origin. Two years ago, a group of residents realised that the rooftops of the buildings were empty. As you can see on this slide, in our neighbourhood alone there are more than 30,000 square metres going unused.",
+      "I'll move on now to the results. This chart shows that vegetable production went from 200 kilos in the first few months to almost two tonnes by the end of the year. But I want to stress something that isn't in the chart: neighbours know each other better, and many older people who used to live alone take part every week.",
+      "To finish, in short: urban gardens are cheap, sustainable and build community. That's why we propose that the council offers grants to extend the project to other neighbourhoods. Thank you very much for your attention. If you have any questions, I'll be happy to answer them."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What does Carmen stress that is not in the chart?", "options": ["neighbours know each other better", "the project is cheap", "the rooftops are empty"], "answer": 0 },
+    { "type": "choice", "q": "Which phrase moves on to a new section?", "options": ["Paso ahora a…", "Muchas gracias por su atención.", "Me llamo Carmen."], "answer": 0 },
+    { "type": "gap", "q": "La presentación ___ de tres partes. (constar)", "answer": "consta" },
+    { "type": "gap", "q": "Quiero hacer ___ en este punto.", "answer": "hincapié" },
+    { "type": "match", "pairs": [["Hoy voy a hablarles de…", "opening"], ["Como pueden ver en este gráfico…", "visuals"], ["En resumen…", "closing"], ["Es una buena pregunta.", "questions"]] },
+    { "type": "order", "answer": "A continuación, veremos los resultados.", "en": "Next, we will look at the results." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Give a three-minute presentation of a project, product or idea. Start with an outline, refer to at least one chart or figure, and end with a summary and an invitation to ask questions.",
+    "checklist": [
+      "I gave an outline at the start (consta de… partes)",
+      "I used at least three signposting phrases (a continuación, paso ahora a, como pueden ver…)",
+      "I emphasised one point with hacer hincapié en",
+      "I closed with a summary, thanks and an invitation to ask questions"
+    ],
+    "model": "Buenas tardes a todos. Me llamo Daniel y hoy voy a presentarles una aplicación para aprender idiomas en el trabajo. La presentación consta de tres partes: el problema, nuestra solución y los resultados de la prueba piloto. Empiezo por el problema: según nuestra encuesta, el 70 % de los empleados quiere aprender un idioma, pero no tiene tiempo. A continuación, les presento la solución: lecciones de cinco minutos que se pueden hacer en el móvil. Paso ahora a los resultados. Como pueden ver en este gráfico, los participantes estudiaron una media de cuatro días por semana. Quiero hacer hincapié en un dato: nadie abandonó el programa. En resumen, es una herramienta sencilla, barata y eficaz. Muchas gracias por su atención. Si tienen alguna pregunta, estaré encantado de responderla."
+  },
+  "quiz": [
+    { "type": "choice", "q": "To an audience of strangers in Spain, «As you can see» is…", "options": ["Como pueden ver", "Como podéis ver", "Como puedes ver"], "answer": 0 },
+    { "type": "gap", "q": "___ esta idea más adelante. (retomar, yo, future)", "answer": "Retomaré" },
+    { "type": "choice", "q": "A good way to handle a question you can't answer:", "options": ["Lo comprobaré y se lo enviaré.", "No sé, no es mi problema.", "Esa pregunta no tiene sentido."], "answer": 0 },
+    { "type": "gap", "q": "Al final habrá un turno de ___.", "answer": "preguntas" },
+    { "type": "order", "answer": "Muchas gracias por su atención.", "en": "Thank you very much for your attention." }
+  ]
+}

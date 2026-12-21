@@ -1,0 +1,103 @@
+{
+  "id": "c1-u06-l2",
+  "title": "Reuniones y negociación",
+  "goals": [
+    "I can take part in a meeting: open, interrupt politely and summarise",
+    "I can negotiate: propose, counteroffer and set conditions with a cambio de que + subjunctive",
+    "I can confirm an agreement with quedar en"
+  ],
+  "vocab": [
+    { "es": "el orden del día", "en": "agenda", "ex": "Pasemos al primer punto del orden del día." },
+    { "es": "tomar la palabra", "en": "to take the floor", "ex": "Si me permiten, quisiera tomar la palabra." },
+    { "es": "interrumpir", "en": "to interrupt", "ex": "Perdona que te interrumpa, pero tengo una duda." },
+    { "es": "la propuesta", "en": "proposal", "ex": "Les presento nuestra propuesta." },
+    { "es": "la contraoferta", "en": "counteroffer", "ex": "Nos hicieron una contraoferta razonable." },
+    { "es": "ceder", "en": "to give way", "ex": "Estamos dispuestos a ceder en el precio." },
+    { "es": "llegar a un acuerdo", "en": "to reach an agreement", "ex": "Al final llegamos a un acuerdo." },
+    { "es": "el margen", "en": "room, margin", "ex": "No tenemos mucho margen de negociación." },
+    { "es": "estar dispuesto a", "en": "to be willing to", "ex": "¿Estarían dispuestos a firmar hoy?" },
+    { "es": "cerrar un trato", "en": "to close a deal", "ex": "Cerramos el trato con un apretón de manos." }
+  ],
+  "grammar": {
+    "title": "Meetings and negotiation",
+    "explanation": [
+      "Running a meeting: open (Bueno, si os parece, empezamos), follow the agenda (Pasemos al siguiente punto), give the floor (Marta, ¿quieres añadir algo?), interrupt politely (Perdona que te interrumpa, pero… / Si me permites un segundo…) and summarise (Entonces, si lo he entendido bien…). Note the subjunctive after perdonar que.",
+      "Negotiating: propose with the conditional (Podríamos ofrecerles…), set conditions with a cambio de que, siempre que or con tal de que + subjunctive (Les hacemos un descuento a cambio de que firmen por dos años), reject softly (Me temo que eso no va a ser posible / Lo veo complicado) and counteroffer (¿Y si en lugar de… ofrecemos…?).",
+      "Closing: check and confirm (Entonces, quedamos en que… / ¿Estamos de acuerdo en que…?) and assign tasks. Quedar en + infinitive or que means to agree to: Quedamos en vernos el lunes / Quedamos en que tú envías el contrato."
+    ],
+    "table": {
+      "head": ["moment", "useful language"],
+      "rows": [
+        ["open", "Si os parece, empezamos. / El primer punto del orden del día es…"],
+        ["interrupt", "Perdona que te interrumpa, pero… / Si me permites…"],
+        ["propose", "Podríamos… / ¿Qué os parecería si…?"],
+        ["set a condition", "…a cambio de que… / …siempre que… + subjunctive"],
+        ["reject softly", "Me temo que eso no va a ser posible."],
+        ["close", "Entonces, quedamos en que…"]
+      ]
+    },
+    "examples": [
+      { "es": "Perdona que te interrumpa, pero creo que nos estamos desviando del tema.", "en": "Sorry to interrupt, but I think we're getting off the subject." },
+      { "es": "Podemos bajar el precio a cambio de que firmen un contrato de dos años.", "en": "We can lower the price in exchange for you signing a two-year contract." },
+      { "es": "Me temo que eso no va a ser posible.", "en": "I'm afraid that won't be possible." },
+      { "es": "Entonces, quedamos en que el contrato se firma el lunes.", "en": "So we agree that the contract will be signed on Monday." }
+    ]
+  },
+  "text": {
+    "kind": "dialogue",
+    "title": "Cerrar un trato",
+    "lines": [
+      { "who": "Sr. Navarro", "es": "Bueno, si le parece, empezamos. Hemos estudiado su propuesta y nos interesa, pero el precio nos parece algo elevado." },
+      { "who": "Elena", "es": "Entiendo. Nuestro café es de comercio justo y la máquina incluye el mantenimiento. Aun así, tenemos cierto margen." },
+      { "who": "Sr. Navarro", "es": "Nosotros pensábamos en un precio de 18 euros por kilo, en lugar de 22." },
+      { "who": "Elena", "es": "Me temo que 18 euros no va a ser posible. Podríamos dejarlo en 20, a cambio de que firmen un contrato de dos años." },
+      { "who": "Sr. Navarro", "es": "¿Dos años? Lo veo complicado. Es la primera vez que trabajamos juntos." },
+      { "who": "Elena", "es": "Lo comprendo. ¿Y si firmamos por un año, con la opción de renovar al mismo precio, siempre que el volumen supere los 500 kilos al mes?" },
+      { "who": "Sr. Navarro", "es": "Eso suena mejor. Perdone que la interrumpa, pero ¿el mantenimiento incluye las piezas?" },
+      { "who": "Elena", "es": "Sí, piezas y mano de obra. Si una máquina se estropea, la sustituimos en 24 horas." },
+      { "who": "Sr. Navarro", "es": "De acuerdo. Entonces, si lo he entendido bien: 20 euros por kilo, un contrato de un año con opción de renovar y mantenimiento completo." },
+      { "who": "Elena", "es": "Exacto. ¿Estarían dispuestos a empezar en marzo?" },
+      { "who": "Sr. Navarro", "es": "Sí. Quedamos en que usted nos envía el contrato esta semana y lo firmamos el lunes." },
+      { "who": "Elena", "es": "Perfecto. Encantada de cerrar el trato con ustedes." }
+    ],
+    "en": [
+      "Mr Navarro: Right, if it's all right with you, let's begin. We've looked at your proposal and we're interested, but we find the price rather high.",
+      "Elena: I understand. Our coffee is fair trade and the machine includes maintenance. Even so, we have some room for manoeuvre.",
+      "Mr Navarro: We were thinking of 18 euros a kilo, instead of 22.",
+      "Elena: I'm afraid 18 euros won't be possible. We could make it 20, in exchange for a two-year contract.",
+      "Mr Navarro: Two years? That's difficult. It's the first time we've worked together.",
+      "Elena: I understand. What if we sign for one year, with the option to renew at the same price, provided the volume is over 500 kilos a month?",
+      "Mr Navarro: That sounds better. Sorry to interrupt, but does the maintenance include parts?",
+      "Elena: Yes, parts and labour. If a machine breaks down, we replace it within 24 hours.",
+      "Mr Navarro: All right. So, if I've understood correctly: 20 euros a kilo, a one-year contract with the option to renew, and full maintenance.",
+      "Elena: Exactly. Would you be willing to start in March?",
+      "Mr Navarro: Yes. We agree that you'll send us the contract this week and we'll sign it on Monday.",
+      "Elena: Perfect. A pleasure doing business with you."
+    ]
+  },
+  "exercises": [
+    { "type": "choice", "q": "What price do they finally agree on?", "options": ["20 euros a kilo", "18 euros a kilo", "22 euros a kilo"], "answer": 0 },
+    { "type": "choice", "q": "Which phrase interrupts politely?", "options": ["Perdone que la interrumpa, pero…", "¡Espere, espere!", "Usted no tiene razón."], "answer": 0 },
+    { "type": "gap", "q": "Bajamos el precio a cambio de que ___ dos años. (firmar, ustedes)", "answer": "firmen" },
+    { "type": "gap", "q": "Me ___ que eso no va a ser posible. (temer, yo)", "answer": "temo" },
+    { "type": "match", "pairs": [["Si os parece, empezamos.", "to open"], ["¿Y si firmamos por un año?", "to counteroffer"], ["Lo veo complicado.", "to reject softly"], ["Quedamos en que…", "to close"]] },
+    { "type": "order", "answer": "Al final llegamos a un acuerdo.", "en": "In the end we reached an agreement." }
+  ],
+  "task": {
+    "kind": "speaking",
+    "prompt": "Role-play a negotiation: you want to rent a room for a company event, or buy ten laptops for your office. Open, propose, make a counteroffer with a condition, and close the deal.",
+    "checklist": [
+      "I used at least one condition with a cambio de que, siempre que or con tal de que + subjunctive",
+      "I rejected something softly (me temo que…, lo veo complicado)",
+      "I summarised and closed with quedamos en que…"
+    ],
+    "model": "Buenos días. Queríamos alquilar su salón para la cena de empresa del 15 de diciembre, para unas ochenta personas. Hemos visto que el precio es de 3.000 euros, pero nuestro presupuesto es algo más bajo. ¿Podrían dejarlo en 2.500? — Ya veo. Me temo que no podemos pagar 2.800. ¿Y si contratamos también el menú con ustedes? Así podrían hacernos un descuento a cambio de que el catering sea suyo. — Perfecto, me parece justo. Entonces, quedamos en que el salón y el menú cuestan 5.000 euros en total, siempre que confirmemos el número de invitados antes del día 1. ¿Nos envían el presupuesto por correo?"
+  },
+  "quiz": [
+    { "type": "choice", "q": "«Quedamos en que tú envías el contrato» means…", "options": ["we agree that you'll send the contract", "we're staying where you send the contract", "we're meeting to send the contract"], "answer": 0 },
+    { "type": "gap", "q": "Perdona que te ___, pero… (interrumpir, yo)", "answer": "interrumpa" },
+    { "type": "choice", "q": "Les hacemos un descuento siempre que ___ antes del viernes.", "options": ["paguen", "pagan", "pagarán"], "answer": 0 },
+    { "type": "gap", "q": "No tenemos mucho ___ de negociación.", "answer": "margen" },
+    { "type": "order", "answer": "Pasemos al siguiente punto del orden del día.", "en": "Let's move on to the next item on the agenda." }
+  ]
+}
