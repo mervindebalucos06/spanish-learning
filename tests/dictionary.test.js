@@ -55,3 +55,48 @@ group('dictionary', () => {
     eq(COURSE_VOCAB, await collectCourseVocab());
   });
 });
+
+group('dictionary page', () => {
+  test('lists each word once, A–Z, with a letter and meanings', async () => {
+    const { headwords, ALPHABET } = await import('../js/lib/dictionary-browse.js');
+    const w = headwords();
+    ok(w.length > 1500, 'has the site\'s words');
+    eq(new Set(w.map(x => x.key)).size, w.length);
+    ok(w.every(x => x.meanings.length && (ALPHABET.includes(x.letter) || x.letter === '#')));
+    ok(w.findIndex(x => x.key === 'casa') < w.findIndex(x => x.key === 'comer'), 'alphabetical');
+  });
+  test('the article is dropped from the key but kept for display', async () => {
+    const { wordByKey } = await import('../js/lib/dictionary-browse.js');
+    const w = wordByKey('la sequía');
+    eq(w.key, 'sequía');
+    eq(w.es, 'la sequía');
+    eq(w.level, 'B2');
+    eq(wordByKey('sequia'), w, 'accents optional');
+  });
+  test('search works in Spanish and English, best match first', async () => {
+    const { search } = await import('../js/lib/dictionary-browse.js');
+    eq(search('casa')[0].key, 'casa');
+    eq(search('drought')[0].key, 'sequía');
+    eq(search('to have')[0].key, 'tener');
+    eq(search('xyzzy'), []);
+    ok(search('casa', { level: 'C2' }).every(w => w.level === 'C2'));
+  });
+  test('browsing by letter and level', async () => {
+    const { browse } = await import('../js/lib/dictionary-browse.js');
+    const a1 = browse({ letter: 'C', level: 'A1' });
+    ok(a1.length > 0 && a1.every(w => w.letter === 'C' && w.level === 'A1'));
+  });
+  test('verbs: forms, present tense and examples from lessons', async () => {
+    const { verbFormsOf, presentOf, examplesFor, wordByKey } = await import('../js/lib/dictionary-browse.js');
+    ok(verbFormsOf('tengo').some(f => f.inf === 'tener'));
+    eq(presentOf('tener')[0], ['yo', 'tengo']);
+    const ex = examplesFor(wordByKey('tener'));
+    ok(ex.length > 0 && ex[0].href.startsWith('#/course/'));
+  });
+  test('the page is free, in the menu and in the router', async () => {
+    const { FREE_ROUTES } = await import('../js/lib/access.js');
+    const { FEATURES } = await import('../js/ui/menu.js');
+    ok(FREE_ROUTES.includes('dictionary'));
+    ok(FEATURES.some(f => f.route === 'dictionary'));
+  });
+});

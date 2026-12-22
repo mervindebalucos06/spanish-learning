@@ -62,7 +62,7 @@ export function mount(root, params = []) {
     go.textContent = mode === 'dict' ? 'Look up' : 'Translate';
     note.textContent = mode === 'dict'
       ? 'The offline dictionary uses the words taught on this site: course lessons, themes, flashcards, readings, call-center terms and every form of the drill verbs. '
-        + 'It works without internet once this page is open, but it only knows those words, so for full sentences it looks up each word.'
+        + 'It works without internet once this page is open, but it only knows those words, so for full sentences it looks up each word. To browse every word A–Z, open the Dictionary page.'
       : 'Translations come from MyMemory, a free online service, so what you type here is sent to it. Don\'t enter personal details. '
         + 'The free limit is about 5,000 characters a day. Machine translation can be wrong: check important text with a person.';
   }

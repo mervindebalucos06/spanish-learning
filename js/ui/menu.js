@@ -34,7 +34,8 @@ export const GROUPS = [
     title: 'Exams & tools',
     items: [
       { route: 'dele', icon: '✪', tint: '#d97706', name: 'DELE exam', desc: 'Practice tests and mock exams' },
-      { route: 'translate', icon: '⇄', tint: '#4f46e5', name: 'Translate', desc: 'Spanish ⇄ English dictionary' },
+      { route: 'dictionary', icon: 'Aa', tint: '#0284c7', name: 'Dictionary', desc: 'Every word on the site, A–Z' },
+      { route: 'translate', icon: '⇄', tint: '#4f46e5', name: 'Translate', desc: 'Spanish ⇄ English, words and texts' },
       { route: 'leaderboard', icon: '🏆', tint: '#ca8a04', name: 'Leaderboard', desc: 'This week’s top learners' },
     ],
   },

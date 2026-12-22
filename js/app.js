@@ -30,6 +30,7 @@ const ROUTES = {
   calls: () => import('./features/calls.js'),
   dele: () => import('./features/dele.js'),
   translate: () => import('./features/translate.js'),
+  dictionary: () => import('./features/dictionary.js'),
   word: () => import('./features/word.js'),
   feedback: () => import('./features/feedback.js'),
   privacy: () => import('./features/privacy.js'),

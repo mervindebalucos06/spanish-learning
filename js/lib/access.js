@@ -7,7 +7,7 @@ const DAY = 86_400_000;
 // placement quiz stay free too: see isFreePage. Some free pages have a daily limit: FREE_LIMITS.
 export const FREE_ROUTES = ['pay', 'account', 'privacy', 'feedback', 'settings', 'admin', 'word',
   '', 'videos', 'roadmap', 'translate', 'flashcards', 'stories', 'verbs', 'mistakes',
-  'challenge', 'leaderboard', 'invite', 'speak'];
+  'challenge', 'leaderboard', 'invite', 'speak', 'dictionary'];
 export const FREE_LEVELS = ['A1', 'A2'];
 export const isFreeLevel = level => FREE_LEVELS.includes(String(level || '').toUpperCase());
 

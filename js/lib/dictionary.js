@@ -45,8 +45,8 @@ function add(map, key, entry) {
   else if (!list.some(e => e.es === entry.es && e.en === entry.en)) list.push(entry);
 }
 
-function entry(es, en, kind, src, href) {
-  return { es: String(es).trim(), en: String(en).trim(), kind, src, href };
+function entry(es, en, kind, src, href, level = '', ex = '') {
+  return { es: String(es).trim(), en: String(en).trim(), kind, src, href, level, ex };
 }
 
 export function buildIndex() {
@@ -67,9 +67,9 @@ export function buildIndex() {
 
   for (const [w, m, id] of COURSE_VOCAB) {
     const level = id.slice(0, 2).toUpperCase();
-    put(entry(w, m, 'course', `Course ${level} · ${id.slice(3).toUpperCase().replace('-', ' ')}`, `#/course/${id.slice(0, 2)}/${id}`));
+    put(entry(w, m, 'course', `Course ${level} · ${id.slice(3).toUpperCase().replace('-', ' ')}`, `#/course/${id.slice(0, 2)}/${id}`, level));
   }
-  for (const t of THEMES) for (const [w, m] of t.words) put(entry(w, m, 'theme', `Theme: ${t.name}`, `#/vocab/${t.id}`));
+  for (const t of THEMES) for (const [w, m, ex] of t.words) put(entry(w, m, 'theme', `Theme: ${t.name}`, `#/vocab/${t.id}`, t.level, ex || ''));
   for (const [w, m] of STARTER_DECK) put(entry(w, m, 'deck', 'General flashcards', '#/flashcards'));
   for (const [w, m] of CALLCENTER_DECK) put(entry(w, m, 'calls', 'Call center', '#/calls'));
   for (const p of ALL_PHRASES) put(entry(p.es, p.en, 'phrase', 'Call center phrases', '#/calls'), { english: true });
@@ -93,11 +93,16 @@ export function buildIndex() {
     addForm(participle(v), { tense: 'Past participle', person: '' });
   }
 
-  INDEX = { es, en, forms, size: all.length };
+  INDEX = { es, en, forms, all, size: all.length };
   return INDEX;
 }
 
 const index = () => INDEX || buildIndex();
+
+// Every entry, in the order the sources were read (used by the Dictionary page).
+export const allEntries = () => index().all;
+// Conjugated forms matching a Spanish word: [{ inf, en, tense, person, href }].
+export const formsOf = text => index().forms.get(norm(text)) || [];
 
 const rank = list => [...list].sort((a, b) => RANK[a.kind] - RANK[b.kind] || a.es.length - b.es.length);
 

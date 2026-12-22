@@ -969,3 +969,25 @@ body.feed-open .site-footer { display: none; }
 /* Speak & listen */
 .w-accent { color: var(--almost); text-decoration: underline dotted; text-underline-offset: 3px; font-weight: 600; }
 .dict-hidden { color: var(--muted); letter-spacing: .3em; }
+
+/* ---------- Dictionary ---------- */
+.dict-search { width: 100%; font: inherit; font-size: 1.05rem; padding: .7rem .9rem; border-radius: 12px; border: 2px solid var(--border); background: var(--surface); color: var(--text); }
+.dict-search:focus { outline: none; border-color: var(--primary); }
+.dict-levels { gap: .4rem; }
+.dict-letters { display: flex; flex-wrap: wrap; gap: .3rem; }
+.dict-letters[hidden] { display: none; }
+.dict-letter { min-width: 2.1rem; min-height: 2.1rem; border-radius: 10px; border: 2px solid var(--border); background: var(--surface); color: var(--text); font: inherit; font-weight: 800; cursor: pointer; }
+.dict-letter[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+.dict-letter:disabled { opacity: .35; cursor: default; }
+.dict-word { color: inherit; text-decoration: none; }
+.dict-word:hover, .dict-word:focus-visible { color: var(--primary); text-decoration: underline; }
+.dict-hint { margin: 0; padding: .6rem .8rem; border-radius: 10px; background: var(--primary-soft); }
+.dict-meanings { margin: .5rem 0 0; padding-left: 1.3rem; font-size: 1.1rem; }
+.dict-conj { border-collapse: collapse; width: 100%; max-width: 420px; }
+.dict-conj th, .dict-conj td { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid var(--border); }
+.dict-conj th { color: var(--muted); font-weight: 600; width: 55%; }
+.dict-conj td { font-weight: 700; }
+.dict-sources { margin: 0; padding-left: 1.2rem; }
+.dict-sources li + li { margin-top: .3rem; }
+.dict-pager { display: flex; justify-content: space-between; gap: .5rem; margin-top: 1rem; }
+.dict-pager a { max-width: 48%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
