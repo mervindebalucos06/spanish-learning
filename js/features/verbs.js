@@ -288,29 +288,51 @@ function renderTop(body, selectedInf) {
   const go = inf => (location.hash = '#/verbs/top/' + encodeURIComponent(inf));
   const groupLabel = { regular: 'Regular', stem: 'Stem / spelling change', irregular: 'Irregular' }[verb.group];
 
+  const prev = TOP_VERBS[idx - 1], next = TOP_VERBS[idx + 1];
+  const set = setOf(top.inf), base = set * 10, label = setLabel(set);
+
+  // The conjugation table and the example sentences follow the tense picked: one sentence per person, in order.
   let tense = 'present';
+  let persons = null; // this set's sentences once loaded, {} if they could not be
   const tableBox = h('div');
-  const showTable = () => tableBox.replaceChildren(conjugationTable(verb, tense));
-  showTable();
+  const examplesTitle = h('h3', { style: 'margin:0' });
+  const examples = h('ul', { class: 'top-examples' });
+  const exampleItem = (chip, es, en, form) => {
+    const parts = markForm(es, form);
+    return h('li', {},
+      h('div', { class: 'top-ex-head' }, h('span', { class: 'chip' }, chip), playButton(es, { label: 'Listen to the sentence' })),
+      h('p', { class: 'top-ex-es', lang: 'es' }, parts ? [parts[0], h('strong', {}, parts[1]), parts[2]] : es),
+      h('p', { class: 'top-ex-en muted' }, en));
+  };
+  const showTense = () => {
+    stopAll();
+    tableBox.replaceChildren(conjugationTable(verb, tense));
+    const rows = persons?.[top.inf]?.[tense];
+    if (!persons) {
+      examplesTitle.textContent = 'Example sentences';
+      examples.replaceChildren(h('li', { class: 'muted' }, 'Loading…'));
+    } else if (typeof rows === 'string') {
+      examplesTitle.textContent = `Example sentences: ${tenseName(tense).name}`;
+      examples.replaceChildren(h('li', {}, h('p', { class: 'muted', style: 'margin:0' }, rows)));
+    } else if (rows) {
+      examplesTitle.textContent = `Example sentences: ${tenseName(tense).name}`;
+      const forms = conjugate(verb, tense);
+      examples.replaceChildren(...rows.map(([es, en], p) => exampleItem(PERSONS[p], es, en, forms[p])));
+    } else { // sentences could not be loaded (offline, first visit): the one-per-tense examples
+      examplesTitle.textContent = 'Example sentences';
+      examples.replaceChildren(...top.examples.map(([t, es, en, form]) => exampleItem(tenseName(t).name, es, en, form)));
+    }
+  };
   const tensePick = h('div', { class: 'row', role: 'group', 'aria-label': 'Tense' }, TOP_TENSES.map(id => h('button', {
     type: 'button', class: 'chip-toggle', 'aria-pressed': String(id === tense), title: tenseName(id).es,
     onclick: e => {
       tense = id;
       for (const b of tensePick.children) b.setAttribute('aria-pressed', String(b === e.currentTarget));
-      showTable();
+      showTense();
     },
   }, tenseName(id).name)));
-
-  const examples = h('ul', { class: 'top-examples' }, top.examples.map(([t, es, en, form]) => {
-    const parts = markForm(es, form);
-    return h('li', {},
-      h('div', { class: 'top-ex-head' }, h('span', { class: 'chip' }, tenseName(t).name), playButton(es, { label: 'Listen to the sentence' })),
-      h('p', { class: 'top-ex-es', lang: 'es' }, parts ? [parts[0], h('strong', {}, parts[1]), parts[2]] : es),
-      h('p', { class: 'top-ex-en muted' }, en));
-  }));
-
-  const prev = TOP_VERBS[idx - 1], next = TOP_VERBS[idx + 1];
-  const set = setOf(top.inf), base = set * 10, label = setLabel(set);
+  showTense();
+  loadPersonExamples(set).then(d => { persons = d; }, () => { persons = {}; }).then(() => { if (examples.isConnected) showTense(); });
   const speakScope = topScope(set);
   body.append(
     h('div', { class: 'card stack' },
@@ -340,13 +362,16 @@ function renderTop(body, selectedInf) {
         tensePick, tableBox,
         h('a', { href: '#/verbs/table/' + encodeURIComponent(verb.inf), class: 'small' }, `All ${TENSES.length} tenses of ${verb.inf} →`)),
       h('div', { class: 'card stack' },
-        h('h3', { style: 'margin:0' }, 'Example sentences'),
+        examplesTitle,
         examples)),
     mistakesCard(verb.inf),
     h('div', { class: 'btn-row', style: 'margin-top:1rem' },
       prev && h('button', { type: 'button', class: 'btn ghost', onclick: () => go(prev.inf) }, `← ${prev.inf}`),
       next && h('button', { type: 'button', class: 'btn primary', onclick: () => go(next.inf) }, `Next: ${next.inf} →`)));
 }
+
+// One example sentence per person for each tense, for the verbs of set n (from 0). Loaded when needed.
+export const loadPersonExamples = n => import(`../../data/top-verb-persons/set${n + 1}.js`).then(m => m.default);
 
 // The Speak & listen scope for a set of ten: 'top10', 'top20' … 'top50'.
 export const topScope = set => 'top' + (set + 1) * 10;

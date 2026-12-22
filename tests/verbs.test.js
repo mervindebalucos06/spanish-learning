@@ -588,6 +588,32 @@ group('conjugation data', () => {
       }
     }
   });
+  test('top 50 verbs: a sentence for every person in every tense, using that person\'s form', async () => {
+    const { TOP_VERBS, SET_COUNT, topSet } = await import('../data/top-verbs.js');
+    const { markForm, loadPersonExamples } = await import('../js/features/verbs.js');
+    const tenses = ['present', 'preterite', 'imperfect', 'future', 'conditional', 'subjunctive', 'perfect'];
+    let count = 0;
+    for (let n = 0; n < SET_COUNT; n++) {
+      const data = await loadPersonExamples(n);
+      eq(Object.keys(data), topSet(n).map(t => t.inf));
+      for (const [inf, byTense] of Object.entries(data)) {
+        const verb = getVerb(inf);
+        for (const tense of tenses) {
+          const rows = byTense[tense];
+          if (typeof rows === 'string') { ok(rows.length > 30, `${inf} ${tense}: explain why there are no sentences`); continue; }
+          eq(rows?.length, 6, `${inf} ${tense}: six persons`);
+          const forms = conjugate(verb, tense);
+          rows.forEach(([es, en], p) => {
+            count++;
+            ok(markForm(es, forms[p]), `${inf} ${tense}: "${forms[p]}" not in "${es}"`);
+            ok(en && en.length > 3, `${inf}: missing English for "${es}"`);
+            ok(es.length <= 90, `${inf}: too long to say: "${es}"`);
+          });
+        }
+      }
+    }
+    ok(count >= TOP_VERBS.length * 7 * 6 - 6, `only ${count} sentences`);
+  });
   test('top verbs quick quiz: one verb gives its six sentences, a set gives one per verb', async () => {
     const { makeTopQuiz } = await import('../js/features/verbs.js');
     const { TOP_VERBS } = await import('../data/top-verbs.js');
