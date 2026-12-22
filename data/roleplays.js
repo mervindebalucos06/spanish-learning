@@ -8,6 +8,14 @@
 //   next      default next turn id ('end' finishes)
 //   options   multiple-choice replies: acc / pol scored 0–2, note = feedback, optional next (branch)
 // The first option is always the model reply; the UI shuffles them.
+// group: 'service' (default) or 'tech' (IT / technical support, in data/roleplays-tech.js).
+
+import { TECH_CALLS } from './roleplays-tech.js';
+
+export const GROUPS = [
+  ['service', 'Customer service'],
+  ['tech', 'IT & technical support'],
+];
 
 export const ROLEPLAYS = [
   {
@@ -425,4 +433,5 @@ export const ROLEPLAYS = [
       end: { customer: 'Gracias. Hasta luego.', en: 'Thanks. Goodbye.', end: true },
     },
   },
+  ...TECH_CALLS,
 ];

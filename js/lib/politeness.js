@@ -13,11 +13,14 @@ const INFORMAL_WORDS = new Set([
   'cuelgues', 'esperes', 'preocupes', 'olvides', 'llames', 'tengas', 'digas', 'puedas', 'quieras',
   'escribiste', 'mandaste', 'enviaste', 'pediste',
   'llamaste', 'pagaste', 'hiciste', 'recibiste', 'cambiaste', 'intentaste', 'compraste', 'dijiste', 'pudiste',
+  // help-desk calls
+  'reiniciaste', 'pusiste', 'abriste', 'usas', 'cambias', 'apagues', 'borres', 'fijate', 'dejame', 'dale', 'avisanos', 'quitalo', 'abrelo',
 ]);
 // Informal imperatives that clash with the usted form only when used as commands
 // at the start of a clause ("Revisa…" vs usted "Revise…"). Same spelling as the
 // 3rd-person "él revisa", so only flagged at the start of a sentence.
-const IMPERATIVE_START = new Set(['reinicia', 'desconecta', 'conecta', 'abre', 'revisa', 'confirma', 'escribe', 'toca', 'intenta', 'verifica', 'espera', 'disculpa', 'perdona', 'mira']);
+const IMPERATIVE_START = new Set(['reinicia', 'desconecta', 'conecta', 'abre', 'revisa', 'confirma', 'escribe', 'toca', 'intenta', 'verifica', 'espera', 'disculpa', 'perdona', 'mira',
+  'presiona', 'cancela', 'olvida', 'cierra', 'quita', 'borra', 'apaga', 'prende', 'guarda', 'archiva', 'reporta', 'selecciona', 'desactiva', 'vuelve']);
 
 // Enclitic "-te" on common agent verbs: ayudarte, llamarte, comunicarte…
 const ENCLITIC_TE = /^(ayud|llam|contact|comunic|transfer|ofrec|envi|explic|pregunt|atend|molest|dec|d|confirm|recomend|ped|pon|verific|agradec)(ar|er|ir)te$/;

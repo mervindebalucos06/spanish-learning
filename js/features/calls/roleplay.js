@@ -1,6 +1,6 @@
 import { h, segmented, shuffle, emptyState } from '../../ui/dom.js';
 import * as store from '../../store.js';
-import { ROLEPLAYS } from '../../../data/roleplays.js';
+import { ROLEPLAYS, GROUPS } from '../../../data/roleplays.js';
 import { scoreTyped, nextTurnId, summarize, ACC_LABEL, POL_LABEL } from '../../lib/roleplay.js';
 import { playButton, currentRate, stopAll } from '../../ui/play-button.js';
 import { speak, ttsSupported } from '../../ui/speech.js';
@@ -16,14 +16,16 @@ function renderList(body) {
   const best = store.getRecord('roleplay');
   body.append(
     h('p', { class: 'muted' }, 'Handle a scripted customer call. Pick a reply, or type your own, and get feedback on accuracy and politeness.'),
-    h('div', { class: 'grid' }, ROLEPLAYS.map(r => h('a', { class: 'card theme-card', href: `#/calls/roleplay/${r.id}` },
-      h('span', { class: 'theme-icon', 'aria-hidden': 'true' }, r.icon),
-      h('div', {},
-        h('div', { class: 'theme-name' }, r.title),
-        h('div', { class: 'muted small' }, r.brief),
-        h('div', { class: 'small', style: 'margin-top:.35rem' },
-          h('span', { class: 'chip' }, r.caller), ' ',
-          best[r.id] && h('span', { class: 'chip primary' }, `Best ${best[r.id].overall}%`)))))));
+    ...GROUPS.map(([g, name]) => h('section', { style: 'margin-top:1.25rem' },
+      h('h2', { class: 'small muted', style: 'text-transform:uppercase;letter-spacing:.08em' }, name),
+      h('div', { class: 'grid' }, ROLEPLAYS.filter(r => (r.group || 'service') === g).map(r => h('a', { class: 'card theme-card', href: `#/calls/roleplay/${r.id}` },
+        h('span', { class: 'theme-icon', 'aria-hidden': 'true' }, r.icon),
+        h('div', {},
+          h('div', { class: 'theme-name' }, r.title),
+          h('div', { class: 'muted small' }, r.brief),
+          h('div', { class: 'small', style: 'margin-top:.35rem' },
+            h('span', { class: 'chip' }, r.caller), ' ',
+            best[r.id] && h('span', { class: 'chip primary' }, `Best ${best[r.id].overall}%`)))))))));
 }
 
 function renderIntro(body, rp) {

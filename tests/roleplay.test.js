@@ -5,7 +5,11 @@ import { analyzePoliteness } from '../js/lib/politeness.js';
 import { computeStreak, recordListen, recordSpeak, recordSpell, recordRoleplay, ccSummary } from '../js/lib/stats.js';
 
 group('role-play data', () => {
-  test('four scenarios', () => eq(ROLEPLAYS.map(r => r.id), ['billing', 'outage', 'password', 'angry']));
+  test('customer-service and IT-support scenarios', () => {
+    eq(ROLEPLAYS.map(r => r.id), ['billing', 'outage', 'password', 'angry', 'slow-pc', 'printer', 'wifi', 'mailbox', 'vpn', 'phishing']);
+    ok(ROLEPLAYS.every(r => !r.group || ['service', 'tech'].includes(r.group)));
+    eq(new Set(ROLEPLAYS.map(r => r.id)).size, ROLEPLAYS.length);
+  });
   for (const rp of ROLEPLAYS) {
     test(`${rp.id}: every path reaches the end, every link exists`, () => {
       ok(rp.turns[rp.start], 'start exists');
