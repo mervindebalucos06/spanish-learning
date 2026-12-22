@@ -78,3 +78,8 @@ body.seo { padding: 0; }
 }
 .seo-cards .sheet-dl { margin: .7rem 0 0; }
 .seo-cards .sheet-dl a { display: inline-block; font-size: .95rem; margin: 0; }
+
+/* Dictionary pages */
+.seo-letters { font-weight: 800; font-size: 1.1rem; gap: .35rem .75rem; }
+.seo-letters a { text-decoration: none; }
+.seo-dict-list { columns: 2 18rem; }

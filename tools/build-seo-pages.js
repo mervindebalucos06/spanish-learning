@@ -3,6 +3,8 @@
 //   spanish-verbs/<verb>/          every tense of one verb, what is irregular, examples
 //   spanish-verbs/most-common/   the 50 most used verbs in sets of ten (…/1-10/ … /41-50/)
 //   spanish-verbs/cheat-sheets/    printable verb cheat sheets (PDFs: `node tools/build-pdfs.js`)
+//   spanish-dictionary/            the dictionary: A–Z hub, one page per letter (letter-a/ …)
+//   spanish-dictionary/<word>/     one word: meanings, level, examples from the lessons, verb forms
 //   dele-exam/                     the six DELE levels
 //   dele-exam/<level>/             one level's tests, timings and pass marks
 //   sitemap.xml, robots.txt
@@ -16,6 +18,7 @@ import { WORDS } from '../data/word-of-day.js';
 import { TOP_VERBS, SET_COUNT, topSet, setLabel, setOf } from '../data/top-verbs.js';
 import { VERB_MISTAKES } from '../data/verb-mistakes.js';
 import { DELE_LEVELS, DELE_CONFIG } from '../data/dele-config.js';
+import { headwords, examplesFor, presentOf, ALPHABET, LEVELS } from '../js/lib/dictionary-browse.js';
 
 export const SITE = 'https://spanish-learning-sigma.vercel.app';
 const root = new URL('../', import.meta.url);
@@ -28,11 +31,13 @@ const GROUP_PLURAL = { regular: 'Regular verbs', stem: 'Stem-changing and spelli
 
 // ---- Page shell ------------------------------------------------------------------------------
 
-function page({ path, title, description, h1, lead, body, crumbs }) {
-  const url = SITE + path;
+export const abs = path => SITE + encodeURI(path);
+
+function page({ path, title, description, h1, lead, body, crumbs, ld }) {
+  const url = abs(path);
   const crumbLd = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
-    itemListElement: crumbs.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + p })),
+    itemListElement: crumbs.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(p) })),
   };
   const depth = path.split('/').filter(Boolean).length;
   const up = '../'.repeat(depth);
@@ -56,19 +61,20 @@ function page({ path, title, description, h1, lead, body, crumbs }) {
   <link rel="stylesheet" href="${up}css/base.css">
   <link rel="stylesheet" href="${up}css/seo.css">
   <script type="application/ld+json">${JSON.stringify(crumbLd)}</script>
-  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+${ld ? `  <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
+` : ''}  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body class="seo">
   <header class="seo-top"><a class="seo-brand" href="${up}"><img src="${up}images/icons/icon-192.png" alt="" width="32" height="32"> Hablalia</a>
-    <nav><a href="${up}spanish-verbs/">Verb tables</a><a href="${up}dele-exam/">DELE exam</a><a class="seo-btn" href="${up}#/course">Start learning free</a></nav></header>
+    <nav><a href="${up}spanish-dictionary/">Dictionary</a><a href="${up}spanish-verbs/">Verb tables</a><a href="${up}dele-exam/">DELE exam</a><a class="seo-btn" href="${up}#/course">Start learning free</a></nav></header>
   <main class="seo-main">
     <nav class="seo-crumbs" aria-label="Breadcrumb">${crumbs.map(([name, p], i) => i === crumbs.length - 1 ? `<span>${esc(name)}</span>` : `<a href="${up}${p.replace(/^\//, '')}">${esc(name)}</a>`).join(' › ')}</nav>
     <h1>${h1}</h1>
     ${lead ? `<p class="seo-lead">${lead}</p>` : ''}
 ${body}
   </main>
-  <footer class="seo-foot"><a href="${up}">Hablalia</a>: learn Spanish step by step, from A1 to B2, with stories, flashcards and DELE practice. · <a href="${up}#/privacy">Privacy</a></footer>
+  <footer class="seo-foot"><a href="${up}">Hablalia</a>: learn Spanish step by step, from A1 to C2, with stories, flashcards and DELE practice. · <a href="${up}#/privacy">Privacy</a></footer>
 </body>
 </html>
 `;
@@ -504,15 +510,192 @@ ${cta(up, 'Find your DELE level', 'The free placement quiz suggests which DELE l
   };
 }
 
+// ---- Dictionary ---------------------------------------------------------------------------------
+// Words with only a one-line gloss (no level, no example, not a verb) are listed but get no page of
+// their own: a page that says one line isn't worth a search engine's time.
+
+const DICT = '/spanish-dictionary/';
+const LEVEL_NAME = { A1: 'beginner', A2: 'elementary', B1: 'intermediate', B2: 'upper intermediate', C1: 'advanced', C2: 'mastery' };
+export const letterSlug = L => (L === 'Ñ' ? 'letter-enye' : `letter-${L.toLowerCase()}`);
+// Accents go, ñ stays (año, not ano). Addresses are percent-encoded where they leave the page: abs().
+const slugOf = key => key.replace(/ñ/g, '\u0000').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\u0000/g, 'ñ').replace(/[^a-zñ0-9]+/g, '-').replace(/^-|-$/g, '').normalize('NFC');
+
+// Every word with its slug, examples, and whether it gets a page. Words that differ only by an
+// accent share a slug: the plain one keeps it, the other gets -accent (que, que-accent).
+let DICT_WORDS = null;
+const RESERVED = /^(con|prn|aux|nul|comd|lptd)$/;
+const isPlain = key => slugOf(key) === key.replace(/ /g, '-');
+
+export function dictWords() {
+  if (DICT_WORDS) return DICT_WORDS;
+  const used = new Set();
+  const words = headwords();
+  const order = [...words].sort((a, b) => isPlain(b.key) - isPlain(a.key)); // plain spellings claim slugs first
+  const slugs = new Map();
+  for (const w of order) {
+    const base = slugOf(w.key) || 'word';
+    let slug = base;
+    if (RESERVED.test(slug)) slug = `${base}-word`; // Windows can't have a folder called con, aux…
+    if (used.has(slug) || slug.startsWith('letter-')) slug = `${base}-accent`;
+    for (let n = 2; used.has(slug); n++) slug = `${base}-${n}`;
+    used.add(slug);
+    slugs.set(w, slug);
+  }
+  DICT_WORDS = words.map(w => {
+    const slug = slugs.get(w);
+    const examples = examplesFor(w, 8).filter(e => !w.examples.includes(e.es));
+    return { ...w, slug, lessonExamples: examples, hasPage: !!(w.level || w.verb || w.examples.length || examples.length) };
+  });
+  return DICT_WORDS;
+}
+
+function dictWordPage(w, i, all) {
+  const path = `${DICT}${w.slug}/`;
+  const up = '../../';
+  const verb = w.verb && VERBS.find(v => v.inf === w.key);
+  const present = verb ? presentOf(w.key) : [];
+  const meaning = w.meanings.join('; ');
+  const lessons = w.sources.filter(s => s.href.startsWith('#/course/'));
+  // Other words from the first lesson that teaches this one.
+  const lesson = lessons[0]?.href;
+  const sameLesson = lesson ? all.filter(x => x !== w && x.hasPage && x.sources.some(s => s.href === lesson)).slice(0, 12) : [];
+  const near = [];
+  for (let k = i - 1; k >= 0 && near.length < 4; k--) if (all[k].hasPage) near.unshift(all[k]);
+  for (let k = i + 1; k < all.length && near.length < 8; k++) if (all[k].hasPage) near.push(all[k]);
+  const link = x => `<a href="${up}spanish-dictionary/${x.slug}/" lang="es">${esc(x.es)}</a>`;
+  const exCount = w.examples.length + w.lessonExamples.length;
+
+  const body = `
+    <div class="seo-quick">
+      <p><strong>Meaning:</strong> ${esc(meaning)}</p>
+      ${w.level ? `<p><strong>Level:</strong> ${w.level} (${LEVEL_NAME[w.level]})${lessons.length ? ` · taught in the Hablalia course, ${esc(lessons[0].src.replace(/^Course /, ''))}` : ''}</p>` : ''}
+      ${verb ? `<p><strong>Part of speech:</strong> verb · <a href="${up}spanish-verbs/${verbSlug(w.key)}/">${esc(w.key)} conjugation</a></p>` : ''}
+    </div>
+${w.meanings.length > 1 ? `
+    <section>
+      <h2>What does <span lang="es">${esc(w.es)}</span> mean?</h2>
+      <ol>
+${w.meanings.map(m => `        <li>${esc(m)}</li>`).join('\n')}
+      </ol>
+    </section>` : ''}
+${present.length ? `
+    <section>
+      <h2><span lang="es">${esc(cap(w.key))}</span> in the present tense</h2>
+      <div class="seo-tense"><table><tbody>
+${present.map(([p, f]) => `        <tr><th scope="row" lang="es">${esc(p)}</th><td lang="es">${esc(f)}</td></tr>`).join('\n')}
+      </tbody></table></div>
+      <p><a href="${up}spanish-verbs/${verbSlug(w.key)}/">${esc(cap(w.key))} in all ${TENSES.length} tenses →</a></p>
+    </section>` : ''}
+${exCount ? `
+    <section>
+      <h2><span lang="es">${esc(cap(w.es))}</span> in example sentences</h2>
+      <ul class="seo-examples">
+${w.examples.map(es => `        <li><span lang="es">${esc(es)}</span></li>`).join('\n')}
+${w.lessonExamples.map(e => `        <li><span lang="es">${esc(e.es)}</span><br><span class="seo-muted">${esc(e.en)}</span></li>`).join('\n')}
+      </ul>
+    </section>` : ''}
+${cta(up, `Hear and practise <span lang="es">${esc(w.es)}</span>`, `Open ${esc(w.es)} in the Hablalia app to hear it read aloud, save it to your flashcards and review it until you remember it${lessons.length ? ', or go to the lesson that teaches it' : ''}.`,
+    [['Open in the app', `#/dictionary/word/${encodeURIComponent(w.key)}`], ...(lessons.length ? [['Go to the lesson', lessons[0].href]] : []), ['Start the course free', '#/course']])}
+${sameLesson.length ? `
+    <section>
+      <h2>Words from the same lesson</h2>
+      <p class="seo-links">${sameLesson.map(link).join(' ')}</p>
+    </section>` : ''}
+    <section>
+      <h2>Nearby in the dictionary</h2>
+      <p class="seo-links">${near.map(link).join(' ')} <a href="${up}spanish-dictionary/${letterSlug(w.letter === '#' ? 'A' : w.letter)}/">All words in ${esc(w.letter)} →</a></p>
+    </section>`;
+  return {
+    path,
+    html: page({
+      path,
+      title: `${w.es} in English: meaning${exCount ? ' and examples' : ''} | Hablalia Spanish dictionary`,
+      description: `What does "${w.es}" mean in English? ${cap(w.es)} means ${meaning}.${w.level ? ` A ${w.level} Spanish ${verb ? 'verb' : 'word'}.` : ''}${exCount ? ` With ${exCount} example sentence${exCount === 1 ? '' : 's'}${w.lessonExamples.length ? ' and their English translations' : ''}.` : ''}${verb ? ` Present tense: ${present.slice(0, 3).map(x => x[1]).join(', ')}…` : ''}`,
+      h1: `<span lang="es">${esc(w.es)}</span> in English`,
+      lead: `<span lang="es">${esc(w.es)}</span> = ${esc(w.meanings[0])}${w.level ? ` · Spanish level ${w.level}` : ''}`,
+      body,
+      crumbs: [['Hablalia', '/'], ['Spanish dictionary', DICT], [w.letter, `${DICT}${letterSlug(w.letter === '#' ? 'A' : w.letter)}/`], [w.es, path]],
+      ld: { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: w.es, inLanguage: 'es', description: meaning, url: abs(path),
+        inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'Hablalia Spanish–English dictionary', url: abs(DICT) } },
+    }),
+  };
+}
+
+const letterNav = (up, current) => `<p class="seo-links seo-letters">${ALPHABET.filter(L => dictWords().some(w => w.letter === L)).map(L => L === current ? `<strong>${L}</strong>` : `<a href="${up}spanish-dictionary/${letterSlug(L)}/">${L}</a>`).join(' ')}</p>`;
+
+function dictLetterPage(L) {
+  const path = `${DICT}${letterSlug(L)}/`;
+  const up = '../../';
+  const words = dictWords().filter(w => w.letter === L);
+  const body = `
+    ${letterNav(up, L)}
+    <ul class="seo-verb-list seo-dict-list">
+${words.map(w => `      <li>${w.hasPage ? `<a href="${up}spanish-dictionary/${w.slug}/" lang="es">${esc(w.es)}</a>` : `<strong lang="es">${esc(w.es)}</strong>`} <span class="seo-muted">${esc(w.meanings[0])}</span></li>`).join('\n')}
+    </ul>
+${cta(up, 'Search the whole dictionary', 'In the Hablalia app the dictionary searches Spanish and English at once, recognises conjugated verbs, reads every word aloud and works offline.', [['Open the dictionary', '#/dictionary'], ['Start the course free', '#/course']])}`;
+  return {
+    path,
+    html: page({
+      path,
+      title: `Spanish words starting with ${L}: Spanish–English dictionary | Hablalia`,
+      description: `${words.length} Spanish words and expressions starting with ${L}, with their English meanings: ${words.slice(0, 6).map(w => w.es).join(', ')}… Tap a word for its level and example sentences.`,
+      h1: `Spanish words starting with ${L}`,
+      lead: `${words.length} words and expressions, with their meaning in English.`,
+      body,
+      crumbs: [['Hablalia', '/'], ['Spanish dictionary', DICT], [L, path]],
+    }),
+  };
+}
+
+// n items spread evenly through a list (so examples aren't all from the letter A).
+const spread = (list, n) => (list.length <= n ? list : Array.from({ length: n }, (_, i) => list[Math.floor(i * list.length / n)]));
+
+function dictHub() {
+  const path = DICT;
+  const up = '../';
+  const all = dictWords();
+  const byLevel = LEVELS.map(l => [l, all.filter(w => w.level === l && w.hasPage)]);
+  const body = `
+    <section>
+      <h2>Browse A–Z</h2>
+      ${letterNav(up, '')}
+    </section>
+${byLevel.map(([l, ws]) => `
+    <section>
+      <h2>${l} words (${LEVEL_NAME[l]})</h2>
+      <p>${ws.length} words taught at ${l}, for example:</p>
+      <p class="seo-links">${spread(ws.filter(w => w.lessonExamples.length), 24).map(w => `<a href="${w.slug}/" lang="es">${esc(w.es)}</a>`).join(' ')}</p>
+    </section>`).join('\n')}
+${cta(up, 'Look words up in the app', 'The Hablalia dictionary app searches Spanish and English at once, recognises conjugated verbs (tengo → tener), reads every word aloud and works without internet.', [['Open the dictionary', '#/dictionary'], ['Start the course free', '#/course']])}`;
+  return {
+    path,
+    html: page({
+      path,
+      title: `Free Spanish–English dictionary for learners, A1 to C2 | Hablalia`,
+      description: `A free Spanish–English dictionary of ${all.length.toLocaleString('en')} words and expressions for learners, sorted A–Z and by level from A1 to C2, with example sentences and English translations.`,
+      h1: 'Spanish–English dictionary for learners',
+      lead: `${all.length.toLocaleString('en')} Spanish words and expressions from the Hablalia course, each with its meaning, its level and example sentences.`,
+      body,
+      crumbs: [['Hablalia', '/'], ['Spanish dictionary', path]],
+    }),
+  };
+}
+
+function dictPages() {
+  const all = dictWords();
+  const letters = ALPHABET.filter(L => all.some(w => w.letter === L));
+  return [dictHub(), ...letters.map(dictLetterPage), ...all.map((w, i) => (w.hasPage ? dictWordPage(w, i, all) : null)).filter(Boolean)];
+}
+
 // ---- All pages ----------------------------------------------------------------------------------
 
 export async function renderSeoPages() {
   const levels = await tenseLevels();
-  const pages = [verbHub(), ...VERBS.map(v => verbPage(v, levels)), topHub(), ...Array.from({ length: SET_COUNT }, (_, n) => topSetPage(n)), sheetHub(), ...SHEETS.map(sheetPage), deleHub(), ...DELE_LEVELS.map(delePage)];
+  const pages = [verbHub(), ...VERBS.map(v => verbPage(v, levels)), topHub(), ...Array.from({ length: SET_COUNT }, (_, n) => topSetPage(n)), sheetHub(), ...SHEETS.map(sheetPage), deleHub(), ...DELE_LEVELS.map(delePage), ...dictPages()];
   const files = Object.fromEntries(pages.map(p => [p.path.slice(1) + 'index.html', p.html]));
   files['sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${['/', ...pages.map(p => p.path)].map(p => `  <url><loc>${SITE}${p}</loc></url>`).join('\n')}
+${['/', ...pages.map(p => p.path)].map(p => `  <url><loc>${abs(p)}</loc></url>`).join('\n')}
 </urlset>
 `;
   files['robots.txt'] = `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`;
@@ -523,6 +706,7 @@ if (process.argv[1]?.replace(/\\/g, '/').endsWith('tools/build-seo-pages.js')) {
   const files = await renderSeoPages();
   await rm(new URL('spanish-verbs/', root), { recursive: true, force: true });
   await rm(new URL('dele-exam/', root), { recursive: true, force: true });
+  await rm(new URL('spanish-dictionary/', root), { recursive: true, force: true });
   for (const [f, html] of Object.entries(files)) {
     const url = new URL(f, root);
     await mkdir(new URL('./', url), { recursive: true });

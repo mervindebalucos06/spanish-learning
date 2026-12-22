@@ -78,4 +78,25 @@ group('search pages', () => {
     const html = (await renderSeoPages())['spanish-verbs/tener/index.html'];
     for (const form of ['tengo', 'tienes', 'tuve', 'tendré', 'tuviera']) ok(html.includes(form), 'missing ' + form);
   });
+  test('dictionary: hub, letter pages and a page per word, in the sitemap', async () => {
+    if (!isNode) return;
+    const { renderSeoPages, dictWords, abs } = await import('../tools/build-seo-pages.js');
+    const files = await renderSeoPages();
+    const words = dictWords();
+    for (const p of ['spanish-dictionary/', 'spanish-dictionary/letter-a/', 'spanish-dictionary/letter-c/', 'spanish-dictionary/sequia/', 'spanish-dictionary/tener/', 'spanish-dictionary/año/']) {
+      ok(files[p + 'index.html'], 'no page ' + p);
+      ok(files['sitemap.xml'].includes(`<loc>${abs('/' + p)}</loc>`), 'not in sitemap: ' + p);
+    }
+    eq(new Set(words.map(w => w.slug)).size, words.length, 'slugs are unique');
+    ok(words.find(w => w.key === 'qué').slug === 'que-accent' && words.find(w => w.key === 'que').slug === 'que', 'accent twins');
+    ok(!files['spanish-dictionary/ano/index.html'], 'año is not written ano');
+    ok(files['spanish-dictionary/con-word/index.html'] && !files['spanish-dictionary/con/index.html'], 'no folder Windows refuses');
+    const seq = files['spanish-dictionary/sequia/index.html'];
+    ok(seq.includes('drought') && seq.includes('B2') && seq.includes('#/dictionary/word/sequ%C3%ADa'), 'word page content and app link');
+    ok(seq.includes('"@type":"DefinedTerm"'), 'structured data');
+    ok(files['spanish-dictionary/tener/index.html'].includes('tengo'), 'verb shows present tense');
+    const thin = words.find(w => !w.hasPage);
+    ok(thin && !files[`spanish-dictionary/${thin.slug}/index.html`], 'words with only a gloss get no page');
+    ok(files['spanish-dictionary/letter-a/index.html'].includes('href="../../spanish-dictionary/a-corto-plazo/"'), 'letter page links words');
+  });
 });
