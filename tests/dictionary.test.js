@@ -100,3 +100,32 @@ group('dictionary page', () => {
     ok(FEATURES.some(f => f.route === 'dictionary'));
   });
 });
+
+group('dictionary: my words and quiz', () => {
+  test('words in the flashcards count as saved, with or without the article', async () => {
+    const { savedSet, isSaved, wordByKey, filterSaved, browse } = await import('../js/lib/dictionary-browse.js');
+    const saved = savedSet([{ es: 'La sequía' }, { es: 'tener' }]);
+    ok(isSaved(wordByKey('sequía'), saved));
+    ok(!isSaved(wordByKey('casa'), saved));
+    const t = browse({ letter: 'T' });
+    ok(filterSaved(t, saved, 'saved').every(w => w.key === 'tener'));
+    eq(filterSaved(t, saved, 'new').length, t.length - 1);
+    eq(filterSaved(t, saved, 'all'), t);
+  });
+  test('quiz pairs keep two meanings at most and make a full quiz', async () => {
+    const { quizPairs, browse } = await import('../js/lib/dictionary-browse.js');
+    const { makeQuiz } = await import('../js/lib/quiz.js');
+    const pairs = quizPairs(browse({ letter: 'C', level: 'A1' }));
+    ok(pairs.every(([es, en]) => es && en && en.split(', ').length <= 4));
+    const qs = makeQuiz(pairs);
+    eq(qs.length, 10);
+    ok(qs.filter(q => q.kind === 'choice').every(q => q.options.length === 4 && q.options.includes(q.answer)));
+  });
+  test('missed dictionary questions go to My mistakes', async () => {
+    const { fromDictionary } = await import('../js/lib/mistakes.js');
+    const c = fromDictionary({ kind: 'choice', prompt: 'la casa', answer: 'house', options: ['dog', 'house', 'car', 'sun'] });
+    eq(c.item.answer, 1);
+    eq(c.href, '#/dictionary');
+    eq(fromDictionary({ kind: 'type', prompt: 'house', answer: 'la casa' }).item, { type: 'gap', en: 'house', answer: 'la casa' });
+  });
+});

@@ -1,23 +1,49 @@
 // Dictionary page (#/dictionary): every word the site teaches, A–Z, searchable in
 // Spanish or English, filterable by level. #/dictionary/word/<word> shows one word:
 // meanings, audio, where it is taught, example sentences from the lessons and,
-// for verbs, the present tense. Works offline.
+// for verbs, the present tense. #/dictionary/quiz quizzes the words in the current list.
+// Words already in the learner's flashcards are marked ✓. Works offline.
 import { h } from '../ui/dom.js';
 import { playButton, stopAll } from '../ui/play-button.js';
 import * as store from '../store.js';
+import { runWordQuiz } from '../ui/word-quiz.js';
+import { fromDictionary } from '../lib/mistakes.js';
 import {
   headwords, browse, search, wordByKey, verbFormsOf, presentOf, examplesFor, LEVELS, ALPHABET,
+  savedSet, isSaved, filterSaved, quizPairs, QUIZ_MIN,
 } from '../lib/dictionary-browse.js';
 
 const PAGE_SIZE = 60;
 const wordHref = w => `#/dictionary/word/${encodeURIComponent(w.key)}`;
 
 // The list's filters survive a visit to a word page and back.
-const state = { query: '', letter: 'A', level: '', shown: PAGE_SIZE };
+const state = { query: '', letter: 'A', level: '', saved: 'all', shown: PAGE_SIZE };
+const SAVED_MODES = [['all', 'All words'], ['new', 'Not saved yet'], ['saved', '✓ In my flashcards']];
 
 export function mount(root, params = []) {
   if (params[0] === 'word' && params[1]) return mountWord(root, params[1]);
+  if (params[0] === 'quiz') return mountQuiz(root);
   return mountList(root);
+}
+
+// The words the list shows now (search or letter, level, saved filter): also what the quiz uses.
+function currentList(saved) {
+  const q = state.query.trim();
+  const base = q ? search(q, { level: state.level, limit: 200 }) : browse({ letter: state.letter, level: state.level });
+  return filterSaved(base, saved, state.saved);
+}
+
+// "A1 words under C, not saved yet" (n = 1 says "word").
+function describeList(n = 2) {
+  const q = state.query.trim();
+  const noun = n === 1 ? 'word' : 'words';
+  const saved = { new: ', not saved yet', saved: ', in your flashcards' }[state.saved] || '';
+  return `${state.level ? `${state.level} ` : ''}${noun} ${q ? `matching “${q}”` : `under ${state.letter}`}${saved}`;
+}
+
+function cardFor(w) {
+  const ex = examplesFor(w, 1)[0];
+  return { es: w.es, en: w.meanings.join(', '), example: ex?.es || w.examples[0] || '', exampleEn: ex?.en || '', tag: 'dictionary', deck: 'general' };
 }
 
 // ---- The list --------------------------------------------------------------
@@ -28,7 +54,11 @@ function mountList(root) {
     type: 'search', id: 'dict-search', class: 'dict-search', value: state.query, autocomplete: 'off', spellcheck: 'false',
     placeholder: 'Search in Spanish or English…', 'aria-label': 'Search the dictionary',
   });
+  let saved = savedSet(store.getCards());
+  const progress = h('p', { class: 'small muted dict-progress' });
   const levelBar = h('div', { class: 'row dict-levels', role: 'group', 'aria-label': 'Level' });
+  const savedBar = h('div', { class: 'row dict-levels', role: 'group', 'aria-label': 'Show' });
+  const quizBtn = h('a', { class: 'btn small primary', href: '#/dictionary/quiz' }, 'Quiz me on these');
   const letterBar = h('nav', { class: 'dict-letters', 'aria-label': 'Letters' });
   const summary = h('p', { class: 'small muted', role: 'status', style: 'margin:.25rem 0 .5rem' });
   const hint = h('div');
@@ -43,6 +73,30 @@ function mountList(root) {
     levelBar.replaceChildren(
       chip('All levels', !state.level, () => setLevel('')),
       ...LEVELS.map(l => chip(l, state.level === l, () => setLevel(l))));
+  }
+
+  function drawSaved() {
+    savedBar.replaceChildren(...SAVED_MODES.map(([m, label]) =>
+      chip(label, state.saved === m, () => { state.saved = m; state.shown = PAGE_SIZE; drawSaved(); draw(); })));
+  }
+
+  function drawProgress() {
+    const n = words.filter(w => isSaved(w, saved)).length;
+    progress.replaceChildren(`You have saved ${n.toLocaleString('en')} of these words to your flashcards`, n ? '.' : '. Tap + on a word to save it.');
+  }
+
+  // ✓ if the word is in the flashcards, otherwise a + button that adds it.
+  function saveButton(w) {
+    if (isSaved(w, saved)) return h('span', { class: 'dict-saved', title: 'In your flashcards', 'aria-label': 'In your flashcards' }, '✓');
+    return h('button', {
+      type: 'button', class: 'dict-add', title: 'Add to flashcards', 'aria-label': `Add ${w.es} to flashcards`,
+      onclick: e => {
+        store.addCardsIfMissing([cardFor(w)]);
+        saved = savedSet(store.getCards());
+        e.currentTarget.replaceWith(saveButton(w));
+        drawProgress();
+      },
+    }, '+');
   }
 
   function drawLetters() {
@@ -66,14 +120,17 @@ function mountList(root) {
         h('div', { class: 'en' }, w.meanings.slice(0, 2).join('; '))),
       h('div', { class: 'list-actions' },
         w.level && h('span', { class: 'chip' }, w.level),
-        playButton(w.es, { label: `Listen: ${w.es}` })));
+        playButton(w.es, { label: `Listen: ${w.es}` }),
+        saveButton(w)));
   }
 
   function draw() {
     stopAll();
     drawLetters();
     const q = state.query.trim();
-    const found = q ? search(q, { level: state.level, limit: 200 }) : browse({ letter: state.letter, level: state.level });
+    const found = currentList(saved);
+    quizBtn.hidden = found.length < QUIZ_MIN;
+    quizBtn.textContent = found.length > 10 ? 'Quiz me on 10 of these' : `Quiz me on these ${found.length}`;
 
     // "tengo", "fuimos": point to the verb it comes from.
     const forms = q ? verbFormsOf(q) : [];
@@ -85,14 +142,13 @@ function mountList(root) {
         return [i ? ', ' : '', w ? h('a', { href: wordHref(w), lang: 'es' }, label) : h('a', { href: f.href, lang: 'es' }, label)];
       }), '.') : []);
 
-    summary.textContent = q
-      ? (found.length ? `${found.length >= 200 ? '200+' : found.length} result${found.length === 1 ? '' : 's'} for “${q}”` : '')
-      : `${found.length} word${found.length === 1 ? '' : 's'} under ${state.letter}${state.level ? ` at ${state.level}` : ''}`;
+    summary.textContent = found.length ? `${q && found.length >= 200 ? '200+' : found.length} ${describeList(found.length)}` : ''; // search stops at 200
 
     if (!found.length) {
       list.replaceChildren(h('li', { class: 'empty' },
-        h('p', {}, q ? `No words match “${q}”${state.level ? ` at ${state.level}` : ''}.` : 'No words here.'),
-        q && h('p', { class: 'small muted' }, 'The dictionary has the words taught on this site. For anything else, try ',
+        h('p', {}, `No ${describeList()}.`),
+        state.saved !== 'all' && h('button', { type: 'button', class: 'btn small', onclick: () => { state.saved = 'all'; drawSaved(); draw(); } }, 'Show all words'),
+        q && state.saved === 'all' && h('p', { class: 'small muted' }, 'The dictionary has the words taught on this site. For anything else, try ',
           h('a', { href: '#/translate' }, 'the translator'), '.')));
       more.hidden = true;
       return;
@@ -122,17 +178,59 @@ function mountList(root) {
 
   root.append(
     h('div', { class: 'page-head' }, h('h1', {}, 'Dictionary'),
-      h('p', {}, `${words.length.toLocaleString('en')} Spanish words and expressions from the course, themes, verbs and readings. Tap a word for examples and audio.`)),
+      h('p', {}, `${words.length.toLocaleString('en')} Spanish words and expressions from the course, themes, verbs and readings. Tap a word for examples and audio.`),
+      progress),
     h('div', { class: 'card stack' },
-      input, levelBar, letterBar, hint, summary, list,
+      input, levelBar, savedBar, letterBar, hint,
+      h('div', { class: 'row spread dict-bar' }, summary, quizBtn),
+      list,
       h('div', { class: 'row', style: 'justify-content:center' }, more)),
     h('p', { class: 'small muted', style: 'margin-top:1rem' },
       'Works without internet. Need a whole sentence translated? Use ', h('a', { href: '#/translate' }, 'Translate'), '.'));
   drawLevels();
+  drawSaved();
+  drawProgress();
   draw();
   if (!state.query) input.focus({ preventScroll: true });
 
   return () => { clearTimeout(timer); stopAll(); };
+}
+
+// ---- Quiz on the current list -----------------------------------------------
+
+function mountQuiz(root) {
+  const list = currentList(savedSet(store.getCards()));
+  const what = describeList();
+  const back = h('a', { href: '#/dictionary', class: 'btn ghost small', style: 'margin-bottom:.5rem' }, '← Dictionary');
+  root.append(back, h('div', { class: 'page-head' }, h('h1', {}, 'Dictionary quiz'),
+    h('p', {}, list.length > 10 ? `10 random ${what} (of ${list.length}).` : `${list.length} ${describeList(list.length)}.`)));
+  if (list.length < QUIZ_MIN) {
+    root.append(h('div', { class: 'card empty' }, h('p', {}, `A quiz needs at least ${QUIZ_MIN} words. Pick a letter, level or search with more words.`),
+      h('a', { class: 'btn primary', href: '#/dictionary' }, 'Back to the dictionary')));
+    return;
+  }
+  const body = h('div');
+  root.append(body);
+  return runWordQuiz(body, {
+    words: quizPairs(list),
+    entryFor: fromDictionary,
+    studyHref: '#/dictionary',
+    studyLabel: 'Back to the words',
+    onFinish: ({ missed }) => {
+      const toAdd = missed.map(([es]) => wordByKey(es)).filter(Boolean);
+      const have = savedSet(store.getCards());
+      const fresh = toAdd.filter(w => !isSaved(w, have));
+      if (!fresh.length) return { note: missed.length ? 'The words you missed are already in your flashcards, so they will come back in your reviews.' : '¡Perfecto! Try another letter or level.' };
+      const status = h('span', { class: 'small muted', role: 'status' });
+      const add = h('button', { type: 'button', class: 'btn primary' }, `Add ${fresh.length === 1 ? 'this word' : `these ${fresh.length} words`} to flashcards`);
+      add.addEventListener('click', () => {
+        const n = store.addCardsIfMissing(fresh.map(cardFor));
+        add.disabled = true;
+        status.textContent = `Added ${n} to your General deck ✓`;
+      });
+      return { extra: h('div', { class: 'row', style: 'margin-top:1rem' }, add, status) };
+    },
+  });
 }
 
 // ---- One word --------------------------------------------------------------

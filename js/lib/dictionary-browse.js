@@ -149,3 +149,20 @@ export function examplesFor(word, limit = 6) {
   }
   return out;
 }
+
+// ---- My words: which dictionary words are already in the learner's flashcards ----
+
+/** The keys of the learner's flashcards, to compare with dictionary words ("La casa" → "casa"). */
+export const savedSet = cards => new Set((cards || []).map(c => keyOf(c.es)));
+export const isSaved = (word, saved) => saved.has(word.key);
+
+/** Keeps all words, only saved ones ('saved') or only the ones not saved yet ('new'). */
+export function filterSaved(list, saved, mode = 'all') {
+  if (mode === 'saved') return list.filter(w => isSaved(w, saved));
+  if (mode === 'new') return list.filter(w => !isSaved(w, saved));
+  return list;
+}
+
+/** Words as [es, en] pairs for the quiz (two meanings at most, so the questions stay short). */
+export const quizPairs = list => list.map(w => [w.es, w.meanings.slice(0, 2).join(', ')]);
+export const QUIZ_MIN = 4; // fewer words can't make a multiple-choice question

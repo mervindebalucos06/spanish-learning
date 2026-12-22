@@ -45,6 +45,13 @@ export function fromVerb({ inf, tense, person, answer }) {
   };
 }
 
+// A dictionary quiz question (js/features/dictionary.js), stored like a theme quiz question.
+export function fromDictionary(q) {
+  const base = { from: 'Dictionary quiz', href: '#/dictionary' };
+  if (q.kind === 'choice') return { ...base, key: `d:es:${q.prompt}`, item: { type: 'choice', q: q.prompt, options: q.options, answer: q.options.indexOf(q.answer) } };
+  return { ...base, key: `d:en:${q.prompt}`, item: { type: 'gap', en: q.prompt, answer: q.answer } };
+}
+
 export function fromTheme(theme, q) {
   const base = { from: `${theme.name} quiz`, href: `#/vocab/${theme.id}` };
   if (q.kind === 'choice') {

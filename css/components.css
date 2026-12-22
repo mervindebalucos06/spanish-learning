@@ -991,3 +991,10 @@ body.feed-open .site-footer { display: none; }
 .dict-sources li + li { margin-top: .3rem; }
 .dict-pager { display: flex; justify-content: space-between; gap: .5rem; margin-top: 1rem; }
 .dict-pager a { max-width: 48%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dict-progress { margin: .35rem 0 0; }
+.dict-bar { align-items: center; }
+.dict-bar .btn[hidden] { display: none; }
+.dict-add, .dict-saved { width: 36px; height: 36px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; font-weight: 900; font-size: 1.15rem; flex: none; }
+.dict-add { border: 2px solid var(--border); background: var(--surface); color: var(--primary); cursor: pointer; font: inherit; font-weight: 900; font-size: 1.2rem; }
+.dict-add:hover { border-color: var(--primary); }
+.dict-saved { background: var(--primary-soft); color: var(--primary); }
