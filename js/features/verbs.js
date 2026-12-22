@@ -11,6 +11,7 @@ import { FREE_LIMITS } from '../lib/access.js';
 import { TOP_VERBS, SET_COUNT, topSet, setLabel, setOf } from '../../data/top-verbs.js';
 import { VERB_MISTAKES } from '../../data/verb-mistakes.js';
 import { playButton, stopAll } from '../ui/play-button.js';
+import { markForm } from '../lib/mark-form.js';
 
 const SETS = [['all', 'All'], ['regular', 'Regular'], ['stem', 'Stem-changing'], ['irregular', 'Irregular']];
 const tenseName = id => TENSES.find(t => t.id === id);
@@ -235,6 +236,22 @@ function conjugationTable(verb, tense, highlight = -1) {
       h('th', { scope: 'row' }, PERSONS[p]), h('td', { lang: 'es' }, f)))));
 }
 
+// One example sentence, with the verb form in bold: a chip (person or tense), a listen button and the English.
+function exampleItem(chip, es, en, form) {
+  const parts = markForm(es, form);
+  return h('li', {},
+    h('div', { class: 'top-ex-head' }, h('span', { class: 'chip' }, chip), playButton(es, { label: 'Listen to the sentence' })),
+    h('p', { class: 'top-ex-es', lang: 'es' }, parts ? [parts[0], h('strong', {}, parts[1]), parts[2]] : es),
+    h('p', { class: 'top-ex-en muted' }, en));
+}
+
+// The list items for a tense's example sentences: one per person in order, or the note on why there are none.
+function personExampleItems(verb, tense, rows) {
+  if (typeof rows === 'string') return [h('li', {}, h('p', { class: 'muted', style: 'margin:0' }, rows))];
+  const forms = conjugate(verb, tense);
+  return rows.map(([es, en], p) => exampleItem(PERSONS[p], es, en, forms[p]));
+}
+
 function renderTables(body, selectedInf) {
   const sorted = [...VERBS].sort((a, b) => a.inf.localeCompare(b.inf, 'es'));
   const current = getVerb(selectedInf) || getVerb('tener');
@@ -244,27 +261,45 @@ function renderTables(body, selectedInf) {
   }, sorted.map(v => h('option', { value: v.inf, selected: v === current }, `${v.inf} — ${v.en}`)));
 
   const groupLabel = { regular: 'Regular', stem: 'Stem / spelling change', irregular: 'Irregular' }[current.group];
+  const cards = TENSES.map(t => {
+    const box = h('div');
+    return { t, box, card: h('div', { class: 'card' }, h('h3', { style: 'margin-bottom:.6rem' }, t.name, h('div', { class: 'muted small', lang: 'es', style: 'font-weight:500' }, t.es)), conjugationTable(current, t.id), box) };
+  });
   body.append(
     h('div', { class: 'card stack' },
       select,
       h('div', { class: 'row' }, h('h2', { lang: 'es', style: 'margin:0' }, current.inf), h('span', { class: 'muted' }, current.en), h('span', { class: 'chip primary' }, groupLabel))),
     mistakesCard(current.inf),
     h('p', { class: 'small muted', style: 'margin-top:1rem' }, 'Want them on paper? ', h('a', { href: 'spanish-verbs/cheat-sheets/' }, 'Free printable verb cheat sheets (PDF) →')),
-    h('div', { class: 'grid', style: 'margin-top:1rem' }, TENSES.map(t =>
-      h('div', { class: 'card' }, h('h3', { style: 'margin-bottom:.6rem' }, t.name, h('div', { class: 'muted small', lang: 'es', style: 'font-weight:500' }, t.es)), conjugationTable(current, t.id)))));
+    h('div', { class: 'grid', style: 'margin-top:1rem' }, cards.map(c => c.card)));
+
+  // Each tense card gets a "Show examples" button once the verb's sentences have loaded.
+  loadVerbExamples(current.inf).then(data => {
+    for (const { t, box } of cards) {
+      const rows = data[t.id];
+      if (!rows) continue;
+      const list = h('ul', { class: 'top-examples', style: 'margin-top:.8rem' }, personExampleItems(current, t.id, rows));
+      list.hidden = true;
+      const btn = h('button', {
+        type: 'button', class: 'btn ghost small', 'aria-expanded': 'false',
+        onclick: () => {
+          list.hidden = !list.hidden;
+          btn.setAttribute('aria-expanded', String(!list.hidden));
+          btn.textContent = list.hidden ? 'Show examples' : 'Hide examples';
+          if (list.hidden) stopAll();
+        },
+      }, 'Show examples');
+      box.style.marginTop = '.8rem';
+      box.replaceChildren(btn, list);
+    }
+  }, () => {}); // no sentences for this verb yet: tables only
 }
 
 // ---------------------------------------------------------------------------
 // Top 50 verbs, in sets of ten: the most used verbs, with a table and example sentences
 // ---------------------------------------------------------------------------
 
-// Split a sentence around the verb form (any case, whole words only) so the form can be shown in bold.
-export function markForm(sentence, form) {
-  if (!/^[\p{L} ]+$/u.test(form)) return null; // forms are letters and spaces only
-  const m = new RegExp(`(?<!\\p{L})${form}(?!\\p{L})`, 'iu').exec(sentence);
-  if (!m) return null;
-  return [sentence.slice(0, m.index), m[0], sentence.slice(m.index + m[0].length)];
-}
+export { markForm };
 
 // "Common mistakes" card for a verb: ✗ what learners say, ✓ the right Spanish, and why. Nothing if the verb has no notes.
 function mistakesCard(inf) {
@@ -293,31 +328,20 @@ function renderTop(body, selectedInf) {
 
   // The conjugation table and the example sentences follow the tense picked: one sentence per person, in order.
   let tense = 'present';
-  let persons = null; // this set's sentences once loaded, {} if they could not be
+  let persons = null; // this verb's sentences once loaded, {} if they could not be
   const tableBox = h('div');
   const examplesTitle = h('h3', { style: 'margin:0' });
   const examples = h('ul', { class: 'top-examples' });
-  const exampleItem = (chip, es, en, form) => {
-    const parts = markForm(es, form);
-    return h('li', {},
-      h('div', { class: 'top-ex-head' }, h('span', { class: 'chip' }, chip), playButton(es, { label: 'Listen to the sentence' })),
-      h('p', { class: 'top-ex-es', lang: 'es' }, parts ? [parts[0], h('strong', {}, parts[1]), parts[2]] : es),
-      h('p', { class: 'top-ex-en muted' }, en));
-  };
   const showTense = () => {
     stopAll();
     tableBox.replaceChildren(conjugationTable(verb, tense));
-    const rows = persons?.[top.inf]?.[tense];
+    const rows = persons?.[tense];
     if (!persons) {
       examplesTitle.textContent = 'Example sentences';
       examples.replaceChildren(h('li', { class: 'muted' }, 'Loading…'));
-    } else if (typeof rows === 'string') {
-      examplesTitle.textContent = `Example sentences: ${tenseName(tense).name}`;
-      examples.replaceChildren(h('li', {}, h('p', { class: 'muted', style: 'margin:0' }, rows)));
     } else if (rows) {
       examplesTitle.textContent = `Example sentences: ${tenseName(tense).name}`;
-      const forms = conjugate(verb, tense);
-      examples.replaceChildren(...rows.map(([es, en], p) => exampleItem(PERSONS[p], es, en, forms[p])));
+      examples.replaceChildren(...personExampleItems(verb, tense, rows));
     } else { // sentences could not be loaded (offline, first visit): the one-per-tense examples
       examplesTitle.textContent = 'Example sentences';
       examples.replaceChildren(...top.examples.map(([t, es, en, form]) => exampleItem(tenseName(t).name, es, en, form)));
@@ -332,7 +356,7 @@ function renderTop(body, selectedInf) {
     },
   }, tenseName(id).name)));
   showTense();
-  loadPersonExamples(set).then(d => { persons = d; }, () => { persons = {}; }).then(() => { if (examples.isConnected) showTense(); });
+  loadVerbExamples(verb.inf).then(d => { persons = d; }, () => { persons = {}; }).then(() => { if (examples.isConnected) showTense(); });
   const speakScope = topScope(set);
   body.append(
     h('div', { class: 'card stack' },
@@ -370,8 +394,8 @@ function renderTop(body, selectedInf) {
       next && h('button', { type: 'button', class: 'btn primary', onclick: () => go(next.inf) }, `Next: ${next.inf} →`)));
 }
 
-// One example sentence per person for each tense, for the verbs of set n (from 0). Loaded when needed.
-export const loadPersonExamples = n => import(`../../data/top-verb-persons/set${n + 1}.js`).then(m => m.default);
+// A verb's example sentences: { tense: six [es, en] in person order, or a note }. Loaded when needed.
+export const loadVerbExamples = inf => import(`../../data/verb-examples/${inf.replace(/ñ/g, 'n')}.js`).then(m => m.default);
 
 // The Speak & listen scope for a set of ten: 'top10', 'top20' … 'top50'.
 export const topScope = set => 'top' + (set + 1) * 10;

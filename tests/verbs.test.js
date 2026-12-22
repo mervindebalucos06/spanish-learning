@@ -588,31 +588,26 @@ group('conjugation data', () => {
       }
     }
   });
-  test('top 50 verbs: a sentence for every person in every tense, using that person\'s form', async () => {
-    const { TOP_VERBS, SET_COUNT, topSet } = await import('../data/top-verbs.js');
-    const { markForm, loadPersonExamples } = await import('../js/features/verbs.js');
-    const tenses = ['present', 'preterite', 'imperfect', 'future', 'conditional', 'subjunctive', 'perfect'];
-    let count = 0;
-    for (let n = 0; n < SET_COUNT; n++) {
-      const data = await loadPersonExamples(n);
-      eq(Object.keys(data), topSet(n).map(t => t.inf));
-      for (const [inf, byTense] of Object.entries(data)) {
-        const verb = getVerb(inf);
-        for (const tense of tenses) {
-          const rows = byTense[tense];
-          if (typeof rows === 'string') { ok(rows.length > 30, `${inf} ${tense}: explain why there are no sentences`); continue; }
-          eq(rows?.length, 6, `${inf} ${tense}: six persons`);
-          const forms = conjugate(verb, tense);
-          rows.forEach(([es, en], p) => {
-            count++;
-            ok(markForm(es, forms[p]), `${inf} ${tense}: "${forms[p]}" not in "${es}"`);
-            ok(en && en.length > 3, `${inf}: missing English for "${es}"`);
-            ok(es.length <= 90, `${inf}: too long to say: "${es}"`);
-          });
-        }
-      }
+  test('verb examples: every file is a known verb, six sentences per tense, each using the form for its person', async () => {
+    const { readdir } = await import('node:fs/promises');
+    const { problems, verbFileSlug } = await import('../tools/merge-verb-examples.js');
+    const { loadVerbExamples } = await import('../js/features/verbs.js');
+    const { TOP_VERBS } = await import('../data/top-verbs.js');
+    const files = (await readdir(new URL('../data/verb-examples/', import.meta.url))).filter(f => f.endsWith('.js'));
+    const bySlug = new Map(VERBS.map(v => [verbFileSlug(v.inf) + '.js', v.inf]));
+    for (const f of files) {
+      const inf = bySlug.get(f);
+      ok(inf, `${f} is not a verb in the list`);
+      if (!inf) continue;
+      const data = await loadVerbExamples(inf);
+      eq(problems(inf, data), [], inf);
     }
-    ok(count >= TOP_VERBS.length * 7 * 6 - 6, `only ${count} sentences`);
+    // The Top 50 tab shows seven tenses: every top verb has them all.
+    const shown = ['present', 'preterite', 'imperfect', 'future', 'conditional', 'subjunctive', 'perfect'];
+    for (const t of TOP_VERBS) {
+      const data = await loadVerbExamples(t.inf);
+      for (const tense of shown) ok(data[tense], `${t.inf}: no ${tense} examples`);
+    }
   });
   test('top verbs quick quiz: one verb gives its six sentences, a set gives one per verb', async () => {
     const { makeTopQuiz } = await import('../js/features/verbs.js');

@@ -952,6 +952,7 @@ body.feed-open .site-footer { display: none; }
 .top-ex-es { margin: 0; font-size: 1.05rem; }
 .top-ex-es strong { color: var(--primary); }
 .top-ex-en { margin: .15rem 0 0; }
+.top-examples[hidden] { display: none; }
 .top-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 1rem; margin-top: 1rem; align-items: start; }
 @media (max-width: 760px) { .top-layout { grid-template-columns: 1fr; } }
 .top-quiz-es { margin: 0; font-size: 1.35rem; line-height: 1.5; }
