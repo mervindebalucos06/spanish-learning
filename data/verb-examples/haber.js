@@ -52,4 +52,15 @@ export default {
     ['Es raro que no hayan llamado.', 'It\'s strange that they haven\'t called.'],
   ],
   perfect: 'Haber is not used in the present perfect for people. Only the él form is used, meaning "there has been / there have been": Ha habido un accidente. Ha habido muchos cambios.',
+  pluperfect: 'Haber is not used in the pluperfect for people. Only the él form is used, meaning "there had been": Había habido un accidente. Había habido muchos problemas.',
+  imperfectSubjunctive: [
+    ['Si yo hubiera sabido, te habría llamado.', 'If I had known, I would have called you.'],
+    ['Ojalá hubieras venido a la fiesta.', 'I wish you had come to the party.'],
+    ['No creí que hubiera tanta gente.', 'I didn\'t think there would be so many people.'],
+    ['Si hubiéramos salido antes, no habríamos perdido el tren.', 'If we had left earlier, we wouldn\'t have missed the train.'],
+    ['Me alegré de que hubierais llegado bien.', 'I was glad you had arrived safely.'],
+    ['Parecía que los niños no hubieran dormido nada.', 'It looked as if the children hadn\'t slept at all.'],
+  ],
+  futurePerfect: 'Haber is not used in the future perfect for people. Only the él form is used, meaning "there will have been / there must have been": Habrá habido un problema.',
+  conditionalPerfect: 'Haber is not used in the conditional perfect for people. Only the él form is used, meaning "there would have been": Sin la lluvia, habría habido más gente.',
 };

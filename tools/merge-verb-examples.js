@@ -1,5 +1,5 @@
 // Adds example sentences to data/verb-examples/<verb>.js, one file per verb.
-// Usage: node tools/merge-verb-examples.js <batch.js> [more batches…]
+// Usage: node tools/merge-verb-examples.js <batch.mjs> [more batches…]
 // A batch is an ES module whose default export is { infinitive: { tense: [[es, en] × 6] | 'note' } }.
 // Tenses in the batch replace the same tenses in the verb's file; the others are kept.
 // Nothing is written if any sentence does not use the right form for its person.
