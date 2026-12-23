@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = 'd7d74ce1c409';
+const VERSION = 'ed7e78ceebd9';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -237,12 +237,17 @@ const FILES = [
     "./data/themes.js",
     "./data/top-verbs.js",
     "./data/verb-examples/aprender.js",
+    "./data/verb-examples/ayudar.js",
     "./data/verb-examples/beber.js",
     "./data/verb-examples/buscar.js",
+    "./data/verb-examples/cambiar.js",
     "./data/verb-examples/comer.js",
     "./data/verb-examples/compartir.js",
+    "./data/verb-examples/comprar.js",
     "./data/verb-examples/conocer.js",
     "./data/verb-examples/contar.js",
+    "./data/verb-examples/correr.js",
+    "./data/verb-examples/crear.js",
     "./data/verb-examples/creer.js",
     "./data/verb-examples/dar.js",
     "./data/verb-examples/deber.js",
@@ -254,6 +259,7 @@ const FILES = [
     "./data/verb-examples/entender.js",
     "./data/verb-examples/entrar.js",
     "./data/verb-examples/escribir.js",
+    "./data/verb-examples/escuchar.js",
     "./data/verb-examples/esperar.js",
     "./data/verb-examples/estar.js",
     "./data/verb-examples/estudiar.js",
@@ -267,6 +273,8 @@ const FILES = [
     "./data/verb-examples/llevar.js",
     "./data/verb-examples/mirar.js",
     "./data/verb-examples/necesitar.js",
+    "./data/verb-examples/olvidar.js",
+    "./data/verb-examples/pagar.js",
     "./data/verb-examples/parecer.js",
     "./data/verb-examples/pasar.js",
     "./data/verb-examples/pedir.js",
@@ -275,6 +283,7 @@ const FILES = [
     "./data/verb-examples/permitir.js",
     "./data/verb-examples/poder.js",
     "./data/verb-examples/poner.js",
+    "./data/verb-examples/preguntar.js",
     "./data/verb-examples/producir.js",
     "./data/verb-examples/quedar.js",
     "./data/verb-examples/querer.js",
@@ -290,6 +299,7 @@ const FILES = [
     "./data/verb-examples/tomar.js",
     "./data/verb-examples/trabajar.js",
     "./data/verb-examples/tratar.js",
+    "./data/verb-examples/usar.js",
     "./data/verb-examples/vender.js",
     "./data/verb-examples/venir.js",
     "./data/verb-examples/ver.js",
