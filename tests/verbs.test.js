@@ -602,11 +602,12 @@ group('conjugation data', () => {
       const data = await loadVerbExamples(inf);
       eq(problems(inf, data), [], inf);
     }
-    // The Top 50 tab shows seven tenses: every top verb has them all.
-    const shown = ['present', 'preterite', 'imperfect', 'future', 'conditional', 'subjunctive', 'perfect'];
-    for (const t of TOP_VERBS) {
-      const data = await loadVerbExamples(t.inf);
-      for (const tense of shown) ok(data[tense], `${t.inf}: no ${tense} examples`);
+    // The Top 50 tab and the Conjugation tables tab both show examples: all 200 verbs have every tense.
+    ok(TOP_VERBS.every(t => bySlug.has(verbFileSlug(t.inf) + '.js')), 'a top verb is not in the list');
+    eq(files.length, VERBS.length);
+    for (const v of VERBS) {
+      const data = await loadVerbExamples(v.inf);
+      for (const tense of TENSES) ok(data[tense.id], `${v.inf}: no ${tense.id} examples`);
     }
   });
   test('top verbs quick quiz: one verb gives its six sentences, a set gives one per verb', async () => {
