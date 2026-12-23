@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = 'a8c56b4bc20a';
+const VERSION = '31ceab445e5d';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -239,8 +239,10 @@ const FILES = [
     "./data/verb-examples/abrir.js",
     "./data/verb-examples/acabar.js",
     "./data/verb-examples/aceptar.js",
+    "./data/verb-examples/anadir.js",
     "./data/verb-examples/andar.js",
     "./data/verb-examples/aprender.js",
+    "./data/verb-examples/asistir.js",
     "./data/verb-examples/ayudar.js",
     "./data/verb-examples/bailar.js",
     "./data/verb-examples/bajar.js",
@@ -259,6 +261,7 @@ const FILES = [
     "./data/verb-examples/comer.js",
     "./data/verb-examples/compartir.js",
     "./data/verb-examples/comprar.js",
+    "./data/verb-examples/comprender.js",
     "./data/verb-examples/conducir.js",
     "./data/verb-examples/conocer.js",
     "./data/verb-examples/conseguir.js",
@@ -269,6 +272,7 @@ const FILES = [
     "./data/verb-examples/crear.js",
     "./data/verb-examples/creer.js",
     "./data/verb-examples/cuidar.js",
+    "./data/verb-examples/cumplir.js",
     "./data/verb-examples/dar.js",
     "./data/verb-examples/deber.js",
     "./data/verb-examples/decidir.js",
@@ -277,6 +281,7 @@ const FILES = [
     "./data/verb-examples/desayunar.js",
     "./data/verb-examples/descubrir.js",
     "./data/verb-examples/devolver.js",
+    "./data/verb-examples/discutir.js",
     "./data/verb-examples/disfrutar.js",
     "./data/verb-examples/dormir.js",
     "./data/verb-examples/elegir.js",
@@ -334,6 +339,7 @@ const FILES = [
     "./data/verb-examples/preparar.js",
     "./data/verb-examples/presentar.js",
     "./data/verb-examples/producir.js",
+    "./data/verb-examples/prometer.js",
     "./data/verb-examples/quedar.js",
     "./data/verb-examples/querer.js",
     "./data/verb-examples/quitar.js",
@@ -342,6 +348,7 @@ const FILES = [
     "./data/verb-examples/regresar.js",
     "./data/verb-examples/repetir.js",
     "./data/verb-examples/resolver.js",
+    "./data/verb-examples/responder.js",
     "./data/verb-examples/romper.js",
     "./data/verb-examples/saber.js",
     "./data/verb-examples/sacar.js",
@@ -350,6 +357,9 @@ const FILES = [
     "./data/verb-examples/sentir.js",
     "./data/verb-examples/ser.js",
     "./data/verb-examples/servir.js",
+    "./data/verb-examples/sorprender.js",
+    "./data/verb-examples/subir.js",
+    "./data/verb-examples/sufrir.js",
     "./data/verb-examples/tener.js",
     "./data/verb-examples/terminar.js",
     "./data/verb-examples/tomar.js",
