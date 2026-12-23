@@ -11,7 +11,8 @@ import { TENSES, PERSONS, conjugate, getVerb } from '../js/lib/conjugate.js';
 import { markForm } from '../js/lib/mark-form.js';
 
 const root = new URL('../', import.meta.url);
-export const verbFileSlug = inf => inf.replace(/ñ/g, 'n');
+export { verbFileSlug } from '../js/features/verb-file.js';
+import { verbFileSlug } from '../js/features/verb-file.js';
 const fileOf = inf => new URL(`data/verb-examples/${verbFileSlug(inf)}.js`, root);
 
 const q = s => `'${s.replace(/\\/g, '\\\\').replace(/'/g, '\\\'')}'`;

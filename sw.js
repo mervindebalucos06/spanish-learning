@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = '3b17bb12bf90';
+const VERSION = '924e9dc4dab4';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -246,6 +246,7 @@ const FILES = [
     "./data/verb-examples/comer.js",
     "./data/verb-examples/compartir.js",
     "./data/verb-examples/comprar.js",
+    "./data/verb-examples/conducir.js",
     "./data/verb-examples/conocer.js",
     "./data/verb-examples/contar.js",
     "./data/verb-examples/correr.js",
@@ -280,6 +281,8 @@ const FILES = [
     "./data/verb-examples/mirar.js",
     "./data/verb-examples/mostrar.js",
     "./data/verb-examples/necesitar.js",
+    "./data/verb-examples/ofrecer.js",
+    "./data/verb-examples/oir.js",
     "./data/verb-examples/olvidar.js",
     "./data/verb-examples/pagar.js",
     "./data/verb-examples/parecer.js",
@@ -304,10 +307,12 @@ const FILES = [
     "./data/verb-examples/seguir.js",
     "./data/verb-examples/sentir.js",
     "./data/verb-examples/ser.js",
+    "./data/verb-examples/servir.js",
     "./data/verb-examples/tener.js",
     "./data/verb-examples/terminar.js",
     "./data/verb-examples/tomar.js",
     "./data/verb-examples/trabajar.js",
+    "./data/verb-examples/traer.js",
     "./data/verb-examples/tratar.js",
     "./data/verb-examples/usar.js",
     "./data/verb-examples/vender.js",
@@ -368,6 +373,7 @@ const FILES = [
     "./js/features/stories.js",
     "./js/features/translate-practice.js",
     "./js/features/translate.js",
+    "./js/features/verb-file.js",
     "./js/features/verbs.js",
     "./js/features/videos.js",
     "./js/features/vocab.js",

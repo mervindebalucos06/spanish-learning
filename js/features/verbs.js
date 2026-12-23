@@ -12,6 +12,7 @@ import { TOP_VERBS, SET_COUNT, topSet, setLabel, setOf } from '../../data/top-ve
 import { VERB_MISTAKES } from '../../data/verb-mistakes.js';
 import { playButton, stopAll } from '../ui/play-button.js';
 import { markForm } from '../lib/mark-form.js';
+import { verbFileSlug } from './verb-file.js';
 
 const SETS = [['all', 'All'], ['regular', 'Regular'], ['stem', 'Stem-changing'], ['irregular', 'Irregular']];
 const tenseName = id => TENSES.find(t => t.id === id);
@@ -395,7 +396,7 @@ function renderTop(body, selectedInf) {
 }
 
 // A verb's example sentences: { tense: six [es, en] in person order, or a note }. Loaded when needed.
-export const loadVerbExamples = inf => import(`../../data/verb-examples/${inf.replace(/ñ/g, 'n')}.js`).then(m => m.default);
+export const loadVerbExamples = inf => import(`../../data/verb-examples/${verbFileSlug(inf)}.js`).then(m => m.default);
 
 // The Speak & listen scope for a set of ten: 'top10', 'top20' … 'top50'.
 export const topScope = set => 'top' + (set + 1) * 10;
