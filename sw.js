@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = 'fc31e370ad77';
+const VERSION = 'd7d74ce1c409';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -236,12 +236,17 @@ const FILES = [
     "./data/themes-levels.js",
     "./data/themes.js",
     "./data/top-verbs.js",
+    "./data/verb-examples/aprender.js",
+    "./data/verb-examples/beber.js",
     "./data/verb-examples/buscar.js",
+    "./data/verb-examples/comer.js",
+    "./data/verb-examples/compartir.js",
     "./data/verb-examples/conocer.js",
     "./data/verb-examples/contar.js",
     "./data/verb-examples/creer.js",
     "./data/verb-examples/dar.js",
     "./data/verb-examples/deber.js",
+    "./data/verb-examples/decidir.js",
     "./data/verb-examples/decir.js",
     "./data/verb-examples/dejar.js",
     "./data/verb-examples/empezar.js",
@@ -251,6 +256,8 @@ const FILES = [
     "./data/verb-examples/escribir.js",
     "./data/verb-examples/esperar.js",
     "./data/verb-examples/estar.js",
+    "./data/verb-examples/estudiar.js",
+    "./data/verb-examples/ganar.js",
     "./data/verb-examples/haber.js",
     "./data/verb-examples/hablar.js",
     "./data/verb-examples/hacer.js",
@@ -259,6 +266,7 @@ const FILES = [
     "./data/verb-examples/llegar.js",
     "./data/verb-examples/llevar.js",
     "./data/verb-examples/mirar.js",
+    "./data/verb-examples/necesitar.js",
     "./data/verb-examples/parecer.js",
     "./data/verb-examples/pasar.js",
     "./data/verb-examples/pedir.js",
@@ -282,8 +290,10 @@ const FILES = [
     "./data/verb-examples/tomar.js",
     "./data/verb-examples/trabajar.js",
     "./data/verb-examples/tratar.js",
+    "./data/verb-examples/vender.js",
     "./data/verb-examples/venir.js",
     "./data/verb-examples/ver.js",
+    "./data/verb-examples/viajar.js",
     "./data/verb-examples/vivir.js",
     "./data/verb-examples/volver.js",
     "./data/verb-mistakes.js",
