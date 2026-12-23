@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = '7b86d7db310a';
+const VERSION = 'c7c3e1ddf3f9';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -239,6 +239,7 @@ const FILES = [
     "./data/verb-examples/abrir.js",
     "./data/verb-examples/acabar.js",
     "./data/verb-examples/aceptar.js",
+    "./data/verb-examples/agradecer.js",
     "./data/verb-examples/alcanzar.js",
     "./data/verb-examples/almorzar.js",
     "./data/verb-examples/anadir.js",
@@ -272,9 +273,11 @@ const FILES = [
     "./data/verb-examples/construir.js",
     "./data/verb-examples/contar.js",
     "./data/verb-examples/contestar.js",
+    "./data/verb-examples/corregir.js",
     "./data/verb-examples/correr.js",
     "./data/verb-examples/costar.js",
     "./data/verb-examples/crear.js",
+    "./data/verb-examples/crecer.js",
     "./data/verb-examples/creer.js",
     "./data/verb-examples/cruzar.js",
     "./data/verb-examples/cuidar.js",
@@ -287,8 +290,10 @@ const FILES = [
     "./data/verb-examples/dejar.js",
     "./data/verb-examples/desayunar.js",
     "./data/verb-examples/descubrir.js",
+    "./data/verb-examples/despedir.js",
     "./data/verb-examples/despertar.js",
     "./data/verb-examples/devolver.js",
+    "./data/verb-examples/dirigir.js",
     "./data/verb-examples/discutir.js",
     "./data/verb-examples/disfrutar.js",
     "./data/verb-examples/dormir.js",
@@ -300,6 +305,7 @@ const FILES = [
     "./data/verb-examples/entender.js",
     "./data/verb-examples/entrar.js",
     "./data/verb-examples/entregar.js",
+    "./data/verb-examples/escoger.js",
     "./data/verb-examples/escribir.js",
     "./data/verb-examples/escuchar.js",
     "./data/verb-examples/esperar.js",
@@ -331,6 +337,7 @@ const FILES = [
     "./data/verb-examples/mirar.js",
     "./data/verb-examples/morir.js",
     "./data/verb-examples/mostrar.js",
+    "./data/verb-examples/mover.js",
     "./data/verb-examples/nadar.js",
     "./data/verb-examples/necesitar.js",
     "./data/verb-examples/negar.js",
@@ -374,6 +381,7 @@ const FILES = [
     "./data/verb-examples/sentir.js",
     "./data/verb-examples/ser.js",
     "./data/verb-examples/servir.js",
+    "./data/verb-examples/sonar.js",
     "./data/verb-examples/sorprender.js",
     "./data/verb-examples/subir.js",
     "./data/verb-examples/sufrir.js",
@@ -392,9 +400,11 @@ const FILES = [
     "./data/verb-examples/vender.js",
     "./data/verb-examples/venir.js",
     "./data/verb-examples/ver.js",
+    "./data/verb-examples/vestir.js",
     "./data/verb-examples/viajar.js",
     "./data/verb-examples/visitar.js",
     "./data/verb-examples/vivir.js",
+    "./data/verb-examples/volar.js",
     "./data/verb-examples/volver.js",
     "./data/verb-mistakes.js",
     "./data/verbs.js",
