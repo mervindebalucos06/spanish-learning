@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = 'ed7e78ceebd9';
+const VERSION = '3b17bb12bf90';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -241,6 +241,8 @@ const FILES = [
     "./data/verb-examples/beber.js",
     "./data/verb-examples/buscar.js",
     "./data/verb-examples/cambiar.js",
+    "./data/verb-examples/cerrar.js",
+    "./data/verb-examples/comenzar.js",
     "./data/verb-examples/comer.js",
     "./data/verb-examples/compartir.js",
     "./data/verb-examples/comprar.js",
@@ -254,6 +256,8 @@ const FILES = [
     "./data/verb-examples/decidir.js",
     "./data/verb-examples/decir.js",
     "./data/verb-examples/dejar.js",
+    "./data/verb-examples/dormir.js",
+    "./data/verb-examples/elegir.js",
     "./data/verb-examples/empezar.js",
     "./data/verb-examples/encontrar.js",
     "./data/verb-examples/entender.js",
@@ -263,15 +267,18 @@ const FILES = [
     "./data/verb-examples/esperar.js",
     "./data/verb-examples/estar.js",
     "./data/verb-examples/estudiar.js",
+    "./data/verb-examples/explicar.js",
     "./data/verb-examples/ganar.js",
     "./data/verb-examples/haber.js",
     "./data/verb-examples/hablar.js",
     "./data/verb-examples/hacer.js",
     "./data/verb-examples/ir.js",
+    "./data/verb-examples/jugar.js",
     "./data/verb-examples/llamar.js",
     "./data/verb-examples/llegar.js",
     "./data/verb-examples/llevar.js",
     "./data/verb-examples/mirar.js",
+    "./data/verb-examples/mostrar.js",
     "./data/verb-examples/necesitar.js",
     "./data/verb-examples/olvidar.js",
     "./data/verb-examples/pagar.js",
@@ -283,13 +290,16 @@ const FILES = [
     "./data/verb-examples/permitir.js",
     "./data/verb-examples/poder.js",
     "./data/verb-examples/poner.js",
+    "./data/verb-examples/preferir.js",
     "./data/verb-examples/preguntar.js",
     "./data/verb-examples/producir.js",
     "./data/verb-examples/quedar.js",
     "./data/verb-examples/querer.js",
     "./data/verb-examples/recibir.js",
     "./data/verb-examples/recordar.js",
+    "./data/verb-examples/repetir.js",
     "./data/verb-examples/saber.js",
+    "./data/verb-examples/sacar.js",
     "./data/verb-examples/salir.js",
     "./data/verb-examples/seguir.js",
     "./data/verb-examples/sentir.js",
