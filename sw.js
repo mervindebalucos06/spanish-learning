@@ -5,7 +5,7 @@
 // and the saved copy is refreshed; offline, or if the network is very slow, the saved
 // copy is used. Translation (MyMemory) and accounts (Supabase) are never cached.
 
-const VERSION = 'fbb8e063b831';
+const VERSION = '56baae6f6193';
 const SITE_CACHE = `hablemos-site-${VERSION}`;
 const RUNTIME_CACHE = 'hablemos-runtime';
 const DONE = './__offline-ready__';
@@ -237,15 +237,21 @@ const FILES = [
     "./data/themes.js",
     "./data/top-verbs.js",
     "./data/verb-examples/abrir.js",
+    "./data/verb-examples/aceptar.js",
     "./data/verb-examples/andar.js",
     "./data/verb-examples/aprender.js",
     "./data/verb-examples/ayudar.js",
+    "./data/verb-examples/bailar.js",
+    "./data/verb-examples/bajar.js",
     "./data/verb-examples/beber.js",
     "./data/verb-examples/buscar.js",
     "./data/verb-examples/caber.js",
     "./data/verb-examples/caer.js",
     "./data/verb-examples/cambiar.js",
+    "./data/verb-examples/caminar.js",
+    "./data/verb-examples/cantar.js",
     "./data/verb-examples/cerrar.js",
+    "./data/verb-examples/cocinar.js",
     "./data/verb-examples/comenzar.js",
     "./data/verb-examples/comer.js",
     "./data/verb-examples/compartir.js",
@@ -269,6 +275,7 @@ const FILES = [
     "./data/verb-examples/elegir.js",
     "./data/verb-examples/empezar.js",
     "./data/verb-examples/encontrar.js",
+    "./data/verb-examples/ensenar.js",
     "./data/verb-examples/entender.js",
     "./data/verb-examples/entrar.js",
     "./data/verb-examples/escribir.js",
@@ -283,10 +290,13 @@ const FILES = [
     "./data/verb-examples/hacer.js",
     "./data/verb-examples/ir.js",
     "./data/verb-examples/jugar.js",
+    "./data/verb-examples/lavar.js",
     "./data/verb-examples/leer.js",
+    "./data/verb-examples/limpiar.js",
     "./data/verb-examples/llamar.js",
     "./data/verb-examples/llegar.js",
     "./data/verb-examples/llevar.js",
+    "./data/verb-examples/mandar.js",
     "./data/verb-examples/mantener.js",
     "./data/verb-examples/mirar.js",
     "./data/verb-examples/morir.js",
