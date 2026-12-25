@@ -19,13 +19,14 @@ import { TOP_VERBS, SET_COUNT, topSet, setLabel, setOf } from '../data/top-verbs
 import { VERB_MISTAKES } from '../data/verb-mistakes.js';
 import { DELE_LEVELS, DELE_CONFIG } from '../data/dele-config.js';
 import { headwords, examplesFor, presentOf, ALPHABET, LEVELS } from '../js/lib/dictionary-browse.js';
+import { verbFileSlug } from '../js/features/verb-file.js';
 
 export const SITE = 'https://spanish-learning-sigma.vercel.app';
 const root = new URL('../', import.meta.url);
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
-export const verbSlug = inf => inf.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+export const verbSlug = inf => verbFileSlug(inf).toLowerCase();
 const GROUP = { regular: 'Regular verb', stem: 'Stem-changing verb', irregular: 'Irregular verb' };
 const GROUP_PLURAL = { regular: 'Regular verbs', stem: 'Stem-changing and spelling-change verbs', irregular: 'Irregular verbs' };
 

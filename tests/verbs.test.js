@@ -495,6 +495,66 @@ const REF = {
     preterite: 'perseguí perseguiste persiguió perseguimos perseguisteis persiguieron',
     subjunctive: 'persiga persigas persiga persigamos persigáis persigan',
   },
+  // Verbs from the A1–B2 course lessons
+  acostar: { present: 'acuesto acuestas acuesta acostamos acostáis acuestan', subjunctive: 'acueste acuestes acueste acostemos acostéis acuesten' },
+  aprobar: { present: 'apruebo apruebas aprueba aprobamos aprobáis aprueban', subjunctive: 'apruebe apruebes apruebe aprobemos aprobéis aprueben' },
+  acordar: { present: 'acuerdo acuerdas acuerda acordamos acordáis acuerdan', subjunctive: 'acuerde acuerdes acuerde acordemos acordéis acuerden' },
+  sonar: { present: 'sueno suenas suena sonamos sonáis suenan', subjunctive: 'suene suenes suene sonemos sonéis suenen' },
+  colar: { present: 'cuelo cuelas cuela colamos coláis cuelan', subjunctive: 'cuele cueles cuele colemos coléis cuelen' },
+  confesar: { present: 'confieso confiesas confiesa confesamos confesáis confiesan', subjunctive: 'confiese confieses confiese confesemos confeséis confiesen' },
+  regar: {
+    present: 'riego riegas riega regamos regáis riegan',
+    preterite: 'regué regaste regó regamos regasteis regaron',
+    subjunctive: 'riegue riegues riegue reguemos reguéis rieguen',
+  },
+  rogar: {
+    present: 'ruego ruegas ruega rogamos rogáis ruegan',
+    preterite: 'rogué rogaste rogó rogamos rogasteis rogaron',
+    subjunctive: 'ruegue ruegues ruegue roguemos roguéis rueguen',
+  },
+  aterrizar: { preterite: 'aterricé aterrizaste aterrizó aterrizamos aterrizasteis aterrizaron', subjunctive: 'aterrice aterrices aterrice aterricemos aterricéis aterricen' },
+  aplazar: { preterite: 'aplacé aplazaste aplazó aplazamos aplazasteis aplazaron', subjunctive: 'aplace aplaces aplace aplacemos aplacéis aplacen' },
+  matizar: { preterite: 'maticé matizaste matizó matizamos matizasteis matizaron', subjunctive: 'matice matices matice maticemos maticéis maticen' },
+  equivocar: { preterite: 'equivoqué equivocaste equivocó equivocamos equivocasteis equivocaron', subjunctive: 'equivoque equivoques equivoque equivoquemos equivoquéis equivoquen' },
+  dedicar: { preterite: 'dediqué dedicaste dedicó dedicamos dedicasteis dedicaron', subjunctive: 'dedique dediques dedique dediquemos dediquéis dediquen' },
+  publicar: { preterite: 'publiqué publicaste publicó publicamos publicasteis publicaron', subjunctive: 'publique publiques publique publiquemos publiquéis publiquen' },
+  encargar: { preterite: 'encargué encargaste encargó encargamos encargasteis encargaron', subjunctive: 'encargue encargues encargue encarguemos encarguéis encarguen' },
+  despegar: { preterite: 'despegué despegaste despegó despegamos despegasteis despegaron', subjunctive: 'despegue despegues despegue despeguemos despeguéis despeguen' },
+  desaparecer: { present: 'desaparezco desapareces desaparece desaparecemos desaparecéis desaparecen', subjunctive: 'desaparezca desaparezcas desaparezca desaparezcamos desaparezcáis desaparezcan' },
+  exigir: { present: 'exijo exiges exige exigimos exigís exigen', subjunctive: 'exija exijas exija exijamos exijáis exijan' },
+  arrepentir: {
+    present: 'arrepiento arrepientes arrepiente arrepentimos arrepentís arrepienten',
+    preterite: 'arrepentí arrepentiste arrepintió arrepentimos arrepentisteis arrepintieron',
+    subjunctive: 'arrepienta arrepientas arrepienta arrepintamos arrepintáis arrepientan',
+  },
+  advertir: {
+    present: 'advierto adviertes advierte advertimos advertís advierten',
+    preterite: 'advertí advertiste advirtió advertimos advertisteis advirtieron',
+    subjunctive: 'advierta adviertas advierta advirtamos advirtáis adviertan',
+  },
+  rendir: {
+    present: 'rindo rindes rinde rendimos rendís rinden',
+    preterite: 'rendí rendiste rindió rendimos rendisteis rindieron',
+    subjunctive: 'rinda rindas rinda rindamos rindáis rindan',
+  },
+  'freír': {
+    present: 'frío fríes fríe freímos freís fríen',
+    preterite: 'freí freíste frió freímos freísteis frieron',
+    future: 'freiré freirás freirá freiremos freiréis freirán',
+    subjunctive: 'fría frías fría friamos friáis frían',
+    perfect: 'he frito has frito ha frito hemos frito habéis frito han frito',
+  },
+  sustituir: {
+    present: 'sustituyo sustituyes sustituye sustituimos sustituís sustituyen',
+    preterite: 'sustituí sustituiste sustituyó sustituimos sustituisteis sustituyeron',
+    subjunctive: 'sustituya sustituyas sustituya sustituyamos sustituyáis sustituyan',
+  },
+  prohibir: { present: 'prohíbo prohíbes prohíbe prohibimos prohibís prohíben', subjunctive: 'prohíba prohíbas prohíba prohibamos prohibáis prohíban' },
+  adquirir: {
+    present: 'adquiero adquieres adquiere adquirimos adquirís adquieren',
+    preterite: 'adquirí adquiriste adquirió adquirimos adquiristeis adquirieron',
+    subjunctive: 'adquiera adquieras adquiera adquiramos adquiráis adquieran',
+  },
 };
 
 // Advanced tenses for verbs that already have reference forms above.
@@ -602,7 +662,7 @@ group('conjugation data', () => {
       const data = await loadVerbExamples(inf);
       eq(problems(inf, data), [], inf);
     }
-    // The Top 50 tab and the Conjugation tables tab both show examples: all 200 verbs have every tense.
+    // The Top 50 tab and the Conjugation tables tab both show examples: every verb has every tense.
     ok(TOP_VERBS.every(t => bySlug.has(verbFileSlug(t.inf) + '.js')), 'a top verb is not in the list');
     eq(files.length, VERBS.length);
     for (const v of VERBS) {

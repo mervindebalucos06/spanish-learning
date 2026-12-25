@@ -21,7 +21,7 @@ export const GROUPS = [
     title: 'Practise',
     items: [
       { route: 'flashcards', icon: '▤', tint: '#f2711c', name: 'Flashcards', desc: 'Review words at the right time' },
-      { route: 'verbs', icon: '⟳', tint: '#16a34a', name: 'Verb drills', desc: 'Conjugate the 200 top verbs' },
+      { route: 'verbs', icon: '⟳', tint: '#16a34a', name: 'Verb drills', desc: 'Conjugate 300+ common verbs' },
       { route: 'vocab', icon: '❖', tint: '#2f7cf6', name: 'Themes', desc: 'Vocabulary quizzes by topic' },
       { route: 'challenge', icon: '◉', tint: '#ea580c', name: 'Daily challenge', desc: '5 questions, new every day' },
       { route: 'speak', icon: '♪', tint: '#db2777', name: 'Speak & listen', desc: 'Pronunciation check and dictation' },

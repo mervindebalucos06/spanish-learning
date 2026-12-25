@@ -23,7 +23,7 @@ export function verbOf(word) {
   return word.pos === 'verb' ? getVerb(word.es) || null : null;
 }
 
-const GERUND = { ir: 'yendo', poder: 'pudiendo', decir: 'diciendo', venir: 'viniendo' };
+const GERUND = { ir: 'yendo', poder: 'pudiendo', decir: 'diciendo', venir: 'viniendo', 'freír': 'friendo' };
 
 // Gerund (-ando / -iendo). -ir stem changers weaken e > i and o > u (sintiendo, durmiendo);
 // a stem ending in a vowel takes -yendo (leyendo, oyendo, construyendo) but not after gu/qu (siguiendo).
